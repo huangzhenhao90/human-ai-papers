@@ -1,5 +1,374 @@
 [
   {
+    "abstract": "Large language models (LLMs) are increasingly used for mental health support despite lacking mechanisms to safely govern evolving risk. Existing safety approaches primarily detect risk but rarely shape how models respond as conversational risk unfolds. We developed a portable, model-external safety governance architecture that combines contextual risk detection, reasoning-based verification, and protocol-guided response generation for multi-turn mental health interactions. Using synthetic conversations grounded in real-world mental health narratives, the architecture’s performance was assessed with GPT-5-chat and Qwen3.5-27B, increasing clinician-preferred escalation responses by 25.6–59.2 pp, while achieving high risk detection performance (specificity: 0.85 (95%CI: 0.78;0.91), sensitivity: 0.92 (95%CI: 0.89;0.95)). Performance remained stable across conversation length and across models (proprietary and open-source), with preliminary evidence showing that rapport and connection were preserved. These findings demonstrate that clinically-grounded governance can extend beyond risk detection to improve how LLMs manage evolving mental health risk, providing a framework for scalable safety governance.",
+    "ai_reason": "AI是核心；以合成对话开发并评估多轮风险治理，非临床部署。",
+    "ai_score": 5,
+    "ai_type_tags": [
+      "llm_genai",
+      "conversational_ai"
+    ],
+    "authors": [
+      "Anabela C. Areias",
+      "Catarina Botelho",
+      "António Farinhas",
+      "Areti Vassilopoulos",
+      "Dora Janela",
+      "Xin Tong",
+      "Nuno M. Guerreiro",
+      "Maya D'Eon",
+      "Fabíola Costa",
+      "Ricardo Rei"
+    ],
+    "authors_full": [
+      {
+        "name": "Anabela C. Areias"
+      },
+      {
+        "name": "Catarina Botelho"
+      },
+      {
+        "name": "António Farinhas"
+      },
+      {
+        "name": "Areti Vassilopoulos"
+      },
+      {
+        "name": "Dora Janela"
+      },
+      {
+        "name": "Xin Tong"
+      },
+      {
+        "name": "Nuno M. Guerreiro"
+      },
+      {
+        "name": "Maya D'Eon"
+      },
+      {
+        "name": "Fabíola Costa"
+      },
+      {
+        "name": "Ricardo Rei"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "AI是核心；以合成对话开发并评估多轮风险治理，非临床部署。",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "conversational_ai"
+      ],
+      "domain_score": 5,
+      "evidence_stage": "benchmark_development",
+      "risk_tags": [
+        "crisis_safety",
+        "clinical_harm"
+      ],
+      "tldr": "合成对话基准显示该架构可提高风险升级响应偏好并维持较高检测性能，但尚无真实临床验证。",
+      "topic_tags": [
+        "transdiagnostic",
+        "crisis_detection",
+        "supportive_conversation",
+        "safety_ethics"
+      ]
+    },
+    "cited_by": 3,
+    "clinical_validation": "none",
+    "date": "2026-11-27",
+    "doi": "10.1038/s41746-026-03510-8",
+    "domain_score": 5,
+    "evidence_stage": "benchmark_development",
+    "ground_truth_quality": "unknown",
+    "id": "W7169629031",
+    "journal": "npj Digital Medicine",
+    "mh_profile": {
+      "ai_reason": "AI是核心；以合成对话开发并评估多轮风险治理，非临床部署。",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "conversational_ai"
+      ],
+      "clinical_validation": "none",
+      "controlled_tags": {
+        "ai_types": [
+          "llm_genai",
+          "conversational_ai"
+        ],
+        "applications": [
+          "crisis_detection",
+          "supportive_conversation",
+          "safety_ethics"
+        ],
+        "conditions": [
+          "transdiagnostic"
+        ],
+        "populations": [],
+        "risks": [
+          "crisis_safety",
+          "clinical_harm"
+        ]
+      },
+      "domain_score": 5,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "风险检测特异性与敏感性、临床偏好的升级响应比例、对话长度与模型间稳定性",
+        "sample": "基于真实心理健康叙事构造的合成对话",
+        "study_design": "合成多轮对话基准开发与评估"
+      },
+      "evidence_stage": "benchmark_development",
+      "ground_truth_quality": "unknown",
+      "local_recall_audit": {
+        "ai_matches": [
+          "generative AI",
+          "large language models"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "mental health"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [
+        "crisis_safety",
+        "clinical_harm"
+      ],
+      "safety_evaluated": true,
+      "tldr": "合成对话基准显示该架构可提高风险升级响应偏好并维持较高检测性能，但尚无真实临床验证。",
+      "topic_tags": [
+        "transdiagnostic",
+        "crisis_detection",
+        "supportive_conversation",
+        "safety_ethics"
+      ]
+    },
+    "openalex_id": "W7169629031",
+    "pdf_url": null,
+    "real_world_deployment": false,
+    "risk_tags": [
+      "crisis_safety",
+      "clinical_harm"
+    ],
+    "safety_evaluated": true,
+    "source": {
+      "id": "S4210195431",
+      "ingest_mode": "query",
+      "key": "npj_digital_medicine",
+      "layer": "query",
+      "type": "journal"
+    },
+    "title": "Risk governance for generative AI mental health support: a multi-turn safety architecture",
+    "title_zh": "生成式AI心理健康支持的风险治理：多轮安全架构",
+    "tldr": "合成对话基准显示该架构可提高风险升级响应偏好并维持较高检测性能，但尚无真实临床验证。",
+    "topic_tags": [
+      "transdiagnostic",
+      "crisis_detection",
+      "supportive_conversation",
+      "safety_ethics"
+    ],
+    "url": "https://doi.org/10.1038/s41746-026-03510-8",
+    "year": 2026
+  },
+  {
+    "abstract": "Background The rapid integration of large language models (LLMs) into mental health care presents clinical opportunities alongside important ethical challenges. Despite a growing literature proposing LLMs for diagnostic, therapeutic, and supportive roles, a comprehensive synthesis of their empirical efficacy, technical frameworks, and clinical safety profile remains limited. Objective This scoping review mapped evidence on the clinical outcomes and reported efficacy of LLM-based interventions, characterized user psychological impacts, examined commercial deployment patterns, and identified long-term behavioral implications and governance needs. Methods Following the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews) framework, we searched 5 sources: PubMed, arXiv, Semantic Scholar, OpenAlex (queried via their public APIs), and PsycINFO (searched manually through an institutional ProQuest library interface). Record identification used conventional keyword and Boolean queries; AI was not used to discover or retrieve records. A semiautomated pipeline then applied LLM-assisted title and abstract screening (Google Gemini models) against the review eligibility criteria after deduplication (n=792 unique records screened). Full-text assessment yielded 241 included sources for qualitative synthesis; studies reporting quantitative clinical or psychological outcomes were summarized as a structured narrative organized by study design, publication status, evidentiary maturity, psychological construct, and AI-authorship disclosure conditions. Agreement between the model’s screening decisions and independent, blinded human reviewers was subsequently quantified on stratified samples in a post hoc validation. Results Of 803 records identified (792 after deduplication), 317 advanced to full-text review, and 241 sources were included. Thematic synthesis identified 5 core themes: (1) clinical applications, (2) technical frameworks, (3) evaluation and metrics, (4) challenges and limitations, and (5) governance and future directions. Across the quantitative evidence base, randomized controlled trials tended to report modest or null between-group effects, whereas uncontrolled designs reported larger contrasts that cannot be causally attributed to the LLM because of the limitations of their study designs. Where AI authorship was experimentally disclosed, studies reported lower empathy-related ratings relative to comparators. Conclusions The evidence base for LLMs in mental health is early stage, heterogeneous, and methodologically variable. LLM-based tools show promise in circumscribed settings; however, effects are often modest and tightly conditioned by implementation context, disclosure practices, and human factors including user expectations, trust, and engagement. Future research should prioritize well-controlled longitudinal trials alongside robust governance frameworks and human-in-the-loop safeguards to protect safety, equity, and privacy.",
+    "ai_reason": "范围综述系统汇总LLM心理健康证据、临床成效与治理挑战。",
+    "ai_score": 5,
+    "ai_type_tags": [
+      "llm_genai",
+      "conversational_ai"
+    ],
+    "authors": [
+      "Reza Babaei",
+      "Samuel S. M. Cheng",
+      "Dan Li",
+      "Jie Cao",
+      "Shangqing Zhao"
+    ],
+    "authors_full": [
+      {
+        "name": "Reza Babaei"
+      },
+      {
+        "name": "Samuel S. M. Cheng"
+      },
+      {
+        "name": "Dan Li"
+      },
+      {
+        "name": "Jie Cao"
+      },
+      {
+        "name": "Shangqing Zhao"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "范围综述系统汇总LLM心理健康证据、临床成效与治理挑战。",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "conversational_ai"
+      ],
+      "domain_score": 5,
+      "evidence_stage": "systematic_review",
+      "risk_tags": [
+        "access_inequality",
+        "bias_fairness",
+        "clinical_harm",
+        "overreliance",
+        "privacy_security",
+        "transparency_accountability"
+      ],
+      "tldr": "纳入241个来源的综述显示LLM心理健康干预证据仍早期且异质，随机试验效应通常较小或为零。",
+      "topic_tags": [
+        "transdiagnostic",
+        "screening_assessment",
+        "clinical_decision_support",
+        "treatment_support",
+        "supportive_conversation",
+        "clinician_workflow",
+        "safety_ethics",
+        "clinical_patients",
+        "clinicians",
+        "general_population"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "none",
+    "date": "2026-11-27",
+    "doi": "10.2196/101785",
+    "domain_score": 5,
+    "evidence_stage": "systematic_review",
+    "ground_truth_quality": "unknown",
+    "id": "W7240211280",
+    "journal": "JMIR Mental Health",
+    "mh_profile": {
+      "ai_reason": "范围综述系统汇总LLM心理健康证据、临床成效与治理挑战。",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "conversational_ai"
+      ],
+      "clinical_validation": "none",
+      "controlled_tags": {
+        "ai_types": [
+          "llm_genai",
+          "conversational_ai"
+        ],
+        "applications": [
+          "screening_assessment",
+          "clinical_decision_support",
+          "treatment_support",
+          "supportive_conversation",
+          "clinician_workflow",
+          "safety_ethics"
+        ],
+        "conditions": [
+          "transdiagnostic"
+        ],
+        "populations": [
+          "clinical_patients",
+          "clinicians",
+          "general_population"
+        ],
+        "risks": [
+          "access_inequality",
+          "bias_fairness",
+          "clinical_harm",
+          "overreliance",
+          "privacy_security",
+          "transparency_accountability"
+        ]
+      },
+      "domain_score": 5,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "临床与心理结局、报告疗效、用户心理影响、商业部署模式、治理与实施挑战",
+        "sample": "筛查792条去重记录，纳入241个来源",
+        "study_design": "遵循PRISMA-ScR的范围综述"
+      },
+      "evidence_stage": "systematic_review",
+      "ground_truth_quality": "unknown",
+      "local_recall_audit": {
+        "ai_matches": [
+          "large language models",
+          "LLM"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "mental health"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [
+        "access_inequality",
+        "bias_fairness",
+        "clinical_harm",
+        "overreliance",
+        "privacy_security",
+        "transparency_accountability"
+      ],
+      "safety_evaluated": true,
+      "tldr": "纳入241个来源的综述显示LLM心理健康干预证据仍早期且异质，随机试验效应通常较小或为零。",
+      "topic_tags": [
+        "transdiagnostic",
+        "screening_assessment",
+        "clinical_decision_support",
+        "treatment_support",
+        "supportive_conversation",
+        "clinician_workflow",
+        "safety_ethics",
+        "clinical_patients",
+        "clinicians",
+        "general_population"
+      ]
+    },
+    "openalex_id": "W7240211280",
+    "pdf_url": null,
+    "real_world_deployment": false,
+    "risk_tags": [
+      "access_inequality",
+      "bias_fairness",
+      "clinical_harm",
+      "overreliance",
+      "privacy_security",
+      "transparency_accountability"
+    ],
+    "safety_evaluated": true,
+    "source": {
+      "id": "S2764449704",
+      "ingest_mode": "full",
+      "key": "jmir_mental_health",
+      "layer": "full",
+      "type": "journal"
+    },
+    "title": "Large Language Models (LLMs) in Mental Health: Scoping Review of Clinical Promise, Human Factors, and Implementation Challenges",
+    "title_zh": "大语言模型在心理健康中的应用：临床前景、人类因素与实施挑战的范围综述",
+    "tldr": "纳入241个来源的综述显示LLM心理健康干预证据仍早期且异质，随机试验效应通常较小或为零。",
+    "topic_tags": [
+      "transdiagnostic",
+      "screening_assessment",
+      "clinical_decision_support",
+      "treatment_support",
+      "supportive_conversation",
+      "clinician_workflow",
+      "safety_ethics",
+      "clinical_patients",
+      "clinicians",
+      "general_population"
+    ],
+    "url": "https://doi.org/10.2196/101785",
+    "year": 2026
+  },
+  {
     "abstract": "Background The developments in generative AI (GenAI) are expected to have a substantial impact on the field of mental health, including the delivery of clinical services and the role of psychologists. However, there is limited knowledge about how psychologists use and perceive GenAI, including its potential, risks, and effects on the future role of psychologists and professional practice. This includes the competency levels among psychologists and factors associated with the intention to use GenAI within the psychology profession. Objective This study examined the use of GenAI, self-rated digital and GenAI competencies, behavioral intention to use GenAI, and perceptions of its future impact on professional practice among psychology students, internship psychologists, and licensed psychologists in Sweden. Methods A national cross-sectional online survey was conducted from January to February 2026 in collaboration with the Swedish Psychological Association. The 36-item survey included closed and open-ended questions, including Likert scale, nominal scale, and multiple-choice items. A total of 1077 respondents, with 64.7% (n=697) being women and with a mean age of 45.5 years (SD 13.7), were included in the analyses. Responses were analyzed using descriptive and inferential statistical methods, including hierarchical multiple linear regression, ANOVA, and correlational analysis. Results Approximately 1 in 3 respondents (302/990, 30.5%) reported frequent (daily or weekly) professional use of GenAI, with private and professional use strongly associated (r =.62, P <.001). The most common professional application of GenAI was for information retrieval, knowledge acquisition, and fact-checking. Almost half of the respondents (442/990, 44.6%) reported having patients or clients who were using GenAI for mental health purposes. Responses indicated high levels of general and professional digital competence, whereas lower levels were reported for general and professional GenAI competence. More positive attitudes toward future professional integration of GenAI were associated primarily with current private and professional GenAI use, and ethical challenges had the most negative average score related to the future impact of GenAI. The unified theory of acceptance and use of technology (UTAUT) variables explained 39% of the variance beyond age, gender, and private GenAI use in behavioral intention to use GenAI professionally, with curiosity (β=0.44) and performance expectancy (β=0.32) emerging as the strongest predictors. Conclusions Many psychologists and psychology students regularly use general-purpose GenAI tools both personally and professionally. However, more than one-third have never used it in their work, indicating a potential digital divide within the profession. Psychologists’ reports that patients use GenAI for mental health purposes, alongside their limited self-rated expertise in using GenAI professionally, highlight the need to develop relevant competencies and examine implications for psychological practice. Future research should explore the role of curiosity, performance expectancy, and personal experience in relation to GenAI use within the psychology profession.",
     "ai_reason": "调查心理工作者对生成式AI的使用、胜任力与伦理风险，心理健康场景明确",
     "ai_score": 4,
@@ -448,6 +817,174 @@
       "clinical_patients"
     ],
     "url": "https://doi.org/10.1038/s41398-026-04593-3",
+    "year": 2026
+  },
+  {
+    "abstract": "Global aging makes digital technology important for older adults healthy aging, yet graphical user interfaces remain inaccessible to many. Voice agents based on large language models may help, but users needs and reasons for sustained use remain unclear. We developed a phone-call-style companion that initiates conversations proactively and structures calls using a persona, conversation rules, and prior-call memory (facts, insights, relationship background). We conducted a two-week mixed-methods field study with 33 community-dwelling Korean older adults (29 women; aged 67-91), collecting call logs, pre-post questionnaires, and interviews. Participants made 608 calls following a daily-use recommendation; 25 continued afterward despite turn-taking difficulties. Loneliness and depression scores decreased significantly; among loneliness subfactors, only isolation (emotional loneliness) decreased significantly. Participants disclosed concerns withheld from family and linked companionship to being addressed by name, being remembered, and experiencing emotional reciprocity. We propose personalized conversation rules, accessible interaction, and user control over frequency and topics.",
+    "ai_reason": "LLM语音陪伴为核心，在老年人真实生活中评估孤独与抑郁变化。",
+    "ai_score": 5,
+    "ai_type_tags": [
+      "llm_genai",
+      "conversational_ai",
+      "speech_audio"
+    ],
+    "authors": [
+      "Inhee Cho",
+      "Jinyoung Jeong",
+      "Byung Ju Kim",
+      "Jiwon Baek",
+      "Jungmin Lee",
+      "Jiseob Park",
+      "Youngjae Yoo"
+    ],
+    "authors_full": [
+      {
+        "name": "Inhee Cho"
+      },
+      {
+        "name": "Jinyoung Jeong"
+      },
+      {
+        "name": "Byung Ju Kim"
+      },
+      {
+        "name": "Jiwon Baek"
+      },
+      {
+        "name": "Jungmin Lee"
+      },
+      {
+        "name": "Jiseob Park"
+      },
+      {
+        "name": "Youngjae Yoo"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "LLM语音陪伴为核心，在老年人真实生活中评估孤独与抑郁变化。",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "conversational_ai",
+        "speech_audio"
+      ],
+      "domain_score": 5,
+      "evidence_stage": "real_world_deployment",
+      "risk_tags": [],
+      "tldr": "两周田野研究显示33名老年人使用语音LLM陪伴者后孤独和抑郁评分下降，但研究未设对照组。",
+      "topic_tags": [
+        "depression",
+        "wellbeing_loneliness",
+        "digital_intervention",
+        "supportive_conversation",
+        "monitoring",
+        "usability_experience",
+        "older_adults"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "internal",
+    "date": "2026-11-25",
+    "doi": "10.48550/arxiv.2611.33727",
+    "domain_score": 5,
+    "evidence_stage": "real_world_deployment",
+    "ground_truth_quality": "self_report",
+    "id": "W7240048973",
+    "journal": "arXiv",
+    "mh_profile": {
+      "ai_reason": "LLM语音陪伴为核心，在老年人真实生活中评估孤独与抑郁变化。",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "conversational_ai",
+        "speech_audio"
+      ],
+      "clinical_validation": "internal",
+      "controlled_tags": {
+        "ai_types": [
+          "llm_genai",
+          "conversational_ai",
+          "speech_audio"
+        ],
+        "applications": [
+          "digital_intervention",
+          "supportive_conversation",
+          "monitoring",
+          "usability_experience"
+        ],
+        "conditions": [
+          "depression",
+          "wellbeing_loneliness"
+        ],
+        "populations": [
+          "older_adults"
+        ],
+        "risks": []
+      },
+      "domain_score": 5,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "前后测孤独与抑郁评分、孤独亚维度、通话持续使用、访谈体验与使用障碍",
+        "sample": "33名韩国社区老年人，29名女性，67至91岁；完成608次通话",
+        "study_design": "两周混合方法田野研究"
+      },
+      "evidence_stage": "real_world_deployment",
+      "ground_truth_quality": "self_report",
+      "local_recall_audit": {
+        "ai_matches": [
+          "large language models",
+          "LLM"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "depression",
+          "loneliness"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": true,
+      "risk_tags": [],
+      "safety_evaluated": false,
+      "tldr": "两周田野研究显示33名老年人使用语音LLM陪伴者后孤独和抑郁评分下降，但研究未设对照组。",
+      "topic_tags": [
+        "depression",
+        "wellbeing_loneliness",
+        "digital_intervention",
+        "supportive_conversation",
+        "monitoring",
+        "usability_experience",
+        "older_adults"
+      ]
+    },
+    "openalex_id": "W7240048973",
+    "pdf_url": "https://arxiv.org/pdf/2611.33727",
+    "real_world_deployment": true,
+    "risk_tags": [],
+    "safety_evaluated": false,
+    "source": {
+      "id": "S4306400194",
+      "ingest_mode": "query",
+      "key": "arxiv",
+      "layer": "arxiv",
+      "type": "repository"
+    },
+    "title": "Knocking on Minds Door; A Mixed-Methods Field Study of a Voice LLM Companion in Older Adults Daily Lives",
+    "title_zh": "叩响心灵之门：语音LLM陪伴者融入老年人日常生活的混合方法田野研究",
+    "tldr": "两周田野研究显示33名老年人使用语音LLM陪伴者后孤独和抑郁评分下降，但研究未设对照组。",
+    "topic_tags": [
+      "depression",
+      "wellbeing_loneliness",
+      "digital_intervention",
+      "supportive_conversation",
+      "monitoring",
+      "usability_experience",
+      "older_adults"
+    ],
+    "url": "https://arxiv.org/abs/2611.33727",
     "year": 2026
   },
   {

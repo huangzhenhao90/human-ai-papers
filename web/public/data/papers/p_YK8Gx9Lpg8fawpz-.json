@@ -1,0 +1,97 @@
+{
+  "abstract": "Large language models (LLMs) are increasingly used for mental health support despite lacking mechanisms to safely govern evolving risk. Existing safety approaches primarily detect risk but rarely shape how models respond as conversational risk unfolds. We developed a portable, model-external safety governance architecture that combines contextual risk detection, reasoning-based verification, and protocol-guided response generation for multi-turn mental health interactions. Using synthetic conversations grounded in real-world mental health narratives, the architecture’s performance was assessed with GPT-5-chat and Qwen3.5-27B, increasing clinician-preferred escalation responses by 25.6–59.2 pp, while achieving high risk detection performance (specificity: 0.85 (95%CI: 0.78;0.91), sensitivity: 0.92 (95%CI: 0.89;0.95)). Performance remained stable across conversation length and across models (proprietary and open-source), with preliminary evidence showing that rapport and connection were preserved. These findings demonstrate that clinically-grounded governance can extend beyond risk detection to improve how LLMs manage evolving mental health risk, providing a framework for scalable safety governance.",
+  "ai_type_tags": [
+    "llm_genai",
+    "conversational_ai"
+  ],
+  "arxiv_id": null,
+  "authors": [
+    "Anabela C. Areias",
+    "Catarina Botelho",
+    "António Farinhas",
+    "Areti Vassilopoulos",
+    "Dora Janela",
+    "Xin Tong",
+    "Nuno M. Guerreiro",
+    "Maya D'Eon",
+    "Fabíola Costa",
+    "Ricardo Rei"
+  ],
+  "authors_full": [
+    {
+      "name": "Anabela C. Areias"
+    },
+    {
+      "name": "Catarina Botelho"
+    },
+    {
+      "name": "António Farinhas"
+    },
+    {
+      "name": "Areti Vassilopoulos"
+    },
+    {
+      "name": "Dora Janela"
+    },
+    {
+      "name": "Xin Tong"
+    },
+    {
+      "name": "Nuno M. Guerreiro"
+    },
+    {
+      "name": "Maya D'Eon"
+    },
+    {
+      "name": "Fabíola Costa"
+    },
+    {
+      "name": "Ricardo Rei"
+    }
+  ],
+  "channel_profiles": {
+    "mh": {
+      "ai_reason": "AI是核心；以合成对话开发并评估多轮风险治理，非临床部署。",
+      "ai_score": 5,
+      "clinical_validation": "none",
+      "domain_score": 5,
+      "evidence_stage": "benchmark_development",
+      "ground_truth_quality": "unknown",
+      "real_world_deployment": false,
+      "risk_tags": [
+        "crisis_safety",
+        "clinical_harm"
+      ],
+      "safety_evaluated": true,
+      "tldr": "合成对话基准显示该架构可提高风险升级响应偏好并维持较高检测性能，但尚无真实临床验证。",
+      "topic_tags": [
+        "transdiagnostic",
+        "crisis_detection",
+        "supportive_conversation",
+        "safety_ethics"
+      ]
+    }
+  },
+  "channels": [
+    "mh"
+  ],
+  "cited_by": 3,
+  "date": "2026-11-27",
+  "doi": "10.1038/s41746-026-03510-8",
+  "id": "p_YK8Gx9Lpg8fawpz-",
+  "issue": null,
+  "journal": "npj Digital Medicine",
+  "pdf_url": null,
+  "source_refs": [
+    {
+      "channel": "mh",
+      "legacy_id": "W7169629031"
+    }
+  ],
+  "title": "Risk governance for generative AI mental health support: a multi-turn safety architecture",
+  "title_zh": "生成式AI心理健康支持的风险治理：多轮安全架构",
+  "unified_ingested_at": "2026-11-29T09:58:32.759402Z",
+  "url": "https://doi.org/10.1038/s41746-026-03510-8",
+  "volume": null,
+  "year": 2026
+}

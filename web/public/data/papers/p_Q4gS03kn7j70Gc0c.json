@@ -1,0 +1,61 @@
+{
+  "abstract": "LLM personas are used to simulate survey publics, which should reproduce not only answer distributions but also within-person coherence and stability. Drawing on mass belief systems research, we show that persona-conditioned LLMs produce over-constrained publics. Across three model families and three U.S. surveys, opinions on unrelated issues are 1.6-4.6 times as correlated as among humans, and party identification explains 2.5-7.6 times as much answer variance. Common remedies (temperature, diversity instructions, backstories) weaken these correlations by making answers more random. On Qwen, their ten-day test-retest reliability falls to 33-59% of the human level, and when made consistent they lose correlation fit. We propose Latent-Predisposition Personas (LPP), whose persons differ stably, not randomly. Each persona receives political engagement, value priorities, and party-relative issue deviations that grow as engagement falls. Answers are sharpened and calibrated to toplines and party crosstabs. At selected operating points, LPP is never significantly worse than any baseline and far more reliable. At matched human-level reliability, it has the lowest correlation error in all six model-survey combinations, also at a lower target. Errors still exceed those between human samples, and gains on framing effects and a frontier closed model are partial.",
+  "ai_type_tags": [
+    "LLM",
+    "AI 用户画像",
+    "AI 问卷模拟"
+  ],
+  "arxiv_id": "2611.29805",
+  "authors": [
+    "Geonwoo Bang",
+    "Dongho Kim",
+    "Moohong Min"
+  ],
+  "authors_full": [
+    {
+      "name": "Geonwoo Bang"
+    },
+    {
+      "name": "Dongho Kim"
+    },
+    {
+      "name": "Moohong Min"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "用真实调查数据检验LLM模拟公众",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "针对LLM人格模拟调查公众时相关性过强、稳定性不足的问题，比较三类模型与三项美国调查，发现无关议题相关性和党派解释力显著高于真人；常见随机化补救反降重测信度。潜在倾向人格以稳定的政治参与、价值优先及党派偏差校准答案，在六组模型—调查中取得更佳可靠性与相关性拟合，但仍未达到真人样本误差水平。",
+      "topic_tags": [
+        "用户画像",
+        "问卷",
+        "社会调查模拟"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-11-22",
+  "doi": null,
+  "id": "p_Q4gS03kn7j70Gc0c",
+  "issue": null,
+  "journal": "arXiv:cs.AI",
+  "pdf_url": "https://arxiv.org/pdf/2611.29805v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 39916,
+      "revision": "eec8f236ac07386a69157495d9bcffac42e38223"
+    }
+  ],
+  "title": "Latent-Predisposition Personas for Heterogeneous and Reliable LLM Survey Simulation",
+  "title_zh": "潜在倾向画像：异质且可靠的LLM调查模拟",
+  "unified_ingested_at": "2026-11-29T09:58:32.759402Z",
+  "url": "https://arxiv.org/abs/2611.29805v1",
+  "volume": null,
+  "year": 2026
+}

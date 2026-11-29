@@ -3781,6 +3781,290 @@
     "year": 2025
   },
   {
+    "abstract": "This paper presents the first empirical study of a vulnerability detection and fix tool with professional software developers on real projects that they own. We implemented DeepVulGuard, an IDE-integrated tool based on state-of-the-art detection and fix models, and show that it has promising performance on benchmarks of historic vulnerability data. DeepVulGuard scans code for vulnerabilities (including identifying the vulnerability type and vulnerable region of code), suggests fixes, provides natural-language explanations for alerts and fixes, leveraging chat interfaces. We recruited 17 professional software developers at Microsoft, observed their usage of the tool on their code, and conducted interviews to assess the tool's usefulness, speed, trust, relevance, and workflow integration. We also gathered detailed qualitative feedback on users' perceptions and their desired features. Study participants scanned a total of 24 projects, 6.9k files, and over 1.7 million lines of source code, and generated 170 alerts and 50 fix suggestions. We find that although state-of-the-art AI-powered detection and fix tools show promise, they are not yet practical for real-world use due to a high rate of false positives and non-applicable fixes. User feedback reveals several actionable pain points, ranging from incomplete context to lack of customization for the user's codebase. Additionally, we explore how AI features, including confidence scores, explanations, and chat interaction, can apply to vulnerability detection and fixing. Based on these insights, we offer practical recommendations for evaluating and deploying AI detection and fix models. Our code and data are available at https://doi.org/10.6084/m9.figshare.26367139.",
+    "ai_reason": "17名开发者实测并访谈AI修复工具",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "AI 助手",
+      "对话式 AI",
+      "可解释 AI"
+    ],
+    "authors": [
+      "Benjamin Steenhoek",
+      "Kalpathy Sivaraman",
+      "Renata Saldivar Gonzalez",
+      "Yevhen Mohylevskyy",
+      "Roshanak Zilouchian Moghaddam"
+    ],
+    "authors_full": [
+      {
+        "name": "Benjamin Steenhoek"
+      },
+      {
+        "name": "Kalpathy Sivaraman"
+      },
+      {
+        "name": "Renata Saldivar Gonzalez"
+      },
+      {
+        "name": "Yevhen Mohylevskyy"
+      },
+      {
+        "name": "Roshanak Zilouchian Moghaddam"
+      },
+      {
+        "name": "Wei Le"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-12-18",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 7911,
+    "ingested_at": "2026-06-14T13:03:19.959909",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2412.14306v3",
+    "scored_at": "2026-11-29T09:44:36.013864",
+    "title": "Closing the Gap: A User Study on the Real-world Usefulness of AI-powered Vulnerability Detection & Repair in the IDE",
+    "title_zh": "弥合差距：AI赋能的IDE漏洞检测与修复真实效用用户研究",
+    "tldr": "在真实项目中对17名微软开发者开展观察与访谈，评估IDE内AI漏洞检测、修复、解释及聊天功能。工具虽有潜力，但高误报率、修复不可用、上下文不足和缺乏定制使其尚难用于实际开发。",
+    "topic_tags": [
+      "用户研究方法",
+      "可用性测试",
+      "信任",
+      "开发者工具"
+    ],
+    "url": "https://arxiv.org/abs/2412.14306v3",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "We conduct a large-scale empirical user study in a live setup to evaluate the acceptance of LLM-generated comments and their impact on the review process. This user study was performed in two organizations, Mozilla (which has its codebase available as open source) and Ubisoft (fully closed-source). Inside their usual review environment, participants were given access to RevMate, an LLM-based assistive tool suggesting generated review comments using an off-the-shelf LLM with Retrieval Augmented Generation to provide extra code and review context, combined with LLM-as-a-Judge, to auto-evaluate the generated comments and discard irrelevant cases. Based on more than 587 patch reviews provided by RevMate, we observed that 8.1% and 7.2%, respectively, of LLM-generated comments were accepted by reviewers in each organization, while 14.6% and 20.5% other comments were still marked as valuable as review or development tips. Refactoring-related comments are more likely to be accepted than Functional comments (18.2% and 18.6% compared to 4.8% and 5.2%). The extra time spent by reviewers to inspect generated comments or edit accepted ones (36/119), yielding an overall median of 43s per patch, is reasonable. The accepted generated comments are as likely to yield future revisions of the revised patch as human-written comments (74% vs 73% at chunk-level).",
+    "ai_reason": "真实组织中评估LLM代码审查意见",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "检索增强生成(RAG)",
+      "AI助手",
+      "LLM评审"
+    ],
+    "authors": [
+      "Doriane Olewicki",
+      "Leuson Da Silva",
+      "Suhaib Mujahid",
+      "Arezou Amini",
+      "Benjamin Mah"
+    ],
+    "authors_full": [
+      {
+        "name": "Doriane Olewicki"
+      },
+      {
+        "name": "Leuson Da Silva"
+      },
+      {
+        "name": "Suhaib Mujahid"
+      },
+      {
+        "name": "Arezou Amini"
+      },
+      {
+        "name": "Benjamin Mah"
+      },
+      {
+        "name": "Marco Castelluccio"
+      },
+      {
+        "name": "Sarra Habchi"
+      },
+      {
+        "name": "Foutse Khomh"
+      },
+      {
+        "name": "Bram Adams"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-11-11",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 7918,
+    "ingested_at": "2026-06-14T13:03:19.963913",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2411.07091v1",
+    "scored_at": "2026-11-29T09:45:05.515268",
+    "title": "Impact of LLM-based Review Comment Generation in Practice: A Mixed Open-/Closed-source User Study",
+    "title_zh": null,
+    "tldr": "在Mozilla与Ubisoft真实代码评审环境中测试RAG驱动的RevMate：生成评论接受率约7%—8%，重构类评论更受欢迎，检查成本约43秒；被采纳评论引发后续修改的效果与人工评论相当。",
+    "topic_tags": [
+      "用户研究方法",
+      "代码评审",
+      "AI辅助",
+      "组织协作"
+    ],
+    "url": "https://arxiv.org/abs/2411.07091v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "Ensuring usability is crucial for the success of mobile apps. Usability issues can compromise user experience and negatively impact the perceived app quality. This paper presents UX-LLM, a novel tool powered by a Large Vision-Language Model that predicts usability issues in iOS apps. To evaluate the performance of UX-LLM, we predicted usability issues in two open-source apps of a medium complexity and asked two usability experts to assess the predictions. We also performed traditional usability testing and expert review for both apps and compared the results to those of UX-LLM. UX-LLM demonstrated precision ranging from 0.61 and 0.66 and recall between 0.35 and 0.38, indicating its ability to identify valid usability issues, yet failing to capture the majority of issues. Finally, we conducted a focus group with an app development team of a capstone project developing a transit app for visually impaired persons. The focus group expressed positive perceptions of UX-LLM as it identified unknown usability issues in their app. However, they also raised concerns about its integration into the development workflow, suggesting potential improvements. Our results show that UX-LLM cannot fully replace traditional usability evaluation methods but serves as a valuable supplement particularly for small teams with limited resources, to identify issues in less common user paths, due to its ability to inspect the source code.",
+    "ai_reason": "LVLM预测可用性问题并与人工测试比较",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "多模态",
+      "可用性 AI"
+    ],
+    "authors": [
+      "Ali Ebrahimi Pourasad",
+      "Walid Maalej"
+    ],
+    "authors_full": [
+      {
+        "name": "Ali Ebrahimi Pourasad"
+      },
+      {
+        "name": "Walid Maalej"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-11-01",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 7920,
+    "ingested_at": "2026-06-14T13:03:19.964942",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2411.00634v3",
+    "scored_at": "2026-11-29T09:45:05.057110",
+    "title": "Does GenAI Make Usability Testing Obsolete?",
+    "title_zh": "GenAI是否使可用性测试成为过时？",
+    "tldr": "UX-LLM利用大型视觉语言模型检查iOS应用代码并预测可用性问题；与传统测试和专家评审相比，其能发现有效问题及少用用户路径上的遗漏，但召回率偏低，无法取代人工评估。视障交通应用团队认可其补充价值，同时担忧工作流集成。",
+    "topic_tags": [
+      "可用性",
+      "用户体验(UX)",
+      "用户研究方法",
+      "无障碍"
+    ],
+    "url": "https://arxiv.org/abs/2411.00634v3",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "Model-driven engineering (MDE) simplifies software development through abstraction, yet challenges such as time constraints, incomplete domain understanding, and adherence to syntactic constraints hinder the design process. This paper presents a study to evaluate the usefulness of a novel approach utilizing large language models (LLMs) and few-shot prompt learning to assist in domain modeling. The aim of this approach is to overcome the need for extensive training of AI-based completion models on scarce domain-specific datasets and to offer versatile support for various modeling activities, providing valuable recommendations to software modelers. To support this approach, we developed MAGDA, a user-friendly tool, through which we conduct a user study and assess the real-world applicability of our approach in the context of domain modeling, offering valuable insights into its usability and effectiveness.",
+    "ai_reason": "LLM辅助领域建模并开展用户研究",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "AI 助手",
+      "人机协作"
+    ],
+    "authors": [
+      "Meriem Ben Chaaben",
+      "Lola Burgueño",
+      "Istvan David",
+      "Houari Sahraoui"
+    ],
+    "authors_full": [
+      {
+        "name": "Meriem Ben Chaaben"
+      },
+      {
+        "name": "Lola Burgueño"
+      },
+      {
+        "name": "Istvan David"
+      },
+      {
+        "name": "Houari Sahraoui"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-10-16",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 7922,
+    "ingested_at": "2026-06-14T13:03:19.966286",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2410.12577v1",
+    "scored_at": "2026-11-29T09:45:18.755938",
+    "title": "On the Utility of Domain Modeling Assistance with Large Language Models",
+    "title_zh": "论LLM辅助领域建模的效用",
+    "tldr": "MAGDA以大语言模型和少样本提示辅助领域建模，旨在减少对稀缺领域数据及专门训练的依赖，并支持多类建模活动。用户研究从可用性、有效性和真实场景适用性评估该方法，为LLM辅助复杂工程设计提供初步证据。",
+    "topic_tags": [
+      "软件工程",
+      "领域建模",
+      "人机交互",
+      "可用性"
+    ],
+    "url": "https://arxiv.org/abs/2410.12577v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "While Large language model (LLM)-based programming assistants such as CoPilot and ChatGPT can help improve the productivity of professional software developers, they can also facilitate cheating in introductory computer programming courses. Assuming instructors have limited control over the industrial-strength models, this paper investigates the baseline performance of 5 widely used LLMs on a collection of introductory programming problems, examines adversarial perturbations to degrade their performance, and describes the results of a user study aimed at understanding the efficacy of such perturbations in hindering actual code generation for introductory programming assignments. The user study suggests that i) perturbations combinedly reduced the average correctness score by 77%, ii) the drop in correctness caused by these perturbations was affected based on their detectability.",
+    "ai_reason": "以LLM编程作弊干预并开展用户研究",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "ChatGPT",
+      "AI编程助手",
+      "代码生成"
+    ],
+    "authors": [
+      "Saiful Islam Salim",
+      "Rubin Yuchan Yang",
+      "Alexander Cooper",
+      "Suryashree Ray",
+      "Saumya Debray"
+    ],
+    "authors_full": [
+      {
+        "name": "Saiful Islam Salim"
+      },
+      {
+        "name": "Rubin Yuchan Yang"
+      },
+      {
+        "name": "Alexander Cooper"
+      },
+      {
+        "name": "Suryashree Ray"
+      },
+      {
+        "name": "Saumya Debray"
+      },
+      {
+        "name": "Sazzadur Rahaman"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-10-12",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 7924,
+    "ingested_at": "2026-06-14T13:03:19.967252",
+    "issue": null,
+    "journal": "arXiv:cs.CL",
+    "pdf_url": "https://arxiv.org/pdf/2410.09318v2",
+    "scored_at": "2026-11-29T09:45:18.757228",
+    "title": "Impeding LLM-assisted Cheating in Introductory Programming Assignments via Adversarial Perturbation",
+    "title_zh": "通过对抗扰动遏制 LLM 辅助的入门编程作业作弊",
+    "tldr": "评估5种大语言模型在入门编程作业中的作弊表现，并测试对抗扰动能否阻碍其完成作业。用户研究显示，组合扰动使平均正确率下降77%，且扰动是否易被发现会影响降级效果，为限制LLM代写提供依据。",
+    "topic_tags": [
+      "编程教育",
+      "学术诚信",
+      "对抗性扰动",
+      "用户研究"
+    ],
+    "url": "https://arxiv.org/abs/2410.09318v2",
+    "volume": null,
+    "year": 2024
+  },
+  {
     "abstract": "Developers often struggle to design truly accessible digital solutions in corporate environments. In these environments, accessibility is usually treated as a compliance requirement rather than an innovation opportunity. By analyzing 14 LLM-based accessibility project proposals and focus group discussions with 9 participants at a Brazilian tech company, we found that inclusive innovation can emerge particularly when initiatives are led by People with Disabilities (PWD) themselves. If organizations adopt similar participatory approaches, accessibility would evolve from an afterthought into a driving force for technological excellence and cultural transformation.",
     "ai_reason": "LLM辅助无障碍开发，含焦点小组用户研究，属HCI",
     "ai_score": 4.0,
@@ -4827,6 +5111,160 @@
     "url": "https://arxiv.org/abs/2502.13011v1",
     "volume": null,
     "year": 2025
+  },
+  {
+    "abstract": "Background: The increasing adoption of AI assistants in programming has led to numerous studies exploring their benefits. While developers consistently report significant productivity gains from these tools, empirical measurements often show more modest improvements. While prior research has documented self-reported experiences with AI-assisted programming tools, little to no work has been done to understand their usage patterns and the actual cognitive load imposed in practice. Objective: In this exploratory study, we aim to investigate the role AI assistants play in developer productivity. Specifically, we are interested in how developers' expertise levels influence their AI usage patterns, and how these patterns impact their actual cognitive load and productivity during development tasks. We also seek to better understand how this relates to their perceived productivity. Method: We propose a controlled observational study combining physiological measurements (EEG and eye tracking) with interaction data to examine developers' use of AI-assisted programming tools. We will recruit professional developers to complete programming tasks both with and without AI assistance while measuring their cognitive load and task completion time. Through pre- and post-task questionnaires, we will collect data on perceived productivity and cognitive load using NASA-TLX.",
+    "ai_reason": "实证研究开发者使用AI的认知负荷与模式",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "AI助手",
+      "AI编程助手",
+      "人机交互",
+      "眼动追踪"
+    ],
+    "authors": [
+      "Ebtesam Al Haque",
+      "Chris Brown",
+      "Thomas D. LaToza",
+      "Brittany Johnson"
+    ],
+    "authors_full": [
+      {
+        "name": "Ebtesam Al Haque"
+      },
+      {
+        "name": "Chris Brown"
+      },
+      {
+        "name": "Thomas D. LaToza"
+      },
+      {
+        "name": "Brittany Johnson"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2025-01-05",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 8087,
+    "ingested_at": "2026-06-14T13:03:20.161866",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2501.02684v1",
+    "scored_at": "2026-11-29T09:44:36.011334",
+    "title": "Towards Decoding Developer Cognition in the Age of AI Assistants",
+    "title_zh": "解码AI助手时代的开发者认知",
+    "tldr": "通过有无AI助手的对照实验，考察开发者经验、使用模式与认知负荷、任务效率及主观生产力之间的关系；结合EEG、眼动、交互日志和NASA-TLX问卷，检验自报收益与客观表现是否一致。",
+    "topic_tags": [
+      "开发者认知",
+      "AI辅助编程",
+      "认知负荷",
+      "用户研究方法"
+    ],
+    "url": "https://arxiv.org/abs/2501.02684v1",
+    "volume": null,
+    "year": 2025
+  },
+  {
+    "abstract": "Eye gaze is considered an important indicator for understanding and predicting user behaviour, as well as directing their attention across various domains including advertisement design, human-computer interaction and film viewing. In this paper, we present a novel method to enhance the analysis of user behaviour and attention by (i) augmenting video streams with automatically annotating and labelling areas of interest (AOIs), and (ii) integrating AOIs with collected eye gaze and fixation data. The tool provides key features such as time to first fixation, dwell time, and frequency of AOI revisits. By incorporating the YOLOv8 object tracking algorithm, the tool supports over 600 different object classes, providing a comprehensive set for a variety of video streams. This tool will be made available as open-source software, thereby contributing to broader research and development efforts in the field.",
+    "ai_reason": "深度学习标注眼动兴趣区并分析注意",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "深度学习",
+      "计算机视觉",
+      "目标检测",
+      "眼动AI"
+    ],
+    "authors": [
+      "Karolina Trajkovska",
+      "Matjaž Kljun",
+      "Klen Čopič Pucihar"
+    ],
+    "authors_full": [
+      {
+        "name": "Karolina Trajkovska"
+      },
+      {
+        "name": "Matjaž Kljun"
+      },
+      {
+        "name": "Klen Čopič Pucihar"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-11-20",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 8090,
+    "ingested_at": "2026-06-14T13:03:20.164136",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2411.13346v1",
+    "scored_at": "2026-11-29T09:45:05.513937",
+    "title": "Gaze2AOI: Open Source Deep-learning Based System for Automatic Area of Interest Annotation with Eye Tracking Data",
+    "title_zh": "Gaze2AOI：基于深度学习的开源系统，利用眼动数据自动标注兴趣区域",
+    "tldr": "针对视频眼动研究中兴趣区（AOI）人工标注效率低的问题，结合YOLOv8目标跟踪与眼动、注视数据自动标注并整合AOI，计算首次注视时间、停留时长和回访频率，以开源工具支持多类对象分析。",
+    "topic_tags": [
+      "眼动追踪",
+      "人机交互(HCI)",
+      "可视化",
+      "用户研究方法"
+    ],
+    "url": "https://arxiv.org/abs/2411.13346v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "Generative AI coding tools are relatively new, and their impact on developers extends beyond traditional coding metrics, influencing beliefs about work and developers' roles in the workplace. This study aims to illuminate developers' preexisting beliefs about generative AI tools, their self perceptions, and how regular use of these tools may alter these beliefs. Using a mixed methods approach, including surveys, a randomized controlled trial, and a three week diary study, we explored the real world application of generative AI tools within a large multinational software company. Our findings reveal that the introduction and sustained use of generative AI coding tools significantly increases developers' perceptions of these tools as both useful and enjoyable. However, developers' views on the trustworthiness of AI generated code remained unchanged. We also discovered unexpected uses of these tools, such as replacing web searches and fostering creative ideation. Additionally, 84 percent of participants reported positive changes in their daily work practices, and 66 percent noted shifts in their feelings about their work, ranging from increased enthusiasm to heightened awareness of the need to stay current with technological advances. This research provides both qualitative and quantitative insights into the evolving role of generative AI in software development and offers practical recommendations for maximizing the benefits of this emerging technology, particularly in balancing the productivity gains from AI-generated code with the need for increased scrutiny and critical evaluation of its outputs.",
+    "ai_reason": "随机对照与日记研究开发者体验",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "AI 编程助手",
+      "人机协作"
+    ],
+    "authors": [
+      "Jenna Butler",
+      "Jina Suh",
+      "Sankeerti Haniyur",
+      "Constance Hadley"
+    ],
+    "authors_full": [
+      {
+        "name": "Jenna Butler"
+      },
+      {
+        "name": "Jina Suh"
+      },
+      {
+        "name": "Sankeerti Haniyur"
+      },
+      {
+        "name": "Constance Hadley"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-10-24",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 8093,
+    "ingested_at": "2026-06-14T13:03:20.167692",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2410.18334v1",
+    "scored_at": "2026-11-29T09:45:05.058552",
+    "title": "Dear Diary: A randomized controlled trial of Generative AI coding tools in the workplace",
+    "title_zh": "亲爱的日记：职场中Generative AI编码工具的随机对照试验",
+    "tldr": "在大型跨国软件公司开展混合方法随机对照试验，结合问卷与三周日记，持续使用生成式AI编码工具后，开发者认为工具更有用、更享受，但对AI生成代码的信任未变；多数参与者的工作实践与工作认知也发生积极变化。",
+    "topic_tags": [
+      "AI 采用",
+      "信任",
+      "工作场所",
+      "用户研究方法"
+    ],
+    "url": "https://arxiv.org/abs/2410.18334v1",
+    "volume": null,
+    "year": 2024
   },
   {
     "abstract": "Personas are widely used in software engineering to support requirements elicitation, design, and validation, but their manual creation is costly, time-consuming, and hard to scale. Recent LLM-based approaches automate persona generation from textual data; however, they typically rely on single-shot generation and subjective evaluations, limiting practical reliability. We present PerGent, an industry-grade method for persona generation built around an iterative critique-refinement loop. Specifically, PerGent uses a generator and a critic LLM agent, coordinated by an orchestrator, to iteratively refine personas using external resources such as interviews, surveys, and job postings through a critique-refinement loop with a user-defined maximum number of rounds. We deploy and evaluate PerGent in an industrial setting at Kinaxis, comparing it with three baselines, including one-shot methods. In an expert in-situ evaluation, PerGent achieved the highest expert approval rate (96.9%), exceeding all baselines. We further compare PerGent-generated personas with best-practice personas manually created by domain experts prior to the adoption of LLMs. Compared to baselines, PerGent reproduces a larger proportion of expert content while also contributing substantial new content beyond the pre-LLM personas. We conclude with lessons learned from deploying and evaluating PerGent at Kinaxis.",
@@ -6584,6 +7022,138 @@
     "year": 2025
   },
   {
+    "abstract": "The rise of Large Language Models (LLMs) has streamlined frontend interface creation through tools like Vercel's V0, yet surfaced challenges in design quality (e.g., accessibility, and usability). Current solutions, often limited by their focus, generalisability, or data dependency, fall short in addressing these complexities. Moreover, none of them examine the quality of LLM-generated UI design. In this work, we introduce DesignRepair, a novel dual-stream design guideline-aware system to examine and repair the UI design quality issues from both code aspect and rendered page aspect. We utilised the mature and popular Material Design as our knowledge base to guide this process. Specifically, we first constructed a comprehensive knowledge base encoding Google's Material Design principles into low-level component knowledge base and high-level system design knowledge base. After that, DesignRepair employs a LLM for the extraction of key components and utilizes the Playwright tool for precise page analysis, aligning these with the established knowledge bases. Finally, we integrate Retrieval-Augmented Generation with state-of-the-art LLMs like GPT-4 to holistically refine and repair frontend code through a strategic divide and conquer approach. Our extensive evaluations validated the efficacy and utility of our approach, demonstrating significant enhancements in adherence to design guidelines, accessibility, and user experience metrics.",
+    "ai_reason": "以LLM修复界面可用性设计问题",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "检索增强生成(RAG)",
+      "代码生成与修复",
+      "UI分析"
+    ],
+    "authors": [
+      "Mingyue Yuan",
+      "Jieshan Chen",
+      "Zhenchang Xing",
+      "Aaron Quigley",
+      "Yuyu Luo"
+    ],
+    "authors_full": [
+      {
+        "name": "Mingyue Yuan"
+      },
+      {
+        "name": "Jieshan Chen"
+      },
+      {
+        "name": "Zhenchang Xing"
+      },
+      {
+        "name": "Aaron Quigley"
+      },
+      {
+        "name": "Yuyu Luo"
+      },
+      {
+        "name": "Tianqi Luo"
+      },
+      {
+        "name": "Gelareh Mohammadi"
+      },
+      {
+        "name": "Qinghua Lu"
+      },
+      {
+        "name": "Liming Zhu"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-11-03",
+    "doi": "https://doi.org/10.1109/icse55347.2025.00109",
+    "domain_score": 4.0,
+    "id": 8267,
+    "ingested_at": "2026-06-14T13:03:20.481746",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2411.01606v2",
+    "scored_at": "2026-11-29T09:45:05.056729",
+    "title": "DesignRepair: Dual-Stream Design Guideline-Aware Frontend Repair with Large Language Models",
+    "title_zh": null,
+    "tldr": "DesignRepair结合Material Design知识库、LLM组件提取、Playwright页面分析与RAG，从代码和渲染页面双路径修复前端设计问题，提升规范遵循度、可访问性及用户体验。",
+    "topic_tags": [
+      "前端开发",
+      "可用性",
+      "可访问性",
+      "设计规范"
+    ],
+    "url": "https://arxiv.org/abs/2411.01606v2",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "When a Commit Message Generation (CMG) system is integrated into the IDEs and other products at JetBrains, we perform online evaluation based on user acceptance of the generated messages. However, performing online experiments with every change to a CMG system is troublesome, as each iteration affects users and requires time to collect enough statistics. On the other hand, offline evaluation, a prevalent approach in the research literature, facilitates fast experiments but employs automatic metrics that are not guaranteed to represent the preferences of real users. In this work, we describe a novel way we employed to deal with this problem at JetBrains, by leveraging an online metric - the number of edits users introduce before committing the generated messages to the VCS - to select metrics for offline experiments.   To support this new type of evaluation, we develop a novel markup collection tool mimicking the real workflow with a CMG system, collect a dataset with 57 pairs consisting of commit messages generated by GPT-4 and their counterparts edited by human experts, and design and verify a way to synthetically extend such a dataset. Then, we use the final dataset of 656 pairs to study how the widely used similarity metrics correlate with the online metric reflecting the real users' experience.   Our results indicate that edit distance exhibits the highest correlation with the online metric, whereas commonly used similarity metrics such as BLEU and METEOR demonstrate low correlation. This contradicts the previous studies on similarity metrics for CMG, suggesting that user interactions with a CMG system in real-world settings differ significantly from the responses by human labelers within controlled environments. We release all the code and the dataset to support future research in the field: https://jb.gg/cmg-evaluation.",
+    "ai_reason": "评估LLM提交信息生成的用户接受度",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "LLM",
+      "GPT-4",
+      "文本生成"
+    ],
+    "authors": [
+      "Petr Tsvetkov",
+      "Aleksandra Eliseeva",
+      "Danny Dig",
+      "Alexander Bezzubov",
+      "Yaroslav Golubev"
+    ],
+    "authors_full": [
+      {
+        "name": "Petr Tsvetkov"
+      },
+      {
+        "name": "Aleksandra Eliseeva"
+      },
+      {
+        "name": "Danny Dig"
+      },
+      {
+        "name": "Alexander Bezzubov"
+      },
+      {
+        "name": "Yaroslav Golubev"
+      },
+      {
+        "name": "Timofey Bryksin"
+      },
+      {
+        "name": "Yaroslav Zharov"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-10-15",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 8271,
+    "ingested_at": "2026-06-14T13:03:20.509785",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2410.12046v2",
+    "scored_at": "2026-11-29T09:45:18.756605",
+    "title": "Towards Realistic Evaluation of Commit Message Generation by Matching Online and Offline Settings",
+    "title_zh": "通过匹配在线与离线环境实现提交信息生成的真实评估",
+    "tldr": "针对提交信息生成系统离线指标难以反映真实用户偏好的问题，构建模拟IDE提交流程的标注工具，收集并扩展656组GPT-4生成与人工编辑的消息，比较离线指标与用户提交前编辑次数的相关性；编辑距离相关性最高，BLEU、METEOR相关性较低。",
+    "topic_tags": [
+      "软件工程",
+      "人机交互",
+      "评估方法",
+      "自然语言生成"
+    ],
+    "url": "https://arxiv.org/abs/2410.12046v2",
+    "volume": null,
+    "year": 2024
+  },
+  {
     "abstract": "Configuration is a key technology for tailoring complex software systems, services, and products. A successful application of configurators not only depends on technical correctness, performance, and domain modeling but also on their usability. While general usability heuristics are widely used, configurator-specific criteria and tool support for systematic user interface (UI) analysis are limited. This paper explores the use of multimodal large language models (MLLMs) for scalable and semi-automated usability analysis of configurator UIs. We synthesize 18 configurator-specific usability criteria from the literature and apply these criteria in an MLLM-based analysis of 16 real-world configurators. Each criterion is assessed individually to generate severity ratings for usability issues and actionable improvement suggestions. A review of the results confirms that MLLMs can reliably identify configurator-specific usability issues and provide domain-aware improvement recommendations. Although human validation remains necessary, this approach has the potential to significantly reduce the required effort to analyze configurator usability.",
     "ai_reason": "MLLM用于可用性分析，UX方法应用",
     "ai_score": 5.0,
@@ -7537,6 +8107,58 @@
     "url": "https://arxiv.org/abs/2502.02194v3",
     "volume": null,
     "year": 2025
+  },
+  {
+    "abstract": "Using Privacy-Enhancing Technologies (PETs) for machine learning often influences the characteristics of a machine learning approach, e.g., the needed computational power, timing of the answers or how the data can be utilized. When designing a new service, the developer faces the problem that some decisions require a trade-off. For example, the use of a PET may cause a delay in the responses or adding noise to the data to improve the users' privacy might have a negative impact on the accuracy of the machine learning approach. As of now, there is no structured way how the users' perception of a machine learning based service can contribute to the selection of Privacy Preserving Machine Learning (PPML) methods. This is especially a challenge since one cannot assume that users have a deep technical understanding of these technologies. Therefore, they can only be asked about certain attributes that they can perceive when using the service and not directly which PPML they prefer.   This study introduces a decision support framework with the aim of supporting the selection of PPML technologies based on user preferences. Based on prior work analysing User Acceptance Criteria (UAC), we translate these criteria into differentiating characteristics for various PPML techniques. As a final result, we achieve a technology ranking based on the User Acceptance Criteria while providing technology insights for the developers. We demonstrate its application using the use case of classifying privacy-relevant information.   Our contribution consists of the decision support framework which consists of a process to connect PPML technologies with UAC, a process for evaluating the characteristics that separate PPML techniques, and a ranking method to evaluate the best PPML technique for the use case.",
+    "ai_reason": "以用户接受度排序隐私机器学习方案",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "隐私保护机器学习(PPML)",
+      "机器学习",
+      "决策支持"
+    ],
+    "authors": [
+      "Sascha Löbner",
+      "Sebastian Pape",
+      "Vanessa Bracamonte",
+      "Kittiphop Phalakarn"
+    ],
+    "authors_full": [
+      {
+        "name": "Sascha Löbner"
+      },
+      {
+        "name": "Sebastian Pape"
+      },
+      {
+        "name": "Vanessa Bracamonte"
+      },
+      {
+        "name": "Kittiphop Phalakarn"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-11-11",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 8454,
+    "ingested_at": "2026-06-14T13:03:20.692811",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2411.06995v1",
+    "scored_at": "2026-11-29T09:45:05.515025",
+    "title": "Which PPML Would a User Choose? A Structured Decision Support Framework for Developers to Rank PPML Techniques Based on User Acceptance Criteria",
+    "title_zh": null,
+    "tldr": "针对用户难以理解隐私保护机器学习技术、开发者缺乏选择依据的问题，将用户接受标准转化为可感知的技术特征，建立PPML排序框架，辅助开发者权衡隐私、准确率、延迟与体验。",
+    "topic_tags": [
+      "用户体验(UX)",
+      "用户接受",
+      "隐私保护",
+      "决策支持"
+    ],
+    "url": "https://arxiv.org/abs/2411.06995v1",
+    "volume": null,
+    "year": 2024
   },
   {
     "abstract": "Explainability is increasingly required in AI-enabled software systems to support transparency, user trust, and compliance. Yet, explainability requirements are often written ad hoc, and unguided large language model support can yield vague, inconsistent, or incomplete statements. This paper presents a sequential, guideline-driven workflow for formulating explainability requirements and evaluates its tool-based operationalization. We first elicited candidate quality properties through a structured literature review and developer interviews. We then prioritized these properties in an online survey with practitioners (n=20) and derived a concise guideline of ten core properties with actionable formulation instructions. Next, we operationalized the guideline in a web-based tool that supports an iterative workflow of drafting, property-based checks, and revision. We evaluated the workflow in two complementary studies. In a workshop with requirements engineers (n=6), tool support reduced formulation time by 23.5% on average (Wilcoxon p=0.021). In an independent online study with software developers (n=18), tool-supported and manually written requirements received comparable ratings for implementability and formulation quality, with a descriptive slight preference tendency toward the tool-supported versions. Overall, our results suggest that combining a prioritized quality guideline with lightweight LLM support can reduce formulation effort while producing requirements that are perceived comparably to manually written ones.",
@@ -8765,6 +9387,69 @@
     "url": "https://arxiv.org/abs/2503.16967v1",
     "volume": null,
     "year": 2025
+  },
+  {
+    "abstract": "Software engineers are increasingly incorporating AI assistants into their workflows to enhance productivity and alleviate cognitive load. However, experiences with large language models (LLMs) such as ChatGPT vary widely. While some engineers find them useful, others deem them counterproductive due to inaccuracies in their responses. Researchers have also observed that ChatGPT often provides incorrect information. Given these limitations, it is crucial to determine how to effectively integrate LLMs into software engineering (SE) workflow. Analyzing data from 26 participants in a complex web development task, we identified nine failure types categorized into incorrect or incomplete responses, cognitive overload, and context loss. Users attempted to mitigate these issues through scaffolding, prompt clarification, and debugging. However, 17 participants ultimately chose to abandon ChatGPT due to persistent failures. Our quantitative analysis revealed that unhelpful responses increased the likelihood of abandonment by a factor of 11, while each additional prompt reduced abandonment probability by 17%. This study advances the understanding of human-AI interaction in SE tasks and outlines directions for future research and tooling support.",
+    "ai_reason": "26名工程师任务实验揭示LLM失效",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "ChatGPT",
+      "对话式AI",
+      "AI助手"
+    ],
+    "authors": [
+      "Jiessie Tie",
+      "Bingsheng Yao",
+      "Tianshi Li",
+      "Hongbo Fang",
+      "Syed Ishtiaque Ahmed"
+    ],
+    "authors_full": [
+      {
+        "name": "Jiessie Tie"
+      },
+      {
+        "name": "Bingsheng Yao"
+      },
+      {
+        "name": "Tianshi Li"
+      },
+      {
+        "name": "Hongbo Fang"
+      },
+      {
+        "name": "Syed Ishtiaque Ahmed"
+      },
+      {
+        "name": "Dakuo Wang"
+      },
+      {
+        "name": "Shurui Zhou"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-11-15",
+    "doi": "https://doi.org/10.1145/3801972",
+    "domain_score": 5.0,
+    "id": 8646,
+    "ingested_at": "2026-06-14T13:03:20.900565",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2411.09916v3",
+    "scored_at": "2026-11-29T09:45:05.514755",
+    "title": "\"Should I Give Up Now?\" Investigating LLM Pitfalls in Software Engineering",
+    "title_zh": "“我现在该放弃吗？”：软件工程中的LLM陷阱研究",
+    "tldr": "在复杂网页开发任务中，26名工程师使用ChatGPT的失败可归为错误或不完整回答、认知过载和上下文丢失九类；脚手架、提示澄清与调试可缓解问题，但17人最终放弃。无帮助回答使放弃可能性增至11倍，每增加一次提示则使放弃概率降低17%。",
+    "topic_tags": [
+      "AI助手",
+      "人机协作",
+      "软件工程",
+      "可用性"
+    ],
+    "url": "https://arxiv.org/abs/2411.09916v3",
+    "volume": null,
+    "year": 2024
   },
   {
     "abstract": "Large Language Models (LLMs) have become part of how students solve programming tasks, offering immediate explanations and even full solutions. Previous work has highlighted that novice programmers often heavily rely on LLMs, thereby neglecting their own problem-solving skills. To address this challenge, we designed a course-specific online Python tutor that provides retrieval-augmented, course-aligned guidance without generating complete solutions. The tutor integrates a web-based programming environment with a conversational agent that offers hints, Socratic questions, and explanations grounded in course materials. Students used the system during self-study to work on homework assignments, and the tutor also supported questions about the broader course material. We collected structured student feedback and analyzed interaction logs to investigate how they engaged with the tutor's guidance. We observed that students used the tutor primarily for conceptual understanding, implementation guidance, and debugging, and perceived it as a course-aligned, context-aware learning support that encourages engagement rather than direct solution copying.",
@@ -48292,6 +48977,53 @@
     "year": 2026
   },
   {
+    "abstract": "LLM personas are used to simulate survey publics, which should reproduce not only answer distributions but also within-person coherence and stability. Drawing on mass belief systems research, we show that persona-conditioned LLMs produce over-constrained publics. Across three model families and three U.S. surveys, opinions on unrelated issues are 1.6-4.6 times as correlated as among humans, and party identification explains 2.5-7.6 times as much answer variance. Common remedies (temperature, diversity instructions, backstories) weaken these correlations by making answers more random. On Qwen, their ten-day test-retest reliability falls to 33-59% of the human level, and when made consistent they lose correlation fit. We propose Latent-Predisposition Personas (LPP), whose persons differ stably, not randomly. Each persona receives political engagement, value priorities, and party-relative issue deviations that grow as engagement falls. Answers are sharpened and calibrated to toplines and party crosstabs. At selected operating points, LPP is never significantly worse than any baseline and far more reliable. At matched human-level reliability, it has the lowest correlation error in all six model-survey combinations, also at a lower target. Errors still exceed those between human samples, and gains on framing effects and a frontier closed model are partial.",
+    "ai_reason": "用真实调查数据检验LLM模拟公众",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "AI 用户画像",
+      "AI 问卷模拟"
+    ],
+    "authors": [
+      "Geonwoo Bang",
+      "Dongho Kim",
+      "Moohong Min"
+    ],
+    "authors_full": [
+      {
+        "name": "Geonwoo Bang"
+      },
+      {
+        "name": "Dongho Kim"
+      },
+      {
+        "name": "Moohong Min"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-22",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 39916,
+    "ingested_at": "2026-11-25T10:47:53.925959",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2611.29805v1",
+    "scored_at": "2026-11-29T09:43:32.183200",
+    "title": "Latent-Predisposition Personas for Heterogeneous and Reliable LLM Survey Simulation",
+    "title_zh": "潜在倾向画像：异质且可靠的LLM调查模拟",
+    "tldr": "针对LLM人格模拟调查公众时相关性过强、稳定性不足的问题，比较三类模型与三项美国调查，发现无关议题相关性和党派解释力显著高于真人；常见随机化补救反降重测信度。潜在倾向人格以稳定的政治参与、价值优先及党派偏差校准答案，在六组模型—调查中取得更佳可靠性与相关性拟合，但仍未达到真人样本误差水平。",
+    "topic_tags": [
+      "用户画像",
+      "问卷",
+      "社会调查模拟"
+    ],
+    "url": "https://arxiv.org/abs/2611.29805v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "Low-light video capture is now common on smartphones and wearables, yet dynamic illumination coupled with mobile/werable user motion causes noise, blur, and flicker that make videos hard to perceive and use, especially for users with night blindness and near-eye displays. Prior work enhances frames with post-hoc temporal constraints or optimizes videos directly; however,low-light and motion degradations are spatiotemporally coupled, so post-hoc consistency after per-frame restoration often leaves flicker and motion artifacts. We present UbiEnlight, the first diffusion-transformer-based on-device system for real-time, temporally stable low-light video enhancement. UbiEnlight builds on two insights: (1) illumination and structure separate more robustly in the frequency domain, enabling a spectrum-guided diffusion transformer that injects Fourier amplitude/phase priors to correct illumination while anchoring structure without optical flow; and (2) user perceptual tolerance varies by context, motivating a perception-aware controller that adapts sampling depth, attention reuse, and frame caching at runtime. We implement UbiEnlight on smartphones and smartglasses, and evaluate it against state-of-the-art baselines. UbiEnlight improves temporal stability by up to 54.76% under dynamic/extreme conditions while sustaining real-time on-device performance.",
     "ai_reason": "用户感知导向的低光增强，含特殊用户需求",
     "ai_score": 5.0,
@@ -67259,6 +67991,70 @@
     "year": 2023
   },
   {
+    "abstract": "Artificial intelligence-based decision-support systems (AI-DSS) increasingly shape organizational decision-making, augmenting employees’ capabilities while transforming their tasks and responsibilities. As these systems assume a greater role in generating recommendations, employees increasingly shift from producing decisions themselves toward monitoring, evaluating, and adjusting AI-generated advice. This shift requires employees not only to accept and use AI-DSS, but also to remain actively engaged in decision-making to ensure appropriately calibrated reliance. Yet, employees frequently over- or under-rely on algorithmic recommendations, raising questions about the factors shaping their interactions with AI-DSS. Although attitudes are established drivers of human behavior, existing technology acceptance research has primarily emphasized instrumental evaluations of technology, offering limited insight into how employees experience their changing roles in AI-supported decision-making. Drawing on attitude, technology acceptance, and user experience research, we conceptualize three dimensions of employees’ attitudes toward working with AI-DSS: instrumental attitudes, reflecting evaluations of performance-related benefits; hedonic experiential attitudes, reflecting evaluations of pleasure and stimulation; and agency-related experiential attitudes reflecting evaluations of influence and responsibility in human–AI decision-making. We subsequently develop and validate an 18-item scale measuring these dimensions in organizational settings.\n                  Exploratory and confirmatory factor analyses among employees working with AI-DSS support the proposed three-dimensional structure and distinguish these attitudes from related constructs. Nomological network analyses further reveal distinct associations between the three dimensions and technology-, task-, and individual-related characteristics, as well as behavioral outcomes (e.g., continued use intentions and usage frequency) and psychological states (e.g., user engagement and satisfaction). By extending the conceptualization of attitudes beyond instrumental evaluations, this study provides a theoretical and measurement foundation for understanding both technology acceptance and the experiential conditions that may support employees’ active engagement in AI-augmented organizational decision-making.",
+    "ai_reason": "测量员工使用AI决策支持系统的态度",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "AI决策支持",
+      "AI推荐",
+      "人机交互"
+    ],
+    "authors": [
+      "Kees Maton",
+      "Anna‐Sophie Ulfert",
+      "Pascale Marie Le Blanc",
+      "Philippe P. F. M. Van de Calseyde"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Kees Maton",
+        "orcid": "https://orcid.org/0000-0002-0583-8940",
+        "position": "first"
+      },
+      {
+        "affiliation": [],
+        "name": "Anna‐Sophie Ulfert",
+        "orcid": "https://orcid.org/0000-0001-6293-4173",
+        "position": "middle"
+      },
+      {
+        "affiliation": [],
+        "name": "Pascale Marie Le Blanc",
+        "orcid": "https://orcid.org/0000-0003-4693-9980",
+        "position": "middle"
+      },
+      {
+        "affiliation": [],
+        "name": "Philippe P. F. M. Van de Calseyde",
+        "orcid": "https://orcid.org/0000-0003-0566-7018",
+        "position": "last"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-27",
+    "doi": "10.1145/3872171",
+    "domain_score": 5.0,
+    "id": 40086,
+    "ingested_at": "2026-11-28T09:41:11.011337",
+    "issue": null,
+    "journal": "TOCHI",
+    "pdf_url": null,
+    "scored_at": "2026-11-29T09:43:32.181691",
+    "title": "Conceptualizing and Measuring Instrumental and Experiential Attitudes Toward Working with AI Decision-Support Systems",
+    "title_zh": "对使用AI决策支持系统的工具性与体验性态度：概念界定与测量",
+    "tldr": "面向员工使用AI决策支持系统时过度或不足依赖的问题，从工具性态度、享乐性体验态度及能动性体验态度三个维度刻画人机决策角色变化，并开发、验证18题量表，为评估技术接受、掌控感与合理依赖提供测量工具。",
+    "topic_tags": [
+      "技术接受",
+      "用户体验(UX)",
+      "信任与依赖",
+      "人机协作"
+    ],
+    "url": "https://doi.org/10.1145/3872171",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": null,
     "ai_reason": "LLM不确定性+AI辅助决策用户研究",
     "ai_score": 5.0,
@@ -81741,6 +82537,66 @@
   },
   {
     "abstract": null,
+    "ai_reason": "实证研究LLM在UX设计中的应用",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "ChatGPT",
+      "对话式AI",
+      "人机协作"
+    ],
+    "authors": [
+      "Zhibin Zhou",
+      "Yaoqi Li",
+      "Junnan Yu"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "School of Design &amp; The PolyU-NVIDIA Joint Research Centre, The Hong Kong Polytechnic University, Hong Kong, China"
+        ],
+        "name": "Zhibin Zhou",
+        "orcid": "https://orcid.org/0000-0001-9545-3763"
+      },
+      {
+        "affiliation": [
+          "School of Design, The Hong Kong Polytechnic University, Hong Kong, China"
+        ],
+        "name": "Yaoqi Li",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "School of Design, The Hong Kong Polytechnic University, Hong Kong, China"
+        ],
+        "name": "Junnan Yu",
+        "orcid": "https://orcid.org/0000-0002-0869-0304"
+      }
+    ],
+    "cited_by": 21,
+    "date": "2024-11-16",
+    "doi": "10.1080/07370024.2024.2420991",
+    "domain_score": 5.0,
+    "id": 347,
+    "ingested_at": "2026-06-14T01:16:41.061474",
+    "issue": null,
+    "journal": "HCI",
+    "pdf_url": null,
+    "scored_at": "2026-11-29T09:45:05.514517",
+    "title": "Exploring the application of LLM-based AI in UX design: an empirical case study of ChatGPT",
+    "title_zh": "基于LLM的AI在UX设计中的应用探索：ChatGPT实证案例研究",
+    "tldr": "以ChatGPT开展UX设计案例分析，考察大语言模型在设计流程中的应用场景、成效与风险，讨论其作为设计协作工具的价值及使用边界，为UX实践提供经验参考。",
+    "topic_tags": [
+      "用户体验(UX)",
+      "人机交互(HCI)",
+      "人机协作"
+    ],
+    "url": "https://doi.org/10.1080/07370024.2024.2420991",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": null,
     "ai_reason": "AI温暖回应是核心变量，研究消费者行为",
     "ai_score": 5.0,
     "ai_type_tags": [
@@ -82008,6 +82864,58 @@
     "url": "https://doi.org/10.1080/0144929x.2023.2201353",
     "volume": "43",
     "year": 2023
+  },
+  {
+    "abstract": null,
+    "ai_reason": "以深度学习分析员工学习投入与设计",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "深度学习"
+    ],
+    "authors": [
+      "Dawei SHANG",
+      "Caiyi ZHANG",
+      "Li JIN"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Dawei SHANG",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Caiyi ZHANG",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Li JIN",
+        "orcid": null
+      }
+    ],
+    "cited_by": 6,
+    "date": "2025-03",
+    "doi": "10.1016/j.chb.2024.108468",
+    "domain_score": 3.0,
+    "id": 40114,
+    "ingested_at": "2026-11-29T09:43:02.989507",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-11-29T09:43:41.019042",
+    "title": "Exploring the impact of integrated design on employee learning engagement in the ubiquitous learning context: A deep learning-based hybrid multistage approach",
+    "title_zh": "泛在学习情境下整合设计对员工学习投入度的影响：基于深度学习的混合多阶段方法",
+    "tldr": "面向泛在学习场景，考察一体化设计对员工学习投入的影响，并以深度学习驱动的混合多阶段方法识别关键因素、评估并预测参与度，为培训设计优化提供依据。",
+    "topic_tags": [
+      "员工学习投入",
+      "泛在学习",
+      "培训设计",
+      "深度学习"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2024.108468",
+    "volume": "164",
+    "year": 2025
   },
   {
     "abstract": null,
@@ -83682,6 +84590,75 @@
     "url": "https://doi.org/10.1080/0144929x.2026.2732025",
     "volume": null,
     "year": 2026
+  },
+  {
+    "abstract": null,
+    "ai_reason": "聚焦AI情境下风险信息搜寻及个体差异",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "人工智能",
+      "人机交互",
+      "AI 助手"
+    ],
+    "authors": [
+      "Pengya Ai",
+      "Benjamin Li",
+      "Bo Hu",
+      "Heng Zhang"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Nanyang Technological University"
+        ],
+        "name": "Pengya Ai",
+        "orcid": "https://orcid.org/0000-0001-9465-4491"
+      },
+      {
+        "affiliation": [
+          "Nanyang Technological University"
+        ],
+        "name": "Benjamin Li",
+        "orcid": "https://orcid.org/0000-0002-9929-9123"
+      },
+      {
+        "affiliation": [
+          "City University of Hong Kong"
+        ],
+        "name": "Bo Hu",
+        "orcid": "https://orcid.org/0000-0001-9020-3423"
+      },
+      {
+        "affiliation": [
+          "Nanyang Technological University",
+          "Chongqing University"
+        ],
+        "name": "Heng Zhang",
+        "orcid": "https://orcid.org/0000-0003-0883-7318"
+      }
+    ],
+    "cited_by": 1,
+    "date": "2025-06-18",
+    "doi": "10.1080/0144929x.2025.2517211",
+    "domain_score": 4.0,
+    "id": 40124,
+    "ingested_at": "2026-11-29T09:43:03.203933",
+    "issue": "2",
+    "journal": "BIT",
+    "pdf_url": null,
+    "scored_at": "2026-11-29T09:43:41.018774",
+    "title": "Extending the planned risk information seeking model (PRISM) in the context of artificial intelligence: from the perspective of individual differences",
+    "title_zh": "人工智能情境下计划风险信息搜寻模型（PRISM）的拓展：个体差异视角",
+    "tldr": "将计划性风险信息寻求模型（PRISM）扩展至人工智能情境，纳入个体差异，分析不同用户特征如何影响风险信息的规划、搜索与评估，以及由此产生的判断和决策差异，为解释AI环境中的风险信息行为提供框架。",
+    "topic_tags": [
+      "风险信息寻求",
+      "个体差异",
+      "用户画像",
+      "人机交互(HCI)"
+    ],
+    "url": "https://doi.org/10.1080/0144929x.2025.2517211",
+    "volume": "45",
+    "year": 2025
   },
   {
     "abstract": null,
@@ -88616,6 +89593,55 @@
     "year": 2023
   },
   {
+    "abstract": null,
+    "ai_reason": "聚焦生成式AI建议采纳与健康信息搜寻",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "对话式 AI",
+      "AI 助手",
+      "人机交互"
+    ],
+    "authors": [
+      "Joon Soo Lim",
+      "Nalae Hong"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Joon Soo Lim",
+        "orcid": "https://orcid.org/0000-0003-0519-4169"
+      },
+      {
+        "affiliation": [],
+        "name": "Nalae Hong",
+        "orcid": "https://orcid.org/0000-0002-0966-3041"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11",
+    "doi": "10.1016/j.chb.2026.109269",
+    "domain_score": 4.0,
+    "id": 40117,
+    "ingested_at": "2026-11-29T09:43:03.053311",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-11-29T09:43:41.017831",
+    "title": "Generative AI as Assistant or Companion? A Dual-Path Model of Health Information-Seeking and AI-Generated Advice Adoption Intentions",
+    "title_zh": "生成式AI：助手还是陪伴者？健康信息搜寻与AI生成建议采纳意愿的双路径模型",
+    "tldr": "在健康信息情境中，将生成式AI区分为“助手”与“伙伴”角色，并以双路径模型连接角色感知、信息寻求与采纳AI建议意愿，考察用户为何以及在何种条件下接受AI健康建议，为健康信息交互设计提供解释框架。",
+    "topic_tags": [
+      "健康信息寻求",
+      "AI 助手",
+      "人机关系",
+      "建议采纳"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2026.109269",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "This study explores the use of generative AI tools in qualitative research, specifically to enhance thematic analysis (TA). Traditional TA, while widely adopted in marketing, is inherently labor-intensive and prone to researcher biases. The method proposed here, generative AI-augmented thematic analysis (GAATA), addresses these limitations by using gen AI tools to automate and augment the data analysis process. GAATA comprises three phases: prompt designing, code generation/validation, and theme generation/validation. The method leverages the capabilities of multiple gen AI tools to generate initial codes and themes. These codes/themes are then validated and refined by human researchers, thereby increasing reliability and reflexivity in the TA process. A set of generic prompt templates are provided to enable researchers with less technical expertise to use GAATA. An empirical comparison between GAATA and traditional thematic analysis (TA) is then undertaken. The emergent themes are validated across four dimensions: conceptual mapping, thematic specificity, theoretical alignment, and time efficiency. GAATA, augmenting gen AI with structured human oversight, offers a scalable, robust alternative that accelerates and enriches thematic analysis in market research.",
     "ai_reason": "核心是GenAI增强主题分析方法，研究方法论创新",
     "ai_score": 5.0,
@@ -92862,6 +93888,66 @@
     "url": "https://doi.org/10.1080/0144929x.2025.2601075",
     "volume": "45",
     "year": 2025
+  },
+  {
+    "abstract": "Abstract\n          Generative AI (Gen AI) is shaping the future of marketing. In the next decade, Gen AI will influence how marketers interact and communicate with customers, help create and deliver marketing content (text, images, and video), and inform methods for researching and developing new products and services. In both service and sales settings, Gen AI will affect customers directly and significantly. Therefore, marketers, researchers, and public policy makers require a clear understanding of Gen AI and its potential, as well as its limitations. To assist marketers in thinking through the adoption and implementation of Gen AI, the current article presents a four-quadrant organizing framework that highlights trade-offs in both the nature of Gen AI inputs and the extent of human augmentation needed to deliver Gen AI–generated outputs. This framework provides guidance for the selection and implementation of Gen AI tools, as well as recommendations for further research.",
+    "ai_reason": "核心讨论生成式AI对营销、服务及顾客的影响",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "多模态",
+      "人机协作"
+    ],
+    "authors": [
+      "Dhruv Grewal",
+      "Cinthia B. Satornino",
+      "Thomas Davenport",
+      "Abhijit Guha"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Dhruv Grewal",
+        "orcid": "https://orcid.org/0000-0002-7046-6063"
+      },
+      {
+        "affiliation": [],
+        "name": "Cinthia B. Satornino",
+        "orcid": "https://orcid.org/0000-0002-7242-3542"
+      },
+      {
+        "affiliation": [],
+        "name": "Thomas Davenport",
+        "orcid": "https://orcid.org/0000-0001-6205-3907"
+      },
+      {
+        "affiliation": [],
+        "name": "Abhijit Guha",
+        "orcid": "https://orcid.org/0000-0002-9605-2993"
+      }
+    ],
+    "cited_by": 128,
+    "date": "2024-12-14",
+    "doi": "10.1007/s11747-024-01064-3",
+    "domain_score": 3.0,
+    "id": 6192,
+    "ingested_at": "2026-06-14T01:18:06.889818",
+    "issue": "3",
+    "journal": "JAMS",
+    "pdf_url": null,
+    "scored_at": "2026-11-29T09:44:49.162281",
+    "title": "How generative AI Is shaping the future of marketing",
+    "title_zh": "生成式AI如何塑造营销的未来",
+    "tldr": "面向营销与客户互动，梳理生成式AI在内容创作、沟通、洞察及产品开发中的机会与局限，并依据输入性质和人工增强程度构建四象限框架，为工具选型、实施及后续研究提供指导。",
+    "topic_tags": [
+      "营销",
+      "AI 采用",
+      "人机协作",
+      "AI 治理"
+    ],
+    "url": "https://doi.org/10.1007/s11747-024-01064-3",
+    "volume": "53",
+    "year": 2024
   },
   {
     "abstract": "Data visualization creators often lack formal training, resulting in a knowledge gap in design practice. Large-language models such as\n            ChatGPT\n            , with their vast internet-scale training data, offer transformative potential to address this gap. In this study, we used both qualitative and quantitative methods to investigate how well\n            ChatGPT\n            can address visualization design questions. First, we quantitatively compared the\n            ChatGPT\n            -generated responses with anonymous online\n            Human\n            replies to data visualization questions on the VisGuides user forum. Next, we conducted a qualitative user study examining the reactions and attitudes of practitioners toward\n            ChatGPT\n            as a visualization design assistant. Participants were asked to bring their visualizations and design questions and received feedback from both\n            Human\n            experts and\n            ChatGPT\n            in randomized order. Our findings from both studies underscore\n            ChatGPT\n            ’s strengths—particularly its ability to rapidly generate diverse design options—while also highlighting areas for improvement, such as nuanced contextual understanding and fluid interaction dynamics beyond the chat interface. Drawing on these insights, we discuss design considerations for future LLM-based design feedback systems.",
@@ -99404,6 +100490,65 @@
   },
   {
     "abstract": null,
+    "ai_reason": "人机团队设计与信任为核心框架",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "人机协作",
+      "人机交互"
+    ],
+    "authors": [
+      "Carolina Centeio Jorge",
+      "Catholijn M. Jonker",
+      "Myrthe L. Tielman"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Intelligent Systems, Delft University of Technology, Delft, The Netherlands"
+        ],
+        "name": "Carolina Centeio Jorge",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Intelligent Systems, Delft University of Technology, Delft, The Netherlands",
+          "LIACS, Leiden University, Leiden, The Netherlands"
+        ],
+        "name": "Catholijn M. Jonker",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Intelligent Systems, Delft University of Technology, Delft, The Netherlands"
+        ],
+        "name": "Myrthe L. Tielman",
+        "orcid": null
+      }
+    ],
+    "cited_by": 5,
+    "date": "2024-11-25",
+    "doi": "10.1080/0144929x.2024.2431631",
+    "domain_score": 4.0,
+    "id": 1437,
+    "ingested_at": "2026-06-14T01:16:57.038510",
+    "issue": null,
+    "journal": "BIT",
+    "pdf_url": null,
+    "scored_at": "2026-11-29T09:45:05.513329",
+    "title": "Interdependence and trust analysis (ITA): a framework for human–machine team design",
+    "title_zh": "互依性与信任分析（ITA）：人机团队设计框架",
+    "tldr": "构建 interdependence and trust analysis（ITA）框架，从相互依赖与信任关系出发设计人机团队，为合理划分人类与机器的职责、建立协作机制及校准系统信任提供结构化依据。",
+    "topic_tags": [
+      "人机协作",
+      "信任",
+      "团队设计"
+    ],
+    "url": "https://doi.org/10.1080/0144929x.2024.2431631",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": null,
     "ai_reason": "自动驾驶系统；研究人-自动化交互信任，HCI核心议题",
     "ai_score": 4.0,
     "ai_type_tags": [
@@ -105474,6 +106619,51 @@
     "url": "https://doi.org/10.1145/3609331",
     "volume": "30",
     "year": 2023
+  },
+  {
+    "abstract": "The methodological aim of this article is to introduce Mass-Scale Qualitative Quantification (MSQQ), a researcher-led mixed methods framework for scaling qualitative interpretation across large textual and transcribed corpora. MSQQ addresses the challenge of transforming theoretically grounded qualitative codes into quantitative variables without treating AI outputs as self-validating. The framework specifies four auditable transitions: construct to codebook, codebook to model instruction, model output to validated coding, and validated coding to statistical variable, followed by interpretive return to cases. Human validation, reliability assessment, error analysis, and explicit aggregation rules govern each transformation. This article contributes to mixed methods research by extending qualitative-to-quantitative data transformation into a transparent AI-assisted integration pathway that links interpretive meaning, large-scale measurement, statistical analysis, and mixed methods metainference.",
+    "ai_reason": "AI辅助质性编码与混合方法整合框架",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "文本分析",
+      "AI辅助编码",
+      "人机协作"
+    ],
+    "authors": [
+      "Chen Sabag-Ben Porat"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Ariel University"
+        ],
+        "name": "Chen Sabag-Ben Porat",
+        "orcid": "https://orcid.org/0000-0002-5778-1560",
+        "position": "first"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-27",
+    "doi": "10.1177/15586898261511849",
+    "domain_score": 5.0,
+    "id": 40105,
+    "ingested_at": "2026-11-28T09:41:11.445536",
+    "issue": null,
+    "journal": "JMMR",
+    "pdf_url": "https://doi.org/10.1177/15586898261511849",
+    "scored_at": "2026-11-29T09:43:32.181153",
+    "title": "Mass-Scale Qualitative Quantification (MSQQ): A Mixed Methods Integration Framework for Scaling Qualitative Interpretation Through AI-Assisted Analysis",
+    "title_zh": "大规模质性量化（MSQQ）：通过AI辅助分析扩展质性解读的混合方法整合框架",
+    "tldr": "针对大规模语料定性编码难以量化且AI结果缺乏独立效度的问题，提出MSQQ混合方法框架，通过编码本构建、模型指令、验证编码、统计变量化及案例回溯等可审计环节，结合人工验证、可靠性评估、错误分析与聚合规则连接质性解释和统计分析。",
+    "topic_tags": [
+      "混合研究方法",
+      "定性数据分析",
+      "用户研究方法",
+      "AI辅助编码"
+    ],
+    "url": "https://doi.org/10.1177/15586898261511849",
+    "volume": null,
+    "year": 2026
   },
   {
     "abstract": "Technologies are becoming increasingly autonomous, able to complete tasks on behalf of consumers without human intervention. For example, robot vacuums clean the floor while cooking machines implement recipes on their own. These autonomous products free consumers from daily chores that they used to perform manually. The current research suggests that some consumers derive meaning from completing such manual tasks, and that this meaning of manual labor acts as a barrier to the adoption of autonomous products. A series of field and experimental studies shows that consumers who score high (vs. low) on the meaning of manual labor construct tend to evaluate autonomous products less favorably and adopt them less frequently. However, making alternative sources of meaning in life salient can serve as a remedy to increase autonomous product adoption among these consumers. One such strategy is to emphasize that the time gained through the use of autonomous products can be spent on meaningful activities, thus offsetting the detrimental effects of meaning of manual labor on autonomous product adoption. The findings suggest effective interventions for firms that offer autonomous products while stressing the need to provide meaningful experiences to consumers.",
@@ -118471,6 +119661,79 @@
     ],
     "url": "https://doi.org/10.1080/0144929x.2026.2727271",
     "volume": "45",
+    "year": 2026
+  },
+  {
+    "abstract": "Artificial Intelligence (AI) has demonstrated remarkable efficacy in complex decision-making tasks across various domains. However, trust mis-calibration in AI, manifested as either over-trust or under-trust, remains a significant challenge, impacting human-AI collaboration and decision quality. This paper investigates factors influencing trust mis-calibration in AI through a user study on a speech-based deception detection task, an inherently complex and ambiguous domain. It examines (1) the relationship between user performance and trust calibration; (2) the role of local explanations (i.e., linguistic and acoustic features of deceptive speech) in shaping trust calibration; and (3) the influence of case-specific cues on trust calibration. In a study involving 52 participants, findings suggest that high-performing users exhibit significantly lower under-trust, but do not differ in over-trust compared to low-performing users. Analysis of local explanations reveals that under-trust occurs when linguistic and acoustic features misalign with deception outcomes. On the other side, over-trust arises when these features align with deception but the AI’s decision does not, suggesting that over-trust follows less rational decision-making patterns. Furthermore, users rely on different cues depending on their trust calibration: under-trusting users focus on speech features, over-trusting users rely on general perception, and properly calibrated users incorporate social, cultural, and emotional cues. These findings underscore the need for AI systems to tailor explanations based on user expertise and develop cognitive strategies to mitigate trust mis-calibration and foster effective human-AI collaboration.",
+    "ai_reason": "用户研究分析AI解释与信任校准",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "语音AI",
+      "可解释AI",
+      "欺骗检测",
+      "多模态交互"
+    ],
+    "authors": [
+      "Abdullah Aman Tutul",
+      "Sarah Ita Levitan",
+      "Julia Hirschberg",
+      "Theodora Chaspari"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Texas A&M University"
+        ],
+        "name": "Abdullah Aman Tutul",
+        "orcid": null,
+        "position": "first"
+      },
+      {
+        "affiliation": [
+          "Bar-Ilan University"
+        ],
+        "name": "Sarah Ita Levitan",
+        "orcid": "https://orcid.org/0000-0002-1160-6169",
+        "position": "middle"
+      },
+      {
+        "affiliation": [
+          "Columbia University"
+        ],
+        "name": "Julia Hirschberg",
+        "orcid": "https://orcid.org/0000-0003-0689-7616",
+        "position": "middle"
+      },
+      {
+        "affiliation": [
+          "University of Colorado Boulder"
+        ],
+        "name": "Theodora Chaspari",
+        "orcid": "https://orcid.org/0000-0002-7603-8633",
+        "position": "last"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-23",
+    "doi": "10.1145/3862900",
+    "domain_score": 5.0,
+    "id": 39694,
+    "ingested_at": "2026-11-24T12:05:40.784180",
+    "issue": null,
+    "journal": "TiiS",
+    "pdf_url": null,
+    "scored_at": "2026-11-29T09:43:32.182706",
+    "title": "Speech-Based Explainable AI for Deception Detection: Insights into Trust Calibration and Mis-calibration",
+    "title_zh": "基于语音的可解释AI欺骗检测：信任校准与失校准的启示",
+    "tldr": "通过52人语音欺骗检测实验考察用户表现、局部可解释信息与案例线索对信任校准的影响：高绩效用户较少出现不足信任；语言和声学特征与结果错配会引发不足信任，特征与欺骗相符但AI判断错误则可能导致过度信任。",
+    "topic_tags": [
+      "信任校准",
+      "可解释性",
+      "欺骗检测",
+      "用户研究"
+    ],
+    "url": "https://doi.org/10.1145/3862900",
+    "volume": null,
     "year": 2026
   },
   {
@@ -136376,6 +137639,54 @@
     "url": "https://doi.org/10.1080/0144929x.2026.2764274",
     "volume": null,
     "year": 2026
+  },
+  {
+    "abstract": null,
+    "ai_reason": "聚焦智能体透明度与自动驾驶交互",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "智能体/Agent",
+      "可解释AI",
+      "人机交互"
+    ],
+    "authors": [
+      "Jing Zang",
+      "Myounghoon Jeon"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Jing Zang",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Myounghoon Jeon",
+        "orcid": "https://orcid.org/0000-0003-2908-671X"
+      }
+    ],
+    "cited_by": 8,
+    "date": "2025-01",
+    "doi": "10.1016/j.ijhcs.2024.103384",
+    "domain_score": 4.0,
+    "id": 643,
+    "ingested_at": "2026-06-14T01:16:45.406144",
+    "issue": null,
+    "journal": "IJHCS",
+    "pdf_url": null,
+    "scored_at": "2026-11-29T09:44:36.011913",
+    "title": "When more is less: Finding the optimal balance of intelligent agents’ transparency in level 3 automated vehicles",
+    "title_zh": "多即少：三级自动驾驶车辆中智能体透明度的最优平衡",
+    "tldr": "针对三级自动驾驶，比较智能体不同透明度水平的效果，在信息充分性、驾驶者信任与认知负担之间寻找最佳平衡，揭示透明度并非越多越好。",
+    "topic_tags": [
+      "自动驾驶",
+      "透明度",
+      "信任",
+      "可解释性"
+    ],
+    "url": "https://doi.org/10.1016/j.ijhcs.2024.103384",
+    "volume": "193",
+    "year": 2025
   },
   {
     "abstract": "Artificial intelligence (AI) recommendations are becoming increasingly prevalent, but consumers are often reluctant to trust them, in part due to the “black-box” nature of algorithm-facilitated recommendation agents. Despite the acknowledgment of the vital role of interpretability in consumer trust in AI recommendations, it remains unclear how to effectively increase interpretability perceptions and consequently enhance positive consumer responses. The current research addresses this issue by investigating the effects of the presence and type of post hoc explanations in boosting positive consumer responses to AI recommendations in different decision-making domains. Across four studies, the authors demonstrate that the presence of post hoc explanations increases interpretability perceptions, which in turn fosters positive consumer responses (e.g., trust, purchase intention, and click-through) to AI recommendations. Moreover, they show that the facilitating effect of post hoc explanations is stronger in the utilitarian (vs. hedonic) decision-making domain. Further, explanation type modulates the effectiveness of post hoc explanations such that attribute-based explanations are more effective in enhancing trust in the utilitarian decision-making domain, whereas user-based explanations are more effective in the hedonic decision-making domain.",

@@ -1,0 +1,83 @@
+{
+  "abstract": "The rise of Large Language Models (LLMs) has streamlined frontend interface creation through tools like Vercel's V0, yet surfaced challenges in design quality (e.g., accessibility, and usability). Current solutions, often limited by their focus, generalisability, or data dependency, fall short in addressing these complexities. Moreover, none of them examine the quality of LLM-generated UI design. In this work, we introduce DesignRepair, a novel dual-stream design guideline-aware system to examine and repair the UI design quality issues from both code aspect and rendered page aspect. We utilised the mature and popular Material Design as our knowledge base to guide this process. Specifically, we first constructed a comprehensive knowledge base encoding Google's Material Design principles into low-level component knowledge base and high-level system design knowledge base. After that, DesignRepair employs a LLM for the extraction of key components and utilizes the Playwright tool for precise page analysis, aligning these with the established knowledge bases. Finally, we integrate Retrieval-Augmented Generation with state-of-the-art LLMs like GPT-4 to holistically refine and repair frontend code through a strategic divide and conquer approach. Our extensive evaluations validated the efficacy and utility of our approach, demonstrating significant enhancements in adherence to design guidelines, accessibility, and user experience metrics.",
+  "ai_type_tags": [
+    "LLM",
+    "检索增强生成(RAG)",
+    "代码生成与修复",
+    "UI分析"
+  ],
+  "arxiv_id": "2411.01606",
+  "authors": [
+    "Mingyue Yuan",
+    "Jieshan Chen",
+    "Zhenchang Xing",
+    "Aaron Quigley",
+    "Yuyu Luo"
+  ],
+  "authors_full": [
+    {
+      "name": "Mingyue Yuan"
+    },
+    {
+      "name": "Jieshan Chen"
+    },
+    {
+      "name": "Zhenchang Xing"
+    },
+    {
+      "name": "Aaron Quigley"
+    },
+    {
+      "name": "Yuyu Luo"
+    },
+    {
+      "name": "Tianqi Luo"
+    },
+    {
+      "name": "Gelareh Mohammadi"
+    },
+    {
+      "name": "Qinghua Lu"
+    },
+    {
+      "name": "Liming Zhu"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "以LLM修复界面可用性设计问题",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "DesignRepair结合Material Design知识库、LLM组件提取、Playwright页面分析与RAG，从代码和渲染页面双路径修复前端设计问题，提升规范遵循度、可访问性及用户体验。",
+      "topic_tags": [
+        "前端开发",
+        "可用性",
+        "可访问性",
+        "设计规范"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2024-11-03",
+  "doi": "10.1109/icse55347.2025.00109",
+  "id": "p_3Y-lEuhsQYudRzMJ",
+  "issue": null,
+  "journal": "arXiv:cs.SE",
+  "pdf_url": "https://arxiv.org/pdf/2411.01606v2",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 8267,
+      "revision": "eec8f236ac07386a69157495d9bcffac42e38223"
+    }
+  ],
+  "title": "DesignRepair: Dual-Stream Design Guideline-Aware Frontend Repair with Large Language Models",
+  "title_zh": null,
+  "unified_ingested_at": "2026-11-29T09:58:32.759402Z",
+  "url": "https://arxiv.org/abs/2411.01606v2",
+  "volume": null,
+  "year": 2024
+}
