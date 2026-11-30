@@ -1,0 +1,76 @@
+{
+  "abstract": "Large language models have been proposed as \"silicon samples\" -- synthetic respondents that stand in for human participants in survey and psychometric research. Existing approaches mostly prompt a model with a persona description and read back answers, which we show reproduces human factor structure only weakly. Instead, we keep an instruction-tuned model frozen and train a soft prefix and low-rank adapters that inject a continuous five-dimensional Big Five latent score estimated from human data. We read each Likert response directly from the model's next-token digit logits, and we build a synthetic population by sampling latents from the empirical covariance of human factor scores. The resulting silicon population attains fair factor congruence with the human five-factor structure on held-out items (Tucker congruence $\\approx$ 0.85), transfers to a different inventory with different items and item format (IPIP $\\rightarrow$ BFI-2 $\\approx$ 0.80 Tucker congruence, just below the conventional .85 threshold), and preserves the sign pattern of the inter-factor correlations (r $\\approx$ 0.95). Most importantly, the population reproduces emergent, non-injected nomological links: administered four never-seen, non-personality instruments (grit, self-esteem, leadership emergence, procrastination), it recovers the literature-documented dominant Big Five correlate with the correct sign in every domain and, under multivariate regression, isolates the theoretically dominant trait in every checkpoint for grit and leadership while reproducing the weaker multi-trait patterns reported for self-esteem and procrastination -- even though those domain-trait relationships appear nowhere in the injected covariance. All results are obtained with two open-source models, Qwen2.5-1.5B-Instruct and Llama-3-8B-Instruct, running locally on a single consumer-grade GPU with relatively few trainable parameters.",
+  "ai_type_tags": [
+    "LLM",
+    "参数高效微调",
+    "合成数据"
+  ],
+  "arxiv_id": "2611.35882",
+  "authors": [
+    "Nicola Milano",
+    "Davide Marocco"
+  ],
+  "authors_full": [
+    {
+      "name": "Nicola Milano"
+    },
+    {
+      "name": "Davide Marocco"
+    }
+  ],
+  "channel_profiles": {
+    "ob": {
+      "ai_reason": "LLM合成受访者，属OB测量方法",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "检验人格提示式LLM能否充当“硅样本”，发现其仅弱复现人类因素结构。冻结指令模型，以软前缀和低秩适配器注入由人类数据估计的五维大五人格潜变量，并从词元概率读取李克特作答。合成群体因素吻合度约0.85，跨量表迁移约0.80，且能复现未注入特质的外部效标关联。",
+      "topic_tags": [
+        "心理测量",
+        "人格心理学",
+        "调查方法",
+        "合成受访者"
+      ]
+    },
+    "ur": {
+      "ai_reason": "以问卷心理测量检验合成受访者",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "针对人格提示驱动的合成受访者难以复现人类心理结构，冻结指令模型，以软前缀和低秩适配器注入五维大五人格，并从选项概率生成李克特回答。合成群体与人格因子结构高度一致，还能恢复未见过量表上的既有相关模式，验证其心理测量效度。",
+      "topic_tags": [
+        "心理测量学",
+        "合成受访者",
+        "人格特质",
+        "大语言模型评估"
+      ]
+    }
+  },
+  "channels": [
+    "ob",
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-11-26",
+  "doi": null,
+  "id": "p_Zpgq0eh2fMPeiSOL",
+  "issue": null,
+  "journal": "arXiv:cs.CL",
+  "pdf_url": "https://arxiv.org/pdf/2611.35882v1",
+  "source_refs": [
+    {
+      "channel": "ob",
+      "legacy_id": 85806,
+      "revision": "83e52caadc4aee14de0026bb475d5a005387736f"
+    },
+    {
+      "channel": "ur",
+      "legacy_id": 40151,
+      "revision": "5f7a74819d0ef423f600181f17e99234a71d07a5"
+    }
+  ],
+  "title": "Beyond Persona Prompting: Latent-Conditioned Language Models as Psychometrically Valid Synthetic Respondents",
+  "title_zh": "超越角色提示：潜在条件化语言模型作为具备心理测量效度的合成受访者",
+  "unified_ingested_at": "2026-11-30T11:14:25.760945Z",
+  "url": "https://arxiv.org/abs/2611.35882v1",
+  "volume": null,
+  "year": 2026
+}

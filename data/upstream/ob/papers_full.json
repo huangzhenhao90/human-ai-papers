@@ -72727,7 +72727,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.34065v1",
     "scored_at": "2026-11-26T10:25:20.943833",
     "title": "How AI Is Reconfiguring Work in India: A Task-Based Framework for Understanding Augmentation, Displacement, New Roles and the Changing Structure of Jobs",
-    "title_zh": null,
+    "title_zh": "AI如何重塑印度职场：理解任务增强、岗位替代、新角色与职位结构变化的任务框架",
     "tldr": "针对印度AI究竟替代还是增强就业的争论，基于任务—岗位—职业—劳动力市场四层框架及多行业证据，区分“技能束高度自动化、人工主要验证”与“人工主导、AI提效”两类影响。样本岗位均经任务增强、任务再分配或形成新角色，需以扩散、劳动力研究与工人转岗政策协同应对。",
     "topic_tags": [
       "工作未来",
@@ -72736,6 +72736,163 @@
       "AI治理"
     ],
     "url": "https://arxiv.org/abs/2611.34065v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Different individuals revise multiple organizational documents at different times. As a result, rules that apply to the same employee may contradict each other, and these conflicts often go unnoticed until someone follows one rule while violating another. Manual review is not scalable. A corpus of 1,700 clauses yields over 1.5 million possible pairs. We present CLASH, a framework based on large language models (LLM) that operates in two stages. First, it retrieves potentially conflicting clause pairs using context-enriched embeddings and contradiction-aware reranking, and then verifies each remaining pair within its source document. On two multi-document policy corpora and a contract corpus, CLASH achieves F1 scores between .840 and .921, while natural language inference (NLI) and whole-document prompting reach at most .340 in matched comparisons. The gain comes from giving the model document context at both stages. When applied unchanged to public corpora, the framework identified five actual contradictions, three in a university's regulations and two in a federal agency's personnel policies. We manually verified each against the source documents.",
+    "ai_reason": "用LLM检测组织政策文件间矛盾",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "语义检索",
+      "自然语言推理"
+    ],
+    "authors": [
+      "Abdullah As Sami",
+      "Youjian Tang",
+      "Trung Lam",
+      "John Licato"
+    ],
+    "authors_full": [
+      {
+        "name": "Abdullah As Sami"
+      },
+      {
+        "name": "Youjian Tang"
+      },
+      {
+        "name": "Trung Lam"
+      },
+      {
+        "name": "John Licato"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-27",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 85804,
+    "ingested_at": "2026-11-30T11:01:20.863638",
+    "issue": null,
+    "journal": "arXiv:cs.CL",
+    "pdf_url": "https://arxiv.org/pdf/2611.36774v1",
+    "scored_at": "2026-11-30T11:01:44.661339",
+    "title": "CLASH: Detecting Contradictions in Multi-Document Policy Corpora with a Two-Stage LLM framework",
+    "title_zh": "CLASH：利用两阶段LLM框架检测多文档政策语料中的矛盾",
+    "tldr": "针对组织多文档规则相互矛盾且人工审查不可扩展的问题，提出两阶段LLM框架CLASH：先以情境增强嵌入和矛盾感知重排检索候选条款对，再结合源文档语境验证。其F1达0.840—0.921，显著优于NLI与整文档提示，并发现5处经人工核实的真实矛盾。",
+    "topic_tags": [
+      "知识管理",
+      "组织治理",
+      "政策合规",
+      "文本挖掘"
+    ],
+    "url": "https://arxiv.org/abs/2611.36774v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Robust optimization (RO) and distributionally robust optimization (DRO) help decision makers manage uncertainty, but their practical use requires mathematical reformulation and implementation. Recent systems use large language models (LLMs) to generate code while relying on specialized modeling software to construct these reformulations. Their workflows offer limited support for user interaction, expertise reuse, and reformulation checking. To address these limitations, we present RobustOPT, an LLM-native human--AI collaborative modeling system for RO and DRO. LLMs directly derive explicit reformulations and generate code for standard optimization solvers, without relying on specialized RO/DRO modeling software. Users participate throughout the workflow by clarifying problem assumptions before reformulation, correcting models and customizing memory during reformulation, and revising decisions after solving. A customizable memory module enables users to maintain reusable expert knowledge and independently select Math memory for reformulation and Code memory for implementation. A pointwise reformulation check compares feasibility and worst-case cost at the same decision without requiring a known optimum. Application cases illustrate how uncertainty choices affect decisions and how users reoptimize after partial implementation. Experiments show that the memory module improves evaluation pass rates, while pointwise checks reveal reformulation errors hidden by agreement with a reference optimal value.",
+    "ai_reason": "LLM驱动的人机协同优化系统",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "人机协作",
+      "代码生成"
+    ],
+    "authors": [
+      "Shuang Jin",
+      "Jinbiao Chen",
+      "Guoyun Zhang",
+      "Yue Zhao",
+      "Junyu Zhang"
+    ],
+    "authors_full": [
+      {
+        "name": "Shuang Jin"
+      },
+      {
+        "name": "Jinbiao Chen"
+      },
+      {
+        "name": "Guoyun Zhang"
+      },
+      {
+        "name": "Yue Zhao"
+      },
+      {
+        "name": "Junyu Zhang"
+      },
+      {
+        "name": "Guanyi Wang"
+      },
+      {
+        "name": "Hanzhang Qin"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-26",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 85805,
+    "ingested_at": "2026-11-30T11:01:20.865315",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2611.36162v1",
+    "scored_at": "2026-11-30T11:01:44.629277",
+    "title": "RobustOPT: A Human--AI Collaborative Modeling System for Robust and Distributionally Robust Optimization",
+    "title_zh": "RobustOPT：面向鲁棒优化与分布鲁棒优化的人机协同建模系统",
+    "tldr": "针对鲁棒与分布鲁棒优化中数学改写门槛高、交互与校验不足的问题，构建LLM原生协同建模系统：由LLM推导显式改写并生成求解器代码，以可定制记忆复用专家知识，并通过点式检查评估可行性与最坏成本。实验显示，记忆模块提高测试通过率，点式检查可发现参照结果一致性掩盖的改写错误。",
+    "topic_tags": [
+      "决策",
+      "人机协作",
+      "知识管理"
+    ],
+    "url": "https://arxiv.org/abs/2611.36162v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Large language models have been proposed as \"silicon samples\" -- synthetic respondents that stand in for human participants in survey and psychometric research. Existing approaches mostly prompt a model with a persona description and read back answers, which we show reproduces human factor structure only weakly. Instead, we keep an instruction-tuned model frozen and train a soft prefix and low-rank adapters that inject a continuous five-dimensional Big Five latent score estimated from human data. We read each Likert response directly from the model's next-token digit logits, and we build a synthetic population by sampling latents from the empirical covariance of human factor scores. The resulting silicon population attains fair factor congruence with the human five-factor structure on held-out items (Tucker congruence $\\approx$ 0.85), transfers to a different inventory with different items and item format (IPIP $\\rightarrow$ BFI-2 $\\approx$ 0.80 Tucker congruence, just below the conventional .85 threshold), and preserves the sign pattern of the inter-factor correlations (r $\\approx$ 0.95). Most importantly, the population reproduces emergent, non-injected nomological links: administered four never-seen, non-personality instruments (grit, self-esteem, leadership emergence, procrastination), it recovers the literature-documented dominant Big Five correlate with the correct sign in every domain and, under multivariate regression, isolates the theoretically dominant trait in every checkpoint for grit and leadership while reproducing the weaker multi-trait patterns reported for self-esteem and procrastination -- even though those domain-trait relationships appear nowhere in the injected covariance. All results are obtained with two open-source models, Qwen2.5-1.5B-Instruct and Llama-3-8B-Instruct, running locally on a single consumer-grade GPU with relatively few trainable parameters.",
+    "ai_reason": "LLM合成受访者，属OB测量方法",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "参数高效微调",
+      "合成数据"
+    ],
+    "authors": [
+      "Nicola Milano",
+      "Davide Marocco"
+    ],
+    "authors_full": [
+      {
+        "name": "Nicola Milano"
+      },
+      {
+        "name": "Davide Marocco"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-26",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 85806,
+    "ingested_at": "2026-11-30T11:01:20.866092",
+    "issue": null,
+    "journal": "arXiv:cs.CL",
+    "pdf_url": "https://arxiv.org/pdf/2611.35882v1",
+    "scored_at": "2026-11-30T11:01:44.628537",
+    "title": "Beyond Persona Prompting: Latent-Conditioned Language Models as Psychometrically Valid Synthetic Respondents",
+    "title_zh": "超越角色提示：潜在条件化语言模型作为具备心理测量效度的合成受访者",
+    "tldr": "检验人格提示式LLM能否充当“硅样本”，发现其仅弱复现人类因素结构。冻结指令模型，以软前缀和低秩适配器注入由人类数据估计的五维大五人格潜变量，并从词元概率读取李克特作答。合成群体因素吻合度约0.85，跨量表迁移约0.80，且能复现未注入特质的外部效标关联。",
+    "topic_tags": [
+      "心理测量",
+      "人格心理学",
+      "调查方法",
+      "合成受访者"
+    ],
+    "url": "https://arxiv.org/abs/2611.35882v1",
     "volume": null,
     "year": 2026
   },
@@ -79436,7 +79593,7 @@
     "pdf_url": null,
     "scored_at": "2026-11-03T09:12:36.823638",
     "title": "The effects of visual congruence on increasing consumers’ brand engagement: An empirical investigation of influencer marketing on instagram using deep-learning algorithms for automatic image classification",
-    "title_zh": null,
+    "title_zh": "视觉一致性提升品牌互动：基于深度学习自动图像分类的Instagram网红营销实证",
     "tldr": "考察 Instagram 达人营销中视觉一致性对消费者品牌参与度的影响，并利用深度学习算法自动分类相关图像。实证结果显示，提升视觉一致性有助于增强消费者与品牌内容的互动和参与。",
     "topic_tags": [
       "营销",
@@ -84436,6 +84593,77 @@
     "url": "https://doi.org/10.1016/j.chb.2022.107286",
     "volume": "133",
     "year": 2022
+  },
+  {
+    "abstract": null,
+    "ai_reason": "涉及虚拟智能体，AI非核心议题",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "智能体",
+      "虚拟形象",
+      "人机交互"
+    ],
+    "authors": [
+      "Anna Felnhofer",
+      "Johanna X. Kafka",
+      "Helmut Hlavacs",
+      "Leon Beutl",
+      "Ilse Kryspin-Exner"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Anna Felnhofer",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Johanna X. Kafka",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Helmut Hlavacs",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Leon Beutl",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Ilse Kryspin-Exner",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Oswald D. Kothgassner",
+        "orcid": "https://orcid.org/0000-0002-3243-0238"
+      }
+    ],
+    "cited_by": 44,
+    "date": "2018-03",
+    "doi": "10.1016/j.chb.2017.11.031",
+    "domain_score": 4.0,
+    "id": 52406,
+    "ingested_at": "2026-08-12T04:23:43.162318",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-11-30T11:01:52.855338",
+    "title": "Meeting others virtually in a day-to-day setting: Investigating social avoidance and prosocial behavior towards avatars and agents",
+    "title_zh": "日常情境中与他人虚拟会面：探究对虚拟形象与智能体的社交回避与亲社会行为",
+    "tldr": "依据标题，研究聚焦日常虚拟场景中个体面对化身与智能体时的社交回避和亲社会行为，考察拟人化社会互动的影响。因缺少摘要，具体研究设计、效应方向与结论尚无法判断。",
+    "topic_tags": [
+      "人机交互",
+      "社会行为",
+      "亲社会行为",
+      "虚拟环境"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2017.11.031",
+    "volume": "80",
+    "year": 2018
   },
   {
     "abstract": null,
@@ -107938,7 +108166,7 @@
     "pdf_url": "https://doi.org/10.1177/00187267261507561",
     "scored_at": "2026-11-28T09:47:34.843766",
     "title": "More than a ‘tool’: A systems-theory perspective on how large language models endogenously transform management knowledge (for the worse)",
-    "title_zh": null,
+    "title_zh": "不止是“工具”：系统理论视角下大语言模型如何内生重塑管理知识（且情况更糟）",
     "tldr": "以发展系统理论审视LLM作为认识技术如何内生改变管理知识生产：通过认知替代与反馈回路模型，揭示其如何压缩真理和可能知识的范围，并使围绕工作的社会关系知识失真；该模型既用于诊断负向循环，也提示单独归咎LLM不足以逆转问题。",
     "topic_tags": [
       "知识管理",
@@ -126461,7 +126689,7 @@
     "pdf_url": null,
     "scored_at": "2026-11-01T08:40:27.355467",
     "title": "Using machine learning to investigate the public’s emotional responses to work from home during the COVID-19 pandemic.",
-    "title_zh": null,
+    "title_zh": "利用机器学习探究COVID-19疫情期间公众对居家办公的情绪反应",
     "tldr": "利用机器学习对疫情期间公众关于居家办公的情绪反应进行识别与建模，刻画远程工作相关表达的情绪结构及变化，以量化评估居家办公议题的公众心理反应。",
     "topic_tags": [
       "工作未来",
@@ -128370,6 +128598,66 @@
       "品牌"
     ],
     "url": "https://doi.org/10.1002/jcpy.70044",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Abstract\n                  \n                    Artificial intelligence (AI) systems are increasingly developing into systems that can autonomously act on behalf of consumers—AI agents—and delegating tasks to AI agents induces different forms of uncertainty for consumers. Based on the AI alignment literature, we conceptualize uncertainty in consumer–AI agent interactions as arising from three forms of alignment uncertainty: (i)\n                    preference alignment uncertainty\n                    (Do AI agents understand what consumers really want?), (ii)\n                    decision‐process alignment uncertainty\n                    (Do AI agents' reasoning and actions reflect consumers' preferences?), and (iii)\n                    outcome alignment uncertainty\n                    (Will AI agents' actions ultimately serve consumers' long‐term goals and interests?). We then examine three overarching task and decision contexts (i.e.,\n                    exploratory\n                    ,\n                    deliberative (simple high‐stakes)\n                    , and\n                    complex high‐stakes task and decision contexts\n                    ), for which a particular form of uncertainty is most pronounced, and illustrate how uncertainty can be reduced and calibrated trust can be formed by enabling consumers to\n                    understand\n                    ,\n                    control\n                    , and\n                    customize\n                    AI agents. This systematic overview is accompanied by a comprehensive future research agenda.",
+    "ai_reason": "核心研究消费者与AI代理的信任及不确定性",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "AI代理",
+      "算法决策",
+      "可解释AI"
+    ],
+    "authors": [
+      "Erik Hermann",
+      "Stefano Puntoni",
+      "David A. Schweidel"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "European University Viadrina  Frankfurt (Oder) Germany"
+        ],
+        "name": "Erik Hermann",
+        "orcid": "https://orcid.org/0000-0003-0895-3562"
+      },
+      {
+        "affiliation": [
+          "The Wharton School University of Pennsylvania  Philadelphia Pennsylvania USA"
+        ],
+        "name": "Stefano Puntoni",
+        "orcid": "https://orcid.org/0000-0002-3259-2325"
+      },
+      {
+        "affiliation": [
+          "Goizueta Business School Emory University  Atlanta Georgia USA"
+        ],
+        "name": "David A. Schweidel",
+        "orcid": "https://orcid.org/0000-0003-2665-3272"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-29",
+    "doi": "10.1002/jcpy.70049",
+    "domain_score": 5.0,
+    "id": 85802,
+    "ingested_at": "2026-11-30T11:01:03.459426",
+    "issue": null,
+    "journal": "JCP",
+    "pdf_url": null,
+    "scored_at": "2026-11-30T11:01:44.658998",
+    "title": "Uncertainty and trust dynamics in consumer–\n                    <scp>AI</scp>\n                    agent interactions",
+    "title_zh": "消费者—AI智能体互动中的不确定性与信任动态",
+    "tldr": "针对消费者委托AI代理时的不确定性与信任，基于AI对齐文献构建分析框架，将不确定性区分为偏好、决策过程和结果对齐三类，并映射探索性、简单高风险及复杂高风险情境。理解、控制和定制代理有助于降低不确定性并校准信任。",
+    "topic_tags": [
+      "消费者行为",
+      "信任",
+      "人机交互",
+      "营销"
+    ],
+    "url": "https://doi.org/10.1002/jcpy.70049",
     "volume": null,
     "year": 2026
   },
@@ -133434,6 +133722,50 @@
     "url": "https://doi.org/10.1177/00222437221110139",
     "volume": "60",
     "year": 2022
+  },
+  {
+    "abstract": "Companies in a variety of sectors are increasingly managing customer churn proactively, generally by detecting customers at the highest risk of churning and targeting retention efforts towards them. While there is a vast literature on developing churn prediction models that identify customers at the highest risk of churning, no research has investigated whether it is indeed optimal to target those individuals. Combining two field experiments with machine learning techniques, the author demonstrates that customers identified as having the highest risk of churning are not necessarily the best targets for proactive churn programs. This finding is not only contrary to common wisdom but also suggests that retention programs are sometimes futile not because firms offer the wrong incentives but because they do not apply the right targeting rules. Accordingly, firms should focus their modeling efforts on identifying the observed heterogeneity in response to the intervention and to target customers on the basis of their sensitivity to the intervention, regardless of their risk of churning. This approach is empirically demonstrated to be significantly more effective than the standard practice of targeting customers with the highest risk of churning. More broadly, the author encourages firms and researchers using randomized trials (or A/B tests) to look beyond the average effect of interventions and leverage the observed heterogeneity in customers' response to select customer targets.",
+    "ai_reason": "用机器学习识别高流失风险客户并检验干预",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "机器学习",
+      "算法决策",
+      "预测建模"
+    ],
+    "authors": [
+      "Eva Ascarza"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Columbia Business School, Columbia University"
+        ],
+        "name": "Eva Ascarza",
+        "orcid": null
+      }
+    ],
+    "cited_by": 249,
+    "date": "2018-02",
+    "doi": "10.1509/jmr.16.0163",
+    "domain_score": 5.0,
+    "id": 47533,
+    "ingested_at": "2026-08-12T04:21:44.433340",
+    "issue": "1",
+    "journal": "JMR",
+    "pdf_url": null,
+    "scored_at": "2026-11-30T11:01:43.507773",
+    "title": "Retention Futility: Targeting High-Risk Customers Might be Ineffective",
+    "title_zh": "客户留存之徒劳：针对高风险客户可能无效",
+    "tldr": "检验按流失风险投放挽留措施是否最优。两次现场实验结合机器学习发现，高流失风险客户并不必然最适合被挽留；企业应依据客户对干预的响应敏感度及其异质性选择目标，而非仅按流失风险定向，从而提升挽留效果。",
+    "topic_tags": [
+      "营销",
+      "消费者行为",
+      "客户关系管理",
+      "决策"
+    ],
+    "url": "https://doi.org/10.1509/jmr.16.0163",
+    "volume": "55",
+    "year": 2018
   },
   {
     "abstract": "Smartphones have made it nearly effortless to share images of branded experiences. This research classifies social media brand imagery and studies user response. Aside from packshots (standalone product images), two types of brand-related selfie images appear online: consumer selfies (featuring brands and consumers’ faces) and an emerging phenomenon the authors term “brand selfies” (invisible consumers holding a branded product). The authors use convolutional neural networks to identify these archetypes and train language models to infer social media response to more than a quarter-million brand-image posts (185 brands on Twitter and Instagram). They find that consumer-selfie images receive more sender engagement (i.e., likes and comments), whereas brand selfies result in more brand engagement, expressed by purchase intentions. These results cast doubt on whether conventional social media metrics are appropriate indicators of brand engagement. Results for display ads are consistent with this observation, with higher click-through rates for brand selfies than for consumer selfies. A controlled lab experiment suggests that self-reference is driving the differential response to selfie images. Collectively, these results demonstrate how (interpretable) machine learning helps extract marketing-relevant information from unstructured multimedia content and that selfie images are a matter of perspective in terms of actual brand engagement.",
@@ -145195,52 +145527,55 @@
       "Yuxin Chen",
       "Xiaona Zheng",
       "Meng Su",
-      "Xiaoquan (Michael) Zhang"
+      "Xiaoquan Zhang"
     ],
     "authors_full": [
       {
         "affiliation": [
-          "Department of Marketing, Business School, Central University of Finance and Economics Beijing, China"
+          "Central University of Finance and Economics"
         ],
         "name": "Luping Sun",
-        "orcid": null
+        "orcid": "https://orcid.org/0000-0001-8492-9009",
+        "position": "first"
       },
       {
         "affiliation": [
-          "Business Division, NYU Shanghai Shanghai, China"
+          "New York University Shanghai"
         ],
         "name": "Yuxin Chen",
-        "orcid": null
+        "orcid": "https://orcid.org/0000-0002-1318-3294",
+        "position": "middle"
       },
       {
         "affiliation": [
-          "Department of Management Science and Information Systems, Guanghua School of Management Peking University, Beijing, China"
+          "Peking University"
         ],
         "name": "Xiaona Zheng",
-        "orcid": null
+        "orcid": null,
+        "position": "middle"
       },
       {
-        "affiliation": [
-          "Chairman and CEO, Percent Technology Group, Ltd. Beijing, China"
-        ],
+        "affiliation": [],
         "name": "Meng Su",
-        "orcid": null
+        "orcid": "https://orcid.org/0009-0009-7682-4093",
+        "position": "middle"
       },
       {
         "affiliation": [
-          "Department of Decisions, Operations and Technology, Business School, The Chinese University of Hong Kong Hong Kong, China"
+          "Chinese University of Hong Kong"
         ],
-        "name": "Xiaoquan (Michael) Zhang",
-        "orcid": null
+        "name": "Xiaoquan Zhang",
+        "orcid": "https://orcid.org/0000-0003-0690-2331",
+        "position": "last"
       }
     ],
-    "cited_by": 0,
+    "cited_by": 1,
     "date": "2026-04-14",
     "doi": "10.25300/misq/2026/18885",
     "domain_score": 4.0,
     "id": 82623,
     "ingested_at": "2026-10-20T07:07:05.914207",
-    "issue": null,
+    "issue": "4",
     "journal": "MISQ",
     "pdf_url": null,
     "scored_at": "2026-10-20T07:07:55.174946",
@@ -145253,7 +145588,7 @@
       "营销"
     ],
     "url": "https://doi.org/10.25300/misq/2026/18885",
-    "volume": null,
+    "volume": "50",
     "year": 2026
   },
   {
@@ -145508,7 +145843,7 @@
     "year": 2026
   },
   {
-    "abstract": "The advance of artificial intelligence (AI) technologies has enabled chatbots to be emotionally responsive. In customer service, expressing empathy is a critical component of employee emotional responsiveness and a popular recovery strategy following service failure. However, the impact of empathy expressed by a chatbot is less clear. In this research, we investigate how and why chatbot-expressed empathy after service failure may influence customers’ service evaluations differently. Extending the psychological reactance literature, we propose that an empathetic chatbot may trigger customer reactance due to the unique nature of AI chatbots (vs. humans). We further propose that the triggered reactance can undermine perceptions of a chatbot’s competence and warmth, ultimately hurting service evaluations. We conducted three laboratory experiments to test these predictions. Our theoretical framework and findings illuminate the more nuanced and distinct role of empathy expressed by AI chatbots, and they suggest a critical need for chatbot developers and companies deploying chatbots to be aware of user reactance in customer service.",
+    "abstract": "The advance of artificial intelligence (AI) technologies has enabled chatbots to be emotionally responsive. In customer service, expressing empathy is a critical component of employees’ emotional responsiveness and a popular recovery strategy following service failure. However, the impact of empathy expressed by a chatbot is less clear. In this research, we investigate how and why chatbot-expressed empathy after service failure may influence customers’ service evaluations differently from human-expressed empathy. Extending the psychological reactance literature, we propose that an empathetic chatbot may trigger customer reactance due to the unique nature of AI. We further propose that this reactance can undermine perceptions of a chatbot’s competence and warmth, ultimately leading to lower service evaluations. We conducted three experiments to test these predictions. The results support the predicted path through reactance and competence, while the evidence for warmth is mixed. Our theoretical framework and findings illuminate the nuanced and distinct role of empathy expressed by AI chatbots, and they suggest a critical need for chatbot developers and companies deploying emotional AI to be aware of customer reactance.",
     "ai_reason": "核心研究情感AI客服及顾客抵触",
     "ai_score": 5.0,
     "ai_type_tags": [
@@ -145528,32 +145863,35 @@
           "McGill University"
         ],
         "name": "Elizabeth Han",
-        "orcid": null
+        "orcid": null,
+        "position": "first"
       },
       {
         "affiliation": [
           "University of South Florida"
         ],
         "name": "Dezhi Yin",
-        "orcid": null
+        "orcid": null,
+        "position": "middle"
       },
       {
         "affiliation": [
           "Hong Kong Baptist University"
         ],
         "name": "Han Zhang",
-        "orcid": null
+        "orcid": null,
+        "position": "last"
       }
     ],
-    "cited_by": 0,
+    "cited_by": 8,
     "date": "2026",
     "doi": "10.25300/misq/2026/18683",
     "domain_score": 5.0,
     "id": 83395,
     "ingested_at": "2026-10-29T07:59:52.308484",
-    "issue": null,
+    "issue": "4",
     "journal": "MISQ",
-    "pdf_url": null,
+    "pdf_url": "https://doi.org/10.25300/misq/2026/18683",
     "scored_at": "2026-10-29T08:00:32.470250",
     "title": "Bots with Empathy: Reactance Against Emotion-Aware AI Agents in Customer Service",
     "title_zh": "具有共情能力的机器人：客服中对情感感知AI智能体的逆反心理",
@@ -145565,7 +145903,7 @@
       "信任"
     ],
     "url": "https://doi.org/10.25300/misq/2026/18683",
-    "volume": null,
+    "volume": "50",
     "year": 2026
   },
   {

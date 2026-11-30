@@ -1,0 +1,75 @@
+{
+  "abstract": "Robust optimization (RO) and distributionally robust optimization (DRO) help decision makers manage uncertainty, but their practical use requires mathematical reformulation and implementation. Recent systems use large language models (LLMs) to generate code while relying on specialized modeling software to construct these reformulations. Their workflows offer limited support for user interaction, expertise reuse, and reformulation checking. To address these limitations, we present RobustOPT, an LLM-native human--AI collaborative modeling system for RO and DRO. LLMs directly derive explicit reformulations and generate code for standard optimization solvers, without relying on specialized RO/DRO modeling software. Users participate throughout the workflow by clarifying problem assumptions before reformulation, correcting models and customizing memory during reformulation, and revising decisions after solving. A customizable memory module enables users to maintain reusable expert knowledge and independently select Math memory for reformulation and Code memory for implementation. A pointwise reformulation check compares feasibility and worst-case cost at the same decision without requiring a known optimum. Application cases illustrate how uncertainty choices affect decisions and how users reoptimize after partial implementation. Experiments show that the memory module improves evaluation pass rates, while pointwise checks reveal reformulation errors hidden by agreement with a reference optimal value.",
+  "ai_type_tags": [
+    "LLM",
+    "人机协作",
+    "代码生成"
+  ],
+  "arxiv_id": "2611.36162",
+  "authors": [
+    "Shuang Jin",
+    "Jinbiao Chen",
+    "Guoyun Zhang",
+    "Yue Zhao",
+    "Junyu Zhang"
+  ],
+  "authors_full": [
+    {
+      "name": "Shuang Jin"
+    },
+    {
+      "name": "Jinbiao Chen"
+    },
+    {
+      "name": "Guoyun Zhang"
+    },
+    {
+      "name": "Yue Zhao"
+    },
+    {
+      "name": "Junyu Zhang"
+    },
+    {
+      "name": "Guanyi Wang"
+    },
+    {
+      "name": "Hanzhang Qin"
+    }
+  ],
+  "channel_profiles": {
+    "ob": {
+      "ai_reason": "LLM驱动的人机协同优化系统",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "针对鲁棒与分布鲁棒优化中数学改写门槛高、交互与校验不足的问题，构建LLM原生协同建模系统：由LLM推导显式改写并生成求解器代码，以可定制记忆复用专家知识，并通过点式检查评估可行性与最坏成本。实验显示，记忆模块提高测试通过率，点式检查可发现参照结果一致性掩盖的改写错误。",
+      "topic_tags": [
+        "决策",
+        "人机协作",
+        "知识管理"
+      ]
+    }
+  },
+  "channels": [
+    "ob"
+  ],
+  "cited_by": 0,
+  "date": "2026-11-26",
+  "doi": null,
+  "id": "p_QQyvJmGs3PMs1Nz8",
+  "issue": null,
+  "journal": "arXiv:cs.AI",
+  "pdf_url": "https://arxiv.org/pdf/2611.36162v1",
+  "source_refs": [
+    {
+      "channel": "ob",
+      "legacy_id": 85805,
+      "revision": "83e52caadc4aee14de0026bb475d5a005387736f"
+    }
+  ],
+  "title": "RobustOPT: A Human--AI Collaborative Modeling System for Robust and Distributionally Robust Optimization",
+  "title_zh": "RobustOPT：面向鲁棒优化与分布鲁棒优化的人机协同建模系统",
+  "unified_ingested_at": "2026-11-30T11:14:25.760945Z",
+  "url": "https://arxiv.org/abs/2611.36162v1",
+  "volume": null,
+  "year": 2026
+}

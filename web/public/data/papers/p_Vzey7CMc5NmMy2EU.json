@@ -1,0 +1,66 @@
+{
+  "abstract": "Different individuals revise multiple organizational documents at different times. As a result, rules that apply to the same employee may contradict each other, and these conflicts often go unnoticed until someone follows one rule while violating another. Manual review is not scalable. A corpus of 1,700 clauses yields over 1.5 million possible pairs. We present CLASH, a framework based on large language models (LLM) that operates in two stages. First, it retrieves potentially conflicting clause pairs using context-enriched embeddings and contradiction-aware reranking, and then verifies each remaining pair within its source document. On two multi-document policy corpora and a contract corpus, CLASH achieves F1 scores between .840 and .921, while natural language inference (NLI) and whole-document prompting reach at most .340 in matched comparisons. The gain comes from giving the model document context at both stages. When applied unchanged to public corpora, the framework identified five actual contradictions, three in a university's regulations and two in a federal agency's personnel policies. We manually verified each against the source documents.",
+  "ai_type_tags": [
+    "LLM",
+    "语义检索",
+    "自然语言推理"
+  ],
+  "arxiv_id": "2611.36774",
+  "authors": [
+    "Abdullah As Sami",
+    "Youjian Tang",
+    "Trung Lam",
+    "John Licato"
+  ],
+  "authors_full": [
+    {
+      "name": "Abdullah As Sami"
+    },
+    {
+      "name": "Youjian Tang"
+    },
+    {
+      "name": "Trung Lam"
+    },
+    {
+      "name": "John Licato"
+    }
+  ],
+  "channel_profiles": {
+    "ob": {
+      "ai_reason": "用LLM检测组织政策文件间矛盾",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "针对组织多文档规则相互矛盾且人工审查不可扩展的问题，提出两阶段LLM框架CLASH：先以情境增强嵌入和矛盾感知重排检索候选条款对，再结合源文档语境验证。其F1达0.840—0.921，显著优于NLI与整文档提示，并发现5处经人工核实的真实矛盾。",
+      "topic_tags": [
+        "知识管理",
+        "组织治理",
+        "政策合规",
+        "文本挖掘"
+      ]
+    }
+  },
+  "channels": [
+    "ob"
+  ],
+  "cited_by": 0,
+  "date": "2026-11-27",
+  "doi": null,
+  "id": "p_Vzey7CMc5NmMy2EU",
+  "issue": null,
+  "journal": "arXiv:cs.CL",
+  "pdf_url": "https://arxiv.org/pdf/2611.36774v1",
+  "source_refs": [
+    {
+      "channel": "ob",
+      "legacy_id": 85804,
+      "revision": "83e52caadc4aee14de0026bb475d5a005387736f"
+    }
+  ],
+  "title": "CLASH: Detecting Contradictions in Multi-Document Policy Corpora with a Two-Stage LLM framework",
+  "title_zh": "CLASH：利用两阶段LLM框架检测多文档政策语料中的矛盾",
+  "unified_ingested_at": "2026-11-30T11:14:25.760945Z",
+  "url": "https://arxiv.org/abs/2611.36774v1",
+  "volume": null,
+  "year": 2026
+}
