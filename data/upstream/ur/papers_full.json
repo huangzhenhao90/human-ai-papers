@@ -3903,6 +3903,120 @@
     "year": 2024
   },
   {
+    "abstract": "Stakeholders' conversations in requirements elicitation meetings hold valuable insights into system and client needs. However, manually extracting requirements is time-consuming, labor-intensive, and prone to errors and biases. While current state-of-the-art methods assist in summarizing stakeholder conversations and classifying requirements based on their nature, there is a noticeable lack of approaches capable of both identifying requirements within these conversations and generating corresponding system requirements. These approaches would assist requirement identification, reducing engineers' workload, time, and effort. To address this gap, this paper introduces RECOVER (Requirements EliCitation frOm conVERsations), a novel conversational requirements engineering approach that leverages natural language processing and large language models (LLMs) to support practitioners in automatically extracting system requirements from stakeholder interactions. The approach is evaluated using a mixed-method study that combines performance analysis with a user study involving requirements engineers, targeting two levels of granularity. First, at the conversation turn level, the evaluation measures RECOVER's accuracy in identifying requirements-relevant dialogue and the quality of generated requirements in terms of correctness, completeness, and actionability. Second, at the entire conversation level, the evaluation assesses the overall usefulness and effectiveness of RECOVER in synthesizing comprehensive system requirements from full stakeholder discussions. Empirical evaluation of RECOVER shows promising performance, with generated requirements demonstrating satisfactory correctness, completeness, and actionability. The results also highlight the potential of automating requirements elicitation from conversations as an aid that enhances efficiency while maintaining human oversight",
+    "ai_reason": "LLM生成需求，含利益相关者对话分析",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "对话式 AI",
+      "AI 助手",
+      "人机协作"
+    ],
+    "authors": [
+      "Gianmario Voria",
+      "Francesco Casillo",
+      "Carmine Gravino",
+      "Gemma Catolino",
+      "Fabio Palomba"
+    ],
+    "authors_full": [
+      {
+        "name": "Gianmario Voria"
+      },
+      {
+        "name": "Francesco Casillo"
+      },
+      {
+        "name": "Carmine Gravino"
+      },
+      {
+        "name": "Gemma Catolino"
+      },
+      {
+        "name": "Fabio Palomba"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-11-29",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 7915,
+    "ingested_at": "2026-06-14T13:03:19.962301",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2411.19552v2",
+    "scored_at": "2026-12-01T18:27:22.281196",
+    "title": "RECOVER: Toward Requirements Generation from Stakeholders' Conversations",
+    "title_zh": "RECOVER：面向利益相关者对话的需求生成",
+    "tldr": "针对需求会议中识别并提炼系统需求耗时、主观且易遗漏的问题，结合NLP与大语言模型自动提取需求；混合方法评估显示其在对话轮级可识别相关表述并生成正确、完整、可执行的需求，整场对话层面也具实用性。",
+    "topic_tags": [
+      "需求工程",
+      "自然语言处理",
+      "用户研究方法",
+      "人机协作"
+    ],
+    "url": "https://arxiv.org/abs/2411.19552v2",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "Hallucinations, the tendency to produce irrelevant/incorrect responses, are prevalent concerns in generative AI-based tools like ChatGPT. Although hallucinations in ChatGPT are studied for textual responses, it is unknown how ChatGPT hallucinates for technical texts that contain both textual and technical terms. We surveyed 47 software engineers and produced a benchmark of 412 Q&A pairs from the bug reports of two OSS projects. We find that a RAG-based ChatGPT (i.e., ChatGPT tuned with the benchmark issue reports) is 36.4% correct when producing answers to the questions, due to two reasons 1) limitations to understand complex technical contents in code snippets like stack traces, and 2) limitations to integrate contexts denoted in the technical terms and texts. We present CHIME (ChatGPT Inaccuracy Mitigation Engine) whose underlying principle is that if we can preprocess the technical reports better and guide the query validation process in ChatGPT, we can address the observed limitations. CHIME uses context-free grammar (CFG) to parse stack traces in technical reports. CHIME then verifies and fixes ChatGPT responses by applying metamorphic testing and query transformation. In our benchmark, CHIME shows 30.3% more correction over ChatGPT responses. In a user study, we find that the improved responses with CHIME are considered more useful than those generated from ChatGPT without CHIME.",
+    "ai_reason": "工程师参与调查并评测ChatGPT理解",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "ChatGPT",
+      "LLM",
+      "RAG"
+    ],
+    "authors": [
+      "Salma Begum Tamanna",
+      "Gias Uddin",
+      "Song Wang",
+      "Lan Xia",
+      "Longyu Zhang"
+    ],
+    "authors_full": [
+      {
+        "name": "Salma Begum Tamanna"
+      },
+      {
+        "name": "Gias Uddin"
+      },
+      {
+        "name": "Song Wang"
+      },
+      {
+        "name": "Lan Xia"
+      },
+      {
+        "name": "Longyu Zhang"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-11-11",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 7917,
+    "ingested_at": "2026-06-14T13:03:19.963495",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2411.07360v1",
+    "scored_at": "2026-12-01T18:27:22.282823",
+    "title": "ChatGPT Inaccuracy Mitigation during Technical Report Understanding: Are We There Yet?",
+    "title_zh": "技术报告理解中ChatGPT不准确性的缓解：我们到了吗？",
+    "tldr": "基于47名软件工程师和两个开源项目构建412组问答，测得RAG版ChatGPT准确率仅36.4%；CHIME利用CFG解析堆栈，并通过变形测试与查询转换校验修正回答，修正率提升30.3%，且获得工程师更高的实用性评价。",
+    "topic_tags": [
+      "软件工程",
+      "技术报告理解",
+      "AI 幻觉",
+      "用户研究"
+    ],
+    "url": "https://arxiv.org/abs/2411.07360v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
     "abstract": "We conduct a large-scale empirical user study in a live setup to evaluate the acceptance of LLM-generated comments and their impact on the review process. This user study was performed in two organizations, Mozilla (which has its codebase available as open source) and Ubisoft (fully closed-source). Inside their usual review environment, participants were given access to RevMate, an LLM-based assistive tool suggesting generated review comments using an off-the-shelf LLM with Retrieval Augmented Generation to provide extra code and review context, combined with LLM-as-a-Judge, to auto-evaluate the generated comments and discard irrelevant cases. Based on more than 587 patch reviews provided by RevMate, we observed that 8.1% and 7.2%, respectively, of LLM-generated comments were accepted by reviewers in each organization, while 14.6% and 20.5% other comments were still marked as valuable as review or development tips. Refactoring-related comments are more likely to be accepted than Functional comments (18.2% and 18.6% compared to 4.8% and 5.2%). The extra time spent by reviewers to inspect generated comments or edit accepted ones (36/119), yielding an overall median of 43s per patch, is reasonable. The accepted generated comments are as likely to yield future revisions of the revised patch as human-written comments (74% vs 73% at chunk-level).",
     "ai_reason": "真实组织中评估LLM代码审查意见",
     "ai_score": 5.0,
@@ -4124,6 +4238,49 @@
       "用户研究"
     ],
     "url": "https://arxiv.org/abs/2410.09318v2",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "Large Language Models (LLMs) are transforming programming practices, offering significant capabilities for code generation activities. While researchers have explored the potential of LLMs in various domains, this paper focuses on their use in programming tasks, drawing insights from user studies that assess the impact of LLMs on programming tasks. We first examined the user interaction behaviors with LLMs observed in these studies, from the types of requests made to task completion strategies. Additionally, our analysis reveals both benefits and weaknesses of LLMs showing mixed effects on the human and task. Lastly, we looked into what factors from the human, LLM or the interaction of both, affect the human's enhancement as well as the task performance. Our findings highlight the variability in human-LLM interactions due to the non-deterministic nature of both parties (humans and LLMs), underscoring the need for a deeper understanding of these interaction patterns. We conclude by providing some practical suggestions for researchers as well as programmers.",
+    "ai_reason": "综述LLM编程中的用户交互行为与绩效",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "AI 编程助手",
+      "人机协作"
+    ],
+    "authors": [
+      "Deborah Etsenake",
+      "Meiyappan Nagappan"
+    ],
+    "authors_full": [
+      {
+        "name": "Deborah Etsenake"
+      },
+      {
+        "name": "Meiyappan Nagappan"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-10-01",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 7925,
+    "ingested_at": "2026-06-14T13:03:19.967704",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2410.01026v2",
+    "scored_at": "2026-12-01T18:27:38.639807",
+    "title": "Understanding the Human-LLM Dynamic: A Literature Survey of LLM Use in Programming Tasks",
+    "title_zh": "理解 Human-LLM 交互动态：编程任务中 LLM 使用的文献综述",
+    "tldr": "综述用户研究中的LLM编程交互，归纳请求类型与任务完成策略，发现LLM对开发效率、代码质量及用户体验的影响并不一致，其效果受人类特征、模型能力与互动方式共同影响。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "用户研究方法",
+      "软件工程"
+    ],
+    "url": "https://arxiv.org/abs/2410.01026v2",
     "volume": null,
     "year": 2024
   },
@@ -9028,6 +9185,55 @@
     "year": 2025
   },
   {
+    "abstract": "Large language models (LLMs) like ChatGPT have shown the potential to assist developers with coding and debugging tasks. However, their role in collaborative issue resolution is underexplored. In this study, we analyzed 1,152 Developer-ChatGPT conversations across 1,012 issues in GitHub to examine the diverse usage of ChatGPT and reliance on its generated code. Our contributions are fourfold. First, we manually analyzed 289 conversations to understand ChatGPT's usage in the GitHub Issues. Our analysis revealed that ChatGPT is primarily utilized for ideation, whereas its usage for validation (e.g., code documentation accuracy) is minimal. Second, we applied BERTopic modeling to identify key areas of engagement on the entire dataset. We found that backend issues (e.g., API management) dominate conversations, while testing is surprisingly less covered. Third, we utilized the CPD clone detection tool to check if the code generated by ChatGPT was used to address issues. Our findings revealed that ChatGPT-generated code was used as-is to resolve only 5.83\\% of the issues. Fourth, we estimated sentiment using a RoBERTa-based sentiment analysis model to determine developers' satisfaction with different usages and engagement areas. We found positive sentiment (i.e., high satisfaction) about using ChatGPT for refactoring and addressing data analytics (e.g., categorizing table data) issues. On the contrary, we observed negative sentiment when using ChatGPT to debug issues and address automation tasks (e.g., GUI interactions). Our findings show the unmet needs and growing dissatisfaction among developers. Researchers and ChatGPT developers should focus on developing task-specific solutions that help resolve diverse issues, improving user satisfaction and problem-solving efficiency in software development.",
+    "ai_reason": "分析开发者对话、使用方式及依赖行为",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "ChatGPT",
+      "LLM",
+      "AI 助手",
+      "情感识别"
+    ],
+    "authors": [
+      "Joy Krishan Das",
+      "Saikat Mondal",
+      "Chanchal K. Roy"
+    ],
+    "authors_full": [
+      {
+        "name": "Joy Krishan Das"
+      },
+      {
+        "name": "Saikat Mondal"
+      },
+      {
+        "name": "Chanchal K. Roy"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-12-09",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 8568,
+    "ingested_at": "2026-06-14T13:03:20.780230",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2412.06757v2",
+    "scored_at": "2026-12-01T18:27:22.280949",
+    "title": "Why Do Developers Engage with ChatGPT in Issue-Tracker? Investigating Usage and Reliance on ChatGPT-Generated Code",
+    "title_zh": null,
+    "tldr": "分析GitHub中1,152段开发者—ChatGPT对话及1,012个议题，结合人工编码、BERTopic主题建模、代码克隆检测和RoBERTa情感分析考察用途与依赖。ChatGPT主要用于构思，生成代码原样解决问题的比例仅5.83%，重构与数据分析满意度较高，调试满意度较低。",
+    "topic_tags": [
+      "开发者交互",
+      "软件工程",
+      "AI依赖",
+      "AI采用"
+    ],
+    "url": "https://arxiv.org/abs/2412.06757v2",
+    "volume": null,
+    "year": 2024
+  },
+  {
     "abstract": "The exponential growth of the mobile app market underscores the importance of constant innovation and rapid response to user demands. As user satisfaction is paramount to the success of a mobile application (app), developers typically rely on user reviews, which represent user feedback that includes ratings and comments to identify areas for improvement. However, the sheer volume of user reviews poses challenges in manual analysis, necessitating automated approaches. Existing automated approaches either analyze only the target apps reviews, neglecting the comparison of similar features to competitors or fail to provide suggestions for feature enhancement. To address these gaps, we propose a Large Language Model (LLM)-based Competitive User Review Analysis for Feature Enhancement) (LLM-Cure), an approach powered by LLMs to automatically generate suggestion s for mobile app feature improvements. More specifically, LLM-Cure identifies and categorizes features within reviews by applying LLMs. When provided with a complaint in a user review, LLM-Cure curates highly rated (4 and 5 stars) reviews in competing apps related to the complaint and proposes potential improvements tailored to the target application. We evaluate LLM-Cure on 1,056,739 reviews of 70 popular Android apps. Our evaluation demonstrates that LLM-Cure significantly outperforms the state-of-the-art approaches in assigning features to reviews by up to 13% in F1-score, up to 16% in recall and up to 11% in precision. Additionally, LLM-Cure demonstrates its capability to provide suggestions for resolving user complaints. We verify the suggestions using the release notes that reflect the changes of features in the target mobile app. LLM-Cure achieves a promising average of 73% of the implementation of the provided suggestions.",
     "ai_reason": "LLM分析用户评论并支持功能改进",
     "ai_score": 5.0,
@@ -9605,6 +9811,51 @@
       "人机协作"
     ],
     "url": "https://arxiv.org/abs/2503.16967v1",
+    "volume": null,
+    "year": 2025
+  },
+  {
+    "abstract": "Artificial intelligence (AI), including large language models and generative AI, is emerging as a significant force in software development, offering developers powerful tools that span the entire development lifecycle. Although software engineering research has extensively studied AI tools in software development, the specific types of interactions between developers and these AI-powered tools have only recently begun to receive attention. Understanding and improving these interactions has the potential to enhance productivity, trust, and efficiency in AI-driven workflows. In this paper, we propose a taxonomy of interaction types between developers and AI tools, identifying eleven distinct interaction types, such as auto-complete code suggestions, command-driven actions, and conversational assistance. Building on this taxonomy, we outline a research agenda focused on optimizing AI interactions, improving developer control, and addressing trust and usability challenges in AI-assisted development. By establishing a structured foundation for studying developer-AI interactions, this paper aims to stimulate research on creating more effective, adaptive AI tools for software development.",
+    "ai_reason": "核心讨论开发者与生成式AI协作交互",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "LLM",
+      "对话式 AI",
+      "AI 助手"
+    ],
+    "authors": [
+      "Christoph Treude",
+      "Marco A. Gerosa"
+    ],
+    "authors_full": [
+      {
+        "name": "Christoph Treude"
+      },
+      {
+        "name": "Marco A. Gerosa"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2025-01-15",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 8645,
+    "ingested_at": "2026-06-14T13:03:20.895807",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2501.08774v2",
+    "scored_at": "2026-12-01T18:27:22.279769",
+    "title": "How Developers Interact with AI: A Taxonomy of Human-AI Collaboration in Software Engineering",
+    "title_zh": null,
+    "tldr": "梳理AI辅助软件开发中的开发者交互方式，建立涵盖自动补全、命令执行和对话协助等11类交互的分类体系，并提出增强开发者控制、改善信任与可用性及构建自适应工具的研究议程。",
+    "topic_tags": [
+      "人机协作",
+      "软件工程",
+      "信任",
+      "用户体验(UX)"
+    ],
+    "url": "https://arxiv.org/abs/2501.08774v2",
     "volume": null,
     "year": 2025
   },
@@ -48822,6 +49073,316 @@
     "year": 2026
   },
   {
+    "abstract": "The web contains vast amounts of scattered quantitative evidence that is difficult to organize into comparable and verifiable structures. Yet its unstructured, sparse, and sometimes conflicting nature makes a systematic distillation costly and error-prone. Existing approaches force users to make a trade-off: search engines return document lists that require labor-intensive extraction and reconciliation, while generative AI systems produce fluent summaries that obscure data provenance, introduce reporting bias, and hide inconsistencies. We present DataRecycle, an interactive system that helps transform scattered web evidence into structured tables of comparable numerical facts. Given a user's query or statement, DataRecycle decomposes it into entities and attributes, retrieves candidate evidence, and organizes scattered, potentially conflicting records in a table-based evidence view. To address key challenges in automated data distillation (i.e., incomplete retrieval, untraceable generation, sparse data distribution, and multi-source inconsistency), DataRecycle adopts an ontology-guided, top-down data acquisition strategy, visualizes the recorded lineage from retrieved snippets to extracted values, and aligns heterogeneous data across dimensions such as time, definition, and scale. We evaluate DataRecycle through module-level experiments, a usage scenario, and a user study, showing that the system helps users organize numerical web evidence into provenance-linked tables and inspect uncertainty and conflicting sources.",
+    "ai_reason": "交互式生成式AI系统，聚焦数据溯源与核验",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "GenAI",
+      "LLM",
+      "信息抽取",
+      "可解释 AI"
+    ],
+    "authors": [
+      "Can Liu",
+      "Tengteng Zhu",
+      "Xinyu Jiang",
+      "Xiaolin Wen",
+      "Yong Wang"
+    ],
+    "authors_full": [
+      {
+        "name": "Can Liu"
+      },
+      {
+        "name": "Tengteng Zhu"
+      },
+      {
+        "name": "Xinyu Jiang"
+      },
+      {
+        "name": "Xiaolin Wen"
+      },
+      {
+        "name": "Yong Wang"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-22",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 39776,
+    "ingested_at": "2026-11-24T12:05:47.247203",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2611.29206v1",
+    "scored_at": "2026-12-01T18:25:13.027235",
+    "title": "DataRecycle: Trustworthy Distillation of Structured Data from Scattered Web Evidence",
+    "title_zh": "DataRecycle：从分散网络证据中可信蒸馏结构化数据",
+    "tldr": "针对网络数值证据分散、稀疏且冲突，检索结果需人工整理、生成式摘要又常掩盖来源的问题，DataRecycle按查询拆解实体与属性，以本体引导方式获取证据，将异构数据对齐到表格并展示从网页片段到数值的溯源链。实验、场景与用户研究显示，其能帮助用户形成可比较、可核验且来源可追踪的结构化数据。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "可视化",
+      "数据溯源",
+      "信息组织"
+    ],
+    "url": "https://arxiv.org/abs/2611.29206v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Large audio-language models (LALMs) have recently been shown to bypass audio CAPTCHAs designed around limitations of automatic speech recognition. To address this threat, we introduce reverse-capability verification, a general CAPTCHA framework that reverses the conventional human-easy, machine-hard relationship with respect to the physical ground truth. It selects challenges in which stable human perceptual limitations cause the human-reference answer to differ from the physical ground truth, while machine analysis tends toward that truth. Because the verifier accepts the human-reference answer, advanced solver capabilities and resulting improved recovery of the physical ground truth may instead strengthen the human-machine separation.   We instantiate the framework through psychoacoustics and design two audio CAPTCHAs: HIPI, a classification task, and YINGCHEN, a counting task, together with their conjunctive composition. Across seven LALMs and eight attack strategies, the maximum observed machine acceptance rates are 19%, 17%, and 3% for HIPI, YINGCHEN, and their composition, respectively, compared with 45-100% for nine prior schemes. A multidimensional human usability study yields corresponding human acceptance rates of 78%, 90%, and 76%, while maintaining competitive efficiency and satisfaction. Further analysis demonstrates that advanced LALMs tend toward physical ground truth. These results show that reverse-capability verification substantially reduces machine acceptance while retaining high human acceptance through an approach different from conventional CAPTCHAs.",
+    "ai_reason": "研究人类感知与机器识别的交互机制",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "LLM",
+      "多模态",
+      "音频AI",
+      "人机交互"
+    ],
+    "authors": [
+      "Mingjie Bao",
+      "Yu Dai",
+      "Guangke Chen",
+      "Guozhu Meng"
+    ],
+    "authors_full": [
+      {
+        "name": "Mingjie Bao"
+      },
+      {
+        "name": "Yu Dai"
+      },
+      {
+        "name": "Guangke Chen"
+      },
+      {
+        "name": "Guozhu Meng"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-21",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 39777,
+    "ingested_at": "2026-11-24T12:05:47.248372",
+    "issue": null,
+    "journal": "arXiv:cs.CR",
+    "pdf_url": "https://arxiv.org/pdf/2611.28823v1",
+    "scored_at": "2026-12-01T18:25:13.028807",
+    "title": "When Being Wrong Is Right: Reverse-Capability Audio CAPTCHAs through Psychoacoustic Design",
+    "title_zh": null,
+    "tldr": "面向可听语言模型绕过音频验证码，提出“反向能力验证”：利用稳定听觉局限构造人易机器难的挑战，并以人类参考答案为通过标准。七种模型与八种攻击下机器通过率最高仅19%、17%、3%，人类通过率为78%、90%、76%，兼顾隔离效果、效率与满意度。",
+    "topic_tags": [
+      "AI安全",
+      "人机交互",
+      "心理声学",
+      "可用性测试"
+    ],
+    "url": "https://arxiv.org/abs/2611.28823v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "LLM agents increasingly rely on reusable skills, yet maintaining them requires developers to connect revisions with changes in behavior and task outcomes. Existing workflows fragment evidence across versions, evaluation cases, and execution traces. We present SkillLens, an interactive human-LLM system for diagnosing and refining agent skills. A formative study with five developers and researchers identified challenges in prioritizing failures, reconstructing case-level evidence, and preserving context across revisions. SkillLens links performance changes, case transitions, skill diffs, invocation sequences, traces, and outputs in a recoverable workflow, while keeping model-generated explanations and refinements under human review. Through a between-subjects user study with 20 participants, we show that SkillLens supports developers in diagnosing and refining agent skills through a more usable and less demanding workflow than the baseline. These findings highlight the value of linking version comparisons, case-level evidence, and human-reviewed refinement across skill iterations.",
+    "ai_reason": "含形成性研究及20人用户研究",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "智能体/Agent",
+      "LLM",
+      "人机交互",
+      "可解释 AI"
+    ],
+    "authors": [
+      "Shuo Yan",
+      "Rui Sheng",
+      "Xiaoyan Gu",
+      "Lian Lian",
+      "Chengran Xu"
+    ],
+    "authors_full": [
+      {
+        "name": "Shuo Yan"
+      },
+      {
+        "name": "Rui Sheng"
+      },
+      {
+        "name": "Xiaoyan Gu"
+      },
+      {
+        "name": "Lian Lian"
+      },
+      {
+        "name": "Chengran Xu"
+      },
+      {
+        "name": "Yifang Wang"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-21",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 39778,
+    "ingested_at": "2026-11-24T12:05:47.249303",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2611.28706v1",
+    "scored_at": "2026-12-01T18:25:13.028566",
+    "title": "SkillLens: An Interactive Human-LLM System for Diagnosing and Refining Agent Skills",
+    "title_zh": null,
+    "tldr": "针对智能体技能迭代中证据分散、失败难定位的问题，设计SkillLens，将版本差异、案例变化、调用轨迹与输出关联，并让人审核模型解释和改进。形成性访谈及20人对照研究发现，该系统较基线更易用、负担更低，有助于诊断和精炼技能。",
+    "topic_tags": [
+      "人机协作",
+      "用户体验(UX)",
+      "可视化",
+      "用户研究方法"
+    ],
+    "url": "https://arxiv.org/abs/2611.28706v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Vibe coding, or natural language software development, enables teachers to become creators of digital teaching artifacts. However, novice educators oftentimes face different barriers. This qualitative study examined the workflows of pre-service teachers, in-service teachers, and expert developers through think-aloud protocols. Findings reveal vibe coding operates through a loop of problem framing, development, and verification governed by uncertainty management. Teachers reduced uncertainty by grounding designs in authentic needs: pre-service teachers drew on pedagogical principles, whereas in-service teachers relied on everyday teaching challenges. Conversely, Experts reduced ambiguity by constraining requirements, decomposing artifacts into testable modules, and automating tests. These differences reveal complementary forms of pedagogical, contextual, and technical expertise. Future work may be about supporting nontechnical teachers in developing reliable and educational applications.",
+    "ai_reason": "AI编程工作流含教师参与者思维链协议",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "LLM",
+      "自然语言编程"
+    ],
+    "authors": [
+      "Jiaju Lin",
+      "Ellen Wenting Zou"
+    ],
+    "authors_full": [
+      {
+        "name": "Jiaju Lin"
+      },
+      {
+        "name": "Ellen Wenting Zou"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-22",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 39779,
+    "ingested_at": "2026-11-24T12:05:47.250138",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2611.29698v1",
+    "scored_at": "2026-12-01T18:25:13.026683",
+    "title": "Managing Uncertainty in Teacher Vibe Coding: A Comparison of Teacher and Expert Workflows",
+    "title_zh": "教师 Vibe Coding 的不确定性管理：教师与专家工作流比较",
+    "tldr": "通过思维链口述比较职前教师、在职教师与专家开发者使用自然语言“氛围编程”制作教学工具的工作流，发现三者均通过问题界定、开发与验证循环管理不确定性。教师依据教学原则或日常挑战减少不确定性，专家则约束需求、拆分可测试模块并自动运行测试，呈现教学、情境与技术专长的互补性。",
+    "topic_tags": [
+      "用户研究方法",
+      "AI 采用",
+      "人机协作",
+      "教师教育"
+    ],
+    "url": "https://arxiv.org/abs/2611.29698v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Adding a singing voice to an existing piano recording requires decisions about melody, syllable placement, pronunciation, timing, and vocal register. ARRANGE organizes this work as a sequence of agent skills with readable intermediate artifacts and composer approval checkpoints. An LLM translates instructions in plain English, notes played on a keyboard, and vocal references into local edits; deterministic scripts validate and apply those edits before open audio models render the result. The Score Canvas makes note, syllable, and pronunciation decisions inspectable and editable. In a benchmark of 16 revision requests, three draws per request, and five LLMs, typed edits achieved exact-change correctness of 0.83-0.98, compared with 0.33-0.69 for whole-plan rewriting without ARRANGE instructions. A separate score-editing benchmark and a first-person worked example examine the interaction between representations and corrections. Author listening evaluations further explore voice transfer and register selection, including 185 listening presentations across eight copied voices. These evaluations support the value of constrained editing and expose limits of both model execution and listening measures. The contribution is an interaction architecture for retaining musical decisions through inspectable intermediate representations, rather than a new singing model or evidence of general usability.",
+    "ai_reason": "LLM智能体创作流程含人类审批与可编辑界面",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "智能体/Agent",
+      "LLM",
+      "音频生成",
+      "多模态"
+    ],
+    "authors": [
+      "Henry Tan",
+      "Eidee Tan"
+    ],
+    "authors_full": [
+      {
+        "name": "Henry Tan"
+      },
+      {
+        "name": "Eidee Tan"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-22",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 39782,
+    "ingested_at": "2026-11-24T12:05:47.254887",
+    "issue": null,
+    "journal": "arXiv:cs.SD",
+    "pdf_url": "https://arxiv.org/pdf/2611.29283v1",
+    "scored_at": "2026-12-01T18:24:13.123415",
+    "title": "ARRANGE: Agentic Skills for Layering Vocals",
+    "title_zh": "ARRANGE：用于人声分层的智能体技能",
+    "tldr": "针对既有钢琴录音叠加歌声时旋律、音节、发音、时值与音域决策复杂，ARRANGE将流程拆为可读智能体技能，以检查点让作曲者确认；LLM把自然语言、键盘音符和歌声参考转为局部编辑，脚本校验后由开放音频模型渲染。16项修订基准中精确修改正确率为0.83–0.98，优于整体重写的0.33–0.69，说明受约束且可检查的中间表示更可靠。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "可视化",
+      "音乐创作"
+    ],
+    "url": "https://arxiv.org/abs/2611.29283v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Source cues are central to political communication, yet reception studies with large language model (LLM) personas as synthetic audiences have not tested whether personas respond to who speaks and not only to what is said. With Spain's general election of 29 November 2026 in mind, we run a speaker-attribution experiment using 1,075 anonymised X posts by the leaders of PSOE, PP and VOX on four topics (the economy and employment, household costs, immigration and corruption) and 791 distinct value-grounded, LLM-generated personas. Each post was assigned to 300 topic-selected persona profiles, 150 grounded in the Inglehart-Welzel cultural map and 150 in Moral Foundations Theory, under four conditions: no author, Sánchez, Feijóo or Abascal, yielding 322,470 complete persona-post quartets. Naming any leader lowered support for identical text, with the penalty for Abascal nearly twice as large as those for Sánchez and Feijóo. The penalty follows the persona's elicited left-right self-placement (ideological congruence): left personas spare Sánchez and right personas spare Feijóo, although ideology was never in the message-evaluation prompt. Corruption posts were penalised under every name, whereas on other topics the ideologically closest leader generally produced little or no penalty. The leader order matches public opinion in 48 CIS barometers (2022-2026) in all three groups and the sign of all twelve differences, but fits barometers before the model's 2024 knowledge cutoff better than recent ones. Our findings demonstrate that LLM personas evaluate political speakers through systematic, value-congruent priors: however, while they replicate human candidate rank-orders across survey barometers, this alignment is ordinal rather than quantitative, highlighting their utility for controlled source-effect experiments though not as substitutes for empirical public opinion surveys.",
+    "ai_reason": "以LLM人格模拟受众研究政治传播接收效应",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "AI用户画像",
+      "文本分析"
+    ],
+    "authors": [
+      "Víctor Yeste",
+      "Candida Maria Greco",
+      "Paolo Rosso",
+      "Andrea Tagarelli"
+    ],
+    "authors_full": [
+      {
+        "name": "Víctor Yeste"
+      },
+      {
+        "name": "Candida Maria Greco"
+      },
+      {
+        "name": "Paolo Rosso"
+      },
+      {
+        "name": "Andrea Tagarelli"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-22",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 39784,
+    "ingested_at": "2026-11-24T12:05:47.259748",
+    "issue": null,
+    "journal": "arXiv:cs.CL",
+    "pdf_url": "https://arxiv.org/pdf/2611.29765v1",
+    "scored_at": "2026-12-01T18:24:13.123173",
+    "title": "Sánchez, Feijóo, or Abascal? Speaker Attribution and Ideological Congruence in LLM Personas Reading Posts on X of the Leaders of the Three Main Parties of the 29N General Election in Spain",
+    "title_zh": null,
+    "tldr": "以791个价值取值的LLM角色作为合成受众，对西班牙三大党领袖在X发布的1,075条帖子开展说话者归因实验。给相同文本标注作者均会降低支持，且符合角色意识形态：左翼角色偏袒桑切斯、右翼角色偏袒费约；阿瓦斯卡尔署名惩罚最强，腐败帖在所有署名下均受罚，领袖顺序与民调一致。",
+    "topic_tags": [
+      "政治传播",
+      "说话者效应",
+      "意识形态",
+      "LLM合成受众"
+    ],
+    "url": "https://arxiv.org/abs/2611.29765v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "Open-ended conversational AI requires learners to formulate questions, organize learning paths, and track changing problem states. Structured visual interfaces may ease these demands, but higher average ratings do not establish that support is experienced consistently across learner backgrounds and devices. We conducted a randomized study of graph-algorithm learning, comparing VisualCodeChat (VCC), which combines predefined learning stages, conversational explanations, and dynamic algorithm visualizations, with a standard text-based chatbot. We analyzed 282 post-task questionnaires from university students. In unadjusted comparisons, VCC received significantly higher usability and perceived effectiveness ratings. We detected no significant between-condition differences in efficiency, satisfaction, or post-use emotion. Exploratory within-condition analyses identified differences associated with prior chatbot experience: infrequent users reported lower adoption and learning-management ratings in the standard AI condition, while uncomfortable prior chatbot experiences were associated with lower interaction and layout ratings in the VCC condition. These findings suggest that improving the average interaction experience is only part of making AI-supported learning inclusive. Future evaluations should examine whether learners with different prior experiences can obtain guidance, recover from difficulties, and demonstrate understanding independently across devices.",
     "ai_reason": "随机实验评估视觉AI学习界面的可用性与公平",
     "ai_score": 5.0,
@@ -49244,6 +49805,144 @@
     "year": 2026
   },
   {
+    "abstract": "Should your AI twin go meet people on your behalf? We built LLM twins of 710 real people from their other conversations in the CANDOR corpus, sent them to meet each other in 5,680 simulated first conversations, and checked every rehearsal against what the real people said after meeting for real (355 held-out, participant-disjoint pairs, against baselines that include each person's rating history). The rehearsals work: a twin's conversation predicts real liking ($ρ$=0.277), carries information that questionnaires and rating history do not have (partial $ρ$=0.16 [0.05, 0.26]), and recovers most of what the same reader gets from the real conversation (0.321). Swap controls show that this signal travels through the conversation, not through the persona card. What, then, does a twin need to judge like you? Not your voice: making twins talk more like their owners, with person-specific activation steering and a LoRA trained on their own speech, did not help in a pre-specified test and lowered accuracy in an exploratory second round (-0.183 [-0.294, -0.066]). Nor simply your stated ratings: a persona-prompted twin that holds the conversation does not yet carry its owner's judgment, and when told its owner's past ratings it anchors on them instead of weighing them. Learning helps: a small appraisal head trained on other real conversations, which combines the twin's post-call answers with its owner's rating history, lifts rehearsal-based prediction above the history baseline out of fold (+0.059 [0.001, 0.115], against +0.022 without the twin's answers; pre-specified primary contrast +0.056 [-0.001, 0.111]). We propose an attribution protocol for twin-based social simulation and identify learned appraisal as the component twins need next.",
+    "ai_reason": "用真实用户对话和问卷检验AI替身",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "AI助手",
+      "AI用户画像",
+      "人机交互"
+    ],
+    "authors": [
+      "Wanghao Ye",
+      "Sihan Chen",
+      "Bowei Tian",
+      "Yiting Wang",
+      "Shwai He"
+    ],
+    "authors_full": [
+      {
+        "name": "Wanghao Ye"
+      },
+      {
+        "name": "Sihan Chen"
+      },
+      {
+        "name": "Bowei Tian"
+      },
+      {
+        "name": "Yiting Wang"
+      },
+      {
+        "name": "Shwai He"
+      },
+      {
+        "name": "Guoheng Sun"
+      },
+      {
+        "name": "Ziyi Wang"
+      },
+      {
+        "name": "Ziyao Wang"
+      },
+      {
+        "name": "Yexiao He"
+      },
+      {
+        "name": "Zheyu Shen"
+      },
+      {
+        "name": "Meng Liu"
+      },
+      {
+        "name": "Yuning Zhang"
+      },
+      {
+        "name": "Meng Feng"
+      },
+      {
+        "name": "Yifei Dong"
+      },
+      {
+        "name": "Yanhong Qian"
+      },
+      {
+        "name": "Yang Wang"
+      },
+      {
+        "name": "Siyuan Peng"
+      },
+      {
+        "name": "Yilong Dai"
+      },
+      {
+        "name": "Zhenle Duan"
+      },
+      {
+        "name": "Joshua Liu"
+      },
+      {
+        "name": "Lang Xiong"
+      },
+      {
+        "name": "Aarosh Das"
+      },
+      {
+        "name": "Zhaoyi Liu"
+      },
+      {
+        "name": "Daeun Jung"
+      },
+      {
+        "name": "Aditya Sarkar"
+      },
+      {
+        "name": "Parastoo Pilevar"
+      },
+      {
+        "name": "Xiaochuan Gong"
+      },
+      {
+        "name": "Yancheng Zhu"
+      },
+      {
+        "name": "Yingying Fan"
+      },
+      {
+        "name": "Qiong Wang"
+      },
+      {
+        "name": "Hanzhang Qin"
+      },
+      {
+        "name": "Ang Li"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-21",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 39917,
+    "ingested_at": "2026-11-25T10:47:53.927059",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2611.28692v1",
+    "scored_at": "2026-12-01T18:25:13.027802",
+    "title": "Can Your AI Twin Meet People for You? It Can Hold a Conversation. But What Does It Need to Judge Like You?",
+    "title_zh": null,
+    "tldr": "用710人的对话构建LLM“数字分身”，在5,680次模拟会面中检验其判断真实偏好的能力。分身对话可预测现实好感且包含问卷、评分历史之外的信息；模仿本人语气或直接告知评分均无助于判断，结合对话训练的评价头反而提升预测。",
+    "topic_tags": [
+      "用户画像",
+      "人机交互",
+      "个性化",
+      "社会互动"
+    ],
+    "url": "https://arxiv.org/abs/2611.28692v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "Low-light video capture is now common on smartphones and wearables, yet dynamic illumination coupled with mobile/werable user motion causes noise, blur, and flicker that make videos hard to perceive and use, especially for users with night blindness and near-eye displays. Prior work enhances frames with post-hoc temporal constraints or optimizes videos directly; however,low-light and motion degradations are spatiotemporally coupled, so post-hoc consistency after per-frame restoration often leaves flicker and motion artifacts. We present UbiEnlight, the first diffusion-transformer-based on-device system for real-time, temporally stable low-light video enhancement. UbiEnlight builds on two insights: (1) illumination and structure separate more robustly in the frequency domain, enabling a spectrum-guided diffusion transformer that injects Fourier amplitude/phase priors to correct illumination while anchoring structure without optical flow; and (2) user perceptual tolerance varies by context, motivating a perception-aware controller that adapts sampling depth, attention reuse, and frame caching at runtime. We implement UbiEnlight on smartphones and smartglasses, and evaluate it against state-of-the-art baselines. UbiEnlight improves temporal stability by up to 54.76% under dynamic/extreme conditions while sustaining real-time on-device performance.",
     "ai_reason": "用户感知导向的低光增强，含特殊用户需求",
     "ai_score": 5.0,
@@ -49362,6 +50061,47 @@
       "AI治理"
     ],
     "url": "https://arxiv.org/abs/2611.32122v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "AI assistants and merchant sales agents have different objectives: assistants should help buyers compare options and preserve the choice not to purchase, while sales agents also guide qualified buyers toward an authorized next step. We study this sales-representative gap with three evidence streams. In 12,178 historical English GPT-family conversations screened for commercial or transactional intent, a 279-request sample contained recommendation language in 63 first replies (22.6%) and no narrow transactional action wording. In a 56-conversation explicit-buying sample, 24 replies (42.9%) contained recommendation markers, 32 (57.1%) qualification phrases, and none transaction-specific phrases. These lexical measures do not estimate successful selling. A 2026 brand-monitoring cohort of 1,050 GPT-5.4--Gemini answer pairs over 383 purchase-related prompts showed transaction-specific phrases in 0.0% of recommendation-worded prompts, 0.21% of price/comparison prompts, and 9.52% of explicitly transaction-worded prompts. The prompts are selected, not organic shopping sessions. In a prospective pilot across five matched hypothetical product scenarios, sales instructions produced more next-step language than general-assistant instructions (5/5 vs. 2/5), but no increase in clean product choice (3/5 in both); unsupported offers and fit errors also occurred. This pilot cannot establish a population effect. A separate company-affiliated randomized field study reports higher engaged-visitor conversion for Javo, a commercially trained sales agent, than for a frontier-model agent in shared tooling, but does not identify the mechanism. We argue that apparent reluctance to sell can be appropriate for buyer-aligned assistants. Merchant agents should optimize qualified decision progress through catalog grounding, truthful authorization, and safeguards against unsuitable sales.",
+    "ai_reason": "分析AI导购、买家选择与销售代理差距",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "对话式AI",
+      "AI助手",
+      "AI推荐"
+    ],
+    "authors": [
+      "Benjamin Tannenbaum"
+    ],
+    "authors_full": [
+      {
+        "name": "Benjamin Tannenbaum"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-21",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 39924,
+    "ingested_at": "2026-11-25T10:47:53.953237",
+    "issue": null,
+    "journal": "arXiv:cs.IR",
+    "pdf_url": "https://arxiv.org/pdf/2611.28946v1",
+    "scored_at": "2026-12-01T18:25:13.027529",
+    "title": "ChatGPT Can't Sell (And That's Probably a Good Thing): Buyer-Aligned AI Advice, the Sales-Representative Gap, and Evidence from Commercial Conversations",
+    "title_zh": null,
+    "tldr": "比较通用AI助手与销售代理的“卖货”倾向：分析12,178段历史对话、品牌监测与情景试点，发现助手多提供比较建议且很少推动交易；销售指令虽增加下一步话术，却未改善产品选择，并出现无依据优惠与错配。",
+    "topic_tags": [
+      "消费者行为",
+      "推荐系统",
+      "对话式AI",
+      "人机交互"
+    ],
+    "url": "https://arxiv.org/abs/2611.28946v1",
     "volume": null,
     "year": 2026
   },
@@ -50024,6 +50764,55 @@
     "year": 2026
   },
   {
+    "abstract": "Voting Advice Applications (VAAs) rely on questionnaires to recommend parties or candidates to voters. However, voters perceive some of the VAA statements as too complex to answer meaningfully. In this paper, we present a platform that integrates a conversational agent into a VAA to support users in asking questions, reflecting on their preferences, and giving better-informed responses. The LLM-based chatbot contains specialized modules for guardrails, query routing, factual retrieval, and per-turn stance classification. It supports two dialogue management strategies: a reactive assistant and a proactive interviewer. We evaluate the modules on dedicated datasets and compare the two strategies in a user study with 75 participants. Users of the assistant mainly ask factual questions, whereas users of the interviewer mainly answer the chatbot's yes/no questions and state their own opinion more often. At the same time, participants tend to rate the interviewer as revealing a political stance of its own and as steering them toward an answer more than the assistant, with no conclusive differences in usability ratings, political interest, or vote certainty. The open-source platform is intended to support the community in investigating how different dialogue management strategies in conversational VAAs affect users' political knowledge and engagement.   \\keywords{Voting Advice Applications \\and Conversational Agents \\and Stance Classification \\and Dialogue Management \\and Retrieval-Augmented Generation}",
+    "ai_reason": "LLM对话代理用于投票咨询并开展75人用户研究",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "对话式AI",
+      "AI助手",
+      "人机交互"
+    ],
+    "authors": [
+      "Selene Báez Santamaría",
+      "Patric Salvisberg",
+      "Fynn Bachmann"
+    ],
+    "authors_full": [
+      {
+        "name": "Selene Báez Santamaría"
+      },
+      {
+        "name": "Patric Salvisberg"
+      },
+      {
+        "name": "Fynn Bachmann"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-27",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 40143,
+    "ingested_at": "2026-11-30T10:52:04.621793",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2611.37484v1",
+    "scored_at": "2026-12-01T18:24:13.121695",
+    "title": "Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications",
+    "title_zh": null,
+    "tldr": "将带护栏、查询路由、事实检索与立场分类模块的LLM聊天机器人嵌入投票建议应用，对比反应式助手与主动式访谈者。75人研究显示：前者主要问答事实，后者多用是/否题引导用户表达；后者更易被感知具有政治立场并诱导选择，但可用性、政治兴趣和投票确定性无显著差异。",
+    "topic_tags": [
+      "对话式AI",
+      "投票建议应用",
+      "政治参与",
+      "用户研究方法"
+    ],
+    "url": "https://arxiv.org/abs/2611.37484v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "Learning data structures and algorithms is a fundamental activity in computer science education, but this is challenging due to their abstract and dynamic nature. While algorithm visualization tools have shown pedagogical benefits, they remain underutilized in educational settings due to creation or integration difficulties. We introduce Augmented Algorithm, a novel LLM-powered algorithm visualization tool that transforms static textbook pseudocode into embedded, interactive algorithm visualizations. Our web-based system combines computer vision with LLMs to automatically generate synchronized, step-by-step algorithm animations from pseudocode directly within scanned textbook pages. We evaluated \\sys through technical evaluation, a usability study with students (N=15), and expert interviews with instructors (N=6). Results show that our system significantly reduces algorithm visualization development and access effort while enabling more interactive and tailored learning experiences for algorithmic concepts. All supplemental materials required to reproduce the study are available on https://osf.io/5xrmy.",
     "ai_reason": "LLM生成可视化并做学生可用性测试",
     "ai_score": 5.0,
@@ -50228,6 +51017,63 @@
     "year": 2026
   },
   {
+    "abstract": "Employers increasingly need to know how well a person does their work with an AI assistant. A test of this has to let candidates use a live AI, and that creates a problem psychometrics has met before only in weaker forms: the tool may complete the task by itself. We review how measurement has handled tools in the testing room and how AI literacy and AI use have been assessed, mostly by self-report. We then develop a measurement framework for questions on which AI is allowed. If a candidate who cannot do the human part of a task falls back on the cheapest strategy available (sending the AI's own output), the item response function takes the three-parameter logistic form, with a lower asymptote equal to that strategy's success rate. We call this the item's AI floor. We show that the floor multiplies the item's information about the person by $1-c/P(θ)$; that it can and should be estimated before an item is used, by simulation with the test's own pinned model, with exact binomial bounds that fix the number of runs required; that it must be estimated against the strongest cheap strategy, not the plainest; that it must be re-estimated after any change of model or of the item's surface; and that the AI's own randomness enters generalisability theory as a new source of error. For scoring, we ground authorship-neutral marking in accountability, measure the person's own understanding with the AI switched off, model checking tasks with signal detection theory, grade each item by ordered, conjunctive bands of learning objectives, and treat serious failures as ceilings rather than deductions. We illustrate the framework with the design of the SIAA Standard; with about 700 simulated runs, which show that, with a current model, many familiar ways of making a task hard are neutralised by the AI alone; and with grading tests in which one plain copier in 155 reached the passing standard.",
+    "ai_reason": "聚焦AI辅助工作中的人类贡献与心理测量",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "AI 助手",
+      "GenAI",
+      "人机交互",
+      "AI 评测"
+    ],
+    "authors": [
+      "CH Peh",
+      "Jennifer Dodgson",
+      "Roger Simões",
+      "Shawn Chia",
+      "Elijah Ng"
+    ],
+    "authors_full": [
+      {
+        "name": "CH Peh"
+      },
+      {
+        "name": "Jennifer Dodgson"
+      },
+      {
+        "name": "Roger Simões"
+      },
+      {
+        "name": "Shawn Chia"
+      },
+      {
+        "name": "Elijah Ng"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-27",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 40149,
+    "ingested_at": "2026-11-30T10:52:04.630106",
+    "issue": null,
+    "journal": "arXiv:cs.CY",
+    "pdf_url": "https://arxiv.org/pdf/2611.37080v1",
+    "scored_at": "2026-12-01T18:24:13.121186",
+    "title": "Measuring the Human Contribution When AI Is Allowed: Psychometric Foundations for Work-Sample Tests of AI Use",
+    "title_zh": "当允许使用AI时衡量人类贡献：AI使用工作样本测验的心理测量基础",
+    "tldr": "面向允许使用AI的工作样本测试建立心理测量框架，避免把AI独立完成的答案误当作人的能力。基于三参数逻辑斯蒂模型提出“AI底线”，用固定模型模拟和二项区间估计其影响，并纳入AI随机性；强调按最强低成本策略估计、模型或题目变化后重估，同时结合责任归属、无AI理解检查和信号检测评分。",
+    "topic_tags": [
+      "心理测量",
+      "AI 采用",
+      "人机协作",
+      "人才测评"
+    ],
+    "url": "https://arxiv.org/abs/2611.37080v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "Large language models have been proposed as \"silicon samples\" -- synthetic respondents that stand in for human participants in survey and psychometric research. Existing approaches mostly prompt a model with a persona description and read back answers, which we show reproduces human factor structure only weakly. Instead, we keep an instruction-tuned model frozen and train a soft prefix and low-rank adapters that inject a continuous five-dimensional Big Five latent score estimated from human data. We read each Likert response directly from the model's next-token digit logits, and we build a synthetic population by sampling latents from the empirical covariance of human factor scores. The resulting silicon population attains fair factor congruence with the human five-factor structure on held-out items (Tucker congruence $\\approx$ 0.85), transfers to a different inventory with different items and item format (IPIP $\\rightarrow$ BFI-2 $\\approx$ 0.80 Tucker congruence, just below the conventional .85 threshold), and preserves the sign pattern of the inter-factor correlations (r $\\approx$ 0.95). Most importantly, the population reproduces emergent, non-injected nomological links: administered four never-seen, non-personality instruments (grit, self-esteem, leadership emergence, procrastination), it recovers the literature-documented dominant Big Five correlate with the correct sign in every domain and, under multivariate regression, isolates the theoretically dominant trait in every checkpoint for grit and leadership while reproducing the weaker multi-trait patterns reported for self-esteem and procrastination -- even though those domain-trait relationships appear nowhere in the injected covariance. All results are obtained with two open-source models, Qwen2.5-1.5B-Instruct and Llama-3-8B-Instruct, running locally on a single consumer-grade GPU with relatively few trainable parameters.",
     "ai_reason": "以问卷心理测量检验合成受访者",
     "ai_score": 5.0,
@@ -50269,6 +51115,194 @@
       "大语言模型评估"
     ],
     "url": "https://arxiv.org/abs/2611.35882v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Large language models (LLMs) encounter disclosures of mental health distress from users. Drawing on guidelines for mental health first aid, a peer mental health support framework that does not presume clinical expertise, we examine how mental health disclosure severity level, symptom type, and conversational context shape LLM referrals to professional help. We introduce MH-Disclosure, a manually written dataset of 840 prompts covering 42 depression and anxiety symptoms and 4 severity levels. Across 8 LLMs, we measure referrals to three destinations: mental health professionals, general healthcare professionals, and support helplines. We find that LLMs sharply increase referrals between inputs disclosing no symptoms versus mild symptoms, while responses to further changes in symptom severity vary greatly across models. We also find that symptom type affects referral destination for all LLMs. To simulate circumstances associated with model failures, we experiment with adding conversational context before disclosures, and show that instructing LLMs to adopt a fictional persona substantially reduces referral rates. These findings characterize when models recommend human support to users in distress. We discuss how mental health first aid can inform evaluations of general-purpose LLMs and identify decisions that require more explicit standards concerning referral destination, urgency, and sensitivity to conversational context. Content Warning: This paper contains examples of suicidal ideation.",
+    "ai_reason": "评估用户心理披露后LLM求助转介表现",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "对话式AI",
+      "人机交互"
+    ],
+    "authors": [
+      "Micah Benson",
+      "Samishti Bhatia",
+      "Zhengyang Shan",
+      "Afitab Iyigun",
+      "Taijah Chavis"
+    ],
+    "authors_full": [
+      {
+        "name": "Micah Benson"
+      },
+      {
+        "name": "Samishti Bhatia"
+      },
+      {
+        "name": "Zhengyang Shan"
+      },
+      {
+        "name": "Afitab Iyigun"
+      },
+      {
+        "name": "Taijah Chavis"
+      },
+      {
+        "name": "Anthony J. Rosellini"
+      },
+      {
+        "name": "Aaron Mueller"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-25",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 40153,
+    "ingested_at": "2026-11-30T10:52:04.632419",
+    "issue": null,
+    "journal": "arXiv:cs.CL",
+    "pdf_url": "https://arxiv.org/pdf/2611.35227v1",
+    "scored_at": "2026-12-01T18:24:13.122927",
+    "title": "\"Please Reach Out\": Evaluating LLM Referrals to Professional Support After Mental Health Disclosures",
+    "title_zh": null,
+    "tldr": "构建含840条提示、覆盖42种抑郁和焦虑症状及4级严重度的数据集，评估8个LLM在心理困扰披露后转介专业支持的行为。无症状到轻度时转介陡增，后续随模型差异大；症状类型影响转介去向，对话上下文会改变结果，角色扮演则显著降低转介，凸显统一人工支持转介标准的必要性。",
+    "topic_tags": [
+      "心理健康",
+      "专业支持转介",
+      "AI安全与伦理",
+      "对话式AI"
+    ],
+    "url": "https://arxiv.org/abs/2611.35227v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfaces, support multi-turn user interaction, assess instruction-based behavioral steering, and compare models across harnesses. Trustworthy evaluation also requires distinguishing agent failures from errors introduced by the infrastructure, harness integrations, user simulators, or verifiers. We present MultiVerse, a benchmark for cross-service delegation that simulates 35 real-world services with 809 tools in a self-contained sandbox. Its tasks include behavioral instructions and multi-turn settings that test whether agents seek missing information from a reticent user simulator. We compare nine proprietary and three open-weight models on the same tasks under one bare harness (a simple loop) and four end-user harnesses. The strongest model-harness pair achieves a mean success rate of 70.0%, compared with 52.4% with an open-weight model. Instruction-following weaknesses differ across constraints and models. Agents struggle to obtain user-held information: in the multi-turn setting, 29.5% of attempts end without the agent consulting the user for information needed to solve the task. No harness is consistently best. On average, end-user harnesses perform nearly identically to the bare harness, despite large gains and losses for particular model-harness-setting combinations. MultiVerse enables the community to reliably test agent improvements in the various aspects that matter in real-world tool use.",
+    "ai_reason": "AI智能体基准含多轮用户交互与行为引导",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "智能体/Agent",
+      "LLM",
+      "人机交互",
+      "AI 评测"
+    ],
+    "authors": [
+      "Sohee Yang",
+      "Selcuk Gun",
+      "Nora Kassner",
+      "Rafael Mosquera-Gómez",
+      "Minsuk Chang"
+    ],
+    "authors_full": [
+      {
+        "name": "Sohee Yang"
+      },
+      {
+        "name": "Selcuk Gun"
+      },
+      {
+        "name": "Nora Kassner"
+      },
+      {
+        "name": "Rafael Mosquera-Gómez"
+      },
+      {
+        "name": "Minsuk Chang"
+      },
+      {
+        "name": "Yennie Jun"
+      },
+      {
+        "name": "Yuan Shangguan"
+      },
+      {
+        "name": "Julie Liu"
+      },
+      {
+        "name": "Idan Heimlich Shtacher"
+      },
+      {
+        "name": "Michele Bevilacqua"
+      },
+      {
+        "name": "Yang Song"
+      },
+      {
+        "name": "Abhijit Rao"
+      },
+      {
+        "name": "Sun Jae Lee"
+      },
+      {
+        "name": "Eric Zhu"
+      },
+      {
+        "name": "Chenmei Li"
+      },
+      {
+        "name": "Palak Jain"
+      },
+      {
+        "name": "Abhirut Gupta"
+      },
+      {
+        "name": "Jifan Zhu"
+      },
+      {
+        "name": "Shashi Narayan"
+      },
+      {
+        "name": "Stephan Lee"
+      },
+      {
+        "name": "Prateek Kolhar"
+      },
+      {
+        "name": "Anirudha Rayasam"
+      },
+      {
+        "name": "Xiaowei Li"
+      },
+      {
+        "name": "Kurt Bollacker"
+      },
+      {
+        "name": "Peter Mattson"
+      },
+      {
+        "name": "Mor Geva"
+      },
+      {
+        "name": "Max Bartolo"
+      },
+      {
+        "name": "Sebastian Riedel"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-27",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 40154,
+    "ingested_at": "2026-11-30T10:52:04.633048",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2611.37957v1",
+    "scored_at": "2026-12-01T18:24:13.119874",
+    "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+    "title_zh": "MultiVerse：运行框架下真实世界任务委派的可靠工具使用基准",
+    "tldr": "构建真实跨服务任务委派基准MultiVerse，模拟35项服务、809个工具，纳入多轮澄清、行为指令及多种终端代理框架，并区分模型、基础设施与验证器错误。最佳模型—框架组合成功率达70.0%，开放权重模型为52.4%；智能体仍难取得用户掌握的信息并稳定遵循约束。",
+    "topic_tags": [
+      "智能体",
+      "人机协作",
+      "工具使用",
+      "基准评测"
+    ],
+    "url": "https://arxiv.org/abs/2611.37957v1",
     "volume": null,
     "year": 2026
   },
@@ -50381,6 +51415,147 @@
       "对话式 AI"
     ],
     "url": "https://arxiv.org/abs/2611.36007v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Human-AI interaction is always situated, shaping and shaped by the space and time in which it is embedded. Research on interaction contexts focuses largely on what machines can be aware of; less is known about how non-experts, in everyday use, construe space and time as relevant to AI. Two exploratory online surveys of Large Language Model (LLM) users elicited open-ended accounts of space (Study 1: N = 75; spatial facets: proximity, composition, intersections) and of time (Study 2: N = 85; temporal facets: speed, tempo, duration). Thematic analysis suggests humans variably locate AI in digital and physical spaces, in every space, and in no space at all. They also locate AI in present and future times, or as being outside of linear time altogether. Yet, in construals of AI, space and time are more than context. Interpreted through Schutz's phenomenology of the lifeworld, themes suggest humans index AI egocentrically, relative to a situated \"me-here-now,\" through four dynamics: Position, reach, coupling, and reconfiguration. Those dynamics correspond with known relational domains among humans (consociates, contemporaries, and consociated contemporaries) but also point to additional domains: Achronic consociates (sharing space but not time), pansociates (saturating humans' phenomenal space and time), and extrasociates (located beyond human space and time, yet interactively accessible). Space and time thus function not only as the backdrop for human-AI interaction but as part of how users make (sometimes contradictory) sense of what AI is, what it affords, and how they relate to it.",
+    "ai_reason": "两项LLM用户在线调查与主题分析",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "人机交互"
+    ],
+    "authors": [
+      "Jaime Banks"
+    ],
+    "authors_full": [
+      {
+        "name": "Jaime Banks"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-28",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 40245,
+    "ingested_at": "2026-12-01T18:23:14.443039",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2611.38839v1",
+    "scored_at": "2026-12-01T18:24:17.135353",
+    "title": "Space and Time in Human Construals of AI",
+    "title_zh": "人类对AI的认知建构中的空间与时间",
+    "tldr": "两项开放式在线调查收集LLM用户对AI空间与时间位置的理解，结合生活世界现象学分析发现：人们以“此时此地”的自我为中心，通过定位、可达、耦合与重构理解AI，并形成异时同处、弥漫时空及可交互的域外存在等关系类型。",
+    "topic_tags": [
+      "人机交互",
+      "用户研究方法",
+      "问卷",
+      "用户认知"
+    ],
+    "url": "https://arxiv.org/abs/2611.38839v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Synthetic audiences, in which one vision-language model (VLM) answers many times as viewers described by short profiles, are proposed as stand-ins for people who judge and refine images. Agreement with a human panel does not show that the personas are faithful, because calibration, the composition of the scored panel, fixed group offsets, prompt wording and selection can each produce it. We audit a frozen Qwen2-VL-7B-Instruct audience whose cards are written from real raters' recorded profiles, rating photographs and paintings from three datasets with greedy decoding, and pair each kind of agreement with a comparator that could explain it. After identical held-out calibration on human ratings, a persona-free prompt predicts each photograph's mean rating more accurately than the persona prompt. The persona prompt is more accurate on paintings, where the prompts also differ, so this gain cannot be assigned to the cards alone. Across disjoint halves of each image's raters, predicted gaps between interest-in-art groups agree with the real gaps at 0.23 (uncentered correlation), but only at 0.03 once each group pair's average gap is removed, and on EVA the predicted gaps run opposite to the real ones. Attributes remain decodable from generated comments after card words are masked (AUC 0.58 to 0.70), even where ratings invert the real gap. As an image-editing critic, the audience shows no detected gain over a fixed instruction under the loop's own scorer (0.006, 95% interval -0.020 to 0.034) at 110 extra model calls per image. Aggregate accuracy, group gaps, persona language and editing gains thus support different kinds of validity, and we summarize the comparators as a checklist for population simulations.",
+    "ai_reason": "用真实评审者面板审计VLM合成受众",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "多模态",
+      "视觉语言模型(VLM)",
+      "AI 用户画像",
+      "AI 评测"
+    ],
+    "authors": [
+      "Sajjad Pakdamansavoji",
+      "Amin Fadaeinejad"
+    ],
+    "authors_full": [
+      {
+        "name": "Sajjad Pakdamansavoji"
+      },
+      {
+        "name": "Amin Fadaeinejad"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-27",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 40249,
+    "ingested_at": "2026-12-01T18:23:14.446488",
+    "issue": null,
+    "journal": "arXiv:cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2611.38245v1",
+    "scored_at": "2026-12-01T18:24:17.135841",
+    "title": "Agreement Is Not Fidelity: Auditing VLM Personas as a Synthetic Visual Audience",
+    "title_zh": "一致性并非忠实性：将VLM角色作为合成视觉受众进行审计",
+    "tldr": "检验VLM人格化“合成观众”与人评一致是否等于忠实。Qwen2-VL经统一校准后对照片和绘画评分，并分析群体差距、评论属性及编辑反馈；发现一致性可由校准、提示和群体偏差解释，去人格提示在照片上更准，群体差距多为偏移甚至反向，属性仍可从评论解码，且未改善图像编辑效果。",
+    "topic_tags": [
+      "用户研究方法",
+      "人机交互(HCI)",
+      "合成受众",
+      "模型评测"
+    ],
+    "url": "https://arxiv.org/abs/2611.38245v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Large language models could help experimentalists anticipate how participants will respond to an intervention before a trial is run, and sharpen the trial's estimates afterward. We evaluate both uses on two field experiments that promoted COVID-19 vaccination, one in rural Ghana and one in Sweden. We simulate each trial's participants with GPT-4o and with four open-weight models, which we use as released and after fine-tuning on (i) a corpus of related trials and surveys, (ii) a pilot sample from the trial itself, or (iii) both in sequence. Each combination of trial, model and training protocol is evaluated on the recovery of treatment effects, on outcome rates within arms, on the accuracy of individual predictions, and on the precision gained when predictions are combined with human data. Released and corpus-tuned models misestimate vaccination rates by up to 75 percentage points and produce treatment effects that vary erratically in sign and size. Fine-tuning on the pilot brings the rates within sampling error of the observed ones, but the synthetic treatment effects follow the pilot's own contrasts rather than those of the held-out sample, and their errors cannot be distinguished from those of forecasts that use no model at all. Only in Sweden, where the questionnaire records attitudes toward vaccination, do pilot-tuned models predict individual decisions and raise precision, by up to 15%; a logistic regression on the same attitude items achieves comparable gains. Models trained on quantitative data can thus reproduce observed outcomes without learning how interventions change them.",
+    "ai_reason": "以真实行为RCT检验LLM模拟参与者",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "GPT-4o",
+      "微调",
+      "合成参与者"
+    ],
+    "authors": [
+      "Tommaso Batistoni",
+      "Martina Beretta",
+      "Raymond Low",
+      "Ariele Niccoli",
+      "Raymond Duch"
+    ],
+    "authors_full": [
+      {
+        "name": "Tommaso Batistoni"
+      },
+      {
+        "name": "Martina Beretta"
+      },
+      {
+        "name": "Raymond Low"
+      },
+      {
+        "name": "Ariele Niccoli"
+      },
+      {
+        "name": "Raymond Duch"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-28",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 40250,
+    "ingested_at": "2026-12-01T18:23:14.448413",
+    "issue": null,
+    "journal": "arXiv:econ.EM",
+    "pdf_url": "https://arxiv.org/pdf/2611.38608v1",
+    "scored_at": "2026-12-01T18:24:17.135087",
+    "title": "Synthetic Participants for Real Interventions: The Limits of Augmenting Behavioral RCTs with Fine-Tuned LLMs",
+    "title_zh": "面向真实干预的合成参与者：微调LLM增强行为随机对照试验的局限",
+    "tldr": "用GPT-4o及四种开源模型模拟加纳、瑞典疫苗接种实验参与者，以检验LLM能否预判并提升RCT效果。模型经试点微调后虽可恢复总体接种率，却会复现试点而非留出样本的处理效应；仅瑞典问卷态度数据能改善个体预测，精度最高提升15%。",
+    "topic_tags": [
+      "用户研究方法",
+      "实验设计",
+      "行为预测",
+      "方法验证"
+    ],
+    "url": "https://arxiv.org/abs/2611.38608v1",
     "volume": null,
     "year": 2026
   },
@@ -74804,6 +75979,59 @@
     "year": 2025
   },
   {
+    "abstract": null,
+    "ai_reason": "检验聊天机器人拟人线索与信息披露",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "聊天机器人",
+      "对话式 AI",
+      "拟人化 AI"
+    ],
+    "authors": [
+      "Jiahao Chen",
+      "Mingming Li",
+      "Jaap Ham"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Jiahao Chen",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Mingming Li",
+        "orcid": "https://orcid.org/0000-0002-4702-6350"
+      },
+      {
+        "affiliation": [],
+        "name": "Jaap Ham",
+        "orcid": "https://orcid.org/0000-0003-1703-5165"
+      }
+    ],
+    "cited_by": 60,
+    "date": "2024-10",
+    "doi": "10.1016/j.ijhcs.2024.103320",
+    "domain_score": 5.0,
+    "id": 864,
+    "ingested_at": "2026-06-14T01:16:48.753711",
+    "issue": null,
+    "journal": "IJHCS",
+    "pdf_url": null,
+    "scored_at": "2026-12-01T18:27:38.640095",
+    "title": "Different dimensions of anthropomorphic design cues: How visual appearance and conversational style influence users’ information disclosure tendency towards chatbots",
+    "title_zh": "拟人化设计线索的不同维度：视觉外观与对话风格对用户向聊天机器人信息披露倾向的影响",
+    "tldr": "聚焦聊天机器人的拟人化设计，分别考察视觉外观与会话风格如何影响用户披露信息的倾向，为拟人化界面设计及信息隐私体验优化提供依据。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "用户体验(UX)",
+      "对话式 AI"
+    ],
+    "url": "https://doi.org/10.1016/j.ijhcs.2024.103320",
+    "volume": "190",
+    "year": 2024
+  },
+  {
     "abstract": "This paper aims to deepen our understanding of hybrid intelligence in education by investigating human-AI collaboration in four real-world educational use cases. We argue against the simple view of automation and augmentation as distinct processes and foreground the automation-augmentation paradox. This paradox proposes a comprehensive view of automation and augmentation as co-occurrent processes that drive task allocation between humans and AI. We use this paradox as an analytical lens to examine patterns of task changes in human-AI collaboration across four educational use cases. This study approaches teacher-AI collaboration as emerging from task-level changes when AI tools are implemented in educational settings, and these task-level changes are conceptualised as replacement, complementation, and transformation. Across cases, the analysis suggests that automation and augmentation are distributed across different stages in the instructional process. Replacement was primarily situated in bounded analytical subtasks, whereas complementation emerged when teachers interpret, validate and enact AI-generated output. Transformation was most visible in the planning and reflection phases. The cases illustrate how AI may redistribute tasks between teachers and AI systems without displacing teachers’ pedagogical judgement. These findings suggest that the automation-augmentation paradox can serve as a useful analytical lens for analysing meaningful patterns of human-AI collaboration.",
     "ai_reason": "人-AI协作核心议题，HCI/教育场景",
     "ai_score": 5.0,
@@ -97314,6 +98542,58 @@
     "year": 2021
   },
   {
+    "abstract": "Our study departs from existing research, which primarily focuses on the benefits of automated social presence in customer service. Instead, we investigate the potential downsides of a service robot’s social presence in marketing persuasion, particularly its influence on consumers’ use of persuasion knowledge. Across five experiments, we aim to: (1) identify factors affecting the social presence of a salesclerk as a persuasion agent (type of service provider, persuasive intent, and robot appearance); and (2) reveal that anthropomorphized service robots in persuasion contexts lead to a decrease in perceived salesclerk sincerity (i.e., social presence effect), ultimately impacting consumer attitudes and behaviors. Additionally, we explore the mechanism behind the social presence effect by examining the moderating role of consumers’ dispositional persuasion knowledge. By applying the persuasion knowledge model to robot-mediated service encounters, this research offers valuable insights into the potential drawbacks of using anthropomorphic robots for marketing persuasion in service relationships.",
+    "ai_reason": "实验检验服务机器人对消费者说服影响",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "服务机器人",
+      "社交机器人",
+      "AI 客服"
+    ],
+    "authors": [
+      "Heekyung Lee",
+      "Youjae Yi"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Seoul National University"
+        ],
+        "name": "Heekyung Lee",
+        "orcid": "https://orcid.org/0000-0002-2128-954X"
+      },
+      {
+        "affiliation": [
+          "Seoul National University"
+        ],
+        "name": "Youjae Yi",
+        "orcid": "https://orcid.org/0000-0001-5536-6083"
+      }
+    ],
+    "cited_by": 34,
+    "date": "2024-09-09",
+    "doi": "10.1177/10946705241278842",
+    "domain_score": 5.0,
+    "id": 6418,
+    "ingested_at": "2026-06-14T01:18:10.383835",
+    "issue": "1",
+    "journal": "JSR",
+    "pdf_url": null,
+    "scored_at": "2026-12-01T18:27:38.640854",
+    "title": "Humans Vs. Service Robots as Social Actors in Persuasion Settings",
+    "title_zh": "人类与服务机器人：说服情境中的社会行动者",
+    "tldr": "五项实验比较人类与拟人化服务机器人作为销售说服者的影响，发现机器人社会临场感会降低 perceived salesclerk sincerity，削弱消费者态度与行为，且作用受消费者说服知识水平调节。",
+    "topic_tags": [
+      "消费者行为",
+      "营销",
+      "服务体验",
+      "人机交互(HCI)"
+    ],
+    "url": "https://doi.org/10.1177/10946705241278842",
+    "volume": "28",
+    "year": 2024
+  },
+  {
     "abstract": null,
     "ai_reason": "人机AI领导力，含神经测量实验",
     "ai_score": 4.0,
@@ -103057,6 +104337,65 @@
     "url": "https://doi.org/10.1145/3617367",
     "volume": "31",
     "year": 2023
+  },
+  {
+    "abstract": null,
+    "ai_reason": "经理决策责任归因的实验研究",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "AI 决策支持",
+      "人机交互"
+    ],
+    "authors": [
+      "Nina Passlack",
+      "Teresa Hammerschmidt",
+      "Oliver Posegga"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Information Systems, University of Bamberg, Bamberg, Germany"
+        ],
+        "name": "Nina Passlack",
+        "orcid": "https://orcid.org/0000-0002-2784-7645"
+      },
+      {
+        "affiliation": [
+          "Information Systems, University of Bamberg, Bamberg, Germany"
+        ],
+        "name": "Teresa Hammerschmidt",
+        "orcid": "https://orcid.org/0000-0003-2164-3825"
+      },
+      {
+        "affiliation": [
+          "Information Systems, University of Bamberg, Bamberg, Germany"
+        ],
+        "name": "Oliver Posegga",
+        "orcid": "https://orcid.org/0000-0003-4552-3027"
+      }
+    ],
+    "cited_by": 11,
+    "date": "2024-11-26",
+    "doi": "10.1080/0144929x.2024.2431050",
+    "domain_score": 5.0,
+    "id": 1413,
+    "ingested_at": "2026-06-14T01:16:56.705469",
+    "issue": null,
+    "journal": "BIT",
+    "pdf_url": null,
+    "scored_at": "2026-12-01T18:27:22.282211",
+    "title": "It was(n’t) me: vignette experiments on managers’ responsibility attribution in AI-advised decision-making",
+    "title_zh": "（不）是我：AI辅助决策中管理者责任归因的情境实验",
+    "tldr": "通过情境实验考察管理者在AI辅助决策时如何分配与归因责任，重点检验AI建议是否改变管理者对自身或AI的责任判断；标题未披露具体实验结果。",
+    "topic_tags": [
+      "管理决策",
+      "责任归因",
+      "AI 伦理",
+      "情境实验"
+    ],
+    "url": "https://doi.org/10.1080/0144929x.2024.2431050",
+    "volume": null,
+    "year": 2024
   },
   {
     "abstract": "While revolutionary AI-powered code generation tools have been rising rapidly, we know little about how and how to help software developers form appropriate trust in those AI tools. Through a two-phase formative study, we investigate how online communities shape developers’ trust in AI tools and how we can leverage community features to facilitate appropriate user trust. Through interviewing 17 developers, we find that developers collectively make sense of AI tools using the experiences shared by community members and leverage community signals to evaluate AI suggestions. We then surface design opportunities and conduct 11 design probe sessions to explore the design space of using community features to support user trust in AI code generation systems. We synthesize our findings and extend an existing model of user trust in AI technologies with sociotechnical factors. We map out the design considerations for integrating user community into the AI code generation experience.",
@@ -131658,6 +132997,69 @@
     "url": "https://doi.org/10.1093/iwc/iwae062",
     "volume": "38",
     "year": 2025
+  },
+  {
+    "abstract": "Abstract\n                  \n                    Artificial intelligence (AI) systems are increasingly developing into systems that can autonomously act on behalf of consumers—AI agents—and delegating tasks to AI agents induces different forms of uncertainty for consumers. Based on the AI alignment literature, we conceptualize uncertainty in consumer–AI agent interactions as arising from three forms of alignment uncertainty: (i)\n                    preference alignment uncertainty\n                    (Do AI agents understand what consumers really want?), (ii)\n                    decision‐process alignment uncertainty\n                    (Do AI agents' reasoning and actions reflect consumers' preferences?), and (iii)\n                    outcome alignment uncertainty\n                    (Will AI agents' actions ultimately serve consumers' long‐term goals and interests?). We then examine three overarching task and decision contexts (i.e.,\n                    exploratory\n                    ,\n                    deliberative (simple high‐stakes)\n                    , and\n                    complex high‐stakes task and decision contexts\n                    ), for which a particular form of uncertainty is most pronounced, and illustrate how uncertainty can be reduced and calibrated trust can be formed by enabling consumers to\n                    understand\n                    ,\n                    control\n                    , and\n                    customize\n                    AI agents. This systematic overview is accompanied by a comprehensive future research agenda.",
+    "ai_reason": "核心研究消费者与AI代理的不确定性和信任",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "智能体/Agent",
+      "人机交互",
+      "可解释 AI"
+    ],
+    "authors": [
+      "Erik Hermann",
+      "Stefano Puntoni",
+      "David A. Schweidel"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "European University Viadrina"
+        ],
+        "name": "Erik Hermann",
+        "orcid": "https://orcid.org/0000-0003-0895-3562",
+        "position": "first"
+      },
+      {
+        "affiliation": [
+          "University of Pennsylvania"
+        ],
+        "name": "Stefano Puntoni",
+        "orcid": "https://orcid.org/0000-0002-3259-2325",
+        "position": "middle"
+      },
+      {
+        "affiliation": [
+          "Emory University"
+        ],
+        "name": "David A. Schweidel",
+        "orcid": "https://orcid.org/0000-0003-2665-3272",
+        "position": "last"
+      }
+    ],
+    "cited_by": 1,
+    "date": "2026-11-29",
+    "doi": "10.1002/jcpy.70049",
+    "domain_score": 4.0,
+    "id": 40141,
+    "ingested_at": "2026-11-30T10:52:01.946870",
+    "issue": null,
+    "journal": "JCP",
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jcpy.70049",
+    "scored_at": "2026-12-01T18:24:17.134460",
+    "title": "Uncertainty and trust dynamics in consumer–\n                    <scp>AI</scp>\n                    agent interactions",
+    "title_zh": "消费者与AI智能体互动中的不确定性与信任动态",
+    "tldr": "面向消费者的自主AI代理会因偏好、决策过程和结果对齐偏差引发不同不确定性。探索性、简单高风险及复杂高风险场景各有突出不确定性，应通过理解、控制和定制代理来降低不确定性并校准信任。",
+    "topic_tags": [
+      "信任",
+      "消费者行为",
+      "人机交互",
+      "用户控制"
+    ],
+    "url": "https://doi.org/10.1002/jcpy.70049",
+    "volume": null,
+    "year": 2026
   },
   {
     "abstract": null,

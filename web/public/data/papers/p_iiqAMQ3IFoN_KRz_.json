@@ -1,0 +1,71 @@
+{
+  "abstract": "Large language models could help experimentalists anticipate how participants will respond to an intervention before a trial is run, and sharpen the trial's estimates afterward. We evaluate both uses on two field experiments that promoted COVID-19 vaccination, one in rural Ghana and one in Sweden. We simulate each trial's participants with GPT-4o and with four open-weight models, which we use as released and after fine-tuning on (i) a corpus of related trials and surveys, (ii) a pilot sample from the trial itself, or (iii) both in sequence. Each combination of trial, model and training protocol is evaluated on the recovery of treatment effects, on outcome rates within arms, on the accuracy of individual predictions, and on the precision gained when predictions are combined with human data. Released and corpus-tuned models misestimate vaccination rates by up to 75 percentage points and produce treatment effects that vary erratically in sign and size. Fine-tuning on the pilot brings the rates within sampling error of the observed ones, but the synthetic treatment effects follow the pilot's own contrasts rather than those of the held-out sample, and their errors cannot be distinguished from those of forecasts that use no model at all. Only in Sweden, where the questionnaire records attitudes toward vaccination, do pilot-tuned models predict individual decisions and raise precision, by up to 15%; a logistic regression on the same attitude items achieves comparable gains. Models trained on quantitative data can thus reproduce observed outcomes without learning how interventions change them.",
+  "ai_type_tags": [
+    "LLM",
+    "GPT-4o",
+    "微调",
+    "合成参与者"
+  ],
+  "arxiv_id": "2611.38608",
+  "authors": [
+    "Tommaso Batistoni",
+    "Martina Beretta",
+    "Raymond Low",
+    "Ariele Niccoli",
+    "Raymond Duch"
+  ],
+  "authors_full": [
+    {
+      "name": "Tommaso Batistoni"
+    },
+    {
+      "name": "Martina Beretta"
+    },
+    {
+      "name": "Raymond Low"
+    },
+    {
+      "name": "Ariele Niccoli"
+    },
+    {
+      "name": "Raymond Duch"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "以真实行为RCT检验LLM模拟参与者",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "用GPT-4o及四种开源模型模拟加纳、瑞典疫苗接种实验参与者，以检验LLM能否预判并提升RCT效果。模型经试点微调后虽可恢复总体接种率，却会复现试点而非留出样本的处理效应；仅瑞典问卷态度数据能改善个体预测，精度最高提升15%。",
+      "topic_tags": [
+        "用户研究方法",
+        "实验设计",
+        "行为预测",
+        "方法验证"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-11-28",
+  "doi": null,
+  "id": "p_iiqAMQ3IFoN_KRz_",
+  "issue": null,
+  "journal": "arXiv:econ.EM",
+  "pdf_url": "https://arxiv.org/pdf/2611.38608v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 40250,
+      "revision": "1e084f32d2b92e98c390fbc9df28a55955414720"
+    }
+  ],
+  "title": "Synthetic Participants for Real Interventions: The Limits of Augmenting Behavioral RCTs with Fine-Tuned LLMs",
+  "title_zh": "面向真实干预的合成参与者：微调LLM增强行为随机对照试验的局限",
+  "unified_ingested_at": "2026-12-01T18:49:36.145935Z",
+  "url": "https://arxiv.org/abs/2611.38608v1",
+  "volume": null,
+  "year": 2026
+}

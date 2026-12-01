@@ -1,0 +1,67 @@
+{
+  "abstract": "Large audio-language models (LALMs) have recently been shown to bypass audio CAPTCHAs designed around limitations of automatic speech recognition. To address this threat, we introduce reverse-capability verification, a general CAPTCHA framework that reverses the conventional human-easy, machine-hard relationship with respect to the physical ground truth. It selects challenges in which stable human perceptual limitations cause the human-reference answer to differ from the physical ground truth, while machine analysis tends toward that truth. Because the verifier accepts the human-reference answer, advanced solver capabilities and resulting improved recovery of the physical ground truth may instead strengthen the human-machine separation.   We instantiate the framework through psychoacoustics and design two audio CAPTCHAs: HIPI, a classification task, and YINGCHEN, a counting task, together with their conjunctive composition. Across seven LALMs and eight attack strategies, the maximum observed machine acceptance rates are 19%, 17%, and 3% for HIPI, YINGCHEN, and their composition, respectively, compared with 45-100% for nine prior schemes. A multidimensional human usability study yields corresponding human acceptance rates of 78%, 90%, and 76%, while maintaining competitive efficiency and satisfaction. Further analysis demonstrates that advanced LALMs tend toward physical ground truth. These results show that reverse-capability verification substantially reduces machine acceptance while retaining high human acceptance through an approach different from conventional CAPTCHAs.",
+  "ai_type_tags": [
+    "LLM",
+    "多模态",
+    "音频AI",
+    "人机交互"
+  ],
+  "arxiv_id": "2611.28823",
+  "authors": [
+    "Mingjie Bao",
+    "Yu Dai",
+    "Guangke Chen",
+    "Guozhu Meng"
+  ],
+  "authors_full": [
+    {
+      "name": "Mingjie Bao"
+    },
+    {
+      "name": "Yu Dai"
+    },
+    {
+      "name": "Guangke Chen"
+    },
+    {
+      "name": "Guozhu Meng"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "研究人类感知与机器识别的交互机制",
+      "ai_score": 4.0,
+      "domain_score": 3.0,
+      "tldr": "面向可听语言模型绕过音频验证码，提出“反向能力验证”：利用稳定听觉局限构造人易机器难的挑战，并以人类参考答案为通过标准。七种模型与八种攻击下机器通过率最高仅19%、17%、3%，人类通过率为78%、90%、76%，兼顾隔离效果、效率与满意度。",
+      "topic_tags": [
+        "AI安全",
+        "人机交互",
+        "心理声学",
+        "可用性测试"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-11-21",
+  "doi": null,
+  "id": "p_mS0zwKDBzZagK3DG",
+  "issue": null,
+  "journal": "arXiv:cs.CR",
+  "pdf_url": "https://arxiv.org/pdf/2611.28823v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 39777,
+      "revision": "1e084f32d2b92e98c390fbc9df28a55955414720"
+    }
+  ],
+  "title": "When Being Wrong Is Right: Reverse-Capability Audio CAPTCHAs through Psychoacoustic Design",
+  "title_zh": null,
+  "unified_ingested_at": "2026-12-01T18:49:36.145935Z",
+  "url": "https://arxiv.org/abs/2611.28823v1",
+  "volume": null,
+  "year": 2026
+}

@@ -1,0 +1,59 @@
+{
+  "abstract": "Synthetic audiences, in which one vision-language model (VLM) answers many times as viewers described by short profiles, are proposed as stand-ins for people who judge and refine images. Agreement with a human panel does not show that the personas are faithful, because calibration, the composition of the scored panel, fixed group offsets, prompt wording and selection can each produce it. We audit a frozen Qwen2-VL-7B-Instruct audience whose cards are written from real raters' recorded profiles, rating photographs and paintings from three datasets with greedy decoding, and pair each kind of agreement with a comparator that could explain it. After identical held-out calibration on human ratings, a persona-free prompt predicts each photograph's mean rating more accurately than the persona prompt. The persona prompt is more accurate on paintings, where the prompts also differ, so this gain cannot be assigned to the cards alone. Across disjoint halves of each image's raters, predicted gaps between interest-in-art groups agree with the real gaps at 0.23 (uncentered correlation), but only at 0.03 once each group pair's average gap is removed, and on EVA the predicted gaps run opposite to the real ones. Attributes remain decodable from generated comments after card words are masked (AUC 0.58 to 0.70), even where ratings invert the real gap. As an image-editing critic, the audience shows no detected gain over a fixed instruction under the loop's own scorer (0.006, 95% interval -0.020 to 0.034) at 110 extra model calls per image. Aggregate accuracy, group gaps, persona language and editing gains thus support different kinds of validity, and we summarize the comparators as a checklist for population simulations.",
+  "ai_type_tags": [
+    "多模态",
+    "视觉语言模型(VLM)",
+    "AI 用户画像",
+    "AI 评测"
+  ],
+  "arxiv_id": "2611.38245",
+  "authors": [
+    "Sajjad Pakdamansavoji",
+    "Amin Fadaeinejad"
+  ],
+  "authors_full": [
+    {
+      "name": "Sajjad Pakdamansavoji"
+    },
+    {
+      "name": "Amin Fadaeinejad"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "用真实评审者面板审计VLM合成受众",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "检验VLM人格化“合成观众”与人评一致是否等于忠实。Qwen2-VL经统一校准后对照片和绘画评分，并分析群体差距、评论属性及编辑反馈；发现一致性可由校准、提示和群体偏差解释，去人格提示在照片上更准，群体差距多为偏移甚至反向，属性仍可从评论解码，且未改善图像编辑效果。",
+      "topic_tags": [
+        "用户研究方法",
+        "人机交互(HCI)",
+        "合成受众",
+        "模型评测"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-11-27",
+  "doi": null,
+  "id": "p_r-K3kTWe-T_y4_0i",
+  "issue": null,
+  "journal": "arXiv:cs.CV",
+  "pdf_url": "https://arxiv.org/pdf/2611.38245v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 40249,
+      "revision": "1e084f32d2b92e98c390fbc9df28a55955414720"
+    }
+  ],
+  "title": "Agreement Is Not Fidelity: Auditing VLM Personas as a Synthetic Visual Audience",
+  "title_zh": "一致性并非忠实性：将VLM角色作为合成视觉受众进行审计",
+  "unified_ingested_at": "2026-12-01T18:49:36.145935Z",
+  "url": "https://arxiv.org/abs/2611.38245v1",
+  "volume": null,
+  "year": 2026
+}

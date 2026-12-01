@@ -1,0 +1,58 @@
+{
+  "abstract": "Communication barriers between site managers and a growing foreign workforce are a serious safety risk on construction sites. General-purpose translation applications misread construction-specific terminology, including Japanese-derived site slang, and such errors can become a latent cause of serious accidents. We propose a real-time, domain-specific translation system that combines a small language model (sLLM) with retrieval-augmented generation (RAG). Using LLM-based synthetic data generation, we build a Korean-English parallel corpus of 750 sentences centered on 50 key construction terms, and compare six configurations: a multilingual NMT baseline (M2M100 1.2B), its LoRA fine-tuned variant, a general-purpose sLLM (Gemma 3 4B), a fine-tuned Gemma 3 4B, the fine-tuned model with RAG, and the proposed Gemma 3 4B with RAG, which retrieves exact term translations from an external knowledge base. On 250 held-out sentences, the proposed model attains the highest semantic accuracy (COMET 0.846, against 0.833 for the fine-tuned sLLM and 0.770 for the zero-shot sLLM) without any parameter update, while fine-tuning yields the highest lexical overlap (BLEU 23.35, chrF 59.20). Adding RAG to an already fine-tuned model brings no gain, which we interpret as redundant knowledge. A qualitative case study of a safety-relevant term shows that RAG avoids the transliteration and unrelated-word errors of the other systems. These results suggest that RAG is an efficient and easily maintainable route to on-device, domain-specific translation in safety-critical settings.",
+  "ai_type_tags": [
+    "小语言模型",
+    "检索增强生成",
+    "机器翻译",
+    "LoRA微调"
+  ],
+  "arxiv_id": "2611.40458",
+  "authors": [
+    "Min-Young Yu",
+    "Hanul Kim"
+  ],
+  "authors_full": [
+    {
+      "name": "Min-Young Yu"
+    },
+    {
+      "name": "Hanul Kim"
+    }
+  ],
+  "channel_profiles": {
+    "ob": {
+      "ai_reason": "以小语言模型改进建筑安全沟通",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "面向施工现场韩英专业术语与俚语误译风险，构建Gemma 3 4B结合外部知识库RAG的实时翻译系统，并比较六种方案。RAG组合语义准确率最高（COMET 0.846）且无需参数更新；微调后再加RAG增益有限，显示部分专业知识可由检索替代。",
+      "topic_tags": [
+        "职业安全",
+        "跨文化沟通",
+        "知识管理"
+      ]
+    }
+  },
+  "channels": [
+    "ob"
+  ],
+  "cited_by": 0,
+  "date": "2026-11-30",
+  "doi": null,
+  "id": "p_VAjOXTimexC6S97x",
+  "issue": null,
+  "journal": "arXiv:cs.CL",
+  "pdf_url": "https://arxiv.org/pdf/2611.40458v1",
+  "source_refs": [
+    {
+      "channel": "ob",
+      "legacy_id": 85907,
+      "revision": "08da35024e12bcd6ca2ba9db27d29ae05aa8b8d2"
+    }
+  ],
+  "title": "Enhancing sLLM Translation for the Construction Domain via Fine-tuning and Retrieval-Augmented Generation",
+  "title_zh": "通过微调与检索增强生成提升建筑业sLLM翻译",
+  "unified_ingested_at": "2026-12-01T18:49:36.145935Z",
+  "url": "https://arxiv.org/abs/2611.40458v1",
+  "volume": null,
+  "year": 2026
+}

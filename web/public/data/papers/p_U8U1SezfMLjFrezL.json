@@ -1,0 +1,152 @@
+{
+  "abstract": "Should your AI twin go meet people on your behalf? We built LLM twins of 710 real people from their other conversations in the CANDOR corpus, sent them to meet each other in 5,680 simulated first conversations, and checked every rehearsal against what the real people said after meeting for real (355 held-out, participant-disjoint pairs, against baselines that include each person's rating history). The rehearsals work: a twin's conversation predicts real liking ($ρ$=0.277), carries information that questionnaires and rating history do not have (partial $ρ$=0.16 [0.05, 0.26]), and recovers most of what the same reader gets from the real conversation (0.321). Swap controls show that this signal travels through the conversation, not through the persona card. What, then, does a twin need to judge like you? Not your voice: making twins talk more like their owners, with person-specific activation steering and a LoRA trained on their own speech, did not help in a pre-specified test and lowered accuracy in an exploratory second round (-0.183 [-0.294, -0.066]). Nor simply your stated ratings: a persona-prompted twin that holds the conversation does not yet carry its owner's judgment, and when told its owner's past ratings it anchors on them instead of weighing them. Learning helps: a small appraisal head trained on other real conversations, which combines the twin's post-call answers with its owner's rating history, lifts rehearsal-based prediction above the history baseline out of fold (+0.059 [0.001, 0.115], against +0.022 without the twin's answers; pre-specified primary contrast +0.056 [-0.001, 0.111]). We propose an attribution protocol for twin-based social simulation and identify learned appraisal as the component twins need next.",
+  "ai_type_tags": [
+    "LLM",
+    "AI助手",
+    "AI用户画像",
+    "人机交互"
+  ],
+  "arxiv_id": "2611.28692",
+  "authors": [
+    "Wanghao Ye",
+    "Sihan Chen",
+    "Bowei Tian",
+    "Yiting Wang",
+    "Shwai He"
+  ],
+  "authors_full": [
+    {
+      "name": "Wanghao Ye"
+    },
+    {
+      "name": "Sihan Chen"
+    },
+    {
+      "name": "Bowei Tian"
+    },
+    {
+      "name": "Yiting Wang"
+    },
+    {
+      "name": "Shwai He"
+    },
+    {
+      "name": "Guoheng Sun"
+    },
+    {
+      "name": "Ziyi Wang"
+    },
+    {
+      "name": "Ziyao Wang"
+    },
+    {
+      "name": "Yexiao He"
+    },
+    {
+      "name": "Zheyu Shen"
+    },
+    {
+      "name": "Meng Liu"
+    },
+    {
+      "name": "Yuning Zhang"
+    },
+    {
+      "name": "Meng Feng"
+    },
+    {
+      "name": "Yifei Dong"
+    },
+    {
+      "name": "Yanhong Qian"
+    },
+    {
+      "name": "Yang Wang"
+    },
+    {
+      "name": "Siyuan Peng"
+    },
+    {
+      "name": "Yilong Dai"
+    },
+    {
+      "name": "Zhenle Duan"
+    },
+    {
+      "name": "Joshua Liu"
+    },
+    {
+      "name": "Lang Xiong"
+    },
+    {
+      "name": "Aarosh Das"
+    },
+    {
+      "name": "Zhaoyi Liu"
+    },
+    {
+      "name": "Daeun Jung"
+    },
+    {
+      "name": "Aditya Sarkar"
+    },
+    {
+      "name": "Parastoo Pilevar"
+    },
+    {
+      "name": "Xiaochuan Gong"
+    },
+    {
+      "name": "Yancheng Zhu"
+    },
+    {
+      "name": "Yingying Fan"
+    },
+    {
+      "name": "Qiong Wang"
+    },
+    {
+      "name": "Hanzhang Qin"
+    },
+    {
+      "name": "Ang Li"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "用真实用户对话和问卷检验AI替身",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "用710人的对话构建LLM“数字分身”，在5,680次模拟会面中检验其判断真实偏好的能力。分身对话可预测现实好感且包含问卷、评分历史之外的信息；模仿本人语气或直接告知评分均无助于判断，结合对话训练的评价头反而提升预测。",
+      "topic_tags": [
+        "用户画像",
+        "人机交互",
+        "个性化",
+        "社会互动"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-11-21",
+  "doi": null,
+  "id": "p_U8U1SezfMLjFrezL",
+  "issue": null,
+  "journal": "arXiv:cs.AI",
+  "pdf_url": "https://arxiv.org/pdf/2611.28692v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 39917,
+      "revision": "1e084f32d2b92e98c390fbc9df28a55955414720"
+    }
+  ],
+  "title": "Can Your AI Twin Meet People for You? It Can Hold a Conversation. But What Does It Need to Judge Like You?",
+  "title_zh": null,
+  "unified_ingested_at": "2026-12-01T18:49:36.145935Z",
+  "url": "https://arxiv.org/abs/2611.28692v1",
+  "volume": null,
+  "year": 2026
+}

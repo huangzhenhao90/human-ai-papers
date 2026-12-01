@@ -1,0 +1,71 @@
+{
+  "abstract": "Hallucinations, the tendency to produce irrelevant/incorrect responses, are prevalent concerns in generative AI-based tools like ChatGPT. Although hallucinations in ChatGPT are studied for textual responses, it is unknown how ChatGPT hallucinates for technical texts that contain both textual and technical terms. We surveyed 47 software engineers and produced a benchmark of 412 Q&A pairs from the bug reports of two OSS projects. We find that a RAG-based ChatGPT (i.e., ChatGPT tuned with the benchmark issue reports) is 36.4% correct when producing answers to the questions, due to two reasons 1) limitations to understand complex technical contents in code snippets like stack traces, and 2) limitations to integrate contexts denoted in the technical terms and texts. We present CHIME (ChatGPT Inaccuracy Mitigation Engine) whose underlying principle is that if we can preprocess the technical reports better and guide the query validation process in ChatGPT, we can address the observed limitations. CHIME uses context-free grammar (CFG) to parse stack traces in technical reports. CHIME then verifies and fixes ChatGPT responses by applying metamorphic testing and query transformation. In our benchmark, CHIME shows 30.3% more correction over ChatGPT responses. In a user study, we find that the improved responses with CHIME are considered more useful than those generated from ChatGPT without CHIME.",
+  "ai_type_tags": [
+    "GenAI",
+    "ChatGPT",
+    "LLM",
+    "RAG"
+  ],
+  "arxiv_id": "2411.07360",
+  "authors": [
+    "Salma Begum Tamanna",
+    "Gias Uddin",
+    "Song Wang",
+    "Lan Xia",
+    "Longyu Zhang"
+  ],
+  "authors_full": [
+    {
+      "name": "Salma Begum Tamanna"
+    },
+    {
+      "name": "Gias Uddin"
+    },
+    {
+      "name": "Song Wang"
+    },
+    {
+      "name": "Lan Xia"
+    },
+    {
+      "name": "Longyu Zhang"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "工程师参与调查并评测ChatGPT理解",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "基于47名软件工程师和两个开源项目构建412组问答，测得RAG版ChatGPT准确率仅36.4%；CHIME利用CFG解析堆栈，并通过变形测试与查询转换校验修正回答，修正率提升30.3%，且获得工程师更高的实用性评价。",
+      "topic_tags": [
+        "软件工程",
+        "技术报告理解",
+        "AI 幻觉",
+        "用户研究"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2024-11-11",
+  "doi": null,
+  "id": "p_I4-yfVmQVlQuJTwC",
+  "issue": null,
+  "journal": "arXiv:cs.SE",
+  "pdf_url": "https://arxiv.org/pdf/2411.07360v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 7917,
+      "revision": "1e084f32d2b92e98c390fbc9df28a55955414720"
+    }
+  ],
+  "title": "ChatGPT Inaccuracy Mitigation during Technical Report Understanding: Are We There Yet?",
+  "title_zh": "技术报告理解中ChatGPT不准确性的缓解：我们到了吗？",
+  "unified_ingested_at": "2026-12-01T18:49:36.145935Z",
+  "url": "https://arxiv.org/abs/2411.07360v1",
+  "volume": null,
+  "year": 2024
+}

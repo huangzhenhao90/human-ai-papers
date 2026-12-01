@@ -1,0 +1,58 @@
+{
+  "abstract": "Adding a singing voice to an existing piano recording requires decisions about melody, syllable placement, pronunciation, timing, and vocal register. ARRANGE organizes this work as a sequence of agent skills with readable intermediate artifacts and composer approval checkpoints. An LLM translates instructions in plain English, notes played on a keyboard, and vocal references into local edits; deterministic scripts validate and apply those edits before open audio models render the result. The Score Canvas makes note, syllable, and pronunciation decisions inspectable and editable. In a benchmark of 16 revision requests, three draws per request, and five LLMs, typed edits achieved exact-change correctness of 0.83-0.98, compared with 0.33-0.69 for whole-plan rewriting without ARRANGE instructions. A separate score-editing benchmark and a first-person worked example examine the interaction between representations and corrections. Author listening evaluations further explore voice transfer and register selection, including 185 listening presentations across eight copied voices. These evaluations support the value of constrained editing and expose limits of both model execution and listening measures. The contribution is an interaction architecture for retaining musical decisions through inspectable intermediate representations, rather than a new singing model or evidence of general usability.",
+  "ai_type_tags": [
+    "智能体/Agent",
+    "LLM",
+    "音频生成",
+    "多模态"
+  ],
+  "arxiv_id": "2611.29283",
+  "authors": [
+    "Henry Tan",
+    "Eidee Tan"
+  ],
+  "authors_full": [
+    {
+      "name": "Henry Tan"
+    },
+    {
+      "name": "Eidee Tan"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "LLM智能体创作流程含人类审批与可编辑界面",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "针对既有钢琴录音叠加歌声时旋律、音节、发音、时值与音域决策复杂，ARRANGE将流程拆为可读智能体技能，以检查点让作曲者确认；LLM把自然语言、键盘音符和歌声参考转为局部编辑，脚本校验后由开放音频模型渲染。16项修订基准中精确修改正确率为0.83–0.98，优于整体重写的0.33–0.69，说明受约束且可检查的中间表示更可靠。",
+      "topic_tags": [
+        "人机交互(HCI)",
+        "可视化",
+        "音乐创作"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-11-22",
+  "doi": null,
+  "id": "p_uu6D5ixhVBDiCYop",
+  "issue": null,
+  "journal": "arXiv:cs.SD",
+  "pdf_url": "https://arxiv.org/pdf/2611.29283v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 39782,
+      "revision": "1e084f32d2b92e98c390fbc9df28a55955414720"
+    }
+  ],
+  "title": "ARRANGE: Agentic Skills for Layering Vocals",
+  "title_zh": "ARRANGE：用于人声分层的智能体技能",
+  "unified_ingested_at": "2026-12-01T18:49:36.145935Z",
+  "url": "https://arxiv.org/abs/2611.29283v1",
+  "volume": null,
+  "year": 2026
+}
