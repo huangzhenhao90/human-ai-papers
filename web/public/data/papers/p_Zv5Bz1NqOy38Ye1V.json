@@ -1,0 +1,75 @@
+{
+  "abstract": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with hard-coded rules. Evaluating such decisions requires either having an LLM actually make real-world decisions and observing their outcomes over time, or simulating how its decisions would play out. Simulation is desirable for its low cost and latency, but existing environments for long-term decisions simulate outcomes with hard-coded rules, which limits their realism. Inspired by wargames, where human umpires judge how each decision plays out, we propose LLM umpires prompted by domain experts. This approach scales, because experts encode their knowledge once in a prompt instead of judging every decision, and it improves as LLMs do. We introduce LLM-as-Environment, a framework for building simulation environments that use LLM-predicted state changes, large and detailed state spaces, and open-ended action spaces. As a proof of concept, we use this framework to build FuzzyDecisionBench, which contains three environments: Career Planning, Startup Founding, and NFL Head Coach. We calibrate each environment on development data and validate it on held-out human and LLM ratings and historical data, providing initial evidence that LLM umpires can simulate fuzzy decisions. The strongest models close only $37.1$-$69.1\\%$ of the utility gap to an approximate oracle upper bound, and models tend to converge on similar conventional strategies even when higher-scoring ones exist in the environment. More broadly, environments like these could help predict the longer-term effects of decisions and train models where real outcomes are delayed and counterfactuals are not observed.",
+  "ai_type_tags": [
+    "LLM",
+    "智能体",
+    "仿真评估"
+  ],
+  "arxiv_id": "2612.02437",
+  "authors": [
+    "Caroline Choi",
+    "Neil Band",
+    "Nick Rui",
+    "Sandra Yang",
+    "Zeyneb Kaya"
+  ],
+  "authors_full": [
+    {
+      "name": "Caroline Choi"
+    },
+    {
+      "name": "Neil Band"
+    },
+    {
+      "name": "Nick Rui"
+    },
+    {
+      "name": "Sandra Yang"
+    },
+    {
+      "name": "Zeyneb Kaya"
+    },
+    {
+      "name": "Ludwig Schmidt"
+    },
+    {
+      "name": "Tengyu Ma"
+    }
+  ],
+  "channel_profiles": {
+    "ob": {
+      "ai_reason": "AI决策评估，业务管理仅为应用场景",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "针对长期开放式决策难以用硬规则模拟的问题，提出以大语言模型作为环境预测状态变化，并由领域专家提示的模型担任裁判；据此构建涵盖职业规划、创业和橄榄球教练的基准，初步验证其模拟真实性与评估有效性。",
+      "topic_tags": [
+        "决策",
+        "创业",
+        "战略"
+      ]
+    }
+  },
+  "channels": [
+    "ob"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-01",
+  "doi": null,
+  "id": "p_Zv5Bz1NqOy38Ye1V",
+  "issue": null,
+  "journal": "arXiv:cs.AI",
+  "pdf_url": "https://arxiv.org/pdf/2612.02437v1",
+  "source_refs": [
+    {
+      "channel": "ob",
+      "legacy_id": 85991,
+      "revision": "99701af75a5bac47b999a741bdb434e09b9e8b28"
+    }
+  ],
+  "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+  "title_zh": "以LLM作为环境评估开放式决策",
+  "unified_ingested_at": "2026-12-03T00:00:11.820461Z",
+  "url": "https://arxiv.org/abs/2612.02437v1",
+  "volume": null,
+  "year": 2026
+}

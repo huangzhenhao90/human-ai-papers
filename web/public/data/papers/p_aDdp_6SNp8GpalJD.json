@@ -1,0 +1,66 @@
+{
+  "abstract": "In large-scale retail environments involving thousands of products, understanding how products are purchased, in particular if and how they interact together -- through complementarity or substitution -- is critical for assortment optimization, promotion planning, and store layout design. While online and offline transaction logs contain rich implicit signals of consumer behavior, effectively modeling an unordered basket of products remains a challenge due to nested purchase intents and high-dimensional product spaces. In this paper, we propose a novel architecture for basket completion that combines self-attention with a custom loss inspired by late-interaction. Our approach explicitly disentangles distinct purchase intents within a single basket, and does not impose an artificial sequence order. We introduce a tailored architecture, training scheme, and scoring function designed specifically for the set-based structure of transaction data, yielding a model that is both computationally efficient and highly interpretable. Extensive evaluations demonstrate that our method achieves state-of-the-art predictive performance on the basket completion task across multiple public benchmarks and a large-scale proprietary retail dataset from Fortenova Group, one of the leading retail company in Southeast Europe. Furthermore, we provide detailed architectural ablations and show how our learned representations can be interpreted to extract meaningful product clusters, popularity dynamics, and cross-product interactions.",
+  "ai_type_tags": [
+    "推荐算法",
+    "机器学习",
+    "可解释 AI"
+  ],
+  "arxiv_id": "2612.01323",
+  "authors": [
+    "Vincent Auriau",
+    "Micha{ë}l Teboul",
+    "Martin Mo{\\vz}ina",
+    "Emmanuel Malherbe"
+  ],
+  "authors_full": [
+    {
+      "name": "Vincent Auriau"
+    },
+    {
+      "name": "Micha{ë}l Teboul"
+    },
+    {
+      "name": "Martin Mo{\\vz}ina"
+    },
+    {
+      "name": "Emmanuel Malherbe"
+    }
+  ],
+  "channel_profiles": {
+    "ob": {
+      "ai_reason": "以自注意力建模零售购物篮与购买意图",
+      "ai_score": 5.0,
+      "domain_score": 5.0,
+      "tldr": "针对零售购物篮补全中购买意图嵌套、商品空间高维且无序的问题，设计融合自注意力与定制后期交互损失的新架构，显式区分不同购买意图并建模商品互补性，在多个基准和大型零售数据上达到领先预测性能，且可解释为商品聚类与流行度动态。",
+      "topic_tags": [
+        "推荐系统",
+        "消费者行为",
+        "零售",
+        "营销"
+      ]
+    }
+  },
+  "channels": [
+    "ob"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-01",
+  "doi": null,
+  "id": "p_aDdp_6SNp8GpalJD",
+  "issue": null,
+  "journal": "arXiv:cs.AI",
+  "pdf_url": "https://arxiv.org/pdf/2612.01323v1",
+  "source_refs": [
+    {
+      "channel": "ob",
+      "legacy_id": 85993,
+      "revision": "99701af75a5bac47b999a741bdb434e09b9e8b28"
+    }
+  ],
+  "title": "Revisiting Self-Attention via Tailored Late-Interaction for Basket Completion: Modeling Product Complementarity and Purchase Intent in Retail",
+  "title_zh": "定制化后期交互重审自注意力：购物篮补全中的商品互补性与购买意图建模",
+  "unified_ingested_at": "2026-12-03T00:00:11.820461Z",
+  "url": "https://arxiv.org/abs/2612.01323v1",
+  "volume": null,
+  "year": 2026
+}
