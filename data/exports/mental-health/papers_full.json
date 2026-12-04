@@ -186,6 +186,376 @@
     "year": 2026
   },
   {
+    "abstract": "BACKGROUND: Digital phenotyping using smartphone sensors has been widely proposed for real-time monitoring of psychiatric risk and just-in-time interventions. However, accuracy estimates vary widely by validation strategy, and few studies have tested whether passive sensor features add predictive value beyond readily available participant characteristics. We applied a rigorous validation and feature decomposition framework to predict daily alcohol and cannabis use, clinically important outcomes in body dysmorphic disorder (BDD), where substance use triples suicide risk. METHODS: In this longitudinal observational study, 83 adults with moderate-to-severe BDD completed up to 28 days of ecological momentary assessment and passive smartphone sensing (GPS, accelerometer). Random forest models used 15 features (7 sensor-derived and 8 demographic) to predict daily alcohol or cannabis use. We evaluated performance under three validation frameworks (random-split, within-person time-split, and user-split), decomposed performance by feature set, tested horizons from same-day to 7 days ahead, and compared performance against a person-specific base-rate baseline. RESULTS: Within-person time-split validation yielded AUCs of 0.83 (alcohol) and 0.89 (cannabis), similar across horizons. User-split validation dropped to near-chance (AUCs = 0.54-0.57). Demographics-only models matched full-model performance, and a person-specific base-rate baseline achieved AUCs of 0.86 and 0.93. CONCLUSIONS: At this event rate, passive smartphone mobility data did little to predict when adults with BDD would use alcohol or cannabis. Apparent accuracy reflected who tended to use substances rather than when use occurred and did not generalize to new individuals. Mobility-based sensing is not yet ready to guide just-in-time interventions; physiologically proximal signals (e.g. heart rate variability and sleep) warrant testing.",
+    "ai_reason": "以手机传感数据预测BDD患者每日酒精和大麻使用",
+    "ai_score": 5,
+    "ai_type_tags": [
+      "digital_phenotyping",
+      "machine_learning"
+    ],
+    "authors": [
+      "Hilary M. Weingarden",
+      "Geneva Jonathan",
+      "Kiran Kaur",
+      "Heyli Arcese",
+      "Michael F. Armey",
+      "Jukka-Pekka “JP” Onnela",
+      "Anne Eden Evins",
+      "Sabine Wilhelm"
+    ],
+    "authors_full": [
+      {
+        "name": "Hilary M. Weingarden"
+      },
+      {
+        "name": "Geneva Jonathan"
+      },
+      {
+        "name": "Kiran Kaur"
+      },
+      {
+        "name": "Heyli Arcese"
+      },
+      {
+        "name": "Michael F. Armey"
+      },
+      {
+        "name": "Jukka-Pekka “JP” Onnela"
+      },
+      {
+        "name": "Anne Eden Evins"
+      },
+      {
+        "name": "Sabine Wilhelm"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "以手机传感数据预测BDD患者每日酒精和大麻使用",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "digital_phenotyping",
+        "machine_learning"
+      ],
+      "domain_score": 5,
+      "evidence_stage": "retrospective_validation",
+      "risk_tags": [
+        "overreliance"
+      ],
+      "tldr": "纵向队列中被动传感模型对个体外使用行为预测接近随机，未显示出超越人口学特征的预测价值。",
+      "topic_tags": [
+        "substance_use",
+        "monitoring",
+        "risk_prediction",
+        "adults",
+        "clinical_patients"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "internal",
+    "date": "2026-12-01",
+    "doi": "10.1017/s0033291726106667",
+    "domain_score": 5,
+    "evidence_stage": "retrospective_validation",
+    "ground_truth_quality": "self_report",
+    "id": "W7241956793",
+    "journal": "Psychological Medicine",
+    "mh_profile": {
+      "ai_reason": "以手机传感数据预测BDD患者每日酒精和大麻使用",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "digital_phenotyping",
+        "machine_learning"
+      ],
+      "clinical_validation": "internal",
+      "controlled_tags": {
+        "ai_types": [
+          "digital_phenotyping",
+          "machine_learning"
+        ],
+        "applications": [
+          "monitoring",
+          "risk_prediction"
+        ],
+        "conditions": [
+          "substance_use"
+        ],
+        "populations": [
+          "adults",
+          "clinical_patients"
+        ],
+        "risks": [
+          "overreliance"
+        ]
+      },
+      "domain_score": 5,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "每日酒精和大麻使用；用户划分AUC为0.54–0.57",
+        "sample": "83名中重度躯体变形障碍成人，连续随访最长28天",
+        "study_design": "纵向观察性预测研究，采用时间划分、用户划分及随机划分验证"
+      },
+      "evidence_stage": "retrospective_validation",
+      "ground_truth_quality": "self_report",
+      "local_recall_audit": {
+        "ai_matches": [
+          "machine learning",
+          "digital phenotyping"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "psychiatric",
+          "suicide"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [
+        "overreliance"
+      ],
+      "safety_evaluated": false,
+      "tldr": "纵向队列中被动传感模型对个体外使用行为预测接近随机，未显示出超越人口学特征的预测价值。",
+      "topic_tags": [
+        "substance_use",
+        "monitoring",
+        "risk_prediction",
+        "adults",
+        "clinical_patients"
+      ]
+    },
+    "openalex_id": "W7241956793",
+    "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/462EE1C5B394C3A324CB5CE83C825065/S0033291726106667a.pdf/div-class-title-can-passive-smartphone-sensors-predict-alcohol-or-cannabis-use-in-body-dysmorphic-disorder-a-machine-learning-study-with-multiple-validation-frameworks-div.pdf",
+    "real_world_deployment": false,
+    "risk_tags": [
+      "overreliance"
+    ],
+    "safety_evaluated": false,
+    "source": {
+      "id": "S71144982",
+      "ingest_mode": "full",
+      "key": "psychological_medicine",
+      "layer": "full",
+      "type": "journal"
+    },
+    "title": "Can passive smartphone sensors predict alcohol or cannabis use in body dysmorphic disorder? A machine learning study with multiple validation frameworks",
+    "title_zh": "被动手机传感器能预测躯体变形障碍中的酒精或大麻使用吗？一项采用多重验证框架的机器学习研究",
+    "tldr": "纵向队列中被动传感模型对个体外使用行为预测接近随机，未显示出超越人口学特征的预测价值。",
+    "topic_tags": [
+      "substance_use",
+      "monitoring",
+      "risk_prediction",
+      "adults",
+      "clinical_patients"
+    ],
+    "url": "https://doi.org/10.1017/s0033291726106667",
+    "year": 2026
+  },
+  {
+    "abstract": "Language disturbances are prominent features of severe mental disorders, and speech-derived biomarkers have been proposed as scalable tools for psychiatric assessment. However, most prior studies have examined narrowly defined case-control samples, limiting conclusions about broader clinical utility. We evaluated speech-based markers in a transdiagnostic cohort (n = 372) comprising 194 patients with affective or psychotic disorders and 178 healthy controls who provided narratives to standardized images. Automatically extracted acoustic and transcript-based linguistic features were compared with neurocognitive and structural MRI measures using supervised machine learning with nested cross-validation. Analyses examined all patients versus controls, acute patients versus controls, affective versus controls, psychotic versus controls, affective versus psychotic, and acute presence of depressive, anxious, negative, and positive symptoms. Speech-derived measures captured limited information and did not support robust standalone biomarker use across heterogeneous transdiagnostic psychiatric populations.",
+    "ai_reason": "利用语音特征进行跨诊断精神障碍诊断和症状分类",
+    "ai_score": 5,
+    "ai_type_tags": [
+      "machine_learning",
+      "nlp",
+      "speech_audio"
+    ],
+    "authors": [
+      "Svenja Seuffert",
+      "Rieke Roxanne Mülfarth",
+      "Jannik Lepper",
+      "Nooshin Javaheripour",
+      "Alina Nostadt",
+      "Lea Teutenberg",
+      "Florian Thomas‐Odenthal",
+      "Paula L Usemann",
+      "Vincent Hammes",
+      "Nina Alexander"
+    ],
+    "authors_full": [
+      {
+        "name": "Svenja Seuffert"
+      },
+      {
+        "name": "Rieke Roxanne Mülfarth"
+      },
+      {
+        "name": "Jannik Lepper"
+      },
+      {
+        "name": "Nooshin Javaheripour"
+      },
+      {
+        "name": "Alina Nostadt"
+      },
+      {
+        "name": "Lea Teutenberg"
+      },
+      {
+        "name": "Florian Thomas‐Odenthal"
+      },
+      {
+        "name": "Paula L Usemann"
+      },
+      {
+        "name": "Vincent Hammes"
+      },
+      {
+        "name": "Nina Alexander"
+      },
+      {
+        "name": "Hamidreza Jamalabadi"
+      },
+      {
+        "name": "Andreas Jansen"
+      },
+      {
+        "name": "Igor Nenadić"
+      },
+      {
+        "name": "Benjamin Straube"
+      },
+      {
+        "name": "Nils Ralf Winter"
+      },
+      {
+        "name": "Tim Hahn"
+      },
+      {
+        "name": "Udo Dannlowski"
+      },
+      {
+        "name": "Tilo T. J. Kircher"
+      },
+      {
+        "name": "Frederike Stein"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "利用语音特征进行跨诊断精神障碍诊断和症状分类",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "machine_learning",
+        "nlp",
+        "speech_audio"
+      ],
+      "domain_score": 5,
+      "evidence_stage": "retrospective_validation",
+      "risk_tags": [],
+      "tldr": "嵌套交叉验证显示语音特征对跨诊断分类仅提供有限信息，不足以支持独立生物标志物应用。",
+      "topic_tags": [
+        "anxiety",
+        "depression",
+        "psychosis_schizophrenia",
+        "transdiagnostic",
+        "screening_assessment",
+        "clinical_patients"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "internal",
+    "date": "2026-12-01",
+    "doi": "10.1038/s41746-026-03485-6",
+    "domain_score": 5,
+    "evidence_stage": "retrospective_validation",
+    "ground_truth_quality": "clinician_assessed",
+    "id": "W7241975012",
+    "journal": "npj Digital Medicine",
+    "mh_profile": {
+      "ai_reason": "利用语音特征进行跨诊断精神障碍诊断和症状分类",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "machine_learning",
+        "nlp",
+        "speech_audio"
+      ],
+      "clinical_validation": "internal",
+      "controlled_tags": {
+        "ai_types": [
+          "machine_learning",
+          "nlp",
+          "speech_audio"
+        ],
+        "applications": [
+          "screening_assessment"
+        ],
+        "conditions": [
+          "anxiety",
+          "depression",
+          "psychosis_schizophrenia",
+          "transdiagnostic"
+        ],
+        "populations": [
+          "clinical_patients"
+        ],
+        "risks": []
+      },
+      "domain_score": 5,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "患者与对照、急性状态、障碍类别及症状存在性的分类性能",
+        "sample": "372人，其中194名情感性或精神病性障碍患者和178名健康对照",
+        "study_design": "跨诊断队列研究，采用监督机器学习和嵌套交叉验证"
+      },
+      "evidence_stage": "retrospective_validation",
+      "ground_truth_quality": "clinician_assessed",
+      "local_recall_audit": {
+        "ai_matches": [
+          "machine learning"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "psychiatric",
+          "depressive"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [],
+      "safety_evaluated": false,
+      "tldr": "嵌套交叉验证显示语音特征对跨诊断分类仅提供有限信息，不足以支持独立生物标志物应用。",
+      "topic_tags": [
+        "anxiety",
+        "depression",
+        "psychosis_schizophrenia",
+        "transdiagnostic",
+        "screening_assessment",
+        "clinical_patients"
+      ]
+    },
+    "openalex_id": "W7241975012",
+    "pdf_url": "https://www.nature.com/articles/s41746-026-03485-6.pdf",
+    "real_world_deployment": false,
+    "risk_tags": [],
+    "safety_evaluated": false,
+    "source": {
+      "id": "S4210195431",
+      "ingest_mode": "query",
+      "key": "npj_digital_medicine",
+      "layer": "query",
+      "type": "journal"
+    },
+    "title": "Evaluating speech markers for diagnostic and symptom classification in affective and psychotic disorders",
+    "title_zh": "评估语音标志物在情感性和精神病性障碍诊断及症状分类中的作用",
+    "tldr": "嵌套交叉验证显示语音特征对跨诊断分类仅提供有限信息，不足以支持独立生物标志物应用。",
+    "topic_tags": [
+      "anxiety",
+      "depression",
+      "psychosis_schizophrenia",
+      "transdiagnostic",
+      "screening_assessment",
+      "clinical_patients"
+    ],
+    "url": "https://doi.org/10.1038/s41746-026-03485-6",
+    "year": 2026
+  },
+  {
     "abstract": "Large language models (LLMs) are increasingly used for mental health support despite lacking mechanisms to safely govern evolving risk. Existing safety approaches primarily detect risk but rarely shape how models respond as conversational risk unfolds. We developed a portable, model-external safety governance architecture that combines contextual risk detection, reasoning-based verification, and protocol-guided response generation for multi-turn mental health interactions. Using synthetic conversations grounded in real-world mental health narratives, the architecture’s performance was assessed with GPT-5-chat and Qwen3.5-27B, increasing clinician-preferred escalation responses by 25.6–59.2 pp, while achieving high risk detection performance (specificity: 0.85 (95%CI: 0.78;0.91), sensitivity: 0.92 (95%CI: 0.89;0.95)). Performance remained stable across conversation length and across models (proprietary and open-source), with preliminary evidence showing that rapport and connection were preserved. These findings demonstrate that clinically-grounded governance can extend beyond risk detection to improve how LLMs manage evolving mental health risk, providing a framework for scalable safety governance.",
     "ai_reason": "AI是核心；以合成对话开发并评估多轮风险治理，非临床部署。",
     "ai_score": 5,

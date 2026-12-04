@@ -1,0 +1,73 @@
+{
+  "abstract": "LLM driving agents manage a user's driving day: when to leave, how to route, where to park or charge, and how to adapt. Existing benchmarks judge them like navigators, checking static plans or trip-by-trip completion. Yet users care how the whole day goes as the city changes. We introduce DynaDrive-Bench on LivingCity, a data-calibrated, minute-level simulator over real urban road networks. Traffic, crashes, parking and charger queues, energy, and user requests evolve independently and respond to the agent under driver-level partial observability. Each stressed bilingual day is scored directly from execution, with no LLM judge. Completion is only the floor; the score prices time, lateness, and money against a same-day full-information reference. Evaluating eight LLM agents shows that static plans break down in execution, while high completion masks poor user experience. Agents finish errands but waste user time, reroute unproductively, and most often fail on tomorrow's energy. Guided by these findings, we propose SimAct, a simulate-before-acting baseline that consistently improves performance. Together, LivingCity, DynaDrive-Bench, and SimAct offer a reproducible testbed and direction for user-centered driving agents in changing cities.",
+  "ai_type_tags": [
+    "LLM",
+    "智能体/Agent",
+    "人机交互"
+  ],
+  "arxiv_id": "2611.39889",
+  "authors": [
+    "Jingjie Hu",
+    "Lei Li",
+    "Jiayi Su",
+    "Runmin Cong",
+    "Cong Zhang"
+  ],
+  "authors_full": [
+    {
+      "name": "Jingjie Hu"
+    },
+    {
+      "name": "Lei Li"
+    },
+    {
+      "name": "Jiayi Su"
+    },
+    {
+      "name": "Runmin Cong"
+    },
+    {
+      "name": "Cong Zhang"
+    },
+    {
+      "name": "Wencheng Han"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "以整日驾驶体验为核心评测LLM代理",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "针对静态规划难以衡量动态城市整日出行体验的问题，基于真实路网构建分钟级模拟器，综合评估8个LLM驾驶智能体。结果显示，高任务完成率会掩盖体验不佳；模拟后行动可稳定改善表现。",
+      "topic_tags": [
+        "用户体验(UX)",
+        "人机交互(HCI)",
+        "可用性",
+        "交通出行"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-11-29",
+  "doi": null,
+  "id": "p_ZpFBrHxxrPnavWot",
+  "issue": null,
+  "journal": "arXiv:cs.CL",
+  "pdf_url": "https://arxiv.org/pdf/2611.39889v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 40253,
+      "revision": "9fa0d62b088d7fe7228d41ac6f7adb25bc2acdc7"
+    }
+  ],
+  "title": "DynaDrive-Bench: Evaluating LLM Driving Agents on User Experience in a Dynamic City",
+  "title_zh": null,
+  "unified_ingested_at": "2026-12-04T02:56:42.368966Z",
+  "url": "https://arxiv.org/abs/2611.39889v1",
+  "volume": null,
+  "year": 2026
+}

@@ -51560,6 +51560,113 @@
     "year": 2026
   },
   {
+    "abstract": "LLM driving agents manage a user's driving day: when to leave, how to route, where to park or charge, and how to adapt. Existing benchmarks judge them like navigators, checking static plans or trip-by-trip completion. Yet users care how the whole day goes as the city changes. We introduce DynaDrive-Bench on LivingCity, a data-calibrated, minute-level simulator over real urban road networks. Traffic, crashes, parking and charger queues, energy, and user requests evolve independently and respond to the agent under driver-level partial observability. Each stressed bilingual day is scored directly from execution, with no LLM judge. Completion is only the floor; the score prices time, lateness, and money against a same-day full-information reference. Evaluating eight LLM agents shows that static plans break down in execution, while high completion masks poor user experience. Agents finish errands but waste user time, reroute unproductively, and most often fail on tomorrow's energy. Guided by these findings, we propose SimAct, a simulate-before-acting baseline that consistently improves performance. Together, LivingCity, DynaDrive-Bench, and SimAct offer a reproducible testbed and direction for user-centered driving agents in changing cities.",
+    "ai_reason": "以整日驾驶体验为核心评测LLM代理",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "智能体/Agent",
+      "人机交互"
+    ],
+    "authors": [
+      "Jingjie Hu",
+      "Lei Li",
+      "Jiayi Su",
+      "Runmin Cong",
+      "Cong Zhang"
+    ],
+    "authors_full": [
+      {
+        "name": "Jingjie Hu"
+      },
+      {
+        "name": "Lei Li"
+      },
+      {
+        "name": "Jiayi Su"
+      },
+      {
+        "name": "Runmin Cong"
+      },
+      {
+        "name": "Cong Zhang"
+      },
+      {
+        "name": "Wencheng Han"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-29",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 40253,
+    "ingested_at": "2026-12-01T18:23:14.450558",
+    "issue": null,
+    "journal": "arXiv:cs.CL",
+    "pdf_url": "https://arxiv.org/pdf/2611.39889v1",
+    "scored_at": "2026-12-04T02:48:05.366545",
+    "title": "DynaDrive-Bench: Evaluating LLM Driving Agents on User Experience in a Dynamic City",
+    "title_zh": null,
+    "tldr": "针对静态规划难以衡量动态城市整日出行体验的问题，基于真实路网构建分钟级模拟器，综合评估8个LLM驾驶智能体。结果显示，高任务完成率会掩盖体验不佳；模拟后行动可稳定改善表现。",
+    "topic_tags": [
+      "用户体验(UX)",
+      "人机交互(HCI)",
+      "可用性",
+      "交通出行"
+    ],
+    "url": "https://arxiv.org/abs/2611.39889v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "A model trained to represent a community's judgments depends on who is asked to evaluate which items. When participant time is limited, each person can judge only a subset. Does preserving everyone's workload and every item's number of judgments prevent the collector from steering what the model learns? We study feedback gerrymandering: assigning people to items using past judgments before their current judgments are known. All judgments remain truthful, and the learning procedure stays fixed. Experiments on conversational-AI safety and perceived hazards in videos show that assignment choices can change learned scores and decisions. Controls that reassign histories between people or shuffle their association with content identify which historical information enables this influence. In the video-rating task, fixing some assignments through a rule that does not use judgments reduces the gap between models steered toward higher and lower scores, without reducing participation. The effects of content quotas and score calibration depend on the task. These interventions respectively restrict each person's mix of items and adjust model scores using separate reference judgments. Theory and recorded-feedback audits characterize attainable training targets and reassignment costs. For organizations that learn from community feedback, participation counts describe how much people contribute. Auditing whose judgments shape each kind of content also requires examining their assignments.",
+    "ai_reason": "实验操纵反馈分配，研究人类判断偏差",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "对话式 AI",
+      "AI 安全",
+      "可解释 AI"
+    ],
+    "authors": [
+      "Jiayuan Liu",
+      "Mingyu Guo",
+      "Vincent Conitzer"
+    ],
+    "authors_full": [
+      {
+        "name": "Jiayuan Liu"
+      },
+      {
+        "name": "Mingyu Guo"
+      },
+      {
+        "name": "Vincent Conitzer"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-29",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 40254,
+    "ingested_at": "2026-12-01T18:23:14.454348",
+    "issue": null,
+    "journal": "arXiv:cs.GT",
+    "pdf_url": "https://arxiv.org/pdf/2611.40097v1",
+    "scored_at": "2026-12-04T02:48:05.366368",
+    "title": "Feedback Gerrymandering: Steering Learned Judgments with Honest Feedback",
+    "title_zh": "反馈式选区操纵：以诚实反馈引导习得判断",
+    "tldr": "在总工作量和各内容评判次数不变、反馈真实的情况下，仅调整参与者与评判项的分配即可操纵模型学到的分数与决策，形成“反馈杰利蝾螈化”。对话式AI安全与视频危害实验表明，内容配额和独立参考校准可抑制操纵；组织还需审计不同内容实际受谁判断影响。",
+    "topic_tags": [
+      "AI 治理",
+      "伦理",
+      "众包",
+      "数据治理"
+    ],
+    "url": "https://arxiv.org/abs/2611.40097v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "In the Global South, accessing information regarding reproductive well-being is frequently constrained by prevailing structural and socio-cultural barriers that limit open access to information or confidential consultation. Increasingly, however, AI-based systems seek to provide non-judgmental, private interactions and offer a critical pathway for information seeking, making the systematic design of trust, competence, and emotional appropriateness paramount. Our team is undertaking a cross-national collaborative research effort to examine the aspirational characteristics of chatbot personas when women seek information regarding reproductive well-being, with a specific focus on the operationalization of emotional intelligence in human-AI interactions. We will evaluate these dynamics in real-world environments; the project will leverage existing local AI deployments across multiple regional contexts, specifically Pakistan, India, and Indonesia. Utilizing these established deployments as an empirical testbed, the project will evaluate the impact of persona traits and humanlikeness on user trust and information-seeking behavior across diverse, non-Western socio-cultural contexts.",
     "ai_reason": "跨文化女性健康聊天机器人交互研究",
     "ai_score": 5.0,
@@ -51791,6 +51898,198 @@
       "人机交互(HCI)"
     ],
     "url": "https://arxiv.org/abs/2612.01725v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Online sharing helps people exchange and maintain social connections. Yet how people envision and experience AI support across the sharing process remains unclear. We explore bi-directional AI assistance that supports both sharers and recipients throughout a sharing episode. Design-workbook interviews with 19 participants informed the design and implementation of two prototypes: one for work-related sharing in Slack and the other for everyday mobile sharing. We deployed the Slack prototype with 11 participants for six days and the mobile prototype with five dyads for four days. We jointly analyzed interview data from both studies. Our findings characterize expectations, experiences, and perceived or anticipated impacts of AI-assisted sharing. Recipients were more receptive to AI-drafted sharing messages than to AI-drafted replies: shared content and the act of sharing could signal an interest in interacting, whereas subsequent replies were expected to demonstrate personal engagement and convey the responder's own views or reactions. Our work informs the design of sharing agents that lower barriers to participation while preserving the human involvement that gives sharing its social meaning.",
+    "ai_reason": "访谈、原型与部署研究AI辅助分享体验",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "智能体/Agent",
+      "AI 助手"
+    ],
+    "authors": [
+      "Zeyu Wang",
+      "Juse Manuel Davila Mancilla",
+      "Leyi Zhang",
+      "Ziyu Tang",
+      "Yuanchun Shi"
+    ],
+    "authors_full": [
+      {
+        "name": "Zeyu Wang"
+      },
+      {
+        "name": "Juse Manuel Davila Mancilla"
+      },
+      {
+        "name": "Leyi Zhang"
+      },
+      {
+        "name": "Ziyu Tang"
+      },
+      {
+        "name": "Yuanchun Shi"
+      },
+      {
+        "name": "Yuntao Wang"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-02",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 40422,
+    "ingested_at": "2026-12-04T02:46:54.089254",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.03478v1",
+    "scored_at": "2026-12-04T02:47:32.277327",
+    "title": "Exploring AI-Mediated Bi-Directional Assistance for Online Sharing Activities",
+    "title_zh": "面向在线分享活动的AI介导双向协助探索",
+    "tldr": "通过19人设计访谈及Slack、移动端原型部署，考察分享者与接收者对双向AI协助的预期和体验。接收者更接受AI代拟分享内容，却不愿接受AI代拟回复，因为前者可表达互动意愿，后者需体现个人投入；设计应降低参与门槛并保留分享的社会意义。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "用户研究方法",
+      "在线社区"
+    ],
+    "url": "https://arxiv.org/abs/2612.03478v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Conversational agents have long invited people to treat them as social others. Weizenbaum observed this with ELIZA in the 1960s, and the Computers Are Social Actors paradigm later showed that people apply social rules to computers even when they know they are machines. Large language models have made this tendency far easier to evoke, and far cheaper to sustain at scale. Character.AI is a platform on which users converse with and create large language model (LLM)-driven \"characters.\" This paper examines the platform as a designed artifact and asks how three things relate: 1) the intentions of its designers, 2) the users its interface assumes, and 3) the ways users actually use it. Drawing on the founders' public statements, the company's own technical reporting, empirical research on its users, and the litigation that followed the suicide of a 14-year-old user, Sewell Setzer III, I trace how a system presented as entertainment came to function, for many users, as a source of companionship and emotional support. I identify three tensions: 1) between stated purpose and situated use, 2) between the user inscribed in the interface and the interaction the interface invites, and 3) between the designers' own research knowledge and their product choices. I argue that these tensions are predictable outcomes of designing for anthropomorphic engagement rather than incidental failures, and I close with a few implications for HCI research on companion-like AI.",
+    "ai_reason": "HCI研究角色AI的设计意图与实际使用",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "对话式AI",
+      "人机交互",
+      "情感计算"
+    ],
+    "authors": [
+      "Shivam Shukla"
+    ],
+    "authors_full": [
+      {
+        "name": "Shivam Shukla"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-02",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 40423,
+    "ingested_at": "2026-12-04T02:46:54.089714",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.04575v1",
+    "scored_at": "2026-12-04T02:47:32.277131",
+    "title": "The Curious Case of Character.Ai! Design Intent, Situated Use, and the Talking Machine: An HCI Perspective",
+    "title_zh": null,
+    "tldr": "综合创始人公开陈述、技术报告、既有用户研究与诉讼材料，从HCI视角比较Character.AI的设计意图、界面预设用户和实际使用。研究发现，拟人化互动设计使娱乐角色常被当作陪伴与情感支持来源，由此产生定位、界面与研究认知之间的张力，并引发未成年人安全与产品伦理责任争议。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "用户体验(UX)",
+      "对话式AI",
+      "AI伦理"
+    ],
+    "url": "https://arxiv.org/abs/2612.04575v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Large language models (LLMs) can simulate survey respondents, but matching individual answers does not establish that they reproduce how human beliefs are systematically organized. We evaluate relational fidelity by comparing the China sample of the World Values Survey Wave 7 (3,036 respondents; 115 attitude items) with silicon samples generated by DeepSeek, GLM, GPT, Gemini, and Grok from matched demographic profiles. We compare population-level belief networks, domain-specific Mahalanobis distances, and demographic effects in simulation error, using shuffled-human and out-of-fold XGBoost benchmarks. All five LLM networks exhibited higher signed clustering and modularity and weaker alignment with questionnaire domains than the human network, although network density varied across models. Only 28.6%-53.4% of significant human associations were recovered with the same sign. Deviations were greatest for political culture and political regimes and smallest for science and technology in four of the five models; Grok departed from this pattern, deviating most on social capital. Paired comparisons showed that, in every LLM, error increased more steeply than in XGBoost as subjective social class declined. These findings support relational fidelity as a central criterion for evaluating silicon samples and show why assessments must consider which belief domains and social groups are represented accurately.",
+    "ai_reason": "以3036人调查信念网络检验LLM模拟",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "AI用户画像",
+      "合成数据"
+    ],
+    "authors": [
+      "Zhanghao Li",
+      "Jing Zeng",
+      "Jiaxuan Xia",
+      "Qi Xi"
+    ],
+    "authors_full": [
+      {
+        "name": "Zhanghao Li"
+      },
+      {
+        "name": "Jing Zeng"
+      },
+      {
+        "name": "Jiaxuan Xia"
+      },
+      {
+        "name": "Qi Xi"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-02",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 40425,
+    "ingested_at": "2026-12-04T02:46:54.090827",
+    "issue": null,
+    "journal": "arXiv:cs.CY",
+    "pdf_url": "https://arxiv.org/pdf/2612.03791v1",
+    "scored_at": "2026-12-04T02:47:32.276945",
+    "title": "Evaluating the Relational Fidelity of LLM-Generated Human Belief Networks",
+    "title_zh": null,
+    "tldr": "以World Values Survey第七波中国样本的3036名受访者和115项态度为基准，检验五类LLM按人口特征生成的“硅基样本”。所有模型均过度聚集、模块化更高，与人类网络的问卷域结构对齐更弱，仅恢复28.6%—53.4%的同号显著关联；误差随社会阶层下降而增大，政治文化与政体领域通常最难复现。",
+    "topic_tags": [
+      "用户研究方法",
+      "问卷",
+      "社会信念网络",
+      "人口统计偏差"
+    ],
+    "url": "https://arxiv.org/abs/2612.03791v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "LLMs are becoming actors within broader ecosystems where they compete for attention and use. In daily use, we choose LLMs, versions, and configurations (e.g., reasoning effort) depending on the task. In model-routing systems, an LLM that performs well on routed queries gains a larger share, while on AI character platforms, a persona that attracts more user engagement is deployed more often. Such selection is repeated across interactions, shaping the future deployment of LLMs and personas. Although such mechanisms are now common, how repeated selection shapes the distribution of LLM populations remains an open question. Does repeated selection drive the population toward concentration, and under what conditions can diversity be maintained? To answer this question, we propose an analytical framework that builds on evolutionary dynamics to study the evolution of trait distributions in an LLM population under repeated selection. With our framework, we identify three regimes: coexistence, specialization, and concentration. The emergence of each regime is governed by selection strength, context-aware routing, and diversity support. Our framework also predicts that a population may appear diverse but remain locally unstable. To validate our framework, we design an AI-native social platform with a feed, where LLM agents generate posts, interact through likes and replies, and receive more exposure when they attract more reactions. The experimental results reproduce the three predicted regimes as well as the predicted local instability of diverse populations. We also show that our framework forecasts the loss of diversity from early fluctuations. Code and data are available at https://github.com/phys-ai/llm-ecosystem-selection.",
+    "ai_reason": "分析用户选择与参与如何塑造LLM生态",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "智能体/Agent",
+      "推荐算法",
+      "人机交互"
+    ],
+    "authors": [
+      "Maya Okawa"
+    ],
+    "authors_full": [
+      {
+        "name": "Maya Okawa"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-02",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 40433,
+    "ingested_at": "2026-12-04T02:46:54.100683",
+    "issue": null,
+    "journal": "arXiv:cs.MA",
+    "pdf_url": "https://arxiv.org/pdf/2612.03445v1",
+    "scored_at": "2026-12-04T02:47:32.274602",
+    "title": "How Selection Shapes Diversity in LLM Ecosystems",
+    "title_zh": null,
+    "tldr": "基于演化动力学建立重复选择下LLM种群性状分布的分析框架，识别共存、专门化和集中三种状态，并由选择强度、情境感知路由及多样性支持决定。AI原生社交平台实验复现三种状态，同时表明表面多样性可能存在局部不稳定性。",
+    "topic_tags": [
+      "AI生态",
+      "模型路由",
+      "多样性",
+      "在线社区"
+    ],
+    "url": "https://arxiv.org/abs/2612.03445v1",
     "volume": null,
     "year": 2026
   },
@@ -63906,6 +64205,61 @@
     "year": 2023
   },
   {
+    "abstract": null,
+    "ai_reason": "AI客服用户非使用行为与动机研究",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "AI 客服",
+      "对话式 AI",
+      "AI 助手",
+      "信任"
+    ],
+    "authors": [
+      "Junchen Yao",
+      "Dongqi Yan",
+      "Hongzhong Zhang"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Junchen Yao",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Dongqi Yan",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Hongzhong Zhang",
+        "orcid": null
+      }
+    ],
+    "cited_by": 1,
+    "date": "2026-01",
+    "doi": "10.1016/j.chb.2025.108793",
+    "domain_score": 5.0,
+    "id": 40285,
+    "ingested_at": "2026-12-02T23:37:59.519583",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-04T02:48:12.460613",
+    "title": "Beyond the dichotomy of use and Not-Use: Forms and motivations of user non-use behaviors toward AI customer service",
+    "title_zh": "超越使用与不使用的二分法：用户对AI客服的非使用行为形态与动机",
+    "tldr": "将AI客服的“不使用”拆分为抵制、延迟、绕开等多种行为，考察信任、隐私、便利性、控制感及既有习惯等动机。研究强调不使用并非单一拒绝，识别具体行为类型及其成因有助于优化AI客服设计。",
+    "topic_tags": [
+      "AI 客服",
+      "AI 拒绝",
+      "消费者行为",
+      "服务体验"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2025.108793",
+    "volume": "174",
+    "year": 2026
+  },
+  {
     "abstract": "Does human–AI collaboration necessarily heighten employees’ concerns for information privacy? Drawing on cognitive appraisal theory, this study challenges deterministic accounts of AI and privacy by proposing a dual-appraisal mechanism. Using a mixed-methods design (time-lagged survey and interviews), we show that human–AI collaboration simultaneously activates challenge and hindrance appraisals, producing divergent privacy responses. Challenge appraisals lead employees to interpret data practices as enabling performance and development, thereby reducing concern for information privacy. In contrast, hindrance appraisals frame AI as surveillance-oriented and autonomy-reducing, increasing privacy concerns. Importantly, AI intrusiveness weakens the challenge–privacy link while strengthening the hindrance–privacy pathway. Overall, the study develops a process-based model of workplace privacy, offering implications for responsible AI design and demonstrating that privacy concerns are cognitively constructed through appraisal dynamics rather than technological features.",
     "ai_reason": "核心AI议题+混合方法用户研究(调查+访谈)",
     "ai_score": 5.0,
@@ -65716,6 +66070,71 @@
     "url": "https://doi.org/10.1016/j.chb.2023.107987",
     "volume": "150",
     "year": 2024
+  },
+  {
+    "abstract": null,
+    "ai_reason": "以LLM复现移民公众意见实验",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "GenAI"
+    ],
+    "authors": [
+      "Yajing Chen",
+      "Ming Lei",
+      "Zhanyu Liu",
+      "Man Tang",
+      "Jie She"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Yajing Chen",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Ming Lei",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Zhanyu Liu",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Man Tang",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Jie She",
+        "orcid": "https://orcid.org/0000-0002-9475-0536"
+      }
+    ],
+    "cited_by": 1,
+    "date": "2026-08",
+    "doi": "10.1016/j.chb.2026.108967",
+    "domain_score": 3.0,
+    "id": 40286,
+    "ingested_at": "2026-12-02T23:37:59.540911",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-04T02:48:12.458775",
+    "title": "Can AI reflect public opinion? Evidence from replicating Hainmueller and Hopkins’ immigration experiment with LLMs",
+    "title_zh": null,
+    "tldr": "以LLM复刻Hainmueller与Hopkins的移民偏好实验，通过比较模型生成的政策偏好与真人实验结果，检验AI能否反映公众意见及其潜在偏差。",
+    "topic_tags": [
+      "公众意见",
+      "移民态度",
+      "实验法",
+      "社会心理学"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2026.108967",
+    "volume": "181",
+    "year": 2026
   },
   {
     "abstract": null,
@@ -70715,6 +71134,78 @@
     ],
     "url": "https://doi.org/10.1093/jcr/ucag033",
     "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": null,
+    "ai_reason": "研究人类识别AI社交机器人",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "社交机器人",
+      "AI 内容检测",
+      "人机交互",
+      "智能体/Agent"
+    ],
+    "authors": [
+      "C.J. Saucier",
+      "M. Wack",
+      "D. Linvill",
+      "A. Okoronkwo",
+      "G. Tatineni"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "C.J. Saucier",
+        "orcid": "https://orcid.org/0000-0002-0408-2782"
+      },
+      {
+        "affiliation": [],
+        "name": "M. Wack",
+        "orcid": "https://orcid.org/0000-0002-7769-5993"
+      },
+      {
+        "affiliation": [],
+        "name": "D. Linvill",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "A. Okoronkwo",
+        "orcid": "https://orcid.org/0009-0009-7297-000X"
+      },
+      {
+        "affiliation": [],
+        "name": "G. Tatineni",
+        "orcid": "https://orcid.org/0009-0000-3252-6128"
+      },
+      {
+        "affiliation": [],
+        "name": "A. Sezgin",
+        "orcid": "https://orcid.org/0009-0000-7860-0530"
+      }
+    ],
+    "cited_by": 2,
+    "date": "2026-04",
+    "doi": "10.1016/j.chb.2025.108881",
+    "domain_score": 4.0,
+    "id": 40182,
+    "ingested_at": "2026-12-01T18:23:09.526548",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-04T02:48:12.459648",
+    "title": "Content camouflage: How diversified posting patterns influence human detection of AI-enabled social bots",
+    "title_zh": "内容伪装：多样化发帖模式如何影响人类识别AI赋能社交机器人",
+    "tldr": "以多样化发帖模式为切入点，考察社交平台用户识别AI社交机器人的表现，聚焦内容伪装及机器人规避检测的可能性。结果提示，行为模式差异会削弱人工辨识，需将内容与活动多样性纳入机器人检测及平台治理。",
+    "topic_tags": [
+      "在线社区",
+      "人机交互(HCI)",
+      "AI 治理",
+      "内容伪装"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2025.108881",
+    "volume": "177",
     "year": 2026
   },
   {
@@ -86392,6 +86883,63 @@
     "year": 2026
   },
   {
+    "abstract": "Artificial intelligence (AI)-powered service robots are transforming service encounters, yet it remains unclear when the role a robot occupies shapes consumer behavior and when it ceases to matter. This research examines how service type (experience vs. credence) and service robot role (assisting vs. replacement) interact to influence consumer behavioral responses, focusing on when this role effect emerges and why. Across a multi-method series of studies, we use real-world customer choice data in banking, observed email-provision behavior, eye-tracking, willingness-to-pay measures, and online experiments. Consistent with prior research, consumers in credence services respond more favorably to assisting than replacement robots, whereas robot role does not significantly influence behavioral responses in experience services. Importantly, this effect attenuates when consumers attribute higher experience-related mind perception to robots or when robots are equipped with AI personalization. Perceived competence, as a role-contingent inference shaped by evaluation uncertainty, explains both why the role effect emerges and why it attenuates under these conditions. By incorporating observed behaviors alongside reported intentions, this research offers theoretical and practical insights for service providers and robot developers seeking to optimize service robot deployment across contexts.",
+    "ai_reason": "核心研究AI服务机器人及消费者行为反应",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "服务机器人",
+      "个性化 AI",
+      "人机交互"
+    ],
+    "authors": [
+      "Qi Yao",
+      "Liangjun Peng",
+      "Wenkai Zhou"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Qi Yao",
+        "orcid": null,
+        "position": "first"
+      },
+      {
+        "affiliation": [],
+        "name": "Liangjun Peng",
+        "orcid": null,
+        "position": "middle"
+      },
+      {
+        "affiliation": [],
+        "name": "Wenkai Zhou",
+        "orcid": null,
+        "position": "last"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-30",
+    "doi": "10.1177/10949968261513673",
+    "domain_score": 5.0,
+    "id": 40219,
+    "ingested_at": "2026-12-01T18:23:10.394805",
+    "issue": null,
+    "journal": "JIM",
+    "pdf_url": null,
+    "scored_at": "2026-12-04T02:48:05.365133",
+    "title": "EXPRESS: Service Robot Roles and Service Types: A Multi-method Investigation of Consumer Behavioral Responses",
+    "title_zh": "EXPRESS：服务机器人角色与服务类型：消费者行为反应的多方法考察",
+    "tldr": "融合银行真实选择数据、邮件行为、眼动、支付意愿与在线实验，检验体验型/信任型服务和协助/替代机器人角色对消费者反应的影响。机器人角色仅在信任型服务中显著影响评价；机器心智与AI个性化会削弱该效应，能力感知和评价不确定性解释其成因。",
+    "topic_tags": [
+      "消费者行为",
+      "服务体验",
+      "服务机器人",
+      "个性化"
+    ],
+    "url": "https://doi.org/10.1177/10949968261513673",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "Online scams are increasing rapidly and have become a pervasive feature of digital marketplaces, causing substantial harm to consumers. We conceptualize online scams as\n                    AI-driven malicious persuasion attempts\n                    and illustrate how AI makes their creation and execution easier (i.e.,\n                    simplicity\n                    ) while increasing their\n                    sophistication\n                    and\n                    scale\n                    . Taking an integrated persuasion knowledge and dynamic consumer vulnerability perspective, we further explain how consumer vulnerability can both increase susceptibility to malicious persuasion attempts and emerge or intensify as a consequence of victimization. To counter the resulting challenges, we argue that consumer empowerment is needed to complement regulation and self-regulation. Specifically, we focus on consumers’ ability to\n                    recognize\n                    and\n                    resist\n                    AI-driven malicious persuasion attempts,\n                    report\n                    victimization, and develop\n                    resilience\n                    through recovery and adaptation over time. We identify corresponding interventions and derive avenues for future research and public policy implications.",
     "ai_reason": "AI驱动诈骗为核心议题，消费者脆弱性/说服知识是CX核心",
     "ai_score": 5.0,
@@ -88427,6 +88975,75 @@
     "url": "https://doi.org/10.1145/2543921",
     "volume": "3",
     "year": 2014
+  },
+  {
+    "abstract": null,
+    "ai_reason": "聚焦推荐系统消费价值与食物选择",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "推荐算法",
+      "AI 推荐",
+      "个性化",
+      "决策支持"
+    ],
+    "authors": [
+      "Ronan de Kervenoael",
+      "Alexandre Schwob",
+      "Rajibul Hasan",
+      "Sara Kemari"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Department of Marketing, Rennes School of Business Rennes, France"
+        ],
+        "name": "Ronan de Kervenoael",
+        "orcid": "https://orcid.org/0000-0002-9970-5101"
+      },
+      {
+        "affiliation": [
+          "Department of Marketing, Excelia Business School, La Rochelle, France"
+        ],
+        "name": "Alexandre Schwob",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Department of Marketing, Maynooth University, Maynooth, Ireland"
+        ],
+        "name": "Rajibul Hasan",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Rennes School of Business Rennes, France"
+        ],
+        "name": "Sara Kemari",
+        "orcid": null
+      }
+    ],
+    "cited_by": 18,
+    "date": "2023-05-10",
+    "doi": "10.1080/0144929x.2023.2212088",
+    "domain_score": 4.0,
+    "id": 40194,
+    "ingested_at": "2026-12-01T18:23:09.789243",
+    "issue": "7",
+    "journal": "BIT",
+    "pdf_url": null,
+    "scored_at": "2026-12-04T02:48:09.153186",
+    "title": "Food choice and the epistemic value of the consumption of recommender systems: the case of Yuka’s perceived value in France",
+    "title_zh": "食品选择与推荐系统使用的认识论价值：以法国Yuka的感知价值为例",
+    "tldr": "以法国Yuka食品推荐应用为案例，分析用户借助推荐系统进行食物选择时获得的价值，区分决策支持与知识、确定性等认知收益。研究揭示，推荐服务不仅影响“选什么”，还可能改变用户对食品信息可信度及自身选择质量的认知。",
+    "topic_tags": [
+      "推荐系统",
+      "消费者行为",
+      "食物选择",
+      "用户体验(UX)"
+    ],
+    "url": "https://doi.org/10.1080/0144929x.2023.2212088",
+    "volume": "43",
+    "year": 2023
   },
   {
     "abstract": null,
@@ -104443,6 +105060,82 @@
     "url": "https://doi.org/10.1016/j.chb.2026.109047",
     "volume": "183",
     "year": 2026
+  },
+  {
+    "abstract": "ISIS (Intelligent Speech for Information Systems) is a trilingual spoken dialog system (SDS) for the stocks domain. It handles two dialects of Chinese (Cantonese and Putonghua) as well as English---the predominant languages in our region. The system supports spoken language queries regarding stock market information and simulated personal portfolios. The conversational interface is augmented with a screen display that can capture mouse-clicks as well as textual input by typing or stylus-writing. Real-time information is retrieved directly from a dedicated Reuters satellite feed. ISIS provides a system test-bed for our work in multilingual speech recognition and generation, speaker authentication, language understanding and dialog modeling. This article reports on our new explorations within the context of ISIS, including: (i) adaptivity to knowledge scope expansion; (ii) asynchronous human-computer interaction by task delegation to software agents; (iii) multi-threaded online interaction and offline delegation dialogs with interruptions for task switching.",
+    "ai_reason": "智能语音对话系统为核心，含交互界面",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "对话式 AI",
+      "语音识别",
+      "智能体/Agent",
+      "人机交互"
+    ],
+    "authors": [
+      "Helen Meng",
+      "P. C. Ching",
+      "Shuk Fong Chan",
+      "Yee Fong Wong",
+      "Cheong Chat Chan"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "The Chinese University of Hong Kong, Shatin, Hong Kong, China"
+        ],
+        "name": "Helen Meng",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "The Chinese University of Hong Kong, Shatin, Hong Kong, China"
+        ],
+        "name": "P. C. Ching",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "The Chinese University of Hong Kong, Shatin, Hong Kong, China"
+        ],
+        "name": "Shuk Fong Chan",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "The Chinese University of Hong Kong, Shatin, Hong Kong, China"
+        ],
+        "name": "Yee Fong Wong",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "The Chinese University of Hong Kong, Shatin, Hong Kong, China"
+        ],
+        "name": "Cheong Chat Chan",
+        "orcid": null
+      }
+    ],
+    "cited_by": 8,
+    "date": "2004-09",
+    "doi": "10.1145/1017494.1017497",
+    "domain_score": 3.0,
+    "id": 39537,
+    "ingested_at": "2026-11-21T09:08:22.385575",
+    "issue": "3",
+    "journal": "TOCHI",
+    "pdf_url": null,
+    "scored_at": "2026-12-04T02:49:03.089315",
+    "title": "ISIS",
+    "title_zh": "ISIS",
+    "tldr": "ISIS是面向股票信息与模拟个人投资组合的三语语音对话系统，支持粤语、普通话、英语及鼠标、键入和手写输入，并接入路透实时行情。系统探索知识范围扩展、软件智能体异步代办及支持打断的多线程任务切换交互。",
+    "topic_tags": [
+      "对话式 AI",
+      "多模态交互",
+      "人机协作"
+    ],
+    "url": "https://doi.org/10.1145/1017494.1017497",
+    "volume": "11",
+    "year": 2004
   },
   {
     "abstract": null,
@@ -126137,6 +126830,57 @@
     "url": "https://doi.org/10.1016/j.chb.2009.12.003",
     "volume": "26",
     "year": 2010
+  },
+  {
+    "abstract": null,
+    "ai_reason": "在线实验检验推荐系统信任",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "AI 推荐",
+      "推荐算法"
+    ],
+    "authors": [
+      "Marc Schewe",
+      "Štěpán Bahník"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Prague University of Economics and Business"
+        ],
+        "name": "Marc Schewe",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Prague University of Economics and Business"
+        ],
+        "name": "Štěpán Bahník",
+        "orcid": null
+      }
+    ],
+    "cited_by": 1,
+    "date": "2026-06-26",
+    "doi": "10.1080/0144929x.2026.2686167",
+    "domain_score": 5.0,
+    "id": 40373,
+    "ingested_at": "2026-12-04T02:46:50.674506",
+    "issue": null,
+    "journal": "BIT",
+    "pdf_url": null,
+    "scored_at": "2026-12-04T02:48:12.458991",
+    "title": "The effects of privacy policy presentation and length on trust in recommender systems: an online experiment",
+    "title_zh": null,
+    "tldr": "通过在线实验改变推荐系统隐私政策的呈现方式和篇幅，比较用户信任差异，检验隐私告知的可理解性、显著性与信任效应，为优化隐私政策设计提供依据。",
+    "topic_tags": [
+      "信任",
+      "隐私",
+      "推荐系统",
+      "在线实验"
+    ],
+    "url": "https://doi.org/10.1080/0144929x.2026.2686167",
+    "volume": null,
+    "year": 2026
   },
   {
     "abstract": "Conditionally-automated vehicles require drivers to remain hazard-aware while disengaged from driving and engaged in non-driving related tasks (NDRTs), yet conventional visual warning interfaces do not fully address this attentional conflict. While psychological research demonstrates social cues are processed more efficiently than visual information, this has not been evaluated for safety-critical warnings in conditionally-automated driving. This paper presents the first empirical investigation into using a virtual agent to indicate danger and aid situational awareness while driver perform a NDRT. Across two experiments, hazard prediction ability was assessed with either a visual cue or virtual agent cueing danger. When including an attention-capturing element, both visual and social cue types mitigated driver distraction, maintaining hazard prediction comparable with undistracted driving. These findings demonstrate that virtual agents can be as effective as conventional visual cues in aiding situational awareness in safety-critical conditionally-automated driving contexts, offering design insights for in-vehicle attentional displays supporting driver awareness.",

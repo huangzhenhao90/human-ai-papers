@@ -1,0 +1,83 @@
+{
+  "abstract": "Job-person matching is a core component of recruitment platforms. Large language models (LLMs) judge semantics better, yet deploying them here is difficult: online pipelines bound latency and concurrency, API and self-hosted inference costs scale with volume, and long chain-of-thought (CoT) tightens both. We study two scenarios and a low-cost path: resume screening must return a verdict in one minute, replacing a per-call external API with a self-hosted model; ad-invitation ranking must consume all JD-resume pairs in about ten minutes, so any slowdown misses the window. They leave one feasible region: a single small model with no-CoT inference.   We build on Qwen3-4B and organize JD dimension extraction, dimension-level matching, and overall matching into a capability ladder, with independent samples and one distillation pipeline for two-stage training: an SFT cold start followed by GSPO-based reinforcement learning (RL). On stratified evaluation sets (4,388/3,587/4,093), SFT (E9) raises the exact-match rate of both structured tasks from 23.0/14.2 to 72.4/59.8, and RL4 further to 88.4/64.1; overall matching stays near 0.64. Dimension extraction exceeds Qwen3.7-Max and DeepSeek-V4-Pro, dimension-level matching trails them by 3.6-7.8 pp yet beats Qwen3.7-Plus and DeepSeek-V4-Flash, and overall matching trades wins and losses with all four. RL gains shrink with reward verifiability: largest on extraction; on noisy semantic judgment, SFT must come first, with RL as conditional refinement.   Online experiments yield two re-ranking rules: the LLM re-ranking increment concentrates in a pCVR band, where in-band weighting helps, with limited cross-band gain; after rollout by job family, HR positive feedback rises in soft-semantic families and falls in hard-skill families, canceling out globally. LLM intervention in re-ranking should thus be opened by band and job family, not at full volume.",
+  "ai_type_tags": [
+    "LLM",
+    "SFT",
+    "强化学习",
+    "AI招聘"
+  ],
+  "arxiv_id": "2612.04106",
+  "authors": [
+    "Fuyuan Zhang",
+    "Xiaodong Zhong",
+    "Huabi Liang",
+    "Ping Lu",
+    "Guirong Xu"
+  ],
+  "authors_full": [
+    {
+      "name": "Fuyuan Zhang"
+    },
+    {
+      "name": "Xiaodong Zhong"
+    },
+    {
+      "name": "Huabi Liang"
+    },
+    {
+      "name": "Ping Lu"
+    },
+    {
+      "name": "Guirong Xu"
+    },
+    {
+      "name": "Hengyuan Cao"
+    },
+    {
+      "name": "Hui Zhang"
+    },
+    {
+      "name": "Haidong Wang"
+    },
+    {
+      "name": "Xiaohua Luo"
+    }
+  ],
+  "channel_profiles": {
+    "ob": {
+      "ai_reason": "核心开发招聘人岗匹配语言模型",
+      "ai_score": 5.0,
+      "domain_score": 5.0,
+      "tldr": "面向招聘平台低成本、低延迟的人才匹配，构建基于Qwen3-4B的多任务能力阶梯，以蒸馏串联岗位维度提取、维度匹配和总体匹配，采用SFT冷启动后接GSPO强化学习。SFT与RL显著提升结构化任务，RL在可验证奖励上收益最大；噪声语义判断需SFT先行，总体匹配率约0.64。",
+      "topic_tags": [
+        "招聘",
+        "HR",
+        "人才匹配",
+        "推荐系统"
+      ]
+    }
+  },
+  "channels": [
+    "ob"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-02",
+  "doi": null,
+  "id": "p_xsG8UJWLD8H0C6Jl",
+  "issue": null,
+  "journal": "arXiv:cs.CL",
+  "pdf_url": "https://arxiv.org/pdf/2612.04106v1",
+  "source_refs": [
+    {
+      "channel": "ob",
+      "legacy_id": 86083,
+      "revision": "4fee96d72e7619fd6f8e6c4688e61ee27f19b1c7"
+    }
+  ],
+  "title": "Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning",
+  "title_zh": null,
+  "unified_ingested_at": "2026-12-04T02:56:42.368966Z",
+  "url": "https://arxiv.org/abs/2612.04106v1",
+  "volume": null,
+  "year": 2026
+}

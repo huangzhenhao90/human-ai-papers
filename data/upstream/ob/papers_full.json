@@ -73548,6 +73548,241 @@
     "year": 2026
   },
   {
+    "abstract": "Job-person matching is a core component of recruitment platforms. Large language models (LLMs) judge semantics better, yet deploying them here is difficult: online pipelines bound latency and concurrency, API and self-hosted inference costs scale with volume, and long chain-of-thought (CoT) tightens both. We study two scenarios and a low-cost path: resume screening must return a verdict in one minute, replacing a per-call external API with a self-hosted model; ad-invitation ranking must consume all JD-resume pairs in about ten minutes, so any slowdown misses the window. They leave one feasible region: a single small model with no-CoT inference.   We build on Qwen3-4B and organize JD dimension extraction, dimension-level matching, and overall matching into a capability ladder, with independent samples and one distillation pipeline for two-stage training: an SFT cold start followed by GSPO-based reinforcement learning (RL). On stratified evaluation sets (4,388/3,587/4,093), SFT (E9) raises the exact-match rate of both structured tasks from 23.0/14.2 to 72.4/59.8, and RL4 further to 88.4/64.1; overall matching stays near 0.64. Dimension extraction exceeds Qwen3.7-Max and DeepSeek-V4-Pro, dimension-level matching trails them by 3.6-7.8 pp yet beats Qwen3.7-Plus and DeepSeek-V4-Flash, and overall matching trades wins and losses with all four. RL gains shrink with reward verifiability: largest on extraction; on noisy semantic judgment, SFT must come first, with RL as conditional refinement.   Online experiments yield two re-ranking rules: the LLM re-ranking increment concentrates in a pCVR band, where in-band weighting helps, with limited cross-band gain; after rollout by job family, HR positive feedback rises in soft-semantic families and falls in hard-skill families, canceling out globally. LLM intervention in re-ranking should thus be opened by band and job family, not at full volume.",
+    "ai_reason": "核心开发招聘人岗匹配语言模型",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "SFT",
+      "强化学习",
+      "AI招聘"
+    ],
+    "authors": [
+      "Fuyuan Zhang",
+      "Xiaodong Zhong",
+      "Huabi Liang",
+      "Ping Lu",
+      "Guirong Xu"
+    ],
+    "authors_full": [
+      {
+        "name": "Fuyuan Zhang"
+      },
+      {
+        "name": "Xiaodong Zhong"
+      },
+      {
+        "name": "Huabi Liang"
+      },
+      {
+        "name": "Ping Lu"
+      },
+      {
+        "name": "Guirong Xu"
+      },
+      {
+        "name": "Hengyuan Cao"
+      },
+      {
+        "name": "Hui Zhang"
+      },
+      {
+        "name": "Haidong Wang"
+      },
+      {
+        "name": "Xiaohua Luo"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-02",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 86083,
+    "ingested_at": "2026-12-04T02:53:08.874972",
+    "issue": null,
+    "journal": "arXiv:cs.CL",
+    "pdf_url": "https://arxiv.org/pdf/2612.04106v1",
+    "scored_at": "2026-12-04T02:53:33.744506",
+    "title": "Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning",
+    "title_zh": null,
+    "tldr": "面向招聘平台低成本、低延迟的人才匹配，构建基于Qwen3-4B的多任务能力阶梯，以蒸馏串联岗位维度提取、维度匹配和总体匹配，采用SFT冷启动后接GSPO强化学习。SFT与RL显著提升结构化任务，RL在可验证奖励上收益最大；噪声语义判断需SFT先行，总体匹配率约0.64。",
+    "topic_tags": [
+      "招聘",
+      "HR",
+      "人才匹配",
+      "推荐系统"
+    ],
+    "url": "https://arxiv.org/abs/2612.04106v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "If a hiring algorithm rejects your job application, does the company owe you an explanation? For almost a decade, scholars debated whether the General Data Protection Regulation (GDPR) grants such a right. In its landmark ruling Dun & Bradstreet Austria (C-203/22), the Court of Justice of the European Union confirmed that the GDPR provides a right to explanation of decisions based solely on automated decision-making. Still, it remains an open question whether explainable artificial intelligence (XAI) methods from machine learning can actually meet the Court's standards. To address this, we derive four requirements from the judgment: an explanation must (1) concern the individual decision, (2) reveal the logic actually applied to the person's data, (3) be intelligible to them, and (4) enable them to contest the outcome. Using worked examples of individual decisions, we argue that widely used and promising local post-hoc explanations can meet these requirements for simple models but not for complex ones. There, explanations become unfaithful to the model and are hard to interpret for non-experts, and some grounds for contesting a decision are not visible in any explanation. As a practical consequence, the Court's standard can be reliably met only by simple models. Where complex models are used nonetheless, XAI methods need to be complemented by additional information and more targeted procedures, including a clarification of what contestation entails.",
+    "ai_reason": "检验XAI能否满足招聘算法解释义务",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "可解释 AI",
+      "机器学习",
+      "算法决策",
+      "AI招聘"
+    ],
+    "authors": [
+      "Mara Seyfert",
+      "Vongai Mitchell Makuwaza",
+      "Gunnar König",
+      "Timo Freiesleben",
+      "Emmanouil Bougiakiotis"
+    ],
+    "authors_full": [
+      {
+        "name": "Mara Seyfert"
+      },
+      {
+        "name": "Vongai Mitchell Makuwaza"
+      },
+      {
+        "name": "Gunnar König"
+      },
+      {
+        "name": "Timo Freiesleben"
+      },
+      {
+        "name": "Emmanouil Bougiakiotis"
+      },
+      {
+        "name": "Michèle Finck"
+      },
+      {
+        "name": "Ulrike von Luxburg"
+      },
+      {
+        "name": "Kristof Meding"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-02",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 86084,
+    "ingested_at": "2026-12-04T02:53:08.875527",
+    "issue": null,
+    "journal": "arXiv:cs.LG",
+    "pdf_url": "https://arxiv.org/pdf/2612.04020v1",
+    "scored_at": "2026-12-04T02:53:33.744238",
+    "title": "When EU courts ask for explanations, is XAI fit for purpose?",
+    "title_zh": null,
+    "tldr": "依据欧盟法院判决，归纳自动化决策解释的四项要求：针对个人、揭示实际逻辑、可被理解且可申诉。案例分析显示，局部事后解释对简单模型可基本满足标准，对复杂模型则不忠实、难懂且遗漏争议依据；复杂系统仍需补充信息和针对性程序。",
+    "topic_tags": [
+      "招聘",
+      "算法决策",
+      "AI治理",
+      "隐私"
+    ],
+    "url": "https://arxiv.org/abs/2612.04020v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "AI enables employers to digitise workers' skills and physical traits and train systems that can reproduce them and replace the workers who supplied the data. When may employers direct workers to cooperate in AI training, and what remedies are available if the direction is unlawful? Drawing primarily on Japanese labour and civil law, this article identifies a worker's interest, termed the \"interest in not being learned by AI\", in avoiding employment loss, skill devaluation, and diminished labour-market competitiveness. It develops a two-stage framework: the direction must have a contractual basis and, if such authority exists, its exercise must not constitute an abuse of rights. The abuse-of-rights assessment is structured through a primary matrix comparing the employer's investment in the acquisition or development of the relevant skills, or in enhancing the economic value of the relevant traits, with the worker's own contribution, supplemented by a second matrix comparing the degree of worker cooperation required for digitisation with the seriousness of the resulting disadvantage. The article further examines whether machine unlearning can constitute legal restoration where workers' data obtained or used under an invalid managerial direction have already influenced a trained model. It argues that, although exact unlearning and machine unlearning informed by differential privacy assess unlearning by comparison with a model trained without the data to be forgotten, legal restoration need not be confined to such an approach. A behaviourally evaluated post-unlearning model may constitute restoration where its residual capacity to reproduce the worker's skills or traits no longer creates economic risk above a legally acceptable threshold, while whether that state can actually be required is a separate question of impossibility of performance in light of technical and economic constraints.",
+    "ai_reason": "聚焦雇佣者用员工数据训练AI",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "机器学习",
+      "机器遗忘",
+      "AI治理"
+    ],
+    "authors": [
+      "Yuki Okamura",
+      "Tomoya Yamashita",
+      "Miho Ikeda",
+      "Masanobu Kii"
+    ],
+    "authors_full": [
+      {
+        "name": "Yuki Okamura"
+      },
+      {
+        "name": "Tomoya Yamashita"
+      },
+      {
+        "name": "Miho Ikeda"
+      },
+      {
+        "name": "Masanobu Kii"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-02",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 86085,
+    "ingested_at": "2026-12-04T02:53:08.876029",
+    "issue": null,
+    "journal": "arXiv:cs.CY",
+    "pdf_url": "https://arxiv.org/pdf/2612.03035v1",
+    "scored_at": "2026-12-04T02:53:33.743943",
+    "title": "Can Employers Train AI on Workers' Skills and Physical Traits? Insights from Japanese Law on Managerial Prerogative, Restoration, and Machine Unlearning",
+    "title_zh": null,
+    "tldr": "基于日本劳动法与民法，分析雇主何时可要求员工提供职业技能和身体特征以训练AI，以及违法指令如何救济。提出“合同授权＋权利滥用”两阶段框架，通过贡献与配合度矩阵判断滥权；确认员工享有免于被AI学习的利益，并探讨机器遗忘作为模型恢复手段的可行性。",
+    "topic_tags": [
+      "劳动法",
+      "员工权益",
+      "AI伦理",
+      "隐私"
+    ],
+    "url": "https://arxiv.org/abs/2612.03035v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Organizations train \"AI champions\" expecting their tools to spread across routine work, yet uptake stalls. We ask where spread stalls from tool creation to colleague execution, and what bounds such experiments. In AI-Champ-MAS -- an LLM simulation inspired by a South Korean public-sector AI champion program, with no real-program data or policy evaluation -- employees in three agencies and two external alumni handle verified tasks. Each agent chooses whether to work manually, write and test Python tools, publish to catalogues, message peers, or adopt peer code, unrewarded. Because agents already code as novices, training's skill gains lie outside the model. Across an exploratory study and two prespecified high-workload tests (the second giving alumni queues and adding a workshop, hub-leader role, and metadata exchanges without protected diffusion time or incentives), spread stalled upstream at building own-agency tools and direct handover, not refusal -- a hypothesis about human organizations, not a finding. Exploratory reuse was zero without direct handover; colleague reuse of champion-built tools stayed rare and inconclusive (not evidence of no effect), with exchange attendance below benchmarks and zero cross-agency reach to non-champions. The sole significant rise, cross-agency reuse, ran descriptively through alumnus tools attached to guest lectures, an inherited, partly prompted channel. Logged rationales show working champion tools mostly stopped at passive listings, non-reused deliveries arrived late, and training time was not durably recovered over $48$ periods in most matched pairs. We codify six design boundaries and fix four field hypotheses (handover, authoring, training cost, evaluation horizon) with survey indicators before data collection.",
+    "ai_reason": "用LLM智能体研究组织内AI工具扩散",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "智能体",
+      "人机协作"
+    ],
+    "authors": [
+      "Wooyoung Kim",
+      "Jui Park",
+      "Hosang Shin"
+    ],
+    "authors_full": [
+      {
+        "name": "Wooyoung Kim"
+      },
+      {
+        "name": "Jui Park"
+      },
+      {
+        "name": "Hosang Shin"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-01",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 86089,
+    "ingested_at": "2026-12-04T02:53:08.878055",
+    "issue": null,
+    "journal": "arXiv:cs.CY",
+    "pdf_url": "https://arxiv.org/pdf/2612.02884v1",
+    "scored_at": "2026-12-04T02:53:33.745777",
+    "title": "Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by a South Korean Public-Sector AI Champion Program",
+    "title_zh": "能力型智能体与黏性工具：韩国公共部门AI领航计划中的LLM工具扩散实验",
+    "tldr": "以韩国公共部门AI冠军计划为灵感，用LLM智能体模拟三家机构及校友的工具扩散。探索实验和两项预设高负荷测试显示，扩散主要卡在自制工具与直接交接，而非拒绝；被动上架难促成复用，继承性、部分提示的渠道才出现跨机构复用。",
+    "topic_tags": [
+      "组织学习",
+      "知识管理",
+      "培训",
+      "创新扩散"
+    ],
+    "url": "https://arxiv.org/abs/2612.02884v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": null,
     "ai_reason": "用AI分析AMJ期刊运营，AI是核心议题",
     "ai_score": 5.0,
@@ -87831,6 +88066,72 @@
   },
   {
     "abstract": null,
+    "ai_reason": "比较AI聊天机器人与人类任务伙伴",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "聊天机器人",
+      "人机交互",
+      "人机协作"
+    ],
+    "authors": [
+      "Luke K. Fryer",
+      "Mary Ainley",
+      "Andrew Thompson",
+      "Aaron Gibson",
+      "Zelinda Sherlock"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Luke K. Fryer",
+        "orcid": "https://orcid.org/0000-0001-6250-5950"
+      },
+      {
+        "affiliation": [],
+        "name": "Mary Ainley",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Andrew Thompson",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Aaron Gibson",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Zelinda Sherlock",
+        "orcid": null
+      }
+    ],
+    "cited_by": 345,
+    "date": "2017-10",
+    "doi": "10.1016/j.chb.2017.05.045",
+    "domain_score": 3.0,
+    "id": 52731,
+    "ingested_at": "2026-08-12T04:23:51.079500",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-04T02:54:18.348770",
+    "title": "Stimulating and sustaining interest in a language course: An experimental comparison of Chatbot and Human task partners",
+    "title_zh": "激发并维持语言课程兴趣：Chatbot与人类任务伙伴的实验比较",
+    "tldr": "在语言课程中设置聊天机器人与人类两类任务伙伴，通过实验比较二者激发和维持学习兴趣的效果及学习体验；无摘要，尚不能判断哪种伙伴更有效。",
+    "topic_tags": [
+      "教育",
+      "学习动机",
+      "学习体验",
+      "任务设计"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2017.05.045",
+    "volume": "75",
+    "year": 2017
+  },
+  {
+    "abstract": null,
     "ai_reason": "AI导师教育干预，核心AI议题",
     "ai_score": 5.0,
     "ai_type_tags": [
@@ -98601,6 +98902,59 @@
   },
   {
     "abstract": null,
+    "ai_reason": "以神经网络预测CRM采用，AI非主题",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "神经网络",
+      "机器学习",
+      "预测分析"
+    ],
+    "authors": [
+      "Ali Ahani",
+      "Nor Zairah Ab. Rahim",
+      "Mehrbakhsh Nilashi"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Ali Ahani",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Nor Zairah Ab. Rahim",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Mehrbakhsh Nilashi",
+        "orcid": "https://orcid.org/0000-0003-0099-8299"
+      }
+    ],
+    "cited_by": 184,
+    "date": "2017-10",
+    "doi": "10.1016/j.chb.2017.05.032",
+    "domain_score": 5.0,
+    "id": 55572,
+    "ingested_at": "2026-08-15T03:06:18.252872",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-04T02:54:03.517147",
+    "title": "Forecasting social CRM adoption in SMEs: A combined SEM-neural network method",
+    "title_zh": "中小企业社交CRM采用情况预测：SEM-神经网络组合方法",
+    "tldr": "针对中小企业社交CRM采纳，构建结合结构方程模型与神经网络的预测方法，考察其预测表现；因无摘要，具体预测变量、精度及模型优势尚不明确。",
+    "topic_tags": [
+      "营销",
+      "中小企业",
+      "技术采纳"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2017.05.032",
+    "volume": "75",
+    "year": 2017
+  },
+  {
+    "abstract": null,
     "ai_reason": "ScamGen用LLM/NLP生成语料分析诈骗",
     "ai_score": 5.0,
     "ai_type_tags": [
@@ -108859,6 +109213,100 @@
       "心理距离"
     ],
     "url": "https://doi.org/10.1016/j.chb.2026.109286",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": null,
+    "ai_reason": "核心研究教育智能体及学习效果",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "教学智能体",
+      "人机交互"
+    ],
+    "authors": [
+      "George Veletsianos"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "George Veletsianos",
+        "orcid": null
+      }
+    ],
+    "cited_by": 53,
+    "date": "2012-01",
+    "doi": "10.1016/j.chb.2011.09.010",
+    "domain_score": 3.0,
+    "id": 86002,
+    "ingested_at": "2026-12-04T02:52:54.253883",
+    "issue": "1",
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-04T02:53:44.471923",
+    "title": "How do learners respond to pedagogical agents that deliver social-oriented non-task messages? Impact on student learning, perceptions, and experiences",
+    "title_zh": "学习者如何回应传递社交导向非任务信息的教学智能体：对学生学习、感知与体验的影响",
+    "tldr": "以学习者为对象，考察教学智能体传递社交性非任务消息后对学习结果、认知感知与学习体验的影响；因无摘要，无法判断效应方向及显著性。",
+    "topic_tags": [
+      "教育",
+      "人机交互",
+      "学习体验",
+      "社会互动"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2011.09.010",
+    "volume": "28",
+    "year": 2012
+  },
+  {
+    "abstract": null,
+    "ai_reason": "核心考察性别化AI建议及行为反应",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "推荐系统",
+      "算法决策",
+      "公平性"
+    ],
+    "authors": [
+      "Ziyang Li",
+      "Jialei Zhang",
+      "Yan Wang"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Ziyang Li",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Jialei Zhang",
+        "orcid": "https://orcid.org/0009-0004-9531-4770"
+      },
+      {
+        "affiliation": [],
+        "name": "Yan Wang",
+        "orcid": "https://orcid.org/0000-0001-8148-2459"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12",
+    "doi": "10.1016/j.chb.2026.109283",
+    "domain_score": 5.0,
+    "id": 86014,
+    "ingested_at": "2026-12-04T02:52:54.459317",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-04T02:53:35.803240",
+    "title": "Congruity or Violation: Reactions to Recommendations by Gendered Artificial Intelligence",
+    "title_zh": "一致还是违背：对性别化人工智能建议的反应",
+    "tldr": "依据题名推断，研究比较用户对符合或违背性别角色预期的AI推荐的反应，以一致性或刻板印象违背性为核心视角；因未提供摘要，具体实验设计、样本及结果方向无法可靠判断。",
+    "topic_tags": [
+      "消费者行为",
+      "偏见",
+      "人机交互"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2026.109283",
     "volume": null,
     "year": 2026
   },
@@ -131166,6 +131614,57 @@
     "year": 2020
   },
   {
+    "abstract": "AbstractThe amount of digital text available for analysis by consumer researchers has risen dramatically. Consumer discussions on the internet, product reviews, and digital archives of news articles and press releases are just a few potential sources for insights about consumer attitudes, interaction, and culture. Drawing from linguistic theory and methods, this article presents an overview of automated text analysis, providing integration of linguistic theory with constructs commonly used in consumer research, guidance for choosing amongst methods, and advice for resolving sampling and statistical issues unique to text analysis. We argue that although automated text analysis cannot be used to study all phenomena, it is a useful tool for examining patterns in text that neither researchers nor consumers can detect unaided. Text analysis can be used to examine psychological and sociological constructs in consumer-produced digital text by enabling discovery or by providing ecological validity.",
+    "ai_reason": "自动文本分析为核心，属消费者AI应用",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "自然语言处理",
+      "机器学习",
+      "自动化文本分析"
+    ],
+    "authors": [
+      "Ashlee Humphreys",
+      "Rebecca Jen-Hui Wang"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Medill School of Journalism, Media, and Integrated Marketing Communications, Northwestern University, MTC 3-109, 1870 Campus Drive, Evanston, IL 60208"
+        ],
+        "name": "Ashlee Humphreys",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Lehigh University, 621 Taylor Street, Bethlehem, PA 18015"
+        ],
+        "name": "Rebecca Jen-Hui Wang",
+        "orcid": null
+      }
+    ],
+    "cited_by": 531,
+    "date": "2017-09-29",
+    "doi": "10.1093/jcr/ucx104",
+    "domain_score": 5.0,
+    "id": 46030,
+    "ingested_at": "2026-08-12T04:21:07.744773",
+    "issue": "6",
+    "journal": "JCR",
+    "pdf_url": null,
+    "scored_at": "2026-12-04T02:54:22.570844",
+    "title": "Automated Text Analysis for Consumer Research",
+    "title_zh": "面向消费者研究的自动化文本分析",
+    "tldr": "面向消费者研究中海量数字文本难以人工分析的问题，融合语言学理论与消费者研究构念，梳理文本分析方法选择及抽样、统计难题。自动化文本分析虽不适用于所有现象，但可识别消费者与研究者难以凭直觉发现的文本模式，并支持发现心理与社会构念及提升生态效度。",
+    "topic_tags": [
+      "消费者行为",
+      "营销",
+      "数字文本分析"
+    ],
+    "url": "https://doi.org/10.1093/jcr/ucx104",
+    "volume": "44",
+    "year": 2017
+  },
+  {
     "abstract": "Abstract\n               Some cultural products (e.g., books and movies) catch on and become popular, while others fail. Why? While some have argued that success is unpredictable, we suggest that period-to-period shifts in sentiment—what we term sentiment volatility—enhance engagement. Automated sentiment analysis of over 4,000 movies demonstrates that more volatile movies are evaluated more positively. Consistent with the notion that sentiment volatility makes experiences more stimulating, the effect is stronger in genres where evaluations are more likely to be driven stimulation (i.e., thrillers rather than romance). Further, analysis of over 30,000 online articles demonstrate that people are more likely to continue reading more volatile articles. By manipulating sentiment volatility in follow-up experiments, we underscore its causal impact on evaluations, and provide evidence for the role of stimulation in these effects. Taken together, the results shed light on what drives engagement, the time dynamics of sentiment, and cultural analytics or why some cultural items are more successful.",
     "ai_reason": "以自动情感分析测量波动，AI仅为方法",
     "ai_score": 3.0,
@@ -138157,6 +138656,64 @@
       "伦理"
     ],
     "url": "https://doi.org/10.1111/joms.70145",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Abstract\n                  \n                    Digital technologies, such as artificial intelligence (AI), are increasingly transforming the human resource (HR) function. However, the HR technology literature has predominantly conceptualized digital transformation as technology adoption and its consequences, overlooking the capability‐building mechanisms through which it unfolds. In this systematic literature review (n = 175), we develop a conceptual framework that moves beyond linear accounts of digital transformation at the HR function level. First, we clarify the digital transformation construct through a continuum of (1) digitization of HR information, (2) digitalization of HR processes, and (3) full digital transformation of the HR operating model. We show that the literature predominantly addresses digitalization; documentation of full digital transformation is limited mainly to organizations designed digitally from the outset, offering little insight into how incumbent HR functions transform. Second, we theorize the underlying mechanisms by distinguishing between dynamic capabilities\n                    for\n                    and\n                    from\n                    digital transformation, and between digitally derived and enabling microfoundations. We argue that digital transformation does not reduce the need for dynamic capabilities but shifts their foundations towards the combination of digital and non‐digital microfoundations. These distinctions offer a template for studying digital transformation in other organizational functions and inform a future research agenda.",
+    "ai_reason": "综述数字技术驱动HR职能转型",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "人工智能"
+    ],
+    "authors": [
+      "Stefan Jooss",
+      "Thomas Garavan",
+      "Emma Parry"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "The University of Queensland"
+        ],
+        "name": "Stefan Jooss",
+        "orcid": "https://orcid.org/0000-0001-9054-4738"
+      },
+      {
+        "affiliation": [
+          "University College Cork"
+        ],
+        "name": "Thomas Garavan",
+        "orcid": "https://orcid.org/0000-0003-2696-7853"
+      },
+      {
+        "affiliation": [
+          "Cranfield University"
+        ],
+        "name": "Emma Parry",
+        "orcid": "https://orcid.org/0000-0003-4815-9996"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-02",
+    "doi": "10.1111/joms.70198",
+    "domain_score": 5.0,
+    "id": 86077,
+    "ingested_at": "2026-12-04T02:52:55.564043",
+    "issue": null,
+    "journal": "JMS",
+    "pdf_url": null,
+    "scored_at": "2026-12-04T02:53:33.745287",
+    "title": "Digital Transformation of the Human Resource Function: A Systematic Literature Review and Research Agenda",
+    "title_zh": "人力资源职能的数字化转型：系统文献综述与研究议程",
+    "tldr": "系统综述175项研究，剖析AI等数字技术如何重塑HR职能。框架区分信息数字化、流程数字化与运营模式全面转型，并指出转型依赖数字与非数字微基础的组合，而非削弱动态能力；现有研究偏重数字化，对存量组织全面转型关注不足。",
+    "topic_tags": [
+      "HR",
+      "组织变革",
+      "组织学习",
+      "数字化转型"
+    ],
+    "url": "https://doi.org/10.1111/joms.70198",
     "volume": null,
     "year": 2026
   },
