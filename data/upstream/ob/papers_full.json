@@ -73604,7 +73604,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.04106v1",
     "scored_at": "2026-12-04T02:53:33.744506",
     "title": "Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning",
-    "title_zh": null,
+    "title_zh": "面向工业岗位—人员匹配的小型语言模型多任务后训练：从SFT冷启动到强化学习",
     "tldr": "面向招聘平台低成本、低延迟的人才匹配，构建基于Qwen3-4B的多任务能力阶梯，以蒸馏串联岗位维度提取、维度匹配和总体匹配，采用SFT冷启动后接GSPO强化学习。SFT与RL显著提升结构化任务，RL在可验证奖励上收益最大；噪声语义判断需SFT先行，总体匹配率约0.64。",
     "topic_tags": [
       "招聘",
@@ -73670,7 +73670,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.04020v1",
     "scored_at": "2026-12-04T02:53:33.744238",
     "title": "When EU courts ask for explanations, is XAI fit for purpose?",
-    "title_zh": null,
+    "title_zh": "欧盟法院要求解释时，XAI是否适用？",
     "tldr": "依据欧盟法院判决，归纳自动化决策解释的四项要求：针对个人、揭示实际逻辑、可被理解且可申诉。案例分析显示，局部事后解释对简单模型可基本满足标准，对复杂模型则不忠实、难懂且遗漏争议依据；复杂系统仍需补充信息和针对性程序。",
     "topic_tags": [
       "招聘",
@@ -73722,7 +73722,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.03035v1",
     "scored_at": "2026-12-04T02:53:33.743943",
     "title": "Can Employers Train AI on Workers' Skills and Physical Traits? Insights from Japanese Law on Managerial Prerogative, Restoration, and Machine Unlearning",
-    "title_zh": null,
+    "title_zh": "雇主能否利用员工技能与身体特征训练AI：日本法关于管理权、恢复与机器遗忘的启示",
     "tldr": "基于日本劳动法与民法，分析雇主何时可要求员工提供职业技能和身体特征以训练AI，以及违法指令如何救济。提出“合同授权＋权利滥用”两阶段框架，通过贡献与配合度矩阵判断滥权；确认员工享有免于被AI学习的利益，并探讨机器遗忘作为模型恢复手段的可行性。",
     "topic_tags": [
       "劳动法",
@@ -73779,6 +73779,104 @@
       "创新扩散"
     ],
     "url": "https://arxiv.org/abs/2612.02884v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Job applicants can now use generative AI to tailor their resumes to any posting, while employers increasingly screen applicants with automated similarity scores. If many applicants optimize for the same posting, what remains of the information that sets them apart? Earlier work has studied aggregate hiring outcomes, fairness under strategic AI use, and hallucinated content in rewritten resumes, but not how rewriting changes who ranks at the top, or how much of that change comes from content the original resume does not support. Using real resumes and job postings that predate ChatGPT, we simulate ten successive rewriting steps by three open-weight language models, under four prompting strategies, for eight occupations, with resume-job similarity as a proxy for algorithmic screening. Rewriting makes each resume look like a better match to its posting, makes competing resumes more alike, and, after a single step, replaces more than half of the five top-ranked candidates in a pool of 20. Checking every rewritten sentence against the original resume flags 37 to 74 percent as unsupported. Replacing or removing this content undoes nearly all of the apparent gain in match and the similarity among applicants, yet more than a third of the original top five are still displaced. Verifying what resumes say is therefore not enough to preserve similarity-based rankings, with implications for how algorithmic hiring is audited and governed as AI-assisted applications become widespread.",
+    "ai_reason": "LLM简历优化重塑招聘候选人排序",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "LLM",
+      "AI招聘",
+      "算法决策"
+    ],
+    "authors": [
+      "Marzio Di Vece",
+      "Fosca Giannotti",
+      "Dino Pedreschi",
+      "Luca Pappalardo"
+    ],
+    "authors_full": [
+      {
+        "name": "Marzio Di Vece"
+      },
+      {
+        "name": "Fosca Giannotti"
+      },
+      {
+        "name": "Dino Pedreschi"
+      },
+      {
+        "name": "Luca Pappalardo"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-03",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 86163,
+    "ingested_at": "2026-12-05T10:08:52.010486",
+    "issue": null,
+    "journal": "arXiv:cs.CY",
+    "pdf_url": "https://arxiv.org/pdf/2612.05930v1",
+    "scored_at": "2026-12-05T10:09:21.573225",
+    "title": "Resume optimization with large language models disrupts candidate rankings in recruitment",
+    "title_zh": "大语言模型优化简历，重塑招聘候选人排序",
+    "tldr": "基于真实简历和职位描述，模拟三种开源大语言模型在四种提示策略下连续改写八类职业简历，并以相似度模拟算法筛选。改写使简历趋同，一步即替换前五名中过半候选人；37%—74%的新增表述无原始依据，核验后也难恢复原排名。",
+    "topic_tags": [
+      "招聘",
+      "公平性",
+      "伦理"
+    ],
+    "url": "https://arxiv.org/abs/2612.05930v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "MayDay is an AI-driven workplace companion designed to enhance productivity by effectively managing interruptions, reducing cognitive load, and promoting overall well-being in the workplace. This AI system prioritizes critical notifications, filters non-essential distractions, and facilitates smooth resumption of tasks after interruptions. Additionally, MayDay promotes physical and mental well-being by integrating stress-reduction techniques, personalized breaks, and social connection reminders. By automating routine tasks, encouraging self-care, and fostering enjoyment, MayDay aims to create a healthier, more focused work environment. This report explores the development process, design methodology, and user-centered research behind MayDay, which aims to transform how users approach work, reduce distractions, and maintain a balance between productivity and well-being.",
+    "ai_reason": "AI职场伴侣，聚焦生产率与员工福祉",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "人机交互",
+      "算法管理"
+    ],
+    "authors": [
+      "Azarang Etemadi",
+      "Pavankumar Chandankar",
+      "Gururaj Shetty"
+    ],
+    "authors_full": [
+      {
+        "name": "Azarang Etemadi"
+      },
+      {
+        "name": "Pavankumar Chandankar"
+      },
+      {
+        "name": "Gururaj Shetty"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-03",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 86167,
+    "ingested_at": "2026-12-05T10:08:52.011964",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.05502v1",
+    "scored_at": "2026-12-05T10:09:21.572478",
+    "title": "MayDay, Workplace Companion AI",
+    "title_zh": "MayDay：工作场所陪伴型人工智能",
+    "tldr": "MayDay通过优先级通知、干扰过滤、任务恢复、个性化休息及社交提醒管理职场中断与认知负荷；采用用户中心设计，旨在同步提升专注度、生产力和身心福祉。",
+    "topic_tags": [
+      "工作设计",
+      "员工幸福感",
+      "人机协作"
+    ],
+    "url": "https://arxiv.org/abs/2612.05502v1",
     "volume": null,
     "year": 2026
   },
@@ -86492,6 +86590,54 @@
   },
   {
     "abstract": null,
+    "ai_reason": "核心研究计算机智能体的说服影响",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "多智能体",
+      "人机交互",
+      "说服计算"
+    ],
+    "authors": [
+      "Kun Xu",
+      "Matthew Lombard"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Kun Xu",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Matthew Lombard",
+        "orcid": null
+      }
+    ],
+    "cited_by": 66,
+    "date": "2017-09",
+    "doi": "10.1016/j.chb.2017.04.043",
+    "domain_score": 4.0,
+    "id": 52557,
+    "ingested_at": "2026-08-12T04:23:46.820431",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-05T10:09:43.537650",
+    "title": "Persuasive computing: Feeling peer pressure from multiple computer agents",
+    "title_zh": "说服性计算：感受来自多个计算机智能体的同伴压力",
+    "tldr": "让多个计算机代理向参与者实施同伴式说服，考察代理数量和社会影响对压力感、态度改变及行为意向的作用；结果显示，多代理并行说服会增强感知压力与说服效果。",
+    "topic_tags": [
+      "广告",
+      "营销",
+      "消费者行为",
+      "决策"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2017.04.043",
+    "volume": "74",
+    "year": 2017
+  },
+  {
+    "abstract": null,
     "ai_reason": "AI偏好为因变量，AI为核心变量",
     "ai_score": 5.0,
     "ai_type_tags": [
@@ -89770,6 +89916,54 @@
     "url": "https://doi.org/10.1016/j.chb.2024.108461",
     "volume": "162",
     "year": 2025
+  },
+  {
+    "abstract": null,
+    "ai_reason": "综述个体创意支持系统及AI支撑",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "计算创造力",
+      "人机交互",
+      "AI辅助创作"
+    ],
+    "authors": [
+      "Kai Wang",
+      "Jeffrey V. Nickerson"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Kai Wang",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Jeffrey V. Nickerson",
+        "orcid": null
+      }
+    ],
+    "cited_by": 112,
+    "date": "2017-09",
+    "doi": "10.1016/j.chb.2017.04.035",
+    "domain_score": 4.0,
+    "id": 53011,
+    "ingested_at": "2026-08-12T04:23:57.515950",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-05T10:09:43.537436",
+    "title": "A literature review on individual creativity support systems",
+    "title_zh": "个体创造力支持系统的文献综述",
+    "tldr": "综述个体创造力支持系统，归纳其通过构思、激励、反馈与协作促进个人创意生成的机制及现有证据，指出该领域在效果验证和系统设计方面仍存研究空间。",
+    "topic_tags": [
+      "创意",
+      "创新",
+      "人机协作",
+      "知识管理"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2017.04.035",
+    "volume": "74",
+    "year": 2017
   },
   {
     "abstract": null,
@@ -109311,6 +109505,222 @@
     "year": 2026
   },
   {
+    "abstract": null,
+    "ai_reason": "核心检验智能体能否替代人工评估",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "智能体",
+      "计算机代理",
+      "人机交互"
+    ],
+    "authors": [
+      "Katharina Herborn",
+      "Matthias Stadler",
+      "Maida Mustafić",
+      "Samuel Greiff"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Katharina Herborn",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Matthias Stadler",
+        "orcid": "https://orcid.org/0000-0001-8241-8723"
+      },
+      {
+        "affiliation": [],
+        "name": "Maida Mustafić",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Samuel Greiff",
+        "orcid": "https://orcid.org/0000-0003-2900-3734"
+      }
+    ],
+    "cited_by": 61,
+    "date": "2020-03",
+    "doi": "10.1016/j.chb.2018.07.035",
+    "domain_score": 3.0,
+    "id": 86096,
+    "ingested_at": "2026-12-05T10:08:40.562927",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-05T10:09:23.949069",
+    "title": "The assessment of collaborative problem solving in PISA 2015: Can computer agents replace humans?",
+    "title_zh": "PISA 2015协作问题解决评估：计算机智能体能否替代人类？",
+    "tldr": "比较计算机代理与人类在PISA 2015协作问题解决评估中的作用，检验计算机代理能否模拟或替代人类完成协作能力评估。",
+    "topic_tags": [
+      "教育",
+      "绩效评估",
+      "人机协作"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2018.07.035",
+    "volume": "104",
+    "year": 2020
+  },
+  {
+    "abstract": null,
+    "ai_reason": "研究对话式AI中的隐私与披露",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "对话式AI",
+      "人机交互"
+    ],
+    "authors": [
+      "Khanh Duy Phan",
+      "Bao Quoc Truong-Dinh"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Khanh Duy Phan",
+        "orcid": "https://orcid.org/0009-0005-3267-3343"
+      },
+      {
+        "affiliation": [],
+        "name": "Bao Quoc Truong-Dinh",
+        "orcid": "https://orcid.org/0000-0002-4825-0717"
+      }
+    ],
+    "cited_by": 1,
+    "date": "2026-11",
+    "doi": "10.1016/j.chb.2026.109061",
+    "domain_score": 4.0,
+    "id": 86102,
+    "ingested_at": "2026-12-05T10:08:40.641229",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-05T10:09:18.254690",
+    "title": "When conversational AI personalises too much: Refining privacy calculus for bundled interactional cues in AI-mediated disclosure",
+    "title_zh": "对话式AI过度个性化：面向AI介导披露中组合互动线索的隐私计算优化",
+    "tldr": "考察对话式AI个性化过程中多种交互线索如何共同影响用户信息披露，并修订隐私计算模型，以纳入捆绑式交互线索及个性化风险。",
+    "topic_tags": [
+      "隐私",
+      "人机交互",
+      "个性化",
+      "消费者行为"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2026.109061",
+    "volume": "184",
+    "year": 2026
+  },
+  {
+    "abstract": null,
+    "ai_reason": "聚焦服从AI及动机机制",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "人机交互"
+    ],
+    "authors": [
+      "Gabriel R. Lau",
+      "Eddie M.W. Tong",
+      "Yeun Joon Kim",
+      "Andree Hartanto"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Gabriel R. Lau",
+        "orcid": "https://orcid.org/0009-0001-7926-8266"
+      },
+      {
+        "affiliation": [],
+        "name": "Eddie M.W. Tong",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Yeun Joon Kim",
+        "orcid": "https://orcid.org/0000-0001-9400-1386"
+      },
+      {
+        "affiliation": [],
+        "name": "Andree Hartanto",
+        "orcid": null
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12",
+    "doi": "10.1016/j.chb.2026.109276",
+    "domain_score": 4.0,
+    "id": 86103,
+    "ingested_at": "2026-12-05T10:08:40.654447",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-05T10:09:18.254289",
+    "title": "When Humans Obey AI: Development of the Obedience to Artificial Intelligence Scale and a Dual-Pathway Motivational Framework of Obedience to AI",
+    "title_zh": "人类何时服从AI：AI服从量表开发及AI服从的双路径动机框架",
+    "tldr": "聚焦人们服从人工智能的心理动因，开发“AI服从”量表，并提出双路径动机框架，用于刻画和解释个体服从AI的差异。",
+    "topic_tags": [
+      "人机协作",
+      "信任",
+      "决策"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2026.109276",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": null,
+    "ai_reason": "研究AI建议对判断与共情的影响",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "算法决策",
+      "人机交互"
+    ],
+    "authors": [
+      "Eva-Madeleine Schmidt",
+      "Erik Tuchtfeld",
+      "Mengchen Dong"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Eva-Madeleine Schmidt",
+        "orcid": "https://orcid.org/0000-0002-1013-7583"
+      },
+      {
+        "affiliation": [],
+        "name": "Erik Tuchtfeld",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Mengchen Dong",
+        "orcid": null
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12",
+    "doi": "10.1016/j.chb.2026.109293",
+    "domain_score": 3.0,
+    "id": 86104,
+    "ingested_at": "2026-12-05T10:08:40.667590",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-05T10:09:18.254101",
+    "title": "AI advice in legal decision-making shapes discretionary judgments and empathic engagement",
+    "title_zh": "法律决策中的AI建议影响裁量判断与共情参与",
+    "tldr": "聚焦AI建议如何影响法律决策：当决策者面对可裁量事项时，AI建议不仅提供信息参照，还会塑造其主观判断及对当事人处境的共情投入，进而影响司法裁量。",
+    "topic_tags": [
+      "法律",
+      "决策",
+      "人机协作",
+      "伦理"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2026.109293",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "Artificial intelligence (AI) has become part and parcel of scientific knowledge production since the latest iterations of generative AI models (e.g., ChatGPT, DeepSeek, Claude, or Gemini) became widely available. Given AI has rapidly evolved since the initial release of ChatGPT in 2022, researching how AI’s capabilities impact organizations and how researchers make use of AI tools can be likened to a moving target. In this editorial essay, we explore the implications of the introduction of AI in the context of academic research, both as the subject of investigation (i.e., research\n                    on\n                    AI) and as a research tool to facilitate academic writing, data generation, or the peer review process (i.e., research\n                    with\n                    AI). Specifically, concerning research\n                    on\n                    AI, we consider issues around clarity regarding both existing definitions and concepts in the AI literature and how these are influenced by the rapid technological evolution of AI’s capabilities. In regard to research\n                    with\n                    AI, we reflect on the advantages and disadvantages of the use of AI as a research tool and discuss the\n                    Human Relations AI Usage Policy\n                    . Overall, our aim is not to be overly prescriptive on how to conduct research on and with AI but to encourage authors to reflect on how to best capture AI as a moving target in the context of their research endeavors.",
     "ai_reason": "核心议题为AI对学术研究和组织的影响",
     "ai_score": 5.0,
@@ -128788,6 +129198,66 @@
     "url": "https://doi.org/10.1037/apl0001438",
     "volume": null,
     "year": 2026
+  },
+  {
+    "abstract": null,
+    "ai_reason": "作文计算机自动评分用于人员甄选",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "AI招聘",
+      "自然语言处理",
+      "算法决策"
+    ],
+    "authors": [
+      "Michael C. Campion",
+      "Michael A. Campion",
+      "Emily D. Campion",
+      "Matthew H. Reider"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Michael C. Campion",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Michael A. Campion",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Emily D. Campion",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Matthew H. Reider",
+        "orcid": null
+      }
+    ],
+    "cited_by": 106,
+    "date": "2016-07",
+    "doi": "10.1037/apl0000108",
+    "domain_score": 5.0,
+    "id": 86111,
+    "ingested_at": "2026-12-05T10:08:40.759093",
+    "issue": "7",
+    "journal": "JAP",
+    "pdf_url": null,
+    "scored_at": "2026-12-05T10:09:29.712375",
+    "title": "Initial investigation into computer scoring of candidate essays for personnel selection.",
+    "title_zh": "人员选拔中应聘者文章的计算机评分初步研究",
+    "tldr": "针对人员选拔中候选人文章评分成本高、一致性不足的问题，初步比较计算机自动评分与人工评价，考察其评分效度及作为选拔辅助工具的可行性。",
+    "topic_tags": [
+      "招聘",
+      "HR",
+      "绩效评估",
+      "算法管理"
+    ],
+    "url": "https://doi.org/10.1037/apl0000108",
+    "volume": "101",
+    "year": 2016
   },
   {
     "abstract": "Abstract Chatbots are now able to engage in sophisticated conversations with consumers. Due to the “black box” nature of the algorithms, it is impossible to predict in advance how these conversations will unfold. Behavioral research provides little insight into potential safety issues emerging from the current rapid deployment of this technology at scale. We begin to address this urgent question by focusing on the context of mental health and “companion AI”: Applications designed to provide consumers with synthetic interaction partners. Studies 1a and 1b present field evidence: Actual consumer interactions with two different companion AIs. Study 2 reports an extensive performance test of several commercially available companion AIs. Study 3 is an experiment testing consumer reaction to risky and unhelpful chatbot responses. The findings show that (1) mental health crises are apparent in a nonnegligible minority of conversations with users; (2) companion AIs are often unable to recognize, and respond appropriately to, signs of distress; and (3) consumers display negative reactions to unhelpful and risky chatbot responses, highlighting emerging reputational risks for generative AI companies.",
@@ -159948,6 +160418,82 @@
     "year": 2019
   },
   {
+    "abstract": "We study the impact of network information for social security fraud detection. In a social security system, companies have to pay taxes to the government. This study aims to identify those companies that intentionally go bankrupt to avoid contributing their taxes. We link companies to each other through their shared resources, because some resources are the instigators of fraud. We introduce GOTCHA!, a new approach to define and extract features from a time-weighted network and to exploit and integrate network-based and intrinsic features in fraud detection. The GOTCHA! propagation algorithm diffuses fraud through the network, labeling the unknown and anticipating future fraud while simultaneously decaying the importance of past fraud. We find that domain-driven network variables have a significant impact on detecting past and future frauds and improve the baseline by detecting up to 55% additional fraudsters over time.  This paper was accepted by Lorin Hitt, information systems.",
+    "ai_reason": "图传播算法驱动的欺诈检测",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "机器学习",
+      "异常检测",
+      "图算法",
+      "网络传播算法"
+    ],
+    "authors": [
+      "Véronique Van Vlasselaer",
+      "Tina Eliassi-Rad",
+      "Leman Akoglu",
+      "Monique Snoeck",
+      "Bart Baesens"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Department of Decision Sciences and Information Management, KU Leuven, 3000 Leuven, Belgium"
+        ],
+        "name": "Véronique Van Vlasselaer",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Network Science Institute, College of Computer and Information Science, Northeastern University, Boston, Massachusetts 02115"
+        ],
+        "name": "Tina Eliassi-Rad",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Department of Computer Science, Stony Brook University, Stony Brook, New York 11794"
+        ],
+        "name": "Leman Akoglu",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Department of Decision Sciences and Information Management, KU Leuven, 3000 Leuven, Belgium"
+        ],
+        "name": "Monique Snoeck",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Department of Decision Sciences and Information Management, KU Leuven, 3000 Leuven, Belgium; and School of Management, University of Southampton, Highfield, Southampton SO17 1BJ, United Kingdom"
+        ],
+        "name": "Bart Baesens",
+        "orcid": null
+      }
+    ],
+    "cited_by": 129,
+    "date": "2017-09",
+    "doi": "10.1287/mnsc.2016.2489",
+    "domain_score": 3.0,
+    "id": 42082,
+    "ingested_at": "2026-08-12T04:19:32.479636",
+    "issue": "9",
+    "journal": "MgmtSci",
+    "pdf_url": null,
+    "scored_at": "2026-12-05T10:09:53.481694",
+    "title": "GOTCHA! Network-Based Fraud Detection for Social Security Fraud",
+    "title_zh": "GOTCHA!：基于网络的社会保障欺诈检测",
+    "tldr": "针对企业故意破产逃避社会保障税款的欺诈，构建时间加权企业资源网络并提出GOTCHA!传播算法，融合网络与企业特征，识别既往及未来欺诈。领域网络变量显著提升效果，较基线额外识别最多55%的欺诈者。",
+    "topic_tags": [
+      "欺诈检测",
+      "社会保障",
+      "网络分析"
+    ],
+    "url": "https://doi.org/10.1287/mnsc.2016.2489",
+    "volume": "63",
+    "year": 2017
+  },
+  {
     "abstract": "We combine ideas from machine learning (ML) and operations research and management science (OR/MS) in developing a framework, along with specific methods, for using data to prescribe optimal decisions in OR/MS problems. In a departure from other work on data-driven optimization, we consider data consisting, not only of observations of quantities with direct effect on costs/revenues, such as demand or returns, but also predominantly of observations of associated auxiliary quantities. The main problem of interest is a conditional stochastic optimization problem, given imperfect observations, where the joint probability distributions that specify the problem are unknown. We demonstrate how our proposed methods are generally applicable to a wide range of decision problems and prove that they are computationally tractable and asymptotically optimal under mild conditions, even when data are not independent and identically distributed and for censored observations. We extend these to the case in which some decision variables, such as price, may affect uncertainty and their causal effects are unknown. We develop the coefficient of prescriptiveness P to measure the prescriptive content of data and the efficacy of a policy from an operations perspective. We demonstrate our approach in an inventory management problem faced by the distribution arm of a large media company, shipping 1 billion units yearly. We leverage both internal data and public data harvested from IMDb, Rotten Tomatoes, and Google to prescribe operational decisions that outperform baseline measures. Specifically, the data we collect, leveraged by our methods, account for an 88% improvement as measured by our coefficient of prescriptiveness.  This paper was accepted by Noah Gans, optimization.",
     "ai_reason": "机器学习结合运筹优化决策",
     "ai_score": 5.0,
@@ -167148,6 +167694,66 @@
     "year": 2020
   },
   {
+    "abstract": "In 2008, New York City mandated that all chain restaurants post calorie information on their menus. For managers of chain and standalone restaurants, as well as for policy makers, a pertinent goal might be to monitor the impact of this regulation on consumer conversations. We propose a scalable Bayesian topic model to measure and understand changes in consumer opinion about health (and other topics). We calibrate the model on 761,962 online reviews of restaurants posted over eight years. Our model allows managers to specify prior topics of interest such as “health” for a calorie posting regulation. It also allows the distribution of topic proportions within a review to be affected by its length, valence, and the experience level of its author. Using a difference-in-differences estimation approach, we isolate the potentially causal effect of the regulation on consumer opinion. Following the regulation, there was a statistically small but significant increase in the proportion of discussion of the health topic. This increase can be attributed largely to authors who did not post reviews before the regulation, suggesting that the regulation prompted several consumers to discuss health in online restaurant reviews.  Data and the online appendix are available at https://doi.org/10.1287/mksc.2017.1048 .",
+    "ai_reason": "以贝叶斯主题模型分析消费者意见",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "机器学习",
+      "主题模型",
+      "贝叶斯推断",
+      "自然语言处理"
+    ],
+    "authors": [
+      "Dinesh Puranam",
+      "Vishal Narayan",
+      "Vrinda Kadiyali"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Marshall School of Business, University of Southern California, Los Angeles, California 90089"
+        ],
+        "name": "Dinesh Puranam",
+        "orcid": "https://orcid.org/0000-0002-2373-9591"
+      },
+      {
+        "affiliation": [
+          "NUS Business School, National University of Singapore, Singapore 119245"
+        ],
+        "name": "Vishal Narayan",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Samuel Curtis Johnson Graduate School of Management, Cornell University, Ithaca, New York 14853"
+        ],
+        "name": "Vrinda Kadiyali",
+        "orcid": null
+      }
+    ],
+    "cited_by": 101,
+    "date": "2017-09",
+    "doi": "10.1287/mksc.2017.1048",
+    "domain_score": 5.0,
+    "id": 48149,
+    "ingested_at": "2026-08-12T04:21:59.564807",
+    "issue": "5",
+    "journal": "MktSci",
+    "pdf_url": null,
+    "scored_at": "2026-12-05T10:09:43.538035",
+    "title": "The Effect of Calorie Posting Regulation on Consumer Opinion: A Flexible Latent Dirichlet Allocation Model with Informative Priors",
+    "title_zh": "热量标示监管对消费者意见的影响：基于信息先验的灵活潜在狄利克雷分配模型",
+    "tldr": "利用含信息先验的可扩展贝叶斯LDA模型分析八年、761,962条餐厅评论，并以双重差分评估纽约市热量标示规制。发现健康话题占比小幅但显著上升，主要由监管前未发表评论的新消费者推动。",
+    "topic_tags": [
+      "营销",
+      "消费者行为",
+      "食品监管"
+    ],
+    "url": "https://doi.org/10.1287/mksc.2017.1048",
+    "volume": "36",
+    "year": 2017
+  },
+  {
     "abstract": "A new approach for measuring consumer brand perceptions from consumer-created brand imagery via deep learning.",
     "ai_reason": "深度学习是测量品牌意象的核心方法",
     "ai_score": 4.0,
@@ -171919,19 +172525,28 @@
     ],
     "authors_full": [
       {
-        "affiliation": [],
+        "affiliation": [
+          "Stanford University"
+        ],
         "name": "Arvind Karunakaran",
-        "orcid": "https://orcid.org/0000-0002-6755-5815"
+        "orcid": "https://orcid.org/0000-0002-6755-5815",
+        "position": "first"
       },
       {
-        "affiliation": [],
+        "affiliation": [
+          "Stanford University"
+        ],
         "name": "Pragnya Ramjee",
-        "orcid": "https://orcid.org/0000-0003-0061-2624"
+        "orcid": "https://orcid.org/0000-0003-0061-2624",
+        "position": "middle"
       },
       {
-        "affiliation": [],
+        "affiliation": [
+          "Stanford University"
+        ],
         "name": "Devesh Narayanan",
-        "orcid": "https://orcid.org/0000-0003-4201-1421"
+        "orcid": "https://orcid.org/0000-0003-4201-1421",
+        "position": "last"
       }
     ],
     "cited_by": 0,
@@ -171954,7 +172569,7 @@
       "工作未来"
     ],
     "url": "https://doi.org/10.1016/j.riob.2026.100245",
-    "volume": null,
+    "volume": "46",
     "year": 2026
   },
   {
@@ -171973,24 +172588,36 @@
     ],
     "authors_full": [
       {
-        "affiliation": [],
+        "affiliation": [
+          "University of Southern California"
+        ],
         "name": "Eric M. Anicich",
-        "orcid": null
+        "orcid": "https://orcid.org/0000-0002-4043-647X",
+        "position": "first"
       },
       {
-        "affiliation": [],
+        "affiliation": [
+          "Pennsylvania State University"
+        ],
         "name": "Yidan Yin",
-        "orcid": null
+        "orcid": null,
+        "position": "middle"
       },
       {
-        "affiliation": [],
+        "affiliation": [
+          "University of Southern California"
+        ],
         "name": "Alys Ferragamo",
-        "orcid": null
+        "orcid": null,
+        "position": "middle"
       },
       {
-        "affiliation": [],
+        "affiliation": [
+          "University of Southern California"
+        ],
         "name": "Maya J. Cratsley",
-        "orcid": null
+        "orcid": "https://orcid.org/0000-0003-0189-5048",
+        "position": "last"
       }
     ],
     "cited_by": 0,
@@ -172012,7 +172639,7 @@
       "工作未来"
     ],
     "url": "https://doi.org/10.1016/j.riob.2026.100240",
-    "volume": null,
+    "volume": "46",
     "year": 2026
   },
   {
