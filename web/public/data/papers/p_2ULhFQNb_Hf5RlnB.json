@@ -1,0 +1,70 @@
+{
+  "abstract": "Supervising multirobot teams in complex environments requires operators to monitor multiple data streams to maintain situational awareness (SA) necessary for effective mission execution. Event detection can support supervision by filtering raw sensor outputs into actionable cues, but existing approaches are often tied to fixed task-specific categories and require substantial labelled data to adapt to new tasks. This paper introduces a language-guided event-detection framework for multirobot supervision using a multimodal contrastive encoder. The method uses inclusionary and exclusionary language descriptions to classify robot observations and generate alerts without task-specific model retraining. The framework is evaluated using RGB observations in two experiments. A simulated user study ($n=32$) using fixed researcher-authored classes found improved artifact-reporting performance relative to a baseline detector and limited evidence of higher overall SA. An offline analysis of real-world robot observations found that LLM-generated classes produced a more favourable precision--recall trade-off than manual descriptions and performance comparable to the reported operating point of a task-specific DARPA Subterranean Challenge detector.",
+  "ai_type_tags": [
+    "多模态",
+    "LLM",
+    "人机交互"
+  ],
+  "arxiv_id": "2612.03151",
+  "authors": [
+    "Richard Attfield",
+    "Elizabeth Croft",
+    "Kavindie Katuwandeniya",
+    "Hashini Senaratne",
+    "Dana Kulić"
+  ],
+  "authors_full": [
+    {
+      "name": "Richard Attfield"
+    },
+    {
+      "name": "Elizabeth Croft"
+    },
+    {
+      "name": "Kavindie Katuwandeniya"
+    },
+    {
+      "name": "Hashini Senaratne"
+    },
+    {
+      "name": "Dana Kulić"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "语言引导事件检测，含模拟监督者用户研究",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "针对多机器人监督中事件类别固定、标注需求高的问题，构建语言引导的多模态对比编码框架，以包含式和排除式描述分类观测并触发警报，无需按任务重训。模拟实验中的事件报告优于基线，但态势感知提升有限；真实观测中，LLM生成类别的精度—召回权衡优于人工描述。",
+      "topic_tags": [
+        "人机交互(HCI)",
+        "用户研究方法",
+        "可用性测试",
+        "态势感知"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-02",
+  "doi": null,
+  "id": "p_2ULhFQNb_Hf5RlnB",
+  "issue": null,
+  "journal": "arXiv:cs.RO",
+  "pdf_url": "https://arxiv.org/pdf/2612.03151v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 40415,
+      "revision": "f5ae422ae536cf42fc73cf0008776b0292f221a7"
+    }
+  ],
+  "title": "Flexible Language-Guided Event Detection for Multirobot Supervision",
+  "title_zh": "面向多机器人监督的灵活语言引导事件检测",
+  "unified_ingested_at": "2026-12-06T10:01:04.965090Z",
+  "url": "https://arxiv.org/abs/2612.03151v1",
+  "volume": null,
+  "year": 2026
+}

@@ -1,5 +1,176 @@
 [
   {
+    "abstract": "Background In 2025, an estimated 26 million US residents aged 12 years or older had a drug-related substance use disorder (SUD), but access to care is often constrained by stigma, financial barriers, and limited service availability. Large language models (LLMs) introduce new possibilities for scalable SUD recovery support, but empirical evidence regarding their use in SUD contexts remains fragmented and has been unevenly evaluated. A scoping review is needed to synthesize current applications, identify methodological and safety gaps, and inform priorities for future research. Objective This scoping review synthesizes current evidence on LLM applications in drug-related SUD research and care. It identifies common applications and data sources; distinguishes model performance, feasibility, and usability from clinical effectiveness; synthesizes directly evaluated safety properties; and identifies gaps for future research. Methods We conducted a scoping review in accordance with the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews) guidelines. We searched medical and technical databases for studies that reported empirical findings on LLMs in drug-related SUD contexts. Of 764 records identified, 573 were screened at the title and abstract level, 60 underwent full-text review, and 12 studies met inclusion criteria. Results All 12 included studies were published in 2024 or 2025. Five studies used public social media data, 3 used clinical text or speech, 3 analyzed researcher-generated or participant-generated interactions with LLMs, and 1 used multimodal data combining sensors, images, and chat logs. GPT-family models (OpenAI) were used in 9 studies, and Llama-family (Meta) or Mistral-family (Mistral AI SAS) models were used in 6. LLM applications comprised text classification and information extraction (n=5), response generation and information provision (n=3), conversational screening and decision support (n=2), and predictive modeling and clinical measure or outcome estimation (n=2). Evaluations primarily addressed benchmark performance, feasibility, usability, or perceived interpretability. Four studies directly evaluated at least one safety-related property of LLM outputs, focusing on clinical information safety or stigma-related harm. Prompting strategies were associated with improvements in selected response properties, but no study measured patient harm or established clinical effectiveness in real-world workflows. Conclusions Current evidence primarily supports the technical feasibility of LLM applications in drug-related SUD research and provides preliminary evidence of usability and acceptability for selected interactive systems. Evidence of clinical effectiveness, comprehensive safety, and implementation readiness remains limited. Responsible translation into clinical and recovery settings will require systematic, context-specific safety evaluation, human oversight, carefully bounded system design, and rigorous effectiveness and implementation research.",
+    "ai_reason": "系统综述LLM在物质使用障碍研究、筛查、支持与决策中的用途。",
+    "ai_score": 5,
+    "ai_type_tags": [
+      "llm_genai",
+      "nlp",
+      "multimodal"
+    ],
+    "authors": [
+      "Dong Whi Yoo",
+      "Avani Lalka",
+      "Jyothsna Peddi",
+      "Hea‐Won Kim",
+      "Saahoon Hong"
+    ],
+    "authors_full": [
+      {
+        "name": "Dong Whi Yoo"
+      },
+      {
+        "name": "Avani Lalka"
+      },
+      {
+        "name": "Jyothsna Peddi"
+      },
+      {
+        "name": "Hea‐Won Kim"
+      },
+      {
+        "name": "Saahoon Hong"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "系统综述LLM在物质使用障碍研究、筛查、支持与决策中的用途。",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "nlp",
+        "multimodal"
+      ],
+      "domain_score": 5,
+      "evidence_stage": "systematic_review",
+      "risk_tags": [
+        "clinical_harm",
+        "bias_fairness"
+      ],
+      "tldr": "12项研究主要证明LLM用于物质使用障碍的技术可行性，但尚未确证临床有效性或真实世界实施效果。",
+      "topic_tags": [
+        "substance_use",
+        "screening_assessment",
+        "supportive_conversation",
+        "clinical_decision_support",
+        "safety_ethics",
+        "general_population",
+        "clinical_patients"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "none",
+    "date": "2026-12-04",
+    "doi": "10.2196/92712",
+    "domain_score": 5,
+    "evidence_stage": "systematic_review",
+    "ground_truth_quality": "unknown",
+    "id": "W7127269887",
+    "journal": "JMIR Mental Health",
+    "mh_profile": {
+      "ai_reason": "系统综述LLM在物质使用障碍研究、筛查、支持与决策中的用途。",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "nlp",
+        "multimodal"
+      ],
+      "clinical_validation": "none",
+      "controlled_tags": {
+        "ai_types": [
+          "llm_genai",
+          "nlp",
+          "multimodal"
+        ],
+        "applications": [
+          "screening_assessment",
+          "supportive_conversation",
+          "clinical_decision_support",
+          "safety_ethics"
+        ],
+        "conditions": [
+          "substance_use"
+        ],
+        "populations": [
+          "general_population",
+          "clinical_patients"
+        ],
+        "risks": [
+          "clinical_harm",
+          "bias_fairness"
+        ]
+      },
+      "domain_score": 5,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "模型性能、可行性、可用性、感知可解释性及输出安全性；未测量患者伤害或临床有效性",
+        "sample": "纳入12项研究；初始识别764条记录",
+        "study_design": "遵循PRISMA-ScR的范围综述"
+      },
+      "evidence_stage": "systematic_review",
+      "ground_truth_quality": "unknown",
+      "local_recall_audit": {
+        "ai_matches": [
+          "large language models",
+          "LLM"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "substance use disorder"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [
+        "clinical_harm",
+        "bias_fairness"
+      ],
+      "safety_evaluated": true,
+      "tldr": "12项研究主要证明LLM用于物质使用障碍的技术可行性，但尚未确证临床有效性或真实世界实施效果。",
+      "topic_tags": [
+        "substance_use",
+        "screening_assessment",
+        "supportive_conversation",
+        "clinical_decision_support",
+        "safety_ethics",
+        "general_population",
+        "clinical_patients"
+      ]
+    },
+    "openalex_id": "W7127269887",
+    "pdf_url": null,
+    "real_world_deployment": false,
+    "risk_tags": [
+      "clinical_harm",
+      "bias_fairness"
+    ],
+    "safety_evaluated": true,
+    "source": {
+      "id": "S2764449704",
+      "ingest_mode": "full",
+      "key": "jmir_mental_health",
+      "layer": "full",
+      "type": "journal"
+    },
+    "title": "Large Language Models in Drug-Related Substance Use Disorder Research and Care: Scoping Review",
+    "title_zh": "大语言模型在药物相关物质使用障碍研究与照护中的应用：范围综述",
+    "tldr": "12项研究主要证明LLM用于物质使用障碍的技术可行性，但尚未确证临床有效性或真实世界实施效果。",
+    "topic_tags": [
+      "substance_use",
+      "screening_assessment",
+      "supportive_conversation",
+      "clinical_decision_support",
+      "safety_ethics",
+      "general_population",
+      "clinical_patients"
+    ],
+    "url": "https://doi.org/10.2196/92712",
+    "year": 2026
+  },
+  {
     "abstract": "Large Language Model (LLM) based simulated patients can scale psychiatric interview research and training, but many lack stable psychological mechanisms across turns. We present PsyCogSim, a multi-agent synthetic psychiatric interview system that uses a cognitive behavioral therapy (CBT)-informed cognitive model. The cognitive model guides emotional appraisal, disclosure, avoidance, defensiveness, coping, and interpersonal sensitivity. We generate matched transcripts with and without the cognitive-model (CM) conditioning from identical patient profiles and evaluate them across 11 ordinal dimensions, including relational integration, developmental linkage, embodied affect, and functional specificity using LLM judges. We fit cumulative link mixed models, accounting for patient profile clustering, evaluation temperature, and transcript length. CM conditioning was associated with better ordinal ratings as per our pre-defined evaluation rubric in 10 of 11 dimensions, with estimated odds ratios ranging from 1.78 to 15.29 (median: 2.94). Transcript length showed small associations with ratings in 10 of 11 dimensions, with odds ratios ranging from 0.98 to 1.06. We benchmarked PsyCogSim against Carl Rogers psychotherapy transcripts, PsyCo Diagnosis synthetic transcripts, and National Public Radio transcripts. PsyCogSim yielded mixed results against Carl Rogers' transcripts: higher ratings in 2 of 11 dimensions, lower in 4, and no significant difference in 5. PsyCogSim received higher ratings than PsyCo Diagnosis transcripts in all 11 dimensions and higher ratings than generalist NPR transcripts in 9 of 11 dimensions. Findings suggest that CBT-informed cognitive formulations can increase the psychological coherence and depth of multi-turn synthetic psychiatric interviews. Given the reliance on LLM judges and small comparator samples, independent validation by clinical raters is needed.",
     "ai_reason": "LLM是核心，生成精神科访谈并评估心理一致性",
     "ai_score": 5,
@@ -323,6 +494,159 @@
       "clinical_patients"
     ],
     "url": "https://doi.org/10.2196/96238",
+    "year": 2026
+  },
+  {
+    "abstract": "Large Language Model (LLM) based simulated patients can scale psychiatric interview research and training, but many lack stable psychological mechanisms across turns. We present PsyCogSim, a multi-agent synthetic psychiatric interview system that uses a cognitive behavioral therapy (CBT)-informed cognitive model. The cognitive model guides emotional appraisal, disclosure, avoidance, defensiveness, coping, and interpersonal sensitivity. We generate matched transcripts with and without the cognitive-model (CM) conditioning from identical patient profiles and evaluate them across 11 ordinal dimensions, including relational integration, developmental linkage, embodied affect, and functional specificity using LLM judges. We fit cumulative link mixed models, accounting for patient profile clustering, evaluation temperature, and transcript length. CM conditioning was associated with better ordinal ratings as per our pre-defined evaluation rubric in 10 of 11 dimensions, with estimated odds ratios ranging from 1.78 to 15.29 (median: 2.94). Transcript length showed small associations with ratings in 10 of 11 dimensions, with odds ratios ranging from 0.98 to 1.06. We benchmarked PsyCogSim against Carl Rogers psychotherapy transcripts, PsyCo Diagnosis synthetic transcripts, and National Public Radio transcripts. PsyCogSim yielded mixed results against Carl Rogers' transcripts: higher ratings in 2 of 11 dimensions, lower in 4, and no significant difference in 5. PsyCogSim received higher ratings than PsyCo Diagnosis transcripts in all 11 dimensions and higher ratings than generalist NPR transcripts in 9 of 11 dimensions. Findings suggest that CBT-informed cognitive formulations can increase the psychological coherence and depth of multi-turn synthetic psychiatric interviews. Given the reliance on LLM judges and small comparator samples, independent validation by clinical raters is needed.",
+    "ai_reason": "以LLM生成合成精神科访谈，主要用于研究和训练，尚无临床验证。",
+    "ai_score": 5,
+    "ai_type_tags": [
+      "llm_genai",
+      "conversational_ai",
+      "nlp"
+    ],
+    "authors": [
+      "Akshaj Sachdeva",
+      "Jeffrey LeDue",
+      "Federico Bolaños",
+      "Joseph Tham",
+      "Timothy H. Murphy"
+    ],
+    "authors_full": [
+      {
+        "name": "Akshaj Sachdeva"
+      },
+      {
+        "name": "Jeffrey LeDue"
+      },
+      {
+        "name": "Federico Bolaños"
+      },
+      {
+        "name": "Joseph Tham"
+      },
+      {
+        "name": "Timothy H. Murphy"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "以LLM生成合成精神科访谈，主要用于研究和训练，尚无临床验证。",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "conversational_ai",
+        "nlp"
+      ],
+      "domain_score": 3,
+      "evidence_stage": "benchmark_development",
+      "risk_tags": [
+        "overreliance"
+      ],
+      "tldr": "认知模型条件与多数维度更高的LLM裁判评分相关，但仅属合成文本基准评估且缺乏临床评审。",
+      "topic_tags": [
+        "transdiagnostic",
+        "clinician_workflow",
+        "clinicians"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "none",
+    "date": "2026-12-03",
+    "doi": "10.48550/arxiv.2612.04775",
+    "domain_score": 3,
+    "evidence_stage": "benchmark_development",
+    "ground_truth_quality": "weak_proxy",
+    "id": "W7242542678",
+    "journal": "arXiv",
+    "mh_profile": {
+      "ai_reason": "以LLM生成合成精神科访谈，主要用于研究和训练，尚无临床验证。",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "conversational_ai",
+        "nlp"
+      ],
+      "clinical_validation": "none",
+      "controlled_tags": {
+        "ai_types": [
+          "llm_genai",
+          "conversational_ai",
+          "nlp"
+        ],
+        "applications": [
+          "clinician_workflow"
+        ],
+        "conditions": [
+          "transdiagnostic"
+        ],
+        "populations": [
+          "clinicians"
+        ],
+        "risks": [
+          "overreliance"
+        ]
+      },
+      "domain_score": 3,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "11个维度的序数评分及条件化前后的比值比",
+        "sample": "由相同患者画像生成的配对转录及小规模外部对照转录",
+        "study_design": "配对合成文本基准评估与累积连接混合模型分析"
+      },
+      "evidence_stage": "benchmark_development",
+      "ground_truth_quality": "weak_proxy",
+      "local_recall_audit": {
+        "ai_matches": [
+          "large language model",
+          "LLM"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "psychiatric",
+          "psychiatry",
+          "psychotherapy"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [
+        "overreliance"
+      ],
+      "safety_evaluated": false,
+      "tldr": "认知模型条件与多数维度更高的LLM裁判评分相关，但仅属合成文本基准评估且缺乏临床评审。",
+      "topic_tags": [
+        "transdiagnostic",
+        "clinician_workflow",
+        "clinicians"
+      ]
+    },
+    "openalex_id": "W7242542678",
+    "pdf_url": "https://arxiv.org/pdf/2612.04775",
+    "real_world_deployment": false,
+    "risk_tags": [
+      "overreliance"
+    ],
+    "safety_evaluated": false,
+    "source": {
+      "id": "S4306400194",
+      "ingest_mode": "query",
+      "key": "arxiv",
+      "layer": "arxiv",
+      "type": "repository"
+    },
+    "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
+    "title_zh": "PsyCogSim：基于认知模型的合成精神科访谈文本生成与评估",
+    "tldr": "认知模型条件与多数维度更高的LLM裁判评分相关，但仅属合成文本基准评估且缺乏临床评审。",
+    "topic_tags": [
+      "transdiagnostic",
+      "clinician_workflow",
+      "clinicians"
+    ],
+    "url": "https://arxiv.org/abs/2612.04775",
     "year": 2026
   },
   {
@@ -879,6 +1203,163 @@
       "clinical_patients"
     ],
     "url": "https://doi.org/10.1038/s41746-026-03485-6",
+    "year": 2026
+  },
+  {
+    "abstract": "Background: Problematic internet use (PIU) represents a growing digital mental health concern. Despite growing research interest, there is no universally accepted screening approach, and existing instruments are often lengthy and heterogeneous, limiting their widespread applicability. The 4-item CAGE questionnaire, originally developed to detect alcohol misuse, may offer a pragmatic alternative for digital overuse screening. Meanwhile, AI-assisted analytical frameworks are increasingly investigated for their potential to enhance reproducibility in health research workflows. Objective: This study aimed to evaluate the screening performance of the CAGE questionnaire for PIU and assess the reproducibility of results across conventional human-led and AI-assisted statistical pipelines. Methods: A cross-sectional survey was conducted among employees of an industrial company in Hungary (n=355). PIU was measured using the Problematic Internet Use Questionnaire (PIUQ). The screening performance of the CAGE questionnaire was assessed through receiver operating characteristic analysis (area under the curve [AUC], sensitivity, and specificity). Agreement between the instruments was assessed using Cohen κ. The complete statistical analysis was independently replicated by (1) a human statistician, (2) ChatGPT (GPT-5.1), and (3) Grok AI, using identical analytical objectives, identical task instructions, and anonymized input summaries, as well as the same fully anonymized participant-level dataset. Results: The prevalence of high-risk PIU was 9.9% based on the predefined PIUQ screening threshold and 24.2% using a CAGE cutoff of ≥2. Across all analytical approaches, the CAGE questionnaire demonstrated consistent screening performance, with AUC values ranging from 0.790 to 0.791. At the conventional CAGE cutoff of ≥2, sensitivity was 68.6%, and specificity was 80.6%, with a positive predictive value of 27.9% and a negative predictive value of 95.9%. Agreement between CAGE and PIUQ classifications was modest (κ≈0.30), and the internal consistency of the CAGE scale was also modest (Cronbach α≈0.69). AI-assisted pipelines reproduced all primary screening metrics and additionally identified subscale-level associations within the PIUQ, without altering overall classification performance. Conclusions: The CAGE questionnaire showed acceptable and reproducible screening performance as an ultrashort tool for identifying individuals at elevated risk of PIU. Parallel AI-assisted analyses yielded results consistent with conventional statistical methods, supporting their potential complementary role in reproducibility testing and early-phase methodological evaluation under expert supervision. These findings suggest that CAGE may serve as a pragmatic first-step screening instrument in occupational and other high-throughput digital health contexts.",
+    "ai_reason": "核心评估问题性网络使用筛查，AI仅用于并行统计分析与复现。",
+    "ai_score": 3,
+    "ai_type_tags": [
+      "llm_genai",
+      "nlp"
+    ],
+    "authors": [
+      "Gergely Fehér",
+      "Krisztián Kapus",
+      "Tibor Istvan Toth",
+      "Gábor Juhász",
+      "Nándor Birher",
+      "Gábor Hajdu",
+      "Boróka Gács",
+      "János Girán",
+      "Antal Tibold"
+    ],
+    "authors_full": [
+      {
+        "name": "Gergely Fehér"
+      },
+      {
+        "name": "Krisztián Kapus"
+      },
+      {
+        "name": "Tibor Istvan Toth"
+      },
+      {
+        "name": "Gábor Juhász"
+      },
+      {
+        "name": "Nándor Birher"
+      },
+      {
+        "name": "Gábor Hajdu"
+      },
+      {
+        "name": "Boróka Gács"
+      },
+      {
+        "name": "János Girán"
+      },
+      {
+        "name": "Antal Tibold"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "核心评估问题性网络使用筛查，AI仅用于并行统计分析与复现。",
+      "ai_score": 3,
+      "ai_type_tags": [
+        "llm_genai",
+        "nlp"
+      ],
+      "domain_score": 5,
+      "evidence_stage": "retrospective_validation",
+      "risk_tags": [
+        "overreliance"
+      ],
+      "tldr": "横断面样本中AI复现了人工分析的主要筛查指标，但未验证AI临床效用或实际部署效果。",
+      "topic_tags": [
+        "screening_assessment",
+        "workers"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "none",
+    "date": "2026-12-01",
+    "doi": "10.2196/90334",
+    "domain_score": 5,
+    "evidence_stage": "retrospective_validation",
+    "ground_truth_quality": "self_report",
+    "id": "W7241955227",
+    "journal": "Journal of Medical Internet Research",
+    "mh_profile": {
+      "ai_reason": "核心评估问题性网络使用筛查，AI仅用于并行统计分析与复现。",
+      "ai_score": 3,
+      "ai_type_tags": [
+        "llm_genai",
+        "nlp"
+      ],
+      "clinical_validation": "none",
+      "controlled_tags": {
+        "ai_types": [
+          "llm_genai",
+          "nlp"
+        ],
+        "applications": [
+          "screening_assessment"
+        ],
+        "conditions": [],
+        "populations": [
+          "workers"
+        ],
+        "risks": [
+          "overreliance"
+        ]
+      },
+      "domain_score": 5,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "PIUQ患病率、CAGE的AUC、敏感度、特异度、预测值、一致性及内部一致性",
+        "sample": "匈牙利一家工业公司的355名员工",
+        "study_design": "横断面调查及人工、ChatGPT和Grok并行分析复现"
+      },
+      "evidence_stage": "retrospective_validation",
+      "ground_truth_quality": "self_report",
+      "local_recall_audit": {
+        "ai_matches": [
+          "ChatGPT"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "mental health"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [
+        "overreliance"
+      ],
+      "safety_evaluated": false,
+      "tldr": "横断面样本中AI复现了人工分析的主要筛查指标，但未验证AI临床效用或实际部署效果。",
+      "topic_tags": [
+        "screening_assessment",
+        "workers"
+      ]
+    },
+    "openalex_id": "W7241955227",
+    "pdf_url": null,
+    "real_world_deployment": false,
+    "risk_tags": [
+      "overreliance"
+    ],
+    "safety_evaluated": false,
+    "source": {
+      "id": "S17147534",
+      "ingest_mode": "query",
+      "key": "jmir",
+      "layer": "query",
+      "type": "journal"
+    },
+    "title": "Screening Performance of an Adapted CAGE Questionnaire for Problematic Internet Use: Cross-Sectional Study With Human-Led and AI-Assisted Analytical Replication",
+    "title_zh": "问题性网络使用改编版CAGE问卷的筛查表现：人工与AI辅助分析复现的横断面研究",
+    "tldr": "横断面样本中AI复现了人工分析的主要筛查指标，但未验证AI临床效用或实际部署效果。",
+    "topic_tags": [
+      "screening_assessment",
+      "workers"
+    ],
+    "url": "https://doi.org/10.2196/90334",
     "year": 2026
   },
   {
