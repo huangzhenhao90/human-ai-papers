@@ -1,5 +1,5 @@
 {
-  "abstract": null,
+  "abstract": "Large language models (LLMs) are increasingly being used to provide conversational support for health behaviour change. However, when users express ambivalence or uncertainty, general-purpose LLMs may produce directive, information-heavy, or action-oriented advice that is poorly aligned with early-stage motivation. This paper presents MotivationalLLM, an open-source conversational system designed to support ambivalent users through theory-guided dialogue. Drawing on the Transtheoretical Model (TTM) and Motivational Interviewing (MI), MotivationalLLM uses persona-based prompting and few-shot demonstrations to structure reflective responses around identity-based self-reevaluation rather than premature advice-giving. We evaluated the system in two studies. Study 1 compared five model variants across dietary behaviour change scenarios and assessed alignment with TTM self-reevaluation subprocesses, MI techniques, and linguistic accessibility. Study 2 used a within-subjects study to compare MotivationalLLM with a baseline LLM agent in multi-turn dietary conversations. MotivationalLLM produced responses more consistently aligned with cognitive and affective self-reevaluation and MI strategies than baseline variants, while descriptive comparisons with human counsellor reference responses showed similar readability. In user interactions, MotivationalLLM increased immediate behavioural intention without significantly changing knowledge or health-related perceptions, with descriptively higher participant counts for identity-based self-reevaluation processes. These findings show how behaviour change theory can inform the design of LLM-based conversational systems that support reflective engagement among users who are not yet ready to act.",
   "ai_type_tags": [
     "LLM",
     "对话式 AI",
@@ -15,32 +15,36 @@
   "authors_full": [
     {
       "affiliation": [
-        "Department of Technology, AI, and Society, State University of New York, Korea",
-        "University of Illinois Urbana-Champaign"
+        "University of Illinois Urbana-Champaign",
+        "SUNY Korea"
       ],
       "name": "Michelle Chaewon Bak",
-      "orcid": null
+      "orcid": null,
+      "position": "first"
     },
     {
       "affiliation": [
         "University of Illinois Urbana-Champaign"
       ],
       "name": "Kexin Quan",
-      "orcid": null
+      "orcid": "https://orcid.org/0000-0002-1091-2244",
+      "position": "middle"
     },
     {
       "affiliation": [
         "University of Illinois Urbana-Champaign"
       ],
       "name": "Tre Tomaszewski",
-      "orcid": null
+      "orcid": "https://orcid.org/0000-0001-7199-3132",
+      "position": "middle"
     },
     {
       "affiliation": [
         "University of Illinois Urbana-Champaign"
       ],
       "name": "Jessie Chin",
-      "orcid": null
+      "orcid": "https://orcid.org/0000-0002-2878-8544",
+      "position": "last"
     }
   ],
   "channel_profiles": {
@@ -71,7 +75,7 @@
     {
       "channel": "ur",
       "legacy_id": 40472,
-      "revision": "f5ae422ae536cf42fc73cf0008776b0292f221a7"
+      "revision": "c0f17f74eb97797bd1802c11b8cce665df5a1665"
     }
   ],
   "title": "Design and evaluation of theory-guided LLM dialogue for addressing ambivalence in health behaviour change",

@@ -1,0 +1,63 @@
+{
+  "abstract": "This study explores the use of LLMs for providing quantitative zero-shot sentiment analysis of implicit software desirability, addressing a critical challenge in product evaluation where traditional review scores, though convenient, fail to capture the richness of qualitative user feedback. Innovations include establishing a method that 1) works with qualitative user experience data without the need for explicit review scores, 2) focuses on implicit user satisfaction, and 3) provides scaled numerical sentiment analysis, offering a more nuanced understanding of user sentiment, instead of simply classifying sentiment as positive, neutral, or negative.   Data is collected using the Microsoft Product Desirability Toolkit (PDT), a well-known qualitative user experience analysis tool. For initial exploration, the PDT metric was given to users of two software systems. PDT data was fed through several LLMs (Claude Sonnet 3 and 3.5, GPT4, and GPT4o) and through a leading transfer learning technique, Twitter-Roberta-Base-Sentiment, and Vader, a leading sentiment analysis tool. Each system was asked to evaluate the data in two ways, by looking at the sentiment expressed in the PDT word/explanation pairs; and by looking at the sentiment expressed by the users in their grouped selection of five words and explanations, as a whole. Each LLM provided a sentiment score, its confidence (low, medium, high) in the score, and an explanation of the score.   All LLMs tested were able to statistically detect user sentiment from the users' grouped data, whereas TRBS and Vader were not. The confidence and explanation of confidence provided by the LLMs assisted in understanding user sentiment. This study adds deeper understanding of evaluating user experiences, toward the goal of creating a universal tool that quantifies implicit sentiment.",
+  "ai_type_tags": [
+    "LLM",
+    "GenAI",
+    "情感识别",
+    "可解释 AI"
+  ],
+  "arxiv_id": "2408.01527",
+  "authors": [
+    "Sherri Weitl-Harms",
+    "John D. Hastings",
+    "Jonah Lum"
+  ],
+  "authors_full": [
+    {
+      "name": "Sherri Weitl-Harms"
+    },
+    {
+      "name": "John D. Hastings"
+    },
+    {
+      "name": "Jonah Lum"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "以PDT用户反馈评估软件满意情感",
+      "ai_score": 5.0,
+      "domain_score": 5.0,
+      "tldr": "将Microsoft产品可欲性工具包收集的定性UX反馈输入多种LLM，生成量化情感评分、置信度与解释，并与RoBERTa和Vader比较。该方法无需显式评论分数，可衡量用户对软件的隐性满意度与可欲性。",
+      "topic_tags": [
+        "用户体验(UX)",
+        "情感计算",
+        "用户研究方法",
+        "产品评估"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2024-08-02",
+  "doi": "10.1109/icmla61862.2024.00254",
+  "id": "p_THEv0NcqPkQfdzWa",
+  "issue": null,
+  "journal": "arXiv:cs.CL",
+  "pdf_url": "https://arxiv.org/pdf/2408.01527v2",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 8280,
+      "revision": "c0f17f74eb97797bd1802c11b8cce665df5a1665"
+    }
+  ],
+  "title": "Using LLMs to Establish Implicit User Sentiment of Software Desirability",
+  "title_zh": "利用LLM判定用户对软件合意性的隐性情感",
+  "unified_ingested_at": "2026-12-07T11:08:07.913946Z",
+  "url": "https://arxiv.org/abs/2408.01527v2",
+  "volume": null,
+  "year": 2024
+}
