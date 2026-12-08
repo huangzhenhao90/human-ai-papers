@@ -1,5 +1,181 @@
 [
   {
+    "abstract": "Patients with psychotic disorders exhibit a continuum of heterogenous symptoms with both differences and similarities across diagnostic categories and illness stages. Tools that capture this individualized variability are warranted for tailoring personalized treatment. We applied Affinity Scores, an individual-centric framework that quantifies each participant’s similarity to diagnostic reference groups across multiple clinical, cognitive, substance-use, and demographic variables. The resulting multivariate affinity profile provides a dimensional estimate of how closely an individual aligns with healthy controls [HC], individuals at ultra-high risk for psychosis [UHR], patients with first-episode psychosis [FEP], and patients with a lifetime diagnosis of schizophrenia [SCZ]. We included 670 participants aged 18–60 years: 284 HC, 201 UHR individuals, 128 FEP patients, and 57 SCZ patients. Standardized clinical, cognitive, demographic, and substance-use baseline variables were used to compute variable-wise Affinity Scores from participant-specific neighborhood graphs. Affinity Scores were integrated into multivariate composite, neighborhood-based, and community-based affinity profiles , from which individual-level heterogeneity indices were derived. Structural MRI-derived regional brain volumes were examined as neurobiological correlates of the affinity profiles. Finally, we applied elastic net logistic regression to predict one-year ultra-high-risk outcomes, including transition to psychosis and remission. Affinity Scores revealed diverse individual profiles across the psychosis continuum. Significant diagnostic classification accuracies ranged from 0.59–0.85, improving with contextual neighborhood information. Significant associations emerged between Affinity Scores and frontal, temporal, and parietal brain volumes, reflecting both shared and distinct neurobiological patterns commonly implicated across the psychosis spectrum. For UHR-individuals, two heterogeneity indices predicted transition (ROC AUC = 0.865, Brier = 0.027) and remission (ROC AUC = 0.813, Brier = 0.045) after one year, indicating increased variability as prognostically relevant. This proof-of-concept study demonstrates that Affinity Scores capture individual-level heterogeneity which complement rather than replace diagnostic information, may predict clinical outcome, and offer a transparent framework for personalized diagnostics and tailored treatment planning.",
+    "ai_reason": "机器学习预测精神病谱系转归与缓解，评估和风险分层为核心",
+    "ai_score": 4,
+    "ai_type_tags": [
+      "machine_learning"
+    ],
+    "authors": [
+      "Tina Dam Kristensen",
+      "Karen S. Ambrosen",
+      "Louise Birkedal Glenthøj",
+      "Cecilie Koldbæk Lemvigh",
+      "Kirsten Borup Bojesen",
+      "Mette Ødegaard Nielsen",
+      "Birgitte Fagerlund",
+      "Merete Nordentoft",
+      "Birte Glenthøj",
+      "Bjørn Hylsebeck Ebdrup"
+    ],
+    "authors_full": [
+      {
+        "name": "Tina Dam Kristensen"
+      },
+      {
+        "name": "Karen S. Ambrosen"
+      },
+      {
+        "name": "Louise Birkedal Glenthøj"
+      },
+      {
+        "name": "Cecilie Koldbæk Lemvigh"
+      },
+      {
+        "name": "Kirsten Borup Bojesen"
+      },
+      {
+        "name": "Mette Ødegaard Nielsen"
+      },
+      {
+        "name": "Birgitte Fagerlund"
+      },
+      {
+        "name": "Merete Nordentoft"
+      },
+      {
+        "name": "Birte Glenthøj"
+      },
+      {
+        "name": "Bjørn Hylsebeck Ebdrup"
+      },
+      {
+        "name": "Warda T Syeda"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "机器学习预测精神病谱系转归与缓解，评估和风险分层为核心",
+      "ai_score": 4,
+      "ai_type_tags": [
+        "machine_learning"
+      ],
+      "domain_score": 5,
+      "evidence_stage": "prospective_study",
+      "risk_tags": [],
+      "tldr": "基于670人的多变量亲和评分和弹性网络在内部队列中预测一年精神病转归与缓解，尚无外部验证。",
+      "topic_tags": [
+        "psychosis_schizophrenia",
+        "transdiagnostic",
+        "screening_assessment",
+        "risk_prediction",
+        "treatment_support",
+        "adults",
+        "clinical_patients",
+        "general_population"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "prospective",
+    "date": "2026-12-07",
+    "doi": "10.1038/s41398-026-04601-6",
+    "domain_score": 5,
+    "evidence_stage": "prospective_study",
+    "ground_truth_quality": "clinical_outcome",
+    "id": "W7160234466",
+    "journal": "Translational Psychiatry",
+    "mh_profile": {
+      "ai_reason": "机器学习预测精神病谱系转归与缓解，评估和风险分层为核心",
+      "ai_score": 4,
+      "ai_type_tags": [
+        "machine_learning"
+      ],
+      "clinical_validation": "prospective",
+      "controlled_tags": {
+        "ai_types": [
+          "machine_learning"
+        ],
+        "applications": [
+          "screening_assessment",
+          "risk_prediction",
+          "treatment_support"
+        ],
+        "conditions": [
+          "psychosis_schizophrenia",
+          "transdiagnostic"
+        ],
+        "populations": [
+          "adults",
+          "clinical_patients",
+          "general_population"
+        ],
+        "risks": []
+      },
+      "domain_score": 5,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "诊断分类表现、亲和评分异质性、MRI脑体积关联，以及一年精神病转归和缓解",
+        "sample": "670名18至60岁参与者：284名健康对照、201名超高危者、128名首发精神病患者和57名精神分裂症患者",
+        "study_design": "精神病谱系前瞻性队列预测研究"
+      },
+      "evidence_stage": "prospective_study",
+      "ground_truth_quality": "clinical_outcome",
+      "local_recall_audit": {
+        "ai_matches": [],
+        "ai_signal": false,
+        "eligible": false,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "psychosis",
+          "schizophrenia"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [],
+      "safety_evaluated": false,
+      "tldr": "基于670人的多变量亲和评分和弹性网络在内部队列中预测一年精神病转归与缓解，尚无外部验证。",
+      "topic_tags": [
+        "psychosis_schizophrenia",
+        "transdiagnostic",
+        "screening_assessment",
+        "risk_prediction",
+        "treatment_support",
+        "adults",
+        "clinical_patients",
+        "general_population"
+      ]
+    },
+    "openalex_id": "W7160234466",
+    "pdf_url": "https://www.nature.com/articles/s41398-026-04601-6_reference.pdf",
+    "real_world_deployment": false,
+    "risk_tags": [],
+    "safety_evaluated": false,
+    "source": {
+      "id": "S163345920",
+      "ingest_mode": "full",
+      "key": "translational_psychiatry",
+      "layer": "full",
+      "type": "journal"
+    },
+    "title": "Individual profiling across the psychosis continuum using affinity scores",
+    "title_zh": "基于亲和评分的精神病连续谱个体画像",
+    "tldr": "基于670人的多变量亲和评分和弹性网络在内部队列中预测一年精神病转归与缓解，尚无外部验证。",
+    "topic_tags": [
+      "psychosis_schizophrenia",
+      "transdiagnostic",
+      "screening_assessment",
+      "risk_prediction",
+      "treatment_support",
+      "adults",
+      "clinical_patients",
+      "general_population"
+    ],
+    "url": "https://doi.org/10.1038/s41398-026-04601-6",
+    "year": 2026
+  },
+  {
     "abstract": "Background In 2025, an estimated 26 million US residents aged 12 years or older had a drug-related substance use disorder (SUD), but access to care is often constrained by stigma, financial barriers, and limited service availability. Large language models (LLMs) introduce new possibilities for scalable SUD recovery support, but empirical evidence regarding their use in SUD contexts remains fragmented and has been unevenly evaluated. A scoping review is needed to synthesize current applications, identify methodological and safety gaps, and inform priorities for future research. Objective This scoping review synthesizes current evidence on LLM applications in drug-related SUD research and care. It identifies common applications and data sources; distinguishes model performance, feasibility, and usability from clinical effectiveness; synthesizes directly evaluated safety properties; and identifies gaps for future research. Methods We conducted a scoping review in accordance with the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews) guidelines. We searched medical and technical databases for studies that reported empirical findings on LLMs in drug-related SUD contexts. Of 764 records identified, 573 were screened at the title and abstract level, 60 underwent full-text review, and 12 studies met inclusion criteria. Results All 12 included studies were published in 2024 or 2025. Five studies used public social media data, 3 used clinical text or speech, 3 analyzed researcher-generated or participant-generated interactions with LLMs, and 1 used multimodal data combining sensors, images, and chat logs. GPT-family models (OpenAI) were used in 9 studies, and Llama-family (Meta) or Mistral-family (Mistral AI SAS) models were used in 6. LLM applications comprised text classification and information extraction (n=5), response generation and information provision (n=3), conversational screening and decision support (n=2), and predictive modeling and clinical measure or outcome estimation (n=2). Evaluations primarily addressed benchmark performance, feasibility, usability, or perceived interpretability. Four studies directly evaluated at least one safety-related property of LLM outputs, focusing on clinical information safety or stigma-related harm. Prompting strategies were associated with improvements in selected response properties, but no study measured patient harm or established clinical effectiveness in real-world workflows. Conclusions Current evidence primarily supports the technical feasibility of LLM applications in drug-related SUD research and provides preliminary evidence of usability and acceptability for selected interactive systems. Evidence of clinical effectiveness, comprehensive safety, and implementation readiness remains limited. Responsible translation into clinical and recovery settings will require systematic, context-specific safety evaluation, human oversight, carefully bounded system design, and rigorous effectiveness and implementation research.",
     "ai_reason": "系统综述LLM在物质使用障碍研究、筛查、支持与决策中的用途。",
     "ai_score": 5,

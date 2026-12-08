@@ -51893,6 +51893,47 @@
     "year": 2026
   },
   {
+    "abstract": "Preparing for an ultratrail race is a months-long experiment in physiological adaptation. Training decisions must account for long-term goals, fitness gains, short-term fatigue, recovery, illness, weather, and physiological data uncertainty, with significant consequences for athlete health. We present Switchback, an open-source agent system that combines a structured constitution, user-owned memory, task-specific skills, an exercise science knowledge base, with tools for accessing wearable data. We deployed Switchback for 174 days while the author-runner prepared for three ultratrail races, covering 102 runs, 1,154 km, 34,554 m of climbing, and 180 elapsed hours, alongside more than 3,100 user and agent messages and 540 million total API tokens. Lessons from this six-month user-agent collaboration shaped UltraBench, a synthetic benchmark of 60 scenarios evaluating training agents for health safety, adaptation, constructive planning, memory stewardship, and tool orchestration. We refined Switchback on 12 development scenarios, and evaluated it on 48 held-out scenarios across six models from three providers. Against baseline CLI agents with identical access to files and tools, Switchback raised the cross-model mean score from 73.4 points to 79.6 points, a paired gain of 6.2 points (+8.4%; 95% CI 4.2-8.2). Even frontier models capable of proficient advice make safer, better-grounded decisions when anchored by structured tool-use, explicit health guardrails, and an exercise science knowledge base. We release Switchback and UltraBench at https://switchback.run as an open testbed for long-horizon human-AI collaboration in endurance sports and athlete health.",
+    "ai_reason": "长期个人智能体系统，含单用户协作案例",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "智能体/Agent",
+      "AI助手",
+      "LLM",
+      "工具调用"
+    ],
+    "authors": [
+      "Romain Lacombe"
+    ],
+    "authors_full": [
+      {
+        "name": "Romain Lacombe"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-30",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 40244,
+    "ingested_at": "2026-12-01T18:23:14.439836",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2611.41099v1",
+    "scored_at": "2026-12-08T12:42:56.511577",
+    "title": "Switchback: A Long-Horizon Agent System for Ultrarunning Training",
+    "title_zh": null,
+    "tldr": "面向数月超长周期超马训练，构建结合结构化规则、用户记忆、运动科学知识库与可穿戴设备工具的智能体系统，并以174天实战和60个场景评测。其跨模型表现优于同工具基线，结构化工具调用、健康护栏与知识约束可提升决策安全性、适应性和规划质量。",
+    "topic_tags": [
+      "人机协作",
+      "个性化",
+      "运动健康管理",
+      "AI安全"
+    ],
+    "url": "https://arxiv.org/abs/2611.41099v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "Human-AI interaction is always situated, shaping and shaped by the space and time in which it is embedded. Research on interaction contexts focuses largely on what machines can be aware of; less is known about how non-experts, in everyday use, construe space and time as relevant to AI. Two exploratory online surveys of Large Language Model (LLM) users elicited open-ended accounts of space (Study 1: N = 75; spatial facets: proximity, composition, intersections) and of time (Study 2: N = 85; temporal facets: speed, tempo, duration). Thematic analysis suggests humans variably locate AI in digital and physical spaces, in every space, and in no space at all. They also locate AI in present and future times, or as being outside of linear time altogether. Yet, in construals of AI, space and time are more than context. Interpreted through Schutz's phenomenology of the lifeworld, themes suggest humans index AI egocentrically, relative to a situated \"me-here-now,\" through four dynamics: Position, reach, coupling, and reconfiguration. Those dynamics correspond with known relational domains among humans (consociates, contemporaries, and consociated contemporaries) but also point to additional domains: Achronic consociates (sharing space but not time), pansociates (saturating humans' phenomenal space and time), and extrasociates (located beyond human space and time, yet interactively accessible). Space and time thus function not only as the backdrop for human-AI interaction but as part of how users make (sometimes contradictory) sense of what AI is, what it affords, and how they relate to it.",
     "ai_reason": "两项LLM用户在线调查与主题分析",
     "ai_score": 5.0,
@@ -52030,6 +52071,249 @@
       "方法验证"
     ],
     "url": "https://arxiv.org/abs/2611.38608v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipate user needs, surface help proactively, and infer preferences a user has never explicitly articulated. Existing benchmarks for LLM personalization lack real user data spanning extended periods across various domains in real-world agentic settings, and typically reduce personalization to simplified tasks such as recommendation and fact retrieval. We introduce JARVIS-Bench, a new benchmark for evaluating personal intelligence agents, curated from real users' daily traces and augmented with synthetic trajectory expansions grounded in implicit-preference insights from surveys and structured personas. Specifically, JARVIS-Bench is built from participants who contributed 28 to 44 days of multimodal self-tracking logs, structured personas, and a 100-question implicit-preference survey spanning eight domains. JARVIS-Bench supports four downstream task surfaces: Implicit Preference Reasoning, Proactive Help Prediction, Emotion-Aware Modeling, and Cross-Domain Transfer, all consumed through a single uniform event iterator and evaluation pipeline with long-horizon user memory. We benchmark 54 LLMs from 11 model families (e.g., GPT, Claude, Gemini, Qwen, Grok) across a five-condition input ladder, ranging from no memory to lifelong memory. Results show that memory and model scaling improve personalization, yet current frontier models remain far from robust personal intelligence within the population covered by our dataset.",
+    "ai_reason": "LLM智能体基准，含真实用户轨迹与调查",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "智能体/Agent",
+      "AI助手",
+      "多模态"
+    ],
+    "authors": [
+      "Weizhi Zhang",
+      "Wei-Chieh Huang",
+      "Yueqing Liang",
+      "Liwei Jiang",
+      "Zhengxiang Wang"
+    ],
+    "authors_full": [
+      {
+        "name": "Weizhi Zhang"
+      },
+      {
+        "name": "Wei-Chieh Huang"
+      },
+      {
+        "name": "Yueqing Liang"
+      },
+      {
+        "name": "Liwei Jiang"
+      },
+      {
+        "name": "Zhengxiang Wang"
+      },
+      {
+        "name": "Liangwei Yang"
+      },
+      {
+        "name": "Zechen Li"
+      },
+      {
+        "name": "Yuchen Wu"
+      },
+      {
+        "name": "Haozhen Zhang"
+      },
+      {
+        "name": "Yu Wang"
+      },
+      {
+        "name": "Yuanchen Bei"
+      },
+      {
+        "name": "Yue Zhou"
+      },
+      {
+        "name": "Siqi Zhu"
+      },
+      {
+        "name": "Henry Peng Zou"
+      },
+      {
+        "name": "Jiahong Liu"
+      },
+      {
+        "name": "Xinni Zhang"
+      },
+      {
+        "name": "Paul Martin"
+      },
+      {
+        "name": "Joseph Marvin Imperial"
+      },
+      {
+        "name": "Yuyang Luo"
+      },
+      {
+        "name": "Xiongxiao Xu"
+      },
+      {
+        "name": "Baixiang Huang"
+      },
+      {
+        "name": "Shanglin Wu"
+      },
+      {
+        "name": "Lucas Resck"
+      },
+      {
+        "name": "Yibo Wang"
+      },
+      {
+        "name": "Yuqing Liu"
+      },
+      {
+        "name": "Langzhou He"
+      },
+      {
+        "name": "Chengze Li"
+      },
+      {
+        "name": "Yuxin Tian"
+      },
+      {
+        "name": "Kening Zheng"
+      },
+      {
+        "name": "Enze Ma"
+      },
+      {
+        "name": "Boi Huynh"
+      },
+      {
+        "name": "Zheng Hui"
+      },
+      {
+        "name": "Rui Yang"
+      },
+      {
+        "name": "Tao Feng"
+      },
+      {
+        "name": "Jie Yang"
+      },
+      {
+        "name": "Shanghao Li"
+      },
+      {
+        "name": "Haoran Wang"
+      },
+      {
+        "name": "Wooseong Yang"
+      },
+      {
+        "name": "Hanrong Zhang"
+      },
+      {
+        "name": "Huanhuan Ma"
+      },
+      {
+        "name": "Daye Yoon"
+      },
+      {
+        "name": "Yaozu Wu"
+      },
+      {
+        "name": "Shikan Lian"
+      },
+      {
+        "name": "Xiaoqian Ruan"
+      },
+      {
+        "name": "Fangxin Wang"
+      },
+      {
+        "name": "Hyeonjeong Park"
+      },
+      {
+        "name": "Hins Hu"
+      },
+      {
+        "name": "Wenzhe Fan"
+      },
+      {
+        "name": "Chen Wang"
+      },
+      {
+        "name": "Yifan Wang"
+      },
+      {
+        "name": "Jintao Huang"
+      },
+      {
+        "name": "Yijun Wang"
+      },
+      {
+        "name": "Haixin Wang"
+      },
+      {
+        "name": "Yating Wu"
+      },
+      {
+        "name": "Cheng Qian"
+      },
+      {
+        "name": "Yifan Gu"
+      },
+      {
+        "name": "Dongyuan Li"
+      },
+      {
+        "name": "Song Wang"
+      },
+      {
+        "name": "Aylin Caliskan"
+      },
+      {
+        "name": "Jindong Wang"
+      },
+      {
+        "name": "Xiao Luo"
+      },
+      {
+        "name": "Yankai Chen"
+      },
+      {
+        "name": "Kai Shu"
+      },
+      {
+        "name": "Xue Liu"
+      },
+      {
+        "name": "Yuexing Hao"
+      },
+      {
+        "name": "Xiaomin Li"
+      },
+      {
+        "name": "Philip S. Yu"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-11-30",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 40251,
+    "ingested_at": "2026-12-01T18:23:14.449251",
+    "issue": null,
+    "journal": "arXiv:cs.CL",
+    "pdf_url": "https://arxiv.org/pdf/2611.40844v1",
+    "scored_at": "2026-12-08T12:42:56.511347",
+    "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+    "title_zh": "JARVIS-Bench：基于长时程真实用户日常轨迹的个人智能体基准评测",
+    "tldr": "JARVIS-Bench基于28—44天真实用户多模态自追踪日志、问卷和结构化画像，构建长期记忆智能体基准，覆盖隐式偏好推理、主动帮助、情感建模与跨域迁移。对54个LLM的比较显示，记忆与模型规模总体带来性能改进。",
+    "topic_tags": [
+      "个性化",
+      "智能体",
+      "用户画像",
+      "情感计算"
+    ],
+    "url": "https://arxiv.org/abs/2611.40844v1",
     "volume": null,
     "year": 2026
   },
@@ -53112,6 +53396,284 @@
       "用户体验(UX)"
     ],
     "url": "https://arxiv.org/abs/2612.06646v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Generative artificial intelligence (AI) can produce photorealistic health-campaign images, and regulators ask for labels. This study tested how disclosure labels and image fidelity affect credibility and gaze. In a 2 x 3 mixed design, 155 adults viewed 12 vaccination advertisements during webcam eye tracking. Each appeared as the original photograph or a high- or low-quality AI-generated image, with or without a \"Human-Made\"/\"AI-Generated\" label (between subjects). Fidelity affected credibility (sr^2 = .107). Low-quality AI images were rated less credible than original photographs (d = 0.82) and high-quality AI images (d = 0.63), whereas originals and high-quality AI images did not differ reliably. The label had no main effect and interacted with fidelity, but no simple effect survived correction. Positive attitudes towards AI predicted higher credibility only for low-quality AI images. Neither factor detectably changed gaze, and the label was looked at on 36% of trials. Image quality, not disclosure, shaped credibility.",
+    "ai_reason": "155人眼动实验评估AI广告可信度",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "图像生成",
+      "多模态",
+      "AI治理"
+    ],
+    "authors": [
+      "Alkistis Kotsafti-Apergi",
+      "Elli Rizouli",
+      "Chrysanthi Nega",
+      "Panagiotis Kourtesis"
+    ],
+    "authors_full": [
+      {
+        "name": "Alkistis Kotsafti-Apergi"
+      },
+      {
+        "name": "Elli Rizouli"
+      },
+      {
+        "name": "Chrysanthi Nega"
+      },
+      {
+        "name": "Panagiotis Kourtesis"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-06",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 40612,
+    "ingested_at": "2026-12-08T12:41:53.895209",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.10063v1",
+    "scored_at": "2026-12-08T12:42:30.045225",
+    "title": "Image Quality, Not Disclosure Labels, Shapes the Credibility of Artificial Intelligence-Generated Health Advertisements: Evidence From Webcam Eye Tracking",
+    "title_zh": "图像质量而非披露标签塑造人工智能生成健康广告的可信度：摄像头眼动追踪证据",
+    "tldr": "在155名成人参与的2×3混合实验中，结合眼动比较原图与高低质量AI生成健康广告及披露标签。图像质量比“AI生成”标签更能塑造可信度：低质量AI广告低于原图和高质量AI图；标签无显著主效应，也未明显改变注视。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "信任",
+      "广告",
+      "眼动追踪"
+    ],
+    "url": "https://arxiv.org/abs/2612.10063v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "AI-generated news anchors can now look and sound human. It is unclear whether a human-like anchor makes viewers trust what it says, even when the information is wrong. In a 3 x 3 within-subjects design, 92 adults watched nine 8-s news clips in which a synthetic anchor (low, medium or high anthropomorphism) delivered a claim about physical activity and mental health that was accurate, hedged or overclaimed. Trust, credibility and perceived anthropomorphism were rated after each clip, and gaze was recorded with webcam eye tracking. Trust and credibility rose from the low to the medium to the high anthropomorphism level, with diminishing returns. Accuracy had smaller effects: the overclaimed claim was rated least credible, whereas the accurate claim was not rated above the hedged claim. The anthropomorphism effects were accounted for by perceived anthropomorphism. Viewers looked longer at the newsroom video wall when the anchor was highly human-like (Holm p = .039), whereas dwell on the anchor did not differ after correction. Within participants, attention to the anchor was associated with higher credibility. The overclaimed claim from the high-anthropomorphism anchor was nonetheless rated above the accurate claim from the low-anthropomorphism anchor. Human-like AI anchors therefore need accuracy safeguards.",
+    "ai_reason": "92人实验评估AI主播信任与眼动",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "多模态",
+      "人机交互"
+    ],
+    "authors": [
+      "Aikaterini Salpa",
+      "Konstantina Michail",
+      "Eleni Konsolaki",
+      "Panagiotis Kourtesis"
+    ],
+    "authors_full": [
+      {
+        "name": "Aikaterini Salpa"
+      },
+      {
+        "name": "Konstantina Michail"
+      },
+      {
+        "name": "Eleni Konsolaki"
+      },
+      {
+        "name": "Panagiotis Kourtesis"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-06",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 40613,
+    "ingested_at": "2026-12-08T12:41:53.895937",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.10045v1",
+    "scored_at": "2026-12-08T12:42:30.044984",
+    "title": "The Humanness Premium: How Anthropomorphism and Information Accuracy Shape Trust, Credibility and Visual Attention Towards an AI-Generated News Anchor",
+    "title_zh": "人性溢价：拟人化与信息准确性如何塑造对AI生成新闻主播的信任、可信度与视觉注意",
+    "tldr": "通过3×3被试内实验和摄像头眼动，检验AI新闻主播的拟人程度与信息准确性如何影响信任、信誉和视觉注意。拟人化越高，信任与信誉越高但边际收益递减；高拟人主播的过度断言仍可能获得较高评价，凸显准确性保障的必要性。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "信任",
+      "眼动追踪",
+      "拟人化"
+    ],
+    "url": "https://arxiv.org/abs/2612.10045v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "LLM assistants routinely resolve what humans leave unspecified, invisibly embedding normative assumptions, framings, and values into fluent responses. Consequently, users with limited time and attention default to accepting outputs with underlying decisions they would have otherwise challenged. Existing interventions combat this overreliance through friction, coercing engagement at the expense of user satisfaction. As an alternative to this tradeoff, we instead focus on lowering the cost of contestation through ``cognitive enablers'': oversight interfaces that empower users to exercise judgment of their own volition. We introduce Priori, an interface that surfaces a model's high-level choices alongside actionable alternatives in a dedicated sidebar. In our study (N=160), participants felt a greater sense of autonomy and agency in how they interacted with the AI, while reporting no additional mental effort and a clear preference for the interface over base chat. These findings suggest meaningful oversight can emerge from accessible agency rather than engineered friction.",
+    "ai_reason": "提出界面并以160人实验评估",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "可解释 AI",
+      "人机交互",
+      "AI 助手"
+    ],
+    "authors": [
+      "Steven Molotnikov",
+      "Cathy Mengying Fang",
+      "Pattie Maes"
+    ],
+    "authors_full": [
+      {
+        "name": "Steven Molotnikov"
+      },
+      {
+        "name": "Cathy Mengying Fang"
+      },
+      {
+        "name": "Pattie Maes"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-06",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 40621,
+    "ingested_at": "2026-12-08T12:41:53.902328",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.09889v1",
+    "scored_at": "2026-12-08T12:42:30.044716",
+    "title": "Cognitive Enablers: Toward Interfaces that Empower Users to Notice and Contest Hidden AI Defaults of Their Own Volition",
+    "title_zh": "认知赋能机制：迈向使用户自主察觉并质疑AI隐性默认设置的界面",
+    "tldr": "针对LLM助手暗中替用户补全未指定选择的过度依赖问题，Priori界面在侧栏呈现模型的高层决策及可执行替代方案。160人实验显示，该界面提升自主感与掌控感，且未增加心理负担，用户更偏好这种设计而非普通聊天界面。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "用户体验(UX)",
+      "可解释性",
+      "AI 依赖"
+    ],
+    "url": "https://arxiv.org/abs/2612.09889v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Large language models increasingly draft the shared positions of groups in AI-mediated deliberation, and a hope is that members come away feeling heard. Endorsement is a prominent criterion for evaluating such systems. We ask whether endorsing a group statement and believing one helped shape it are the same judgment. In the Habermas Machine experiments, groups of UK residents wrote opinions on policy questions, an AI drafted candidate group statements, and an election over members' rankings chose the winner. Across 14,331 reports about 3,330 AI-written statements, 65.0% of members reported influence. Among members reading the same statement, one standard deviation more reuse of a member's distinctive words was associated with 12.3 percentage points more perceived influence and 1.7 points more endorsement, measured as choosing the statement over one's own opinion as the best expression of one's view. A win for the member's top choice showed the reverse pattern (2.4 and 7.7 points). Members whose top choice lost but whose words were present reported influence more often than members whose top choice won without their words (18.8 points) and endorsed the statement less often (8.0 points). The association with reused words held at every level of agreement, was absent for text members never saw, and held for drafts drawn in tie-broken elections; a pivotal ballot, which members could not observe, added little. Endorsement and perceived influence are distinct judgments with different correlates, so evaluations of AI mediators should report perceived influence and whose contributions the text carries, alongside endorsement.",
+    "ai_reason": "AI辅助群体协商的大规模用户实验",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "GenAI",
+      "人机协作",
+      "AI 助手"
+    ],
+    "authors": [
+      "Zihan Chen",
+      "Di Zhu",
+      "Lei Nico Zheng"
+    ],
+    "authors_full": [
+      {
+        "name": "Zihan Chen"
+      },
+      {
+        "name": "Di Zhu"
+      },
+      {
+        "name": "Lei Nico Zheng"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-06",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 40624,
+    "ingested_at": "2026-12-08T12:41:53.909814",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.10044v1",
+    "scored_at": "2026-12-08T12:42:30.044439",
+    "title": "Feeling Heard by AI: Words, Votes, and Perceived Influence in AI-Mediated Group Deliberation",
+    "title_zh": "被AI倾听：AI介导群体审议中的发言、投票与感知影响",
+    "tldr": "分析14,331份英国居民对AI起草群体声明的评价后发现，成员独特措辞被复用的程度显著影响其感知影响力，但与是否认可声明并非同一判断；即使成员首选方案落选，只要其措辞被采用，仍更可能认为自己影响了结果。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "群体决策",
+      "人机协作",
+      "群体审议"
+    ],
+    "url": "https://arxiv.org/abs/2612.10044v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Large language models (LLMs) are increasingly used for psychological text analysis and as conversational agents in mental health settings. While LLM-powered agents have recently been deployed as automated interviewers in survey, clinical, and forensic settings, their use for capturing phenomenological reports in controlled experiments remains underexplored. We present the first application of an LLM-powered conversational agent for semi-structured phenomenological interviews in a within-subject cognitive neuroscience experiment, and propose a hierarchical Question-Interaction-Exchange-Trigger (QuIET) model combining experimenter-defined structure with LLM-generated adaptive probing. Twenty-eight healthy participants were interviewed after synchronous and asynchronous conditions of a robotic somatomotor task, the latter inducing presence hallucinations (PHs), the sensation of a nearby presence when nobody is there. Agent-collected Likert ratings replicated established findings, with asynchronous stimulation producing stronger PHs (p = .017), more passivity experiences (p < .001), and lower illusory self-touch (p = .037). In exploratory analyses of LLM coding, two of four planned individual-level Likert-code correlations survived false-discovery-rate correction, the strongest for presence ($ρ_s$ = .65, q < .001). Mixed-methods transcript analyses revealed that participants used more negative language after asynchronous stimulation (p < .001) and, early in each interview, framed the touch as self-produced more often after synchronous stimulation. Only 14 of 1,266 follow-up questions (1.1%) introduced the timing manipulation by prohibited keyword, so the agent rarely led participants toward it. This case study suggests that LLM-powered conversational agents can serve as valid, scalable, and reproducible tools for acquiring rich phenomenological data across experimental conditions.",
+    "ai_reason": "LLM代理访谈并开展28人受试实验",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "GenAI",
+      "对话式 AI",
+      "AI 助手"
+    ],
+    "authors": [
+      "Juan Carlos Farah",
+      "Louis Albert",
+      "Fosco Bernasconi",
+      "Unnat Antani",
+      "Lucas Burget"
+    ],
+    "authors_full": [
+      {
+        "name": "Juan Carlos Farah"
+      },
+      {
+        "name": "Louis Albert"
+      },
+      {
+        "name": "Fosco Bernasconi"
+      },
+      {
+        "name": "Unnat Antani"
+      },
+      {
+        "name": "Lucas Burget"
+      },
+      {
+        "name": "Élise Collet"
+      },
+      {
+        "name": "Grace Hamilton"
+      },
+      {
+        "name": "Angelina Matthey-Junod"
+      },
+      {
+        "name": "Bruno Herbelin"
+      },
+      {
+        "name": "Jevita Potheegadoo"
+      },
+      {
+        "name": "Olaf Blanke"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-06",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 40625,
+    "ingested_at": "2026-12-08T12:41:53.910444",
+    "issue": null,
+    "journal": "arXiv:q-bio.NC",
+    "pdf_url": "https://arxiv.org/pdf/2612.09258v1",
+    "scored_at": "2026-12-08T12:42:30.044194",
+    "title": "Capturing and Assessing Experimentally Altered States of Consciousness With Conversational Agents in Cognitive Neuroscience",
+    "title_zh": "认知神经科学中利用对话代理捕获与评估实验诱发的意识状态",
+    "tldr": "将LLM对话智能体用于受控实验中的半结构化现象学访谈，以QuIET模型结合预设结构与自适应追问。28名参与者的量表结果复现异步机器人刺激引发更强临场幻觉、被动感和更少幻觉性自触；转录编码与量表部分一致，表明其能够捕捉意识状态变化。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "访谈",
+      "认知神经科学",
+      "心理测量"
+    ],
+    "url": "https://arxiv.org/abs/2612.09258v1",
     "volume": null,
     "year": 2026
   },
@@ -116241,6 +116803,72 @@
     "year": 2024
   },
   {
+    "abstract": null,
+    "ai_reason": "社交机器人研究人格感知与眼动",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "社交机器人",
+      "多模态",
+      "眼动 AI",
+      "情感识别"
+    ],
+    "authors": [
+      "Ritsuko Iwai",
+      "Yusuke Takahashi",
+      "Carlos Toshinori Ishi",
+      "Taiken Shintani",
+      "Takatsune Kumada"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Ritsuko Iwai",
+        "orcid": "https://orcid.org/0000-0002-6390-8353"
+      },
+      {
+        "affiliation": [],
+        "name": "Yusuke Takahashi",
+        "orcid": "https://orcid.org/0000-0003-3108-1109"
+      },
+      {
+        "affiliation": [],
+        "name": "Carlos Toshinori Ishi",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Taiken Shintani",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Takatsune Kumada",
+        "orcid": "https://orcid.org/0000-0002-0198-0501"
+      }
+    ],
+    "cited_by": 1,
+    "date": "2026-03",
+    "doi": "10.1016/j.chb.2025.108795",
+    "domain_score": 4.0,
+    "id": 40512,
+    "ingested_at": "2026-12-06T09:44:51.819901",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-08T12:42:56.513096",
+    "title": "Personality perception through prosodic features and eye movements: A cognitive constructionism approach using a social robot",
+    "title_zh": "通过韵律特征与眼动感知人格：基于社交机器人的认知建构主义方法",
+    "tldr": "考察社交机器人的韵律特征与眼动如何影响人格知觉，并从认知建构主义视角解释用户依据社会性线索形成机器人形象的过程，揭示多模态线索对人格判断的作用。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "用户画像",
+      "多模态交互"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2025.108795",
+    "volume": "176",
+    "year": 2026
+  },
+  {
     "abstract": "Nonspeaking autistic individuals (“nonspeakers”) represent about one-third of the autistic population, yet most lack access to an effective alternative to speech. This lack of effective communication significantly limits their access to educational, social, and employment opportunities. Some nonspeakers have learned to spell words and sentences by pointing to letters on a physical letterboard held in their field of view by a trained human assistant. While effective, this method relies on the assistant for positioning the letterboard, limiting user autonomy and privacy. We report here a system we developed that uses Behavioral Cloning (BC) to automatically and adaptively position a virtual letterboard in Augmented Reality (AR). By observing finger, palm, head, and physical letterboard poses during real-life interactions between a nonspeaker and their assistant, we train a BC Machine Learning (ML) model that can adapt the placement of a virtual letterboard for that user. Results from 11 experiments (3 emulated scenarios and 8 nonspeaking autistic participants) show that our approach can accurately replicate the actions of the human assistant of any given user, outperforming a non-ML baseline personalized placement policy in both positional and rotational accuracies. Further, our novel BC formulation overcomes traditional data-efficiency limitations, allowing us to achieve high accuracy with a modest training effort. This work represents a foundational step toward enabling more autonomous and private communication for nonspeakers.",
     "ai_reason": "行为克隆AR辅助非言语自闭症用户,HCI/无障碍",
     "ai_score": 3.0,
@@ -124778,6 +125406,60 @@
   },
   {
     "abstract": null,
+    "ai_reason": "研究人类决策偏差及其对专家系统的影响",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "专家系统",
+      "可解释 AI",
+      "人机交互"
+    ],
+    "authors": [
+      "VARGHESE S. JACOB",
+      "LARRY D. GAULTNEY",
+      "GAVRIEL SALVENDY"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "VARGHESE S. JACOB",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "LARRY D. GAULTNEY",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "GAVRIEL SALVENDY",
+        "orcid": null
+      }
+    ],
+    "cited_by": 37,
+    "date": "1986-04",
+    "doi": "10.1080/01449298608914505",
+    "domain_score": 3.0,
+    "id": 40569,
+    "ingested_at": "2026-12-08T12:41:50.052990",
+    "issue": "2",
+    "journal": "BIT",
+    "pdf_url": null,
+    "scored_at": "2026-12-08T12:44:01.095128",
+    "title": "Strategies and biases in human decision-making and their implications for expert systems",
+    "title_zh": "人类决策中的策略与偏差及其对专家系统的影响",
+    "tldr": "梳理启发式、框架效应等人类决策策略与偏差，剖析其对专家系统可靠性的影响，指出系统设计不应假定用户完全理性，而需通过交互与反馈机制缓解认知偏差。",
+    "topic_tags": [
+      "认知偏差",
+      "决策理论",
+      "专家系统",
+      "人机决策"
+    ],
+    "url": "https://doi.org/10.1080/01449298608914505",
+    "volume": "5",
+    "year": 1986
+  },
+  {
+    "abstract": null,
     "ai_reason": "组织AI采纳对员工留任意愿，AI为主变量",
     "ai_score": 4.0,
     "ai_type_tags": [
@@ -129868,6 +130550,84 @@
     "year": 2025
   },
   {
+    "abstract": "Service research has typically treated technology as a tool directed by human actors to influence service systems; however, the rapid rise of generative artificial intelligence (GenAI) challenges this assumption and our understanding of service system transformations. Drawing on information systems (IS) research, we examine how GenAI’s unique capabilities influence service system transformation mechanisms—particularly emergence and phase transitions—yielding three contributions to service research. First, we theorize how human–GenAI hybrids give rise to hybrid intelligence and influence transformation through unplanned, stabilized, and intelligent forms of delegation in service exchange, and through GenAI-enabled capacities of autoreflexivity and autoreformation. Second, we refine the understanding of service system transformation mechanisms by showing how the compound effects of first-order and fourth-order emergence explain the frequency of phase transitions, while heightened reflexivity and reformation influence their speed. Third, we extend service system design research by demonstrating how GenAI can enhance human reflexivity and reformation, challenging human-centric assumptions by positioning human–GenAI hybrids as contributors to service system design. We discuss how managers can strategically mobilize GenAI to influence markets and institutional arrangements. We conclude with future research directions addressing empirical, ethical, and design-oriented questions related to human–GenAI hybrids in service system transformation.",
+    "ai_reason": "理论化GenAI赋能的服务系统转型",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "人机协作",
+      "混合智能"
+    ],
+    "authors": [
+      "Valtteri Kaartemo",
+      "Daniel Schepis",
+      "Judith Helmer",
+      "Suvi Nenonen",
+      "Kaj Storbacka"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Faculty of Management and Business, Tampere University, Tampere, Finland"
+        ],
+        "name": "Valtteri Kaartemo",
+        "orcid": "https://orcid.org/0000-0003-2915-0240"
+      },
+      {
+        "affiliation": [
+          "The University of Western Australia, Marketing, Crawley, WA, Australia"
+        ],
+        "name": "Daniel Schepis",
+        "orcid": "https://orcid.org/0000-0001-8931-3086"
+      },
+      {
+        "affiliation": [
+          "Faculty of Management and Business, Tampere University, Tampere, Finland",
+          "FH Münster, Science-to-Business Marketing Research Centre, Münster, Germany"
+        ],
+        "name": "Judith Helmer",
+        "orcid": "https://orcid.org/0000-0002-9900-6466"
+      },
+      {
+        "affiliation": [
+          "Department of Marketing and Strategy, Stockholm School of Economics, Stockholm, Sweden",
+          "LUT Business School, LUT University, Lappeenranta, Finland"
+        ],
+        "name": "Suvi Nenonen",
+        "orcid": "https://orcid.org/0000-0002-7181-6117"
+      },
+      {
+        "affiliation": [
+          "Department of Marketing, Hanken School of Economics, Helsinki, Finland"
+        ],
+        "name": "Kaj Storbacka",
+        "orcid": "https://orcid.org/0000-0002-1360-4167"
+      }
+    ],
+    "cited_by": 1,
+    "date": "2026-05-22",
+    "doi": "10.1177/10946705261448291",
+    "domain_score": 4.0,
+    "id": 40493,
+    "ingested_at": "2026-12-05T10:02:46.353887",
+    "issue": null,
+    "journal": "JSR",
+    "pdf_url": null,
+    "scored_at": "2026-12-08T12:42:56.512639",
+    "title": "The Influence of Human–GenAI Hybrids on Service System Transformation Mechanisms",
+    "title_zh": null,
+    "tldr": "从服务研究与信息系统视角解释人—GenAI混合体如何推动服务系统转型：借助委托、自反思与自我重构形成混合智能，并以涌现及阶段跃迁揭示转型频率和速度。研究还提出管理者可借助GenAI影响市场与制度安排，同时关注其伦理与设计问题。",
+    "topic_tags": [
+      "服务系统转型",
+      "人机协作",
+      "服务设计",
+      "AI治理"
+    ],
+    "url": "https://doi.org/10.1177/10946705261448291",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": null,
     "ai_reason": "LLM驱动的具身对话代理，核心是AI与社交交互",
     "ai_score": 5.0,
@@ -133432,6 +134192,48 @@
     ],
     "url": "https://doi.org/10.1016/j.ijhcs.2026.103765",
     "volume": "210",
+    "year": 2026
+  },
+  {
+    "abstract": null,
+    "ai_reason": "聚焦人机系统可用性，含实践者视角",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "人机交互"
+    ],
+    "authors": [
+      "Jaeryoung Lee"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Chubu University"
+        ],
+        "name": "Jaeryoung Lee",
+        "orcid": "https://orcid.org/0000-0002-7151-8232"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026",
+    "doi": "10.1109/thms.2026.3753272",
+    "domain_score": 4.0,
+    "id": 40308,
+    "ingested_at": "2026-12-02T23:38:00.029892",
+    "issue": null,
+    "journal": "THMS",
+    "pdf_url": null,
+    "scored_at": "2026-12-08T12:43:05.526379",
+    "title": "Toward a Conceptual Framework of Practitioners' Anticipated Usability in RAAT",
+    "title_zh": "RAAT中从业者预期可用性：迈向概念框架",
+    "tldr": "从实践者视角界定RAAT情境中的“预期可用性”，梳理其核心维度、影响因素及形成机制，提出面向后续设计与评估的概念框架，强调任务、技术与使用情境的匹配。",
+    "topic_tags": [
+      "可用性",
+      "用户体验(UX)",
+      "用户研究方法",
+      "医疗技术"
+    ],
+    "url": "https://doi.org/10.1109/thms.2026.3753272",
+    "volume": null,
     "year": 2026
   },
   {
@@ -142240,6 +143042,53 @@
     "url": "https://doi.org/10.1080/0144929x.2023.2279658",
     "volume": "43",
     "year": 2023
+  },
+  {
+    "abstract": null,
+    "ai_reason": "聚焦对话AI披露与用户隐私计算",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "对话式 AI",
+      "个性化 AI"
+    ],
+    "authors": [
+      "Khanh Duy Phan",
+      "Bao Quoc Truong-Dinh"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Khanh Duy Phan",
+        "orcid": "https://orcid.org/0009-0005-3267-3343"
+      },
+      {
+        "affiliation": [],
+        "name": "Bao Quoc Truong-Dinh",
+        "orcid": "https://orcid.org/0000-0002-4825-0717"
+      }
+    ],
+    "cited_by": 1,
+    "date": "2026-11",
+    "doi": "10.1016/j.chb.2026.109061",
+    "domain_score": 4.0,
+    "id": 40453,
+    "ingested_at": "2026-12-05T10:02:45.095297",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-08T12:42:56.512409",
+    "title": "When conversational AI personalises too much: Refining privacy calculus for bundled interactional cues in AI-mediated disclosure",
+    "title_zh": null,
+    "tldr": "聚焦对话式AI过度个性化情境下，互动线索被捆绑使用对用户披露决策的影响。研究细化隐私计算框架，指出个性化线索的组合会改变用户对隐私风险与收益的判断，相关信息虽提升交互贴合度，也可能放大隐私泄露感知与信息披露风险。",
+    "topic_tags": [
+      "隐私",
+      "个性化",
+      "信息披露",
+      "用户信任"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2026.109061",
+    "volume": "184",
+    "year": 2026
   },
   {
     "abstract": null,

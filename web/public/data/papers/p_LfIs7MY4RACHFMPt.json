@@ -1,0 +1,66 @@
+{
+  "abstract": "As a key form of human--AI collaboration, human--AI aggregation combines human and AI predictions to improve the reliability of final decisions. Existing aggregation methods incorporate sample features and combine human predictions with AI predictive distributions to produce joint predictive distributions. However, they typically represent human predictions as deterministic hard labels, causing a mismatch between the confidence and accuracy of the joint predictions. This raises two challenges: (1) how to incorporate structured human uncertainty into aggregation, and (2) how to adaptively calibrate human--AI joint predictions across samples. To address these challenges, we propose CalibHAI, a calibrated human--AI aggregation framework that reduces calibration error through a novel aggregation module that leverages category-level human uncertainty. It further improves confidence calibration by rescaling the aggregated logits using an instance-dependent temperature constrained within a fixed range. Experiments on five classification datasets with real human annotations and one multimodal dataset with newly collected annotations show that, compared with advanced human--AI aggregation methods, CalibHAI consistently achieves higher accuracy and reduces expected calibration error by 22.0% on average.",
+  "ai_type_tags": [
+    "人机协作",
+    "机器学习",
+    "多模态",
+    "算法决策"
+  ],
+  "arxiv_id": "2612.10274",
+  "authors": [
+    "Xuehan Zhao",
+    "Minhui Zhang",
+    "Jiaqi Liu",
+    "Zhiwen Yu"
+  ],
+  "authors_full": [
+    {
+      "name": "Xuehan Zhao"
+    },
+    {
+      "name": "Minhui Zhang"
+    },
+    {
+      "name": "Jiaqi Liu"
+    },
+    {
+      "name": "Zhiwen Yu"
+    }
+  ],
+  "channel_profiles": {
+    "ob": {
+      "ai_reason": "人机协同预测与决策校准，行为关联有限",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "针对人机融合中将人类判断视为确定标签、导致联合预测置信度失配的问题，CalibHAI纳入类别级人类不确定性，并用样本依赖温度校准聚合结果。五个分类数据集及一个多模态数据集显示，其准确率更高，平均将期望校准误差降低22%。",
+      "topic_tags": [
+        "人机协作",
+        "决策",
+        "不确定性"
+      ]
+    }
+  },
+  "channels": [
+    "ob"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-07",
+  "doi": null,
+  "id": "p_LfIs7MY4RACHFMPt",
+  "issue": null,
+  "journal": "arXiv:cs.AI",
+  "pdf_url": "https://arxiv.org/pdf/2612.10274v1",
+  "source_refs": [
+    {
+      "channel": "ob",
+      "legacy_id": 86294,
+      "revision": "314451cdc9400adabe0293636e0a6677e1cd8a77"
+    }
+  ],
+  "title": "CalibHAI: Uncertainty-Enhanced Human-AI Aggregation with Adaptive Calibration",
+  "title_zh": "CalibHAI：不确定性增强的人机聚合与自适应校准",
+  "unified_ingested_at": "2026-12-08T12:56:02.832232Z",
+  "url": "https://arxiv.org/abs/2612.10274v1",
+  "volume": null,
+  "year": 2026
+}
