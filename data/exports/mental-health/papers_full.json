@@ -1,5 +1,571 @@
 [
   {
+    "abstract": "Large language models (LLMs) are increasingly used in a zero-shot (generative) fashion to assess mental health conditions, yet little is known about what affects their accuracy. Using a clinical dataset of natural language narratives and self-reported PTSD severity scores from 1,437 individuals, we comprehensively evaluate 11 state-of-the-art LLMs. To identify the factors affecting assessment accuracy, we systematically varied (i) contextual knowledge prompted to the models (subscale definitions, distribution summaries, interview questions) and (ii) modeling strategies (zero-shot vs. few-shot, reasoning effort, model size, structured subscales vs. scalar prediction, output rescaling, and nine ensemble methods). Our findings indicate that (a) LLMs are most accurate when given detailed construct definitions and narrative context, achieving higher agreement with self-reported PCL scores than trained human raters; (b) greater reasoning effort improves estimation accuracy; (c) open-weight models (Llama, DeepSeek) plateau beyond 70B parameters, whereas closed-weight alternatives (o3-mini, GPT-5) improve across generations; and (d) the best performance comes from ensembling a supervised model with zero-shot LLMs. Beyond agreement with self-reports, LLMs’ estimates discriminated PTSD severity from depression, anxiety, and alcohol use, and prospectively predicted future mental healthcare expenditure. Together, these results suggest that contextual knowledge and modeling strategies meaningfully affect accuracy and clinical utility of LLM-based PTSD assessments.",
+    "ai_reason": "以LLM零样本/少样本估计PTSD严重度，属核心AI方法与核心心理健康评估",
+    "ai_score": 5,
+    "ai_type_tags": [
+      "llm_genai",
+      "nlp",
+      "machine_learning"
+    ],
+    "authors": [
+      "Panagiotis Kaliosis",
+      "Adithya V Ganesan",
+      "Oscar Kjell",
+      "Whitney R. Ringwald",
+      "Scott M. Feltman",
+      "Melissa Anne Carr",
+      "Dimitris Samaras",
+      "Camilo J. Ruggero",
+      "Benjamin J. Luft",
+      "Roman Kotov"
+    ],
+    "authors_full": [
+      {
+        "name": "Panagiotis Kaliosis"
+      },
+      {
+        "name": "Adithya V Ganesan"
+      },
+      {
+        "name": "Oscar Kjell"
+      },
+      {
+        "name": "Whitney R. Ringwald"
+      },
+      {
+        "name": "Scott M. Feltman"
+      },
+      {
+        "name": "Melissa Anne Carr"
+      },
+      {
+        "name": "Dimitris Samaras"
+      },
+      {
+        "name": "Camilo J. Ruggero"
+      },
+      {
+        "name": "Benjamin J. Luft"
+      },
+      {
+        "name": "Roman Kotov"
+      },
+      {
+        "name": "H. Andrew Schwartz"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "以LLM零样本/少样本估计PTSD严重度，属核心AI方法与核心心理健康评估",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "nlp",
+        "machine_learning"
+      ],
+      "domain_score": 5,
+      "evidence_stage": "retrospective_validation",
+      "risk_tags": [
+        "overreliance",
+        "hallucination_misinformation"
+      ],
+      "tldr": "在1437人临床叙事与自报PCL分数上系统评估11个LLM，提示定义与情境知识可提升一致性，并可区分抑郁焦虑及预测未来心理健康支出，但仅在既有数据集上回顾性验证。",
+      "topic_tags": [
+        "ptsd_trauma",
+        "depression",
+        "anxiety",
+        "substance_use",
+        "transdiagnostic",
+        "screening_assessment",
+        "clinical_decision_support",
+        "risk_prediction",
+        "clinical_patients",
+        "adults"
+      ]
+    },
+    "cited_by": 2,
+    "clinical_validation": "internal",
+    "date": "2026-12-08",
+    "doi": "10.1038/s41746-026-03395-7",
+    "domain_score": 5,
+    "evidence_stage": "retrospective_validation",
+    "ground_truth_quality": "self_report",
+    "id": "W7117239998",
+    "journal": "npj Digital Medicine",
+    "mh_profile": {
+      "ai_reason": "以LLM零样本/少样本估计PTSD严重度，属核心AI方法与核心心理健康评估",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "nlp",
+        "machine_learning"
+      ],
+      "clinical_validation": "internal",
+      "controlled_tags": {
+        "ai_types": [
+          "llm_genai",
+          "nlp",
+          "machine_learning"
+        ],
+        "applications": [
+          "screening_assessment",
+          "clinical_decision_support",
+          "risk_prediction"
+        ],
+        "conditions": [
+          "ptsd_trauma",
+          "depression",
+          "anxiety",
+          "substance_use",
+          "transdiagnostic"
+        ],
+        "populations": [
+          "clinical_patients",
+          "adults"
+        ],
+        "risks": [
+          "overreliance",
+          "hallucination_misinformation"
+        ]
+      },
+      "domain_score": 5,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "与自报PCL分数的一致性、区分抑郁/焦虑/酒精使用、预测未来心理健康医疗支出",
+        "sample": "1,437名个体的临床自然语言叙事与自报PTSD严重度",
+        "study_design": "系统性基准评估（回顾性数据集分析，含零样本/少样本与集成策略）"
+      },
+      "evidence_stage": "retrospective_validation",
+      "ground_truth_quality": "self_report",
+      "local_recall_audit": {
+        "ai_matches": [
+          "large language models",
+          "LLM"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "mental health",
+          "depression",
+          "anxiety",
+          "PTSD"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [
+        "overreliance",
+        "hallucination_misinformation"
+      ],
+      "safety_evaluated": false,
+      "tldr": "在1437人临床叙事与自报PCL分数上系统评估11个LLM，提示定义与情境知识可提升一致性，并可区分抑郁焦虑及预测未来心理健康支出，但仅在既有数据集上回顾性验证。",
+      "topic_tags": [
+        "ptsd_trauma",
+        "depression",
+        "anxiety",
+        "substance_use",
+        "transdiagnostic",
+        "screening_assessment",
+        "clinical_decision_support",
+        "risk_prediction",
+        "clinical_patients",
+        "adults"
+      ]
+    },
+    "openalex_id": "W7117239998",
+    "pdf_url": "https://www.nature.com/articles/s41746-026-03395-7_reference.pdf",
+    "real_world_deployment": false,
+    "risk_tags": [
+      "overreliance",
+      "hallucination_misinformation"
+    ],
+    "safety_evaluated": false,
+    "source": {
+      "id": "S4210195431",
+      "ingest_mode": "query",
+      "key": "npj_digital_medicine",
+      "layer": "query",
+      "type": "journal"
+    },
+    "title": "A systematic evaluation of large language models for PTSD severity estimation: the role of contextual knowledge and modeling strategies",
+    "title_zh": "大语言模型用于PTSD严重度估计的系统评估：情境知识与建模策略的作用",
+    "tldr": "在1437人临床叙事与自报PCL分数上系统评估11个LLM，提示定义与情境知识可提升一致性，并可区分抑郁焦虑及预测未来心理健康支出，但仅在既有数据集上回顾性验证。",
+    "topic_tags": [
+      "ptsd_trauma",
+      "depression",
+      "anxiety",
+      "substance_use",
+      "transdiagnostic",
+      "screening_assessment",
+      "clinical_decision_support",
+      "risk_prediction",
+      "clinical_patients",
+      "adults"
+    ],
+    "url": "https://doi.org/10.1038/s41746-026-03395-7",
+    "year": 2026
+  },
+  {
+    "abstract": "Current “gold-standard” mental-health questionnaires typically focus on one aspect of psychological functioning and are designed for adults. Over two studies, we codesigned and validated a youth-centric transdiagnostic mental-health questionnaire. In Study 1, N = 665 treatment-seeking and non-treatment-seeking youths (12–25 years) completed 15 mental-health questionnaires. Factor analysis identified four transdiagnostic dimensions: Uncontrollable Thinking Patterns, Reexperiencing Difficult Events, Rigid High Standards, and Emotional Agency. A multitarget least-absolute-shrinkage-and-selection-operator regression reduced the measure to 34 items. This measure, codesigned with a lived-experience advisory group, was named the Youth Mental Health Map. In Study 2, N = 245 youths completed the Map twice, 2 weeks apart. The Map demonstrated moderate to good reliability, and correlations with scores on the Kessler Psychological Distress Scale (K10) and Patient Global Impression of Severity demonstrated construct and predictive validity. This tool holds clinical potential, allowing a more fine-grained and multidimensional measurement of psychological functioning in youths.",
+    "ai_reason": "机器学习用于量表条目缩减，自评跨诊断青年心理测量，AI为辅助成分",
+    "ai_score": 3,
+    "ai_type_tags": [
+      "machine_learning"
+    ],
+    "authors": [
+      "Alicia Reina Smith",
+      "Molly Butler",
+      "Amelia Kirkpatrick",
+      "Shaminka N. Mangelsdorf",
+      "Patrick D. McGorry",
+      "Mario Álvarez‐Jiménez",
+      "Toby Wise",
+      "Shane P. M. Cross",
+      "Caitlin Hitchcock"
+    ],
+    "authors_full": [
+      {
+        "name": "Alicia Reina Smith"
+      },
+      {
+        "name": "Molly Butler"
+      },
+      {
+        "name": "Amelia Kirkpatrick"
+      },
+      {
+        "name": "Shaminka N. Mangelsdorf"
+      },
+      {
+        "name": "Patrick D. McGorry"
+      },
+      {
+        "name": "Mario Álvarez‐Jiménez"
+      },
+      {
+        "name": "Toby Wise"
+      },
+      {
+        "name": "Shane P. M. Cross"
+      },
+      {
+        "name": "Caitlin Hitchcock"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "机器学习用于量表条目缩减，自评跨诊断青年心理测量，AI为辅助成分",
+      "ai_score": 3,
+      "ai_type_tags": [
+        "machine_learning"
+      ],
+      "domain_score": 5,
+      "evidence_stage": "user_study",
+      "risk_tags": [],
+      "tldr": "两研究中通过因子分析与机器学习缩减条目，形成34题跨诊断自评量表并验证其信度与K10等构念效度，AI仅为条目缩减工具。",
+      "topic_tags": [
+        "transdiagnostic",
+        "depression",
+        "anxiety",
+        "ptsd_trauma",
+        "screening_assessment",
+        "monitoring",
+        "children_adolescents"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "internal",
+    "date": "2026-12-08",
+    "doi": "10.1177/21677026261488335",
+    "domain_score": 5,
+    "evidence_stage": "user_study",
+    "ground_truth_quality": "validated_instrument",
+    "id": "W7129068822",
+    "journal": "Clinical Psychological Science",
+    "mh_profile": {
+      "ai_reason": "机器学习用于量表条目缩减，自评跨诊断青年心理测量，AI为辅助成分",
+      "ai_score": 3,
+      "ai_type_tags": [
+        "machine_learning"
+      ],
+      "clinical_validation": "internal",
+      "controlled_tags": {
+        "ai_types": [
+          "machine_learning"
+        ],
+        "applications": [
+          "screening_assessment",
+          "monitoring"
+        ],
+        "conditions": [
+          "transdiagnostic",
+          "depression",
+          "anxiety",
+          "ptsd_trauma"
+        ],
+        "populations": [
+          "children_adolescents"
+        ],
+        "risks": []
+      },
+      "domain_score": 5,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "信度、与K10及患者整体印象严重度的相关（构念与预测效度）",
+        "sample": "研究1：665名12–25岁青年；研究2：245名青年完成两次测量",
+        "study_design": "两阶段心理测量学研究（因子分析+机器学习缩减条目，间隔2周重测）"
+      },
+      "evidence_stage": "user_study",
+      "ground_truth_quality": "validated_instrument",
+      "local_recall_audit": {
+        "ai_matches": [
+          "machine learning"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "mental health",
+          "psychological distress"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [],
+      "safety_evaluated": false,
+      "tldr": "两研究中通过因子分析与机器学习缩减条目，形成34题跨诊断自评量表并验证其信度与K10等构念效度，AI仅为条目缩减工具。",
+      "topic_tags": [
+        "transdiagnostic",
+        "depression",
+        "anxiety",
+        "ptsd_trauma",
+        "screening_assessment",
+        "monitoring",
+        "children_adolescents"
+      ]
+    },
+    "openalex_id": "W7129068822",
+    "pdf_url": null,
+    "real_world_deployment": false,
+    "risk_tags": [],
+    "safety_evaluated": false,
+    "source": {
+      "id": "S2764897075",
+      "ingest_mode": "full",
+      "key": "clinical_psychological_science",
+      "layer": "full",
+      "type": "journal"
+    },
+    "title": "The Youth Mental Health Map: Integrating Machine Learning and Codevelopment to Produce a Brief, Reliable Self-Report Tool to Assess Transdiagnostic Dimensions of Youth Mental Health",
+    "title_zh": "青年心理健康地图：整合机器学习与共创方法的跨诊断青年心理健康简明自评工具",
+    "tldr": "两研究中通过因子分析与机器学习缩减条目，形成34题跨诊断自评量表并验证其信度与K10等构念效度，AI仅为条目缩减工具。",
+    "topic_tags": [
+      "transdiagnostic",
+      "depression",
+      "anxiety",
+      "ptsd_trauma",
+      "screening_assessment",
+      "monitoring",
+      "children_adolescents"
+    ],
+    "url": "https://doi.org/10.1177/21677026261488335",
+    "year": 2026
+  },
+  {
+    "abstract": "Background Buprenorphine is an effective and safe medication for opioid use disorder that can be delivered in office-based addiction treatment (OBAT). Yet, more than half of people who initiate buprenorphine disengage and return to unhealthy opioid use. Accordingly, it is critical to improve OBAT retention. Mobile apps using embodied conversational agents (ECAs) have improved care in other chronic diseases, and may increase OBAT retention. Objective This study aimed to explore patient perspectives on how an ECA can support retention in OBAT programs. Methods We conducted a series of 6 focus groups with a single cohort of 8 patients receiving buprenorphine treatment within an OBAT program. Focus group topics included experiences with treatment initiation and retention, beliefs about barriers to retention, understanding participants’ perspectives on how an app with an ECA could support retention for new patients, and feedback on ECA prototypes. A socioecological model guided our deductive and inductive thematic analyses. Results Participants had been engaged in care for 4 to 18 years. They identified how an ECA could address barriers to retention across 4 levels of the socioecological model. At the structural level, the app could provide information about basic needs, including housing and food access. At the community level, participants expressed uncertainty about buprenorphine and wanted information about dose, side effects, and discontinuation strategies that had been verified by their health care providers. At the interpersonal level, they endorsed the app’s ability to function as peer-support. They recommended that the agent’s character should be a peer in recovery, including storytelling about lived experience. At the individual level, some participants believed that a sobriety tracker would be helpful, though others disagreed, highlighting the need to make the ECA customizable. Conclusions An ECA was perceived as a helpful tool to support retention in OBAT by addressing fundamental socioecological needs and providing information and linkage to resources. The effectiveness of the ECA app, adapted through these focus groups, is currently being tested in a randomized controlled trial in the same OBAT program.",
+    "ai_reason": "以具身对话代理支持阿片类药物治疗依从性，含焦点小组证据",
+    "ai_score": 4,
+    "ai_type_tags": [
+      "conversational_ai"
+    ],
+    "authors": [
+      "Julia Casado‐Carbajo",
+      "Milan M. Dolezal",
+      "Corinne A. Beaugard",
+      "Emily Hurstak",
+      "Gabriel A. Paasche-Orlow",
+      "Alicia S. Ventura",
+      "Samantha Blakemore",
+      "Gabrielle Ruban",
+      "Jason B. Luoma",
+      "Michael K. Paasche‐Orlow"
+    ],
+    "authors_full": [
+      {
+        "name": "Julia Casado‐Carbajo"
+      },
+      {
+        "name": "Milan M. Dolezal"
+      },
+      {
+        "name": "Corinne A. Beaugard"
+      },
+      {
+        "name": "Emily Hurstak"
+      },
+      {
+        "name": "Gabriel A. Paasche-Orlow"
+      },
+      {
+        "name": "Alicia S. Ventura"
+      },
+      {
+        "name": "Samantha Blakemore"
+      },
+      {
+        "name": "Gabrielle Ruban"
+      },
+      {
+        "name": "Jason B. Luoma"
+      },
+      {
+        "name": "Michael K. Paasche‐Orlow"
+      },
+      {
+        "name": "Timothy Bickmore"
+      },
+      {
+        "name": "Karsten Lunze"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "以具身对话代理支持阿片类药物治疗依从性，含焦点小组证据",
+      "ai_score": 4,
+      "ai_type_tags": [
+        "conversational_ai"
+      ],
+      "domain_score": 5,
+      "evidence_stage": "user_study",
+      "risk_tags": [
+        "clinical_harm",
+        "access_inequality"
+      ],
+      "tldr": "8名接受丁丙诺啡治疗的患者认为具身对话代理或可支持治疗留存，但有效性仍待随机对照试验检验。",
+      "topic_tags": [
+        "substance_use",
+        "digital_intervention",
+        "supportive_conversation",
+        "treatment_support",
+        "service_access",
+        "usability_experience",
+        "adults",
+        "clinical_patients"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "none",
+    "date": "2026-12-08",
+    "doi": "10.2196/103042",
+    "domain_score": 5,
+    "evidence_stage": "user_study",
+    "ground_truth_quality": "self_report",
+    "id": "W7222027165",
+    "journal": "JMIR Mental Health",
+    "mh_profile": {
+      "ai_reason": "以具身对话代理支持阿片类药物治疗依从性，含焦点小组证据",
+      "ai_score": 4,
+      "ai_type_tags": [
+        "conversational_ai"
+      ],
+      "clinical_validation": "none",
+      "controlled_tags": {
+        "ai_types": [
+          "conversational_ai"
+        ],
+        "applications": [
+          "digital_intervention",
+          "supportive_conversation",
+          "treatment_support",
+          "service_access",
+          "usability_experience"
+        ],
+        "conditions": [
+          "substance_use"
+        ],
+        "populations": [
+          "adults",
+          "clinical_patients"
+        ],
+        "risks": [
+          "clinical_harm",
+          "access_inequality"
+        ]
+      },
+      "domain_score": 5,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "患者对治疗留存障碍、具身对话代理原型、同伴支持及资源链接的偏好",
+        "sample": "8名在阿片类药物治疗项目中接受丁丙诺啡治疗的患者",
+        "study_design": "系列焦点小组定性研究"
+      },
+      "evidence_stage": "user_study",
+      "ground_truth_quality": "self_report",
+      "local_recall_audit": {
+        "ai_matches": [],
+        "ai_signal": false,
+        "eligible": false,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "addiction"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [
+        "clinical_harm",
+        "access_inequality"
+      ],
+      "safety_evaluated": false,
+      "tldr": "8名接受丁丙诺啡治疗的患者认为具身对话代理或可支持治疗留存，但有效性仍待随机对照试验检验。",
+      "topic_tags": [
+        "substance_use",
+        "digital_intervention",
+        "supportive_conversation",
+        "treatment_support",
+        "service_access",
+        "usability_experience",
+        "adults",
+        "clinical_patients"
+      ]
+    },
+    "openalex_id": "W7222027165",
+    "pdf_url": null,
+    "real_world_deployment": false,
+    "risk_tags": [
+      "clinical_harm",
+      "access_inequality"
+    ],
+    "safety_evaluated": false,
+    "source": {
+      "id": "S2764449704",
+      "ingest_mode": "full",
+      "key": "jmir_mental_health",
+      "layer": "full",
+      "type": "journal"
+    },
+    "title": "Patient Perspectives on Embodied Conversational Agents in a Recovery Support App: Focus Group Study",
+    "title_zh": "康复支持应用中具身对话代理的患者视角：焦点小组研究",
+    "tldr": "8名接受丁丙诺啡治疗的患者认为具身对话代理或可支持治疗留存，但有效性仍待随机对照试验检验。",
+    "topic_tags": [
+      "substance_use",
+      "digital_intervention",
+      "supportive_conversation",
+      "treatment_support",
+      "service_access",
+      "usability_experience",
+      "adults",
+      "clinical_patients"
+    ],
+    "url": "https://doi.org/10.2196/103042",
+    "year": 2026
+  },
+  {
     "abstract": "Patients with psychotic disorders exhibit a continuum of heterogenous symptoms with both differences and similarities across diagnostic categories and illness stages. Tools that capture this individualized variability are warranted for tailoring personalized treatment. We applied Affinity Scores, an individual-centric framework that quantifies each participant’s similarity to diagnostic reference groups across multiple clinical, cognitive, substance-use, and demographic variables. The resulting multivariate affinity profile provides a dimensional estimate of how closely an individual aligns with healthy controls [HC], individuals at ultra-high risk for psychosis [UHR], patients with first-episode psychosis [FEP], and patients with a lifetime diagnosis of schizophrenia [SCZ]. We included 670 participants aged 18–60 years: 284 HC, 201 UHR individuals, 128 FEP patients, and 57 SCZ patients. Standardized clinical, cognitive, demographic, and substance-use baseline variables were used to compute variable-wise Affinity Scores from participant-specific neighborhood graphs. Affinity Scores were integrated into multivariate composite, neighborhood-based, and community-based affinity profiles , from which individual-level heterogeneity indices were derived. Structural MRI-derived regional brain volumes were examined as neurobiological correlates of the affinity profiles. Finally, we applied elastic net logistic regression to predict one-year ultra-high-risk outcomes, including transition to psychosis and remission. Affinity Scores revealed diverse individual profiles across the psychosis continuum. Significant diagnostic classification accuracies ranged from 0.59–0.85, improving with contextual neighborhood information. Significant associations emerged between Affinity Scores and frontal, temporal, and parietal brain volumes, reflecting both shared and distinct neurobiological patterns commonly implicated across the psychosis spectrum. For UHR-individuals, two heterogeneity indices predicted transition (ROC AUC = 0.865, Brier = 0.027) and remission (ROC AUC = 0.813, Brier = 0.045) after one year, indicating increased variability as prognostically relevant. This proof-of-concept study demonstrates that Affinity Scores capture individual-level heterogeneity which complement rather than replace diagnostic information, may predict clinical outcome, and offer a transparent framework for personalized diagnostics and tailored treatment planning.",
     "ai_reason": "机器学习预测精神病谱系转归与缓解，评估和风险分层为核心",
     "ai_score": 4,
@@ -1895,6 +2461,157 @@
       "workers"
     ],
     "url": "https://doi.org/10.2196/90334",
+    "year": 2026
+  },
+  {
+    "abstract": null,
+    "ai_reason": "勘误原文为数字表型检测社区高风险抑郁焦虑，AI为核心方法；摘要缺失",
+    "ai_score": 4,
+    "ai_type_tags": [
+      "digital_phenotyping",
+      "machine_learning"
+    ],
+    "authors": [
+      "Ah. Young Kim",
+      "Seonmin Kim",
+      "Jisu Lee",
+      "Youngwoong Han",
+      "Heon-Jeong Lee",
+      "Chul‐Hyun Cho"
+    ],
+    "authors_full": [
+      {
+        "name": "Ah. Young Kim"
+      },
+      {
+        "name": "Seonmin Kim"
+      },
+      {
+        "name": "Jisu Lee"
+      },
+      {
+        "name": "Youngwoong Han"
+      },
+      {
+        "name": "Heon-Jeong Lee"
+      },
+      {
+        "name": "Chul‐Hyun Cho"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "勘误原文为数字表型检测社区高风险抑郁焦虑，AI为核心方法；摘要缺失",
+      "ai_score": 4,
+      "ai_type_tags": [
+        "digital_phenotyping",
+        "machine_learning"
+      ],
+      "domain_score": 5,
+      "evidence_stage": "real_world_deployment",
+      "risk_tags": [],
+      "tldr": "仅为已发表数字表型研究（韩国社区高风险抑郁焦虑检测）的勘误，原文摘要未提供，故无法核实样本与结果细节。",
+      "topic_tags": [
+        "depression",
+        "anxiety",
+        "screening_assessment",
+        "monitoring",
+        "general_population"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "external",
+    "date": "2026-12-01",
+    "doi": "10.1016/j.invent.2026.101037",
+    "domain_score": 5,
+    "evidence_stage": "real_world_deployment",
+    "ground_truth_quality": "unknown",
+    "id": "W7248770137",
+    "journal": "Internet Interventions",
+    "mh_profile": {
+      "ai_reason": "勘误原文为数字表型检测社区高风险抑郁焦虑，AI为核心方法；摘要缺失",
+      "ai_score": 4,
+      "ai_type_tags": [
+        "digital_phenotyping",
+        "machine_learning"
+      ],
+      "clinical_validation": "external",
+      "controlled_tags": {
+        "ai_types": [
+          "digital_phenotyping",
+          "machine_learning"
+        ],
+        "applications": [
+          "screening_assessment",
+          "monitoring"
+        ],
+        "conditions": [
+          "depression",
+          "anxiety"
+        ],
+        "populations": [
+          "general_population"
+        ],
+        "risks": []
+      },
+      "domain_score": 5,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": null,
+        "sample": null,
+        "study_design": "勘误，原始研究设计未提供"
+      },
+      "evidence_stage": "real_world_deployment",
+      "ground_truth_quality": "unknown",
+      "local_recall_audit": {
+        "ai_matches": [
+          "digital phenotyping"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "depression",
+          "anxiety"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": true,
+      "risk_tags": [],
+      "safety_evaluated": false,
+      "tldr": "仅为已发表数字表型研究（韩国社区高风险抑郁焦虑检测）的勘误，原文摘要未提供，故无法核实样本与结果细节。",
+      "topic_tags": [
+        "depression",
+        "anxiety",
+        "screening_assessment",
+        "monitoring",
+        "general_population"
+      ]
+    },
+    "openalex_id": "W7248770137",
+    "pdf_url": null,
+    "real_world_deployment": true,
+    "risk_tags": [],
+    "safety_evaluated": false,
+    "source": {
+      "id": "S4210232579",
+      "ingest_mode": "full",
+      "key": "internet_interventions",
+      "layer": "full",
+      "type": "journal"
+    },
+    "title": "Corrigendum to “Smartphone-based digital phenotyping for detection of high-risk depression and anxiety in Korean community settings” [Internet Intervention 44 (2026) 100934]",
+    "title_zh": "勘误：基于智能手机的数字表型用于韩国社区场景中高风险抑郁与焦虑的检测",
+    "tldr": "仅为已发表数字表型研究（韩国社区高风险抑郁焦虑检测）的勘误，原文摘要未提供，故无法核实样本与结果细节。",
+    "topic_tags": [
+      "depression",
+      "anxiety",
+      "screening_assessment",
+      "monitoring",
+      "general_population"
+    ],
+    "url": "https://doi.org/10.1016/j.invent.2026.101037",
     "year": 2026
   },
   {

@@ -1,0 +1,95 @@
+{
+  "abstract": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against the explicit focus in each follow-up reply. This focus falls before the end of the reply in nearly half of all turns, concentrating interaction friction while new post-focus content sees under 1% proactive uptake. Controlled multi-turn experiments further show that limiting per-turn reception degrades task success and can collapse collaboration, whereas front-loading precisely predicted focus without altering reply text cuts dialogue turns and restores completion. Yet current methods struggle to predict user focus accurately. All evaluated LLMs score below 46% in top-1 hit rate on such mid-response turns, where accuracy does not reliably scale with general capability. User profiling, long-term memory, and personal agent frameworks likewise yield limited gains. Supervised fine-tuning captures partial signal, yet introduces position shortcuts and catastrophic forgetting. Together, these findings show that anticipating what matters to users right now remains a key challenge for attention-aligned interactive AI.",
+  "ai_type_tags": [
+    "LLM",
+    "对话式 AI",
+    "AI 助手",
+    "用户建模"
+  ],
+  "arxiv_id": "2612.11568",
+  "authors": [
+    "Yang Liu",
+    "Bo Wang",
+    "Enxi Wang",
+    "Luozhijie Jin",
+    "Yuqian Yao"
+  ],
+  "authors_full": [
+    {
+      "name": "Yang Liu"
+    },
+    {
+      "name": "Bo Wang"
+    },
+    {
+      "name": "Enxi Wang"
+    },
+    {
+      "name": "Luozhijie Jin"
+    },
+    {
+      "name": "Yuqian Yao"
+    },
+    {
+      "name": "Yikai Zhang"
+    },
+    {
+      "name": "Xiaojie Li"
+    },
+    {
+      "name": "Jianhan Liao"
+    },
+    {
+      "name": "Yuchen Ni"
+    },
+    {
+      "name": "Fengye Yuan"
+    },
+    {
+      "name": "Xinchi Chen"
+    },
+    {
+      "name": "Yining Zheng"
+    },
+    {
+      "name": "Xipeng Qiu"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "真实多轮人机交互数据与受控实验",
+      "ai_score": 5.0,
+      "domain_score": 5.0,
+      "tldr": "面向多轮人机协作，构造40,375轮真实对话基准与用户注意力预测任务，并结合受控实验检验关键内容前置。现有模型Top-1命中率均不足46%；精准前置关注点可减少对话轮次、提升任务完成，但微调、用户画像与长期记忆仍难可靠预测用户当下关注。",
+      "topic_tags": [
+        "人机交互(HCI)",
+        "对话式 AI",
+        "AI 助手",
+        "注意力错位"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-07",
+  "doi": null,
+  "id": "p_2l1bAv2vlNIkIgPm",
+  "issue": null,
+  "journal": "arXiv:cs.AI",
+  "pdf_url": "https://arxiv.org/pdf/2612.11568v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 40623,
+      "revision": "aa77875224465878e51909ea9d9e2cb063ec9b24"
+    }
+  ],
+  "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+  "title_zh": "当下何为重要：多轮人机交互中的注意力错位解析",
+  "unified_ingested_at": "2026-12-09T14:26:38.957754Z",
+  "url": "https://arxiv.org/abs/2612.11568v1",
+  "volume": null,
+  "year": 2026
+}
