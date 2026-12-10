@@ -74496,6 +74496,248 @@
     "year": 2026
   },
   {
+    "abstract": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement.   To address this gap, we introduce Robot Daily Exam (RDE), a benchmark in which an agent works 10 consecutive workdays in each of six realistic workplaces: Home, Office, Hospital, Library, Restaurant, and Supermarket. Each workplace includes a stateful user simulator that models daily routines and human-robot collaboration. Agents must operate continuously across workdays and distill interactive feedback into reusable workspace notes and control code, which tests their ability to self-improve in physical environments.   We evaluate frontier multimodal large language models (MLLMs) using the same Codex harness. Our main findings are threefold: (1) In the low-level motor-only (motors) mode, GPT-6.2 Astra (31.7%) and GPT-6.2 Sol (31.5%) substantially outperform all other models (0.3%-6.6%), and the top five models all achieve positive cross-day gains (+1.9%-6.1%). (2) Cross-day memory yields consistent improvements across model tiers (+13.2%); keeping workplace constraints as hidden context lowers Day 1 scores relative to upfront disclosure, but interactive feedback drives richer workspace accumulation, and hidden context overtakes disclosed context on Days 6-10. (3) Using the user simulator as a verifier closely tracks physical verification in overall model rankings, yet systematically overestimates subtask completion, underscoring the need to decouple dialogue feedback from physical verification.",
+    "ai_reason": "机器人智能体基准，职场关联有限",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "多模态",
+      "LLM",
+      "机器人",
+      "人机交互"
+    ],
+    "authors": [
+      "Jiaji Deng",
+      "Hao Chen",
+      "Yue Wu",
+      "Zhaoyang Liu",
+      "Bolin Ding"
+    ],
+    "authors_full": [
+      {
+        "name": "Jiaji Deng"
+      },
+      {
+        "name": "Hao Chen"
+      },
+      {
+        "name": "Yue Wu"
+      },
+      {
+        "name": "Zhaoyang Liu"
+      },
+      {
+        "name": "Bolin Ding"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-09",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 88785,
+    "ingested_at": "2026-12-10T16:20:50.287183",
+    "issue": null,
+    "journal": "arXiv:cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2612.15352v1",
+    "scored_at": "2026-12-10T16:21:22.095668",
+    "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+    "title_zh": "机器人日常考试：对日常工作中自我改进型机器人使用智能体的基准评测",
+    "tldr": "提出Robot Daily Exam基准，让多模态LLM智能体在六类真实工作场所连续10天与用户模拟器协作，并通过反馈沉淀记忆与控制代码。跨日记忆使各层级模型表现提升13.2%；持续交互反馈最终使隐藏场所约束的方案在第6—10天反超预先披露方案。",
+    "topic_tags": [
+      "机器人",
+      "人机协作",
+      "工作未来",
+      "组织学习"
+    ],
+    "url": "https://arxiv.org/abs/2612.15352v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "An agent can get every tool call right and still fail the job. Large language model (LLM) agents are starting to take on office work for enterprises, such as reading mail, updating records, and drafting documents, yet existing benchmarks mostly grade whether an agent can handle its tools. This work is done with other people, and that is the hard part: asking the colleague who knows, waiting for the one who decides, and telling those who are affected. We introduce Cooperation Bench, a benchmark that grades these three things in tasks where an employee is away and leaves one request behind. The agent takes over the employee's accounts and has to finish the job with live colleagues who take a few minutes to reply and hold information the agent can learn only by asking. The workplace does not stand still, as the clock runs at real speed and new messages arrive while the agent works. Cooperation Bench has 75 tasks, 25 public and 50 private, set in one simulated property-management company with 11 office services and 287 tools. The work is long, with a median of 217 tool calls and up to 2,449 in runs that pass, and 5,557 in the longest run of all. We evaluate twenty-two models from twelve providers over three runs per task, and the best model solves only 38.7% of the tasks reliably. Models fail in three ways: they do not ask, they do not wait, and they do not tell. In 69 of the 75 tasks, not asking is the most common of the three. The two leading models score almost the same and fail differently, with Claude Fable 5.2 mostly not asking and GPT-6.2 Astra mostly not telling. We release the 25 public tasks on Hugging Face at https://huggingface.co/datasets/ScaleAI/cooperation-bench.",
+    "ai_reason": "聚焦企业办公中的LLM协作",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "AI智能体",
+      "人机交互",
+      "工具使用"
+    ],
+    "authors": [
+      "Razvan-Gabriel Dumitru",
+      "Tu Trinh",
+      "Edgar Arakelyan",
+      "Kelvin Luu",
+      "Rohit Agarwal"
+    ],
+    "authors_full": [
+      {
+        "name": "Razvan-Gabriel Dumitru"
+      },
+      {
+        "name": "Tu Trinh"
+      },
+      {
+        "name": "Edgar Arakelyan"
+      },
+      {
+        "name": "Kelvin Luu"
+      },
+      {
+        "name": "Rohit Agarwal"
+      },
+      {
+        "name": "Andrew Liu"
+      },
+      {
+        "name": "Isaac Ng"
+      },
+      {
+        "name": "Mateusz Cikowski"
+      },
+      {
+        "name": "Revan Aleti"
+      },
+      {
+        "name": "Renxiong Wang"
+      },
+      {
+        "name": "Nikhil Thakur"
+      },
+      {
+        "name": "Kai Hackney"
+      },
+      {
+        "name": "Alexander Schwartzman"
+      },
+      {
+        "name": "Judah Engel"
+      },
+      {
+        "name": "Christina Ba"
+      },
+      {
+        "name": "Minglai Yang"
+      },
+      {
+        "name": "Christopher Wang"
+      },
+      {
+        "name": "Chen Yang"
+      },
+      {
+        "name": "Guangze Luo"
+      },
+      {
+        "name": "Soham Dinesh Tiwari"
+      },
+      {
+        "name": "Vaibhav Shah"
+      },
+      {
+        "name": "Pablo Paniagua"
+      },
+      {
+        "name": "Tejas Polakam"
+      },
+      {
+        "name": "Mark Kejian Shi"
+      },
+      {
+        "name": "Sunjie Hou"
+      },
+      {
+        "name": "Mohamed Elfeki"
+      },
+      {
+        "name": "Andrew Park"
+      },
+      {
+        "name": "Yuan Xue"
+      },
+      {
+        "name": "Daniel Yue Zhang"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-09",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 88786,
+    "ingested_at": "2026-12-10T16:20:50.288902",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2612.15271v1",
+    "scored_at": "2026-12-10T16:21:22.095358",
+    "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
+    "title_zh": "合作基准：工具易用，人难协作",
+    "tldr": "面向企业办公中LLM智能体“工具调用正确却无法完成工作”的问题，构建包含75项任务的Cooperation Bench，让智能体与有响应延迟的模拟同事协作；22个模型三轮测试中，最佳者可靠完成率仅38.7%，主要失败是不求助、不等待和不告知。",
+    "topic_tags": [
+      "人机协作",
+      "工作未来",
+      "知识管理",
+      "组织沟通"
+    ],
+    "url": "https://arxiv.org/abs/2612.15271v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Governments are under pressure to set policy on AI and jobs, as use of frontier AI has grown rapidly in the few years since these systems became widely available. Anthropic, OpenAI, Microsoft, and Google have begun to analyze and publish findings from usage data: anonymized records of what people ask AI systems to do. A review finds these studies promising, but identifies eight limitations that currently restrict how reliably their findings can inform policy, the most important being the lack of comparability across platforms and the inability to combine their statistics. Two are mainly reporting problems, which a common reporting standard could largely address, and six are mainly measurement problems, which a standard can only contain: progress on them requires further research and external data. We propose a framework of two reporting tiers: public releases based on shared definitions and comparable across developers, which would measure adoption and what AI is used for, and a controlled-access tier, which would give accredited researchers much more detailed tables and could link usage to job postings, official statistics, and confidential employment records, supporting research on the measurement problems. We then survey the roles that developers, cloud intermediaries, statistical agencies, and international organizations could play, and the safeguards needed for evidence produced by commercial actors. The framework would support national efforts to build evidence on AI and jobs. The World Bank, the IMF, the OECD, and technology companies are now developing a Global AI Adoption Index, and the framework indicates what the Index would need to collect to serve labor market research.",
+    "ai_reason": "核心是AI使用数据与劳动市场",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "LLM",
+      "AI治理"
+    ],
+    "authors": [
+      "Matthew Sharp",
+      "Ole Teutloff",
+      "Bharat Chandar",
+      "Mateo Petel",
+      "Rishi Bommasani"
+    ],
+    "authors_full": [
+      {
+        "name": "Matthew Sharp"
+      },
+      {
+        "name": "Ole Teutloff"
+      },
+      {
+        "name": "Bharat Chandar"
+      },
+      {
+        "name": "Mateo Petel"
+      },
+      {
+        "name": "Rishi Bommasani"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-09",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 88792,
+    "ingested_at": "2026-12-10T16:20:50.294144",
+    "issue": null,
+    "journal": "arXiv:cs.CY",
+    "pdf_url": "https://arxiv.org/pdf/2612.15240v1",
+    "scored_at": "2026-12-10T16:21:22.094026",
+    "title": "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs",
+    "title_zh": "解锁AI使用数据以支持劳动力市场研究：设计选择与权衡",
+    "tldr": "梳理前沿AI使用数据研究，指出跨平台口径不一、数据难以合并及选择偏差等八项局限；设计公共报告与受控访问两级数据框架，前者衡量采用与用途，后者联结职位、官方统计和就业记录，并明确多方分工及商业数据保障要求。",
+    "topic_tags": [
+      "AI与就业",
+      "劳动力市场",
+      "数据治理",
+      "研究方法"
+    ],
+    "url": "https://arxiv.org/abs/2612.15240v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": null,
     "ai_reason": "用AI分析AMJ期刊运营，AI是核心议题",
     "ai_score": 5.0,
@@ -110810,6 +111052,125 @@
       "认知偏差"
     ],
     "url": "https://doi.org/10.1016/j.chb.2026.109277",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": null,
+    "ai_reason": "研究非人类化身同步与利他决策",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "虚拟角色",
+      "人机交互",
+      "行为同步"
+    ],
+    "authors": [
+      "Ken Fujiwara",
+      "Rens Hoegen",
+      "Jonathan Gratch",
+      "Norah E. Dunbar"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Ken Fujiwara",
+        "orcid": "https://orcid.org/0000-0003-3289-9164"
+      },
+      {
+        "affiliation": [],
+        "name": "Rens Hoegen",
+        "orcid": "https://orcid.org/0000-0002-8715-5595"
+      },
+      {
+        "affiliation": [],
+        "name": "Jonathan Gratch",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Norah E. Dunbar",
+        "orcid": "https://orcid.org/0000-0002-3912-3169"
+      }
+    ],
+    "cited_by": 21,
+    "date": "2022-03",
+    "doi": "10.1016/j.chb.2021.107079",
+    "domain_score": 4.0,
+    "id": 88724,
+    "ingested_at": "2026-12-10T16:20:30.031779",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-10T16:21:23.137730",
+    "title": "Synchrony facilitates altruistic decision making for non-human avatars",
+    "title_zh": "同步性促进非人类化身作出利他决策",
+    "tldr": "探讨行为同步能否促进个体对非人类化身作出利他决策。据标题推断，研究通过操纵同步情境并比较后续选择，发现同步可能提高人们的利他倾向。",
+    "topic_tags": [
+      "利他行为",
+      "决策",
+      "社会心理学"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2021.107079",
+    "volume": "128",
+    "year": 2022
+  },
+  {
+    "abstract": null,
+    "ai_reason": "聚焦生成式AI感知的跨国差异",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "AI对齐",
+      "AI治理"
+    ],
+    "authors": [
+      "Laura Globig",
+      "Rachel Xu",
+      "Steve Rathje",
+      "Jay J. Van Bavel"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Laura Globig",
+        "orcid": "https://orcid.org/0000-0002-0612-0594"
+      },
+      {
+        "affiliation": [],
+        "name": "Rachel Xu",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Steve Rathje",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Jay J. Van Bavel",
+        "orcid": null
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12",
+    "doi": "10.1016/j.chb.2026.109270",
+    "domain_score": 4.0,
+    "id": 88731,
+    "ingested_at": "2026-12-10T16:20:30.207256",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-10T16:21:33.741357",
+    "title": "Perceived (Mis)alignment in generative Artificial Intelligence Varies Across Countries",
+    "title_zh": "生成式人工智能中感知到的（失）对齐因国家而异",
+    "tldr": "比较不同国家受众对生成式AI“对齐或错位”的主观感知，考察这种评价是否存在跨国差异。标题未提供样本、测量方法或方向性结果，具体方法与结论仍需依据全文确认。",
+    "topic_tags": [
+      "AI治理",
+      "信任",
+      "跨文化研究",
+      "公众态度"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2026.109270",
     "volume": null,
     "year": 2026
   },
@@ -172684,20 +173045,22 @@
     "authors_full": [
       {
         "affiliation": [
-          "Vanderbilt University, Owen Graduate School of Management, Nashville, Tennessee, 37203, United States"
+          "Vanderbilt University"
         ],
         "name": "Xi Kang",
-        "orcid": "https://orcid.org/0000-0002-2670-6429"
+        "orcid": "https://orcid.org/0000-0002-2670-6429",
+        "position": "first"
       },
       {
         "affiliation": [
-          "INSEAD, Strategy, Fontainebleau, Île-de-France, France"
+          "INSEAD"
         ],
         "name": "Hyunjin Kim",
-        "orcid": "https://orcid.org/0000-0002-0296-8977"
+        "orcid": "https://orcid.org/0000-0003-2445-7016",
+        "position": "last"
       }
     ],
-    "cited_by": 0,
+    "cited_by": 3,
     "date": "2026-12-09",
     "doi": "10.1287/orsc.2024.19428",
     "domain_score": 5.0,
@@ -172705,7 +173068,7 @@
     "ingested_at": "2026-12-09T14:15:28.218924",
     "issue": null,
     "journal": "OrgSci",
-    "pdf_url": null,
+    "pdf_url": "https://doi.org/10.2139/ssrn.5520499",
     "scored_at": "2026-12-09T14:16:42.933271",
     "title": "Machine Predictions and Causal Explanations: Evidence from a Field Experiment",
     "title_zh": "机器预测与因果解释：一项田野实验的证据",
@@ -176612,5 +176975,122 @@
     "url": "https://doi.org/10.1002/smj.3235",
     "volume": "42",
     "year": 2020
+  },
+  {
+    "abstract": "Abstract\n                  \n                    Research Summary\n                    \n                      This paper examines the association between a firm's visual representation of its sustainability achievements (relative to its industry peers) or\n                      excess (sustainability) visualization\n                      and its inclusion in the Dow Jones Sustainability World Index (DJSI). Drawing on impression management research and interviews with sustainability raters, we theorize that the negative association between excess visualization and DJSI inclusion may reflect two potential mechanisms: reactance to suspected greenwashing and greater information‐processing demands. We apply machine‐learning image‐identification methods to 430,697 images from 5441 reports published by 2570 firms between 2018 and 2020. In regression analyses, we compare 684 sustainability‐comparable firm‐year observations slightly below and above the DJSI inclusion threshold. We find evidence that images related to nature, biodiversity, and human diversity are associated with a lower likelihood of DJSI inclusion, although efforts to improve a firm's communication credibility reduce this negative association. This paper contributes to impression management research, methods for analyzing visual content, and the influence of visualization on strategic outcomes.\n                    \n                  \n                  \n                    Managerial Summary\n                    Sustainability rankings can shape corporate reputation and access to sustainability‐oriented capital. We examine whether firms' visual communication influences inclusion in the Dow Jones Sustainability World Index (DJSI). Using machine‐learning methods to analyze 430,697 images from reports issued by 2570 firms, we compare candidates with similar sustainability performance around the index inclusion threshold. Firms that use more imagery related to nature, biodiversity, and human diversity than their industry peers are less likely to be included. Interviews with sustainability raters suggest two possible explanations: such imagery may appear promotional or indicative of greenwashing, and it may make reports more burdensome to evaluate. Importantly, this negative association is weaker when firms support their communication with verifiable commitments and external assurance. Managers should therefore benchmark visual practices against peers, avoid oversized or decorative sustainability imagery, and connect visuals directly to credible, verifiable evidence of performance.",
+    "ai_reason": "机器学习仅用于测量视觉展示",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "机器学习",
+      "计算机视觉"
+    ],
+    "authors": [
+      "Rodolphe Durand",
+      "Alexandre Madelaine",
+      "Luc Paugam",
+      "Hervé Stolowy"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Joly Family Chair in Purposeful Leadership HEC Paris  Jouy‐en‐Josas France"
+        ],
+        "name": "Rodolphe Durand",
+        "orcid": "https://orcid.org/0000-0003-4989-057X"
+      },
+      {
+        "affiliation": [
+          "Rotterdam School of Management Erasmus University Rotterdam  Rotterdam the Netherlands"
+        ],
+        "name": "Alexandre Madelaine",
+        "orcid": "https://orcid.org/0000-0002-0418-0833"
+      },
+      {
+        "affiliation": [
+          "Forvis Mazars Chair for Purposeful Governance HEC Paris  Jouy‐en‐Josas France"
+        ],
+        "name": "Luc Paugam",
+        "orcid": "https://orcid.org/0000-0002-0640-1775"
+      },
+      {
+        "affiliation": [
+          "HEC Paris  Jouy‐en‐Josas France"
+        ],
+        "name": "Hervé Stolowy",
+        "orcid": "https://orcid.org/0000-0002-6056-6976"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-10",
+    "doi": "10.1002/smj.70138",
+    "domain_score": 5.0,
+    "id": 88754,
+    "ingested_at": "2026-12-10T16:20:30.816194",
+    "issue": null,
+    "journal": "SMJ",
+    "pdf_url": null,
+    "scored_at": "2026-12-10T16:21:22.093648",
+    "title": "Excess visualization and expert raters' decisions: Evidence from the Dow Jones Sustainability World Index",
+    "title_zh": "过度可视化与专家评级者决策：Dow Jones Sustainability World Index的证据",
+    "tldr": "以2018—2020年2570家企业报告中的43万余张图片及DJSI门槛附近样本，检验超额可视化与可持续指数入选的关系。机器学习图像识别显示，自然、生物多样性及多元人群等图像会降低入选概率，提升沟通可信度可缓解该效应。",
+    "topic_tags": [
+      "企业可持续性",
+      "印象管理",
+      "绿色漂洗",
+      "战略决策"
+    ],
+    "url": "https://doi.org/10.1002/smj.70138",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Abstract\n                  \n                    Research Summary\n                    Abduction is a mode of reasoning that generates or refines plausible explanations for an observed empirical pattern. It is gaining increasing attention in strategic management research, yet substantial variation remains in how it is interpreted and applied. This variation causes ambiguity, and, with artificial intelligence (AI) playing a growing role in identifying patterns and generating explanations, risks the degeneration of theorizing into overfitting and post hoc storytelling at scale. We suggest conceptual clarifications and propose a framework that guides a disciplined abductive approach. We first sharpen the distinction between the abductive approach, which combines abduction with induction (to detect patterns) and/or deduction (to derive and test the implications of explanations generated through abduction), from the more narrowly defined abduction. Further, we suggest a set of research practices for integrating AI into the abductive approach while managing associated risks. These include separating the detection of patterns from their explanation, using machine learning for robust pattern detection, and leveraging generative AI to help formulate, screen, and test possible explanations. We argue that these practices are particularly valuable in causally dense domains such as strategic management, where many different and often interacting causes may lead to the same outcome and various outcomes may arise from the same cause.\n                  \n                  \n                    Managerial Summary\n                    Managers often face unexpected outcomes: a competitor reacts unexpectedly, or a positive market signal precedes a decline in demand. Abduction—a mode of reasoning that generates or refines plausible explanations for an observed pattern—can turn surprises into real learning rather than post hoc storytelling. Our framework helps decision makers find robust patterns in data, generate competing explanations for those patterns, and use fresh evidence to distinguish among plausible explanations. This framework is especially valuable in strategic decision‐making, where outcomes often reflect many interacting causes. We further outline how to leverage AI tools: predictive AI can strengthen pattern detection, while generative AI can broaden the set of explanations and suggest testable implications. Because AI may produce persuasive but incorrect explanations, human judgment remains essential. Used carefully, an abductive approach that integrates AI tools can support sharper diagnoses, better decisions, and evidence‐based strategic adaptation.",
+    "ai_reason": "AI影响理论推理，但核心是溯因框架",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "机器学习",
+      "GenAI"
+    ],
+    "authors": [
+      "Vivianna Fang He",
+      "Phanish Puranam"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "UCL School of Management University College London  London UK"
+        ],
+        "name": "Vivianna Fang He",
+        "orcid": "https://orcid.org/0000-0003-2591-7838"
+      },
+      {
+        "affiliation": [
+          "INSEAD  Singapore Singapore"
+        ],
+        "name": "Phanish Puranam",
+        "orcid": "https://orcid.org/0000-0002-0032-8538"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-10",
+    "doi": "10.1002/smj.70149",
+    "domain_score": 5.0,
+    "id": 88756,
+    "ingested_at": "2026-12-10T16:20:30.865380",
+    "issue": null,
+    "journal": "SMJ",
+    "pdf_url": null,
+    "scored_at": "2026-12-10T16:21:22.091790",
+    "title": "Abduction in strategic management research: A framework for disciplined inquiry in the\n                    <scp>AI</scp>\n                    era",
+    "title_zh": "战略管理研究中的溯因推理：AI时代的严谨探究框架",
+    "tldr": "针对AI时代战略管理研究易陷入模式识别与事后叙事混同的问题，界定溯因、归纳与演绎的关系，并提出将模式检测与解释分离的框架：以机器学习稳健识别模式，用生成式AI筛选和检验解释，同时控制过度拟合风险。",
+    "topic_tags": [
+      "战略管理",
+      "组织学习",
+      "研究方法"
+    ],
+    "url": "https://doi.org/10.1002/smj.70149",
+    "volume": null,
+    "year": 2026
   }
 ]

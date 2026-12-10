@@ -1,0 +1,71 @@
+{
+  "abstract": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement.   To address this gap, we introduce Robot Daily Exam (RDE), a benchmark in which an agent works 10 consecutive workdays in each of six realistic workplaces: Home, Office, Hospital, Library, Restaurant, and Supermarket. Each workplace includes a stateful user simulator that models daily routines and human-robot collaboration. Agents must operate continuously across workdays and distill interactive feedback into reusable workspace notes and control code, which tests their ability to self-improve in physical environments.   We evaluate frontier multimodal large language models (MLLMs) using the same Codex harness. Our main findings are threefold: (1) In the low-level motor-only (motors) mode, GPT-6.2 Astra (31.7%) and GPT-6.2 Sol (31.5%) substantially outperform all other models (0.3%-6.6%), and the top five models all achieve positive cross-day gains (+1.9%-6.1%). (2) Cross-day memory yields consistent improvements across model tiers (+13.2%); keeping workplace constraints as hidden context lowers Day 1 scores relative to upfront disclosure, but interactive feedback drives richer workspace accumulation, and hidden context overtakes disclosed context on Days 6-10. (3) Using the user simulator as a verifier closely tracks physical verification in overall model rankings, yet systematically overestimates subtask completion, underscoring the need to decouple dialogue feedback from physical verification.",
+  "ai_type_tags": [
+    "多模态",
+    "LLM",
+    "机器人",
+    "人机交互"
+  ],
+  "arxiv_id": "2612.15352",
+  "authors": [
+    "Jiaji Deng",
+    "Hao Chen",
+    "Yue Wu",
+    "Zhaoyang Liu",
+    "Bolin Ding"
+  ],
+  "authors_full": [
+    {
+      "name": "Jiaji Deng"
+    },
+    {
+      "name": "Hao Chen"
+    },
+    {
+      "name": "Yue Wu"
+    },
+    {
+      "name": "Zhaoyang Liu"
+    },
+    {
+      "name": "Bolin Ding"
+    }
+  ],
+  "channel_profiles": {
+    "ob": {
+      "ai_reason": "机器人智能体基准，职场关联有限",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "提出Robot Daily Exam基准，让多模态LLM智能体在六类真实工作场所连续10天与用户模拟器协作，并通过反馈沉淀记忆与控制代码。跨日记忆使各层级模型表现提升13.2%；持续交互反馈最终使隐藏场所约束的方案在第6—10天反超预先披露方案。",
+      "topic_tags": [
+        "机器人",
+        "人机协作",
+        "工作未来",
+        "组织学习"
+      ]
+    }
+  },
+  "channels": [
+    "ob"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-09",
+  "doi": null,
+  "id": "p_lnEjNmkufXvmvDHn",
+  "issue": null,
+  "journal": "arXiv:cs.RO",
+  "pdf_url": "https://arxiv.org/pdf/2612.15352v1",
+  "source_refs": [
+    {
+      "channel": "ob",
+      "legacy_id": 88785,
+      "revision": "9cf73a652c70161e2463569d57a9fdb223f20990"
+    }
+  ],
+  "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+  "title_zh": "机器人日常考试：对日常工作中自我改进型机器人使用智能体的基准评测",
+  "unified_ingested_at": "2026-12-10T16:31:43.959466Z",
+  "url": "https://arxiv.org/abs/2612.15352v1",
+  "volume": null,
+  "year": 2026
+}

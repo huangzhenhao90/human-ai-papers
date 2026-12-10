@@ -1,0 +1,143 @@
+{
+  "abstract": "An agent can get every tool call right and still fail the job. Large language model (LLM) agents are starting to take on office work for enterprises, such as reading mail, updating records, and drafting documents, yet existing benchmarks mostly grade whether an agent can handle its tools. This work is done with other people, and that is the hard part: asking the colleague who knows, waiting for the one who decides, and telling those who are affected. We introduce Cooperation Bench, a benchmark that grades these three things in tasks where an employee is away and leaves one request behind. The agent takes over the employee's accounts and has to finish the job with live colleagues who take a few minutes to reply and hold information the agent can learn only by asking. The workplace does not stand still, as the clock runs at real speed and new messages arrive while the agent works. Cooperation Bench has 75 tasks, 25 public and 50 private, set in one simulated property-management company with 11 office services and 287 tools. The work is long, with a median of 217 tool calls and up to 2,449 in runs that pass, and 5,557 in the longest run of all. We evaluate twenty-two models from twelve providers over three runs per task, and the best model solves only 38.7% of the tasks reliably. Models fail in three ways: they do not ask, they do not wait, and they do not tell. In 69 of the 75 tasks, not asking is the most common of the three. The two leading models score almost the same and fail differently, with Claude Fable 5.2 mostly not asking and GPT-6.2 Astra mostly not telling. We release the 25 public tasks on Hugging Face at https://huggingface.co/datasets/ScaleAI/cooperation-bench.",
+  "ai_type_tags": [
+    "LLM",
+    "AI智能体",
+    "人机交互",
+    "工具使用"
+  ],
+  "arxiv_id": "2612.15271",
+  "authors": [
+    "Razvan-Gabriel Dumitru",
+    "Tu Trinh",
+    "Edgar Arakelyan",
+    "Kelvin Luu",
+    "Rohit Agarwal"
+  ],
+  "authors_full": [
+    {
+      "name": "Razvan-Gabriel Dumitru"
+    },
+    {
+      "name": "Tu Trinh"
+    },
+    {
+      "name": "Edgar Arakelyan"
+    },
+    {
+      "name": "Kelvin Luu"
+    },
+    {
+      "name": "Rohit Agarwal"
+    },
+    {
+      "name": "Andrew Liu"
+    },
+    {
+      "name": "Isaac Ng"
+    },
+    {
+      "name": "Mateusz Cikowski"
+    },
+    {
+      "name": "Revan Aleti"
+    },
+    {
+      "name": "Renxiong Wang"
+    },
+    {
+      "name": "Nikhil Thakur"
+    },
+    {
+      "name": "Kai Hackney"
+    },
+    {
+      "name": "Alexander Schwartzman"
+    },
+    {
+      "name": "Judah Engel"
+    },
+    {
+      "name": "Christina Ba"
+    },
+    {
+      "name": "Minglai Yang"
+    },
+    {
+      "name": "Christopher Wang"
+    },
+    {
+      "name": "Chen Yang"
+    },
+    {
+      "name": "Guangze Luo"
+    },
+    {
+      "name": "Soham Dinesh Tiwari"
+    },
+    {
+      "name": "Vaibhav Shah"
+    },
+    {
+      "name": "Pablo Paniagua"
+    },
+    {
+      "name": "Tejas Polakam"
+    },
+    {
+      "name": "Mark Kejian Shi"
+    },
+    {
+      "name": "Sunjie Hou"
+    },
+    {
+      "name": "Mohamed Elfeki"
+    },
+    {
+      "name": "Andrew Park"
+    },
+    {
+      "name": "Yuan Xue"
+    },
+    {
+      "name": "Daniel Yue Zhang"
+    }
+  ],
+  "channel_profiles": {
+    "ob": {
+      "ai_reason": "聚焦企业办公中的LLM协作",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "面向企业办公中LLM智能体“工具调用正确却无法完成工作”的问题，构建包含75项任务的Cooperation Bench，让智能体与有响应延迟的模拟同事协作；22个模型三轮测试中，最佳者可靠完成率仅38.7%，主要失败是不求助、不等待和不告知。",
+      "topic_tags": [
+        "人机协作",
+        "工作未来",
+        "知识管理",
+        "组织沟通"
+      ]
+    }
+  },
+  "channels": [
+    "ob"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-09",
+  "doi": null,
+  "id": "p_-3i-M2tFg1wUENrt",
+  "issue": null,
+  "journal": "arXiv:cs.AI",
+  "pdf_url": "https://arxiv.org/pdf/2612.15271v1",
+  "source_refs": [
+    {
+      "channel": "ob",
+      "legacy_id": 88786,
+      "revision": "9cf73a652c70161e2463569d57a9fdb223f20990"
+    }
+  ],
+  "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
+  "title_zh": "合作基准：工具易用，人难协作",
+  "unified_ingested_at": "2026-12-10T16:31:43.959466Z",
+  "url": "https://arxiv.org/abs/2612.15271v1",
+  "volume": null,
+  "year": 2026
+}
