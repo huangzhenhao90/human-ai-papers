@@ -2,8 +2,9 @@
   "abstract": "Generative AI can translate verbal descriptions of optimization problems into mathematical formulations, write solver code, and explain resulting solutions with increasing proficiency. This raises the possibility that human teams seeking to apply optimization to managerial and policy problems may turn to AI for the formulation and solution steps in the overall process. These advances could broaden access and accelerate model building and interpretation. However, a technically correct model formulation of an incomplete or ambiguous verbal request may misrepresent the true decision situation. Iterating on the problem specification to ensure validity stands to become a central focus of human-AI collaboration in optimization. Building on the traditional optimization workflow, we distinguish contextual validation, requirement verification, and mathematical verification. A simple example illustrates how four AI systems gave discordant answers to the same underspecified prompt because they introduced different assumptions when formulating the problem. We discuss how problem difficulty, interaction horizon, and the distribution of knowledge and authority across roles may shift the boundary of human-AI collaboration. Delegating model formulation to AI may free human time for consultation and review, with AI support, of missing requirements and implicit assumptions. We hypothesize how these complementary contributions could improve sustained decision quality.",
   "ai_type_tags": [
     "GenAI",
-    "人机协作",
-    "算法决策"
+    "LLM",
+    "可解释 AI",
+    "人机协作"
   ],
   "arxiv_id": "2612.08245",
   "authors": [
@@ -45,10 +46,22 @@
         "组织学习",
         "知识管理"
       ]
+    },
+    "ur": {
+      "ai_reason": "聚焦人机协作建模流程，缺少用户实证",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "生成式AI虽能将口语化需求转为优化模型、求解代码并解释结果，但面对不完整或歧义请求时，不同系统会补入不同假设，造成“形式正确、问题错误”。据此区分情境验证、需求核验与数学核验，并提出人类补全需求、AI辅助构建与复核的协作分工。",
+      "topic_tags": [
+        "人机协作",
+        "决策支持",
+        "优化建模"
+      ]
     }
   },
   "channels": [
-    "ob"
+    "ob",
+    "ur"
   ],
   "cited_by": 0,
   "date": "2026-12-04",
@@ -62,10 +75,15 @@
       "channel": "ob",
       "legacy_id": 86296,
       "revision": "9cf73a652c70161e2463569d57a9fdb223f20990"
+    },
+    {
+      "channel": "ur",
+      "legacy_id": 40647,
+      "revision": "d79f9cb9633a639c2297ac7f23119b2f415ffb02"
     }
   ],
   "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
-  "title_zh": "求解错误问题的最优解？优化建模中人机协作再思考",
+  "title_zh": "错问题的最优解？：重新思考优化建模中的人机协作",
   "unified_ingested_at": "2026-12-08T12:56:02.832232Z",
   "url": "https://arxiv.org/abs/2612.08245v1",
   "volume": null,

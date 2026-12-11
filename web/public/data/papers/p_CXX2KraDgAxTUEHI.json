@@ -1,0 +1,74 @@
+{
+  "abstract": "Personal AI assistants must connect a user's everyday experience with their preferences, evolving circumstances, and immediate needs. Existing benchmarks evaluate personalized assistants on chat histories, synthetic profiles, or short recordings rather than on months of real-world experience. We collect LifeAtlas, a dataset of more than 180k multimodal life records, including photos, audio transcripts, locations, and assistant chats, from more than 150 users over up to three months. On top of it, we build LifeTrail, a benchmark of over 1,300 multiple-choice questions spanning 16 tasks in four capabilities: personalization, memory, proactive assistance, and multimodal grounding. An agentic pipeline expands human-written seed questions into grounded questions, and every benchmark question passes cross-model validation and human review. We evaluate memory systems and retrieval methods with three answer models. Memory systems that consolidate the history perform best, yet every setting remains at least 15 points below gold evidence, which makes retrieving the relevant records the main bottleneck of personal agent systems. Agentic RAG improves factual recall over reranked multimodal RAG but lowers accuracy on personalization and updated facts. Proactive inference remains difficult even with gold evidence, and higher reasoning effort brings the largest gains on these questions. We further benchmark 22 frontier models on the challenging LifeTrail-Hard under varying reasoning effort and tool budgets. The strongest model reaches 74% accuracy, and higher reasoning effort helps more than a larger tool budget.",
+  "ai_type_tags": [
+    "AI 助手",
+    "智能体/Agent",
+    "多模态",
+    "RAG"
+  ],
+  "arxiv_id": "2612.09085",
+  "authors": [
+    "Zixuan Wang",
+    "Dayu Yue",
+    "Yilin Gui",
+    "Yufeng Zhou",
+    "Bocong Liu"
+  ],
+  "authors_full": [
+    {
+      "name": "Zixuan Wang"
+    },
+    {
+      "name": "Dayu Yue"
+    },
+    {
+      "name": "Yilin Gui"
+    },
+    {
+      "name": "Yufeng Zhou"
+    },
+    {
+      "name": "Bocong Liu"
+    },
+    {
+      "name": "Miao Liu"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "基于百余用户长期生活轨迹评测个人AI助手",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "基于150余名用户最长三个月的18万余条照片、音频、位置与助手对话记录，构建LifeTrail基准，评测个性化、记忆、主动协助和多模态定位。历史整合方法最佳但仍比金证据低至少15分，检索是主要瓶颈；智能体RAG提升事实回忆却损害个性化和最新事实。",
+      "topic_tags": [
+        "用户画像",
+        "个性化",
+        "人机交互(HCI)",
+        "多模态交互"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-05",
+  "doi": null,
+  "id": "p_CXX2KraDgAxTUEHI",
+  "issue": null,
+  "journal": "arXiv:cs.AI",
+  "pdf_url": "https://arxiv.org/pdf/2612.09085v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 40636,
+      "revision": "d79f9cb9633a639c2297ac7f23119b2f415ffb02"
+    }
+  ],
+  "title": "LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces",
+  "title_zh": "LifeTrail：长周期真实生活轨迹下的多模态记忆、个性化与主动协助基准",
+  "unified_ingested_at": "2026-12-11T17:46:30.842633Z",
+  "url": "https://arxiv.org/abs/2612.09085v1",
+  "volume": null,
+  "year": 2026
+}

@@ -1,0 +1,70 @@
+{
+  "abstract": "Emotional-support language models are post-trained against counseling reward models, rubric judges, simulated users, and user-feedback rewards. Checks against user logs mostly credit telling situations apart, but group-relative training uses only how a reward ranks replies to the same situation. We ask two questions of 3,946 conversations where users describe their distress to deployed assistants (the user's next message is the reaction) and of 29 GRPO runs of one model on ten rewards and three controls. First, do rewards order replies the way users react? Within strata of similar situations, a counseling reward model is at chance; a reward learned from user feedback does better, partly through training-data overlap. Second, what does training make of a reward's ordering? Under the counseling reward, a policy asks questions in 42-93% of replies to English contexts (base model 9.3%), whereas WildReward-4B, a random reward, and even a choice model fitted to PRISM and Arena choices stay within 5-12%. Replies to non-English users switch to English under the counseling reward and leave the user's script in some seeds of two judges. A selection differential on base-model samples recovers most directions retrospectively but does no better prospectively than a random-reward guess, and misses effect sizes.",
+  "ai_type_tags": [
+    "LLM",
+    "对话式 AI",
+    "奖励模型",
+    "强化学习"
+  ],
+  "arxiv_id": "2612.12758",
+  "authors": [
+    "Xinche Zhang",
+    "Runmin Gan",
+    "Shanghong Xie",
+    "Zhiyuan Ma",
+    "Sen Song"
+  ],
+  "authors_full": [
+    {
+      "name": "Xinche Zhang"
+    },
+    {
+      "name": "Runmin Gan"
+    },
+    {
+      "name": "Shanghong Xie"
+    },
+    {
+      "name": "Zhiyuan Ma"
+    },
+    {
+      "name": "Sen Song"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "以真实用户回复检验共情奖励，核心含用户行为",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "以3,946段真实求助对话检验情感支持奖励是否与用户反应一致：同类情境中，咨询奖励模型排序接近随机，用户反馈奖励较好但受数据重叠影响。训练后策略常在42%—93%的回复中追问，并可能把非英语用户切换为英语；事后筛选无法前瞻性优于随机猜测。",
+      "topic_tags": [
+        "情感计算",
+        "用户研究方法",
+        "对话式 AI"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-08",
+  "doi": null,
+  "id": "p_JSX13avwWWMiydmT",
+  "issue": null,
+  "journal": "arXiv:cs.CL",
+  "pdf_url": "https://arxiv.org/pdf/2612.12758v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 43045,
+      "revision": "d79f9cb9633a639c2297ac7f23119b2f415ffb02"
+    }
+  ],
+  "title": "Do Empathy Rewards Reflect Real Users?",
+  "title_zh": "共情奖励能反映真实用户吗？",
+  "unified_ingested_at": "2026-12-11T17:46:30.842633Z",
+  "url": "https://arxiv.org/abs/2612.12758v1",
+  "volume": null,
+  "year": 2026
+}

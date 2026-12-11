@@ -1,0 +1,54 @@
+{
+  "abstract": "Researchers ask a large language model to answer a survey as a particular person, giving it either the person's demographic attributes or a narrative persona built from the person's social media posts. Prior work finds models answer more accurately with the persona than with demographic attributes. To understand why, we ask what each makes the model represent. For 895 Ipsos survey respondents with self-reported answers and Twitter accounts, we give Gemma-3-27B their demographic attributes, a persona it wrote from their posts, or both. We train linear probes to decode these answers and attributes from its hidden states. Given the demographic attributes, the probes decode them almost perfectly, whereas the persona leaves them only partially decodable. With the demographic attributes, however, ideology and vote choice reach 0.65 and 0.62 balanced accuracy, against 0.50 by chance. With the persona, by contrast, they rise to 0.74 and 0.72. Logistic regressions on the persona's TF-IDF features reach 0.75 for both, so this information is already in the text. How well the probes decode a respondent's own answer predicts whether the model answers it correctly (AUC 0.66). The demographic attributes add no detectable gain to the persona for ideology or vote choice. The results replicate with Qwen2.5-7B and with Reddit personas. Under the persona, age and gender still reach 0.59 and 0.77, against 0.33 and 0.50 by chance, although personas mention age in only 2% of cases. A classifier on the persona text matches the probes, so the inferred age and gender are already in the persona text. This inference is a privacy risk.",
+  "ai_type_tags": [
+    "LLM",
+    "AI 用户画像",
+    "可解释 AI"
+  ],
+  "arxiv_id": "2612.09065",
+  "authors": [
+    "Mao Li"
+  ],
+  "authors_full": [
+    {
+      "name": "Mao Li"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "以895名问卷受访者数据探测LLM表征",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "比较以人口属性或社交媒体叙事人格提示大模型模拟895名调查受访者时的内部表征，发现人格文本对意识形态和投票选择的利用显著优于人口属性，且模型答案可由隐藏状态部分解码；人口属性增益甚微，但年龄与性别仍可被推断。",
+      "topic_tags": [
+        "用户画像",
+        "问卷",
+        "政治态度",
+        "伦理"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-05",
+  "doi": null,
+  "id": "p_8f6dqrsqw_Qt0LzH",
+  "issue": null,
+  "journal": "arXiv:cs.CL",
+  "pdf_url": "https://arxiv.org/pdf/2612.09065v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 40627,
+      "revision": "d79f9cb9633a639c2297ac7f23119b2f415ffb02"
+    }
+  ],
+  "title": "Personas Encode Attitudes, Demographics Encode Attributes: Probing Language Model Representations of Survey Respondents",
+  "title_zh": "角色画像编码态度，人口统计特征编码属性：探查语言模型中的调查受访者表征",
+  "unified_ingested_at": "2026-12-11T17:46:30.842633Z",
+  "url": "https://arxiv.org/abs/2612.09065v1",
+  "volume": null,
+  "year": 2026
+}
