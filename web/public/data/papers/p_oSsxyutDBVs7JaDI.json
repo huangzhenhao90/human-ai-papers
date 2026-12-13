@@ -2,8 +2,8 @@
   "abstract": "Large language models are moving from question-answering systems toward agents that plan, call tools, and execute tasks over extended periods. Building on recent work that decomposes human-AI collaboration into specification, process, and evaluation alignment, we describe three recurring human actions in delegated work: specifying a goal, monitoring progress, and evaluating output. We refer to this pattern as the Specify-Monitor-Evaluate (S-M-E) cycle. When users coordinate multiple concurrent agents, the cycle creates an intermittent rhythm of attention, with high involvement at the beginning and end of a task and lighter monitoring during autonomous execution. The interaction problem is therefore not only how to control an agent, but how to support repeated specification, monitoring, and evaluation without drawing users away from ongoing physical activity. We argue that optical see-through smart glasses are a promising platform for this problem because they combine persistent availability with situated presentation in the physical world. We identify three research challenges for heads-up agentic interaction: low-friction specification, glanceable but information-rich monitoring, and precise correction.",
   "ai_type_tags": [
     "LLM",
-    "AI代理",
-    "可穿戴计算"
+    "智能体/Agent",
+    "人机交互"
   ],
   "arxiv_id": "2612.16150",
   "authors": [
@@ -42,10 +42,23 @@
         "工作设计",
         "智能眼镜"
       ]
+    },
+    "ur": {
+      "ai_reason": "提出LLM智能体协作交互框架，属HCI议题",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "面向可规划、调用工具并长期执行任务的LLM智能体，提炼“指定—监控—评估”协作循环，指出并发智能体需要低摩擦指令、扫视式监控与精准纠错，光学透视智能眼镜是有前景的交互载体。",
+      "topic_tags": [
+        "人机交互(HCI)",
+        "智能体",
+        "增强现实",
+        "可用性"
+      ]
     }
   },
   "channels": [
-    "ob"
+    "ob",
+    "ur"
   ],
   "cited_by": 0,
   "date": "2026-12-10",
@@ -58,11 +71,16 @@
     {
       "channel": "ob",
       "legacy_id": 88909,
-      "revision": "47a8f911bcfc929130d3ca97efeab811e4eb2163"
+      "revision": "d30ef17736bf8e869513225a4871e1922186b061"
+    },
+    {
+      "channel": "ur",
+      "legacy_id": 43174,
+      "revision": "766a14732abb18ef73d623d16afb724215ff1ce9"
     }
   ],
   "title": "Heads-Up Agentic Interactions: Opportunities and Challenges",
-  "title_zh": "预警式智能体交互：机遇与挑战",
+  "title_zh": "提示型智能体交互：机遇与挑战",
   "unified_ingested_at": "2026-12-12T16:39:15.408898Z",
   "url": "https://arxiv.org/abs/2612.16150v1",
   "volume": null,

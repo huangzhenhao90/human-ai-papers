@@ -1,10 +1,9 @@
 {
   "abstract": "Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effort its payment supports, and whether the resulting artifact earns payment. We couple contextual matching, reverse scoring and verification in an acceptance-contingent procurement market. The analysis shows how verification can restore feasible trade by narrowing the gap between the payment needed to sustain effort and the buyer's willingness to pay. In language-model software repair, contextual matching recovered specialists without improving on global reputation in realized correctness. Output truncation made delivery central to the effort comparison. In writing and vendor research, the dossier-based panel recorded no false acceptances, and false rejection was lower under a substance-only contract. Ledger replay verified settlement invariants. Repeated-market simulations found lower harm under conservative scoring, but also weak entrant access and poor simultaneous coverage. Targeted qualification improved entry at a net-surplus cost over the simulated horizon.",
   "ai_type_tags": [
+    "智能体/Agent",
     "LLM",
-    "AI智能体",
-    "算法决策",
-    "AI治理"
+    "AI 治理"
   ],
   "arxiv_id": "2612.15861",
   "authors": [
@@ -39,10 +38,23 @@
         "公平性",
         "算法管理"
       ]
+    },
+    "ur": {
+      "ai_reason": "AI代理采购与验证机制，含买家决策视角",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "提出面向个人AI智能体的采购市场机制，结合情境匹配、反向评分和验收条件式验证，缓解买方难以评估代理能力导致的交易不可行。语言模型修复、写作、供应商研究及市场模拟显示，验证可恢复交易并降低风险，但保守评分会抑制新进入者与市场覆盖，定向资格认证可改善准入。",
+      "topic_tags": [
+        "AI 治理",
+        "智能体市场",
+        "信任",
+        "质量验证"
+      ]
     }
   },
   "channels": [
-    "ob"
+    "ob",
+    "ur"
   ],
   "cited_by": 0,
   "date": "2026-12-09",
@@ -55,7 +67,12 @@
     {
       "channel": "ob",
       "legacy_id": 88908,
-      "revision": "47a8f911bcfc929130d3ca97efeab811e4eb2163"
+      "revision": "d30ef17736bf8e869513225a4871e1922186b061"
+    },
+    {
+      "channel": "ur",
+      "legacy_id": 43181,
+      "revision": "766a14732abb18ef73d623d16afb724215ff1ce9"
     }
   ],
   "title": "Personal Agent Market with Verification",
