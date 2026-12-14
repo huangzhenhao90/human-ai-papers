@@ -1,0 +1,99 @@
+{
+  "abstract": "With the development of LLMs, human-AI collaboration has become ubiquitous, now predominantly occurring through text-based chat interfaces. However, because AI interaction dynamics differ fundamentally from human communication, optimal collaboration paradigms remain under-explored. This paper examines two dominant paradigms, direct answering and proactive questioning, revealing that both introduce distinct interaction inefficiencies. Users are frequently forced to either meticulously verify task completion states or navigate unhelpful conversational turns. To bridge this gap, we introduce Back-Briefing, a paradigm that delivers answers alongside a concise task brief. This brief allows users to instantly gauge progress toward task completion, bypassing exhaustive reading and redundant questioning. To automate evaluation, we develop a decision-aware user simulation framework that mirrors human information processing: skimming the brief before deciding whether to read the full response. We use this simulator to construct interaction trajectories and verify efficiency, subsequently optimizing the underlying model via Rejection Fine-Tuning (RFT) and Direct Preference Optimization (DPO). Evaluating on two typical collaborative tasks, coding and document editing, we show that Back-Briefing simultaneously maximizes task performance and minimizes user effort. Finally, a comprehensive human study confirms its substantial utility for real users.",
+  "ai_type_tags": [
+    "LLM",
+    "GenAI",
+    "人机协作"
+  ],
+  "arxiv_id": "2612.18539",
+  "authors": [
+    "Hongyong Zeng",
+    "Ante Wang",
+    "Yaoxiang Wang",
+    "Yujie Lin",
+    "Jingyao Liu"
+  ],
+  "authors_full": [
+    {
+      "name": "Hongyong Zeng"
+    },
+    {
+      "name": "Ante Wang"
+    },
+    {
+      "name": "Yaoxiang Wang"
+    },
+    {
+      "name": "Yujie Lin"
+    },
+    {
+      "name": "Jingyao Liu"
+    },
+    {
+      "name": "Hongyao Tu"
+    },
+    {
+      "name": "Derek F. Wong"
+    },
+    {
+      "name": "Jinsong Su"
+    },
+    {
+      "name": "Shuangyuan Yang"
+    }
+  ],
+  "channel_profiles": {
+    "ob": {
+      "ai_reason": "聚焦LLM人机协作范式与效率",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "针对LLM聊天中直接回答需反复核验、主动提问易产生无效轮次的问题，设计“回溯简报”范式，在答案旁附简洁任务进度摘要；构建决策感知用户模拟器，以RFT和DPO优化模型，并在编程、文档编辑及真人实验中验证其可兼顾任务绩效与降低用户努力。",
+      "topic_tags": [
+        "人机协作",
+        "人机交互",
+        "工作设计"
+      ]
+    },
+    "ur": {
+      "ai_reason": "提出并验证人机协作交互范式",
+      "ai_score": 5.0,
+      "domain_score": 5.0,
+      "tldr": "面向LLM文本协作中用户需核验进度或反复追问的问题，Back-Briefing在回答旁附简短任务摘要，让用户快速判断完成状态；结合决策感知用户模拟、RFT与DPO优化，在编程和文档编辑任务中提高绩效并降低真人投入。",
+      "topic_tags": [
+        "人机协作",
+        "人机交互",
+        "用户体验",
+        "可用性"
+      ]
+    }
+  },
+  "channels": [
+    "ob",
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-11",
+  "doi": null,
+  "id": "p_0or5timF28U5f34d",
+  "issue": null,
+  "journal": "arXiv:cs.CL",
+  "pdf_url": "https://arxiv.org/pdf/2612.18539v1",
+  "source_refs": [
+    {
+      "channel": "ob",
+      "legacy_id": 89103,
+      "revision": "2960eca8c97fd5cae550fd0e63076bc255d0a99d"
+    },
+    {
+      "channel": "ur",
+      "legacy_id": 43288,
+      "revision": "1be77324b976b0fd3286138e443b9d333095d817"
+    }
+  ],
+  "title": "Less Effort, More Gains: Back-Briefing for Efficient Human-AI Collaboration",
+  "title_zh": "更少投入，更多收益：反向简报实现高效人机协作",
+  "unified_ingested_at": "2026-12-14T16:59:46.849626Z",
+  "url": "https://arxiv.org/abs/2612.18539v1",
+  "volume": null,
+  "year": 2026
+}

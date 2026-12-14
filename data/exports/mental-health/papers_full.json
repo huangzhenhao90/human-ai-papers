@@ -719,6 +719,148 @@
     "year": 2026
   },
   {
+    "abstract": "Background: Deep learning (DL)-based multimodal fusion has emerged as a promising approach to depression identification by integrating complementary physiological and behavioral information. Although a growing number of studies have reported encouraging results, existing systematic evidence regarding the overall performance of these models and the methodological factors potentially associated with between-study variability remains limited. Objective: This study aimed to systematically evaluate the accuracy of DL-based multimodal fusion models for depression identification and to explore potential methodological contributors to between-study heterogeneity. Methods: Following the PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines, we systematically searched 9 electronic databases-China National Knowledge Infrastructure, VIP Database, Wanfang Data, SinoMed, PubMed, Web of Science, Embase, the Cochrane Library, and EBSCOhost (including CINAHL and MEDLINE)-through February 2026. Eligible studies included individuals with clinically diagnosed depression or positive depression screening results and healthy controls; used DL-based multimodal fusion methods for depression identification; and reported performance measures, including sensitivity, specificity, or the area under the curve. The Quality Assessment of Diagnostic Accuracy Studies 2 tool was used to assess the risk of bias. Diagnostic performance estimates were pooled using a bivariate random-effects model. Heterogeneity, subgroup, meta-regression, and sensitivity analyses were also conducted. Results: A total of 25 studies were included, of which 16 analyses contributed to the quantitative synthesis. The pooled sensitivity was 0.89 (95% CI 0.82-0.94), the pooled specificity was 0.92 (95% CI 0.87-0.95), the area under the summary receiver operating characteristic curve was 0.96 (95% CI 0.94-0.97), and the diagnostic odds ratio was 88 (95% CI 34-225). Subgroup analyses showed numerically higher pooled performance among studies using clinical diagnoses as the reference standard, combining audio, visual, and text modalities, applying cross-validation, using self-collected datasets, or adopting single-network architectures. However, joint bivariate meta-regression analyses identified no statistically significant associations between pooled performance and sample source (P=.38), sample size (P=.93), network architecture (P=.88), reference standard (P=.86), or validation strategy (P=.16). Conclusions: DL-based multimodal fusion models demonstrated high diagnostic accuracy for depression detection. However, substantial between-study heterogeneity remains, highlighting the need for standardized multimodal data, transparent reporting, and rigorous multicenter external validation before routine clinical implementation.",
+    "ai_reason": "核心方法是深度学习多模态融合，用于抑郁症识别并系统评估诊断效能。",
+    "ai_score": 5,
+    "ai_type_tags": [
+      "deep_learning",
+      "multimodal"
+    ],
+    "authors": [
+      "Feng Wang",
+      "Xiaolin Yang",
+      "Hongcheng Hu",
+      "Zekun Feng",
+      "Nan Yu",
+      "Dongmei Wu"
+    ],
+    "authors_full": [
+      {
+        "name": "Feng Wang"
+      },
+      {
+        "name": "Xiaolin Yang"
+      },
+      {
+        "name": "Hongcheng Hu"
+      },
+      {
+        "name": "Zekun Feng"
+      },
+      {
+        "name": "Nan Yu"
+      },
+      {
+        "name": "Dongmei Wu"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "核心方法是深度学习多模态融合，用于抑郁症识别并系统评估诊断效能。",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "deep_learning",
+        "multimodal"
+      ],
+      "domain_score": 5,
+      "evidence_stage": "systematic_review",
+      "risk_tags": [],
+      "tldr": "系统综述显示多模态模型诊断效能较高，但研究异质性明显，仍需标准化及多中心外部验证。",
+      "topic_tags": [
+        "depression",
+        "screening_assessment",
+        "clinical_patients"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "none",
+    "date": "2026-12-08",
+    "doi": "10.2196/105439",
+    "domain_score": 5,
+    "evidence_stage": "systematic_review",
+    "ground_truth_quality": "unknown",
+    "id": "W7248784648",
+    "journal": "Journal of Medical Internet Research",
+    "mh_profile": {
+      "ai_reason": "核心方法是深度学习多模态融合，用于抑郁症识别并系统评估诊断效能。",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "deep_learning",
+        "multimodal"
+      ],
+      "clinical_validation": "none",
+      "controlled_tags": {
+        "ai_types": [
+          "deep_learning",
+          "multimodal"
+        ],
+        "applications": [
+          "screening_assessment"
+        ],
+        "conditions": [
+          "depression"
+        ],
+        "populations": [
+          "clinical_patients"
+        ],
+        "risks": []
+      },
+      "domain_score": 5,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "汇总敏感度0.89、特异度0.92、AUC 0.96及诊断比值比88",
+        "sample": "纳入25项研究，其中16项进入定量综合",
+        "study_design": "遵循PRISMA的系统综述与双变量随机效应Meta分析"
+      },
+      "evidence_stage": "systematic_review",
+      "ground_truth_quality": "unknown",
+      "local_recall_audit": {
+        "ai_matches": [
+          "deep learning"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "depression"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [],
+      "safety_evaluated": false,
+      "tldr": "系统综述显示多模态模型诊断效能较高，但研究异质性明显，仍需标准化及多中心外部验证。",
+      "topic_tags": [
+        "depression",
+        "screening_assessment",
+        "clinical_patients"
+      ]
+    },
+    "openalex_id": "W7248784648",
+    "pdf_url": null,
+    "real_world_deployment": false,
+    "risk_tags": [],
+    "safety_evaluated": false,
+    "source": {
+      "id": "S17147534",
+      "ingest_mode": "query",
+      "key": "jmir",
+      "layer": "query",
+      "type": "journal"
+    },
+    "title": "Depression Detection Using Deep Learning–Based Multimodal Fusion: Systematic Review and Meta-Analysis",
+    "title_zh": "基于深度学习多模态融合的抑郁症检测：系统综述与Meta分析",
+    "tldr": "系统综述显示多模态模型诊断效能较高，但研究异质性明显，仍需标准化及多中心外部验证。",
+    "topic_tags": [
+      "depression",
+      "screening_assessment",
+      "clinical_patients"
+    ],
+    "url": "https://doi.org/10.2196/105439",
+    "year": 2026
+  },
+  {
     "abstract": "Patients with psychotic disorders exhibit a continuum of heterogenous symptoms with both differences and similarities across diagnostic categories and illness stages. Tools that capture this individualized variability are warranted for tailoring personalized treatment. We applied Affinity Scores, an individual-centric framework that quantifies each participant’s similarity to diagnostic reference groups across multiple clinical, cognitive, substance-use, and demographic variables. The resulting multivariate affinity profile provides a dimensional estimate of how closely an individual aligns with healthy controls [HC], individuals at ultra-high risk for psychosis [UHR], patients with first-episode psychosis [FEP], and patients with a lifetime diagnosis of schizophrenia [SCZ]. We included 670 participants aged 18–60 years: 284 HC, 201 UHR individuals, 128 FEP patients, and 57 SCZ patients. Standardized clinical, cognitive, demographic, and substance-use baseline variables were used to compute variable-wise Affinity Scores from participant-specific neighborhood graphs. Affinity Scores were integrated into multivariate composite, neighborhood-based, and community-based affinity profiles , from which individual-level heterogeneity indices were derived. Structural MRI-derived regional brain volumes were examined as neurobiological correlates of the affinity profiles. Finally, we applied elastic net logistic regression to predict one-year ultra-high-risk outcomes, including transition to psychosis and remission. Affinity Scores revealed diverse individual profiles across the psychosis continuum. Significant diagnostic classification accuracies ranged from 0.59–0.85, improving with contextual neighborhood information. Significant associations emerged between Affinity Scores and frontal, temporal, and parietal brain volumes, reflecting both shared and distinct neurobiological patterns commonly implicated across the psychosis spectrum. For UHR-individuals, two heterogeneity indices predicted transition (ROC AUC = 0.865, Brier = 0.027) and remission (ROC AUC = 0.813, Brier = 0.045) after one year, indicating increased variability as prognostically relevant. This proof-of-concept study demonstrates that Affinity Scores capture individual-level heterogeneity which complement rather than replace diagnostic information, may predict clinical outcome, and offer a transparent framework for personalized diagnostics and tailored treatment planning.",
     "ai_reason": "机器学习预测精神病谱系转归与缓解，评估和风险分层为核心",
     "ai_score": 4,
@@ -2925,6 +3067,181 @@
       "general_population"
     ],
     "url": "https://doi.org/10.1016/j.invent.2026.101037",
+    "year": 2026
+  },
+  {
+    "abstract": "Early detection of suicidal ideation is vital for prevention, enabling timely clinical intervention. Advances in artificial intelligence, particularly Large Language Models (LLMs), show strong potential for identifying suicide risk in text. The Boamente system was developed to detect patterns of suicidal ideation in non-clinical Brazilian Portuguese texts passively collected from mobile devices, supporting Mental Health Professionals (MHPs) in clinical decision-making. However, the opacity of LLM-based predictions may hinder trust and acceptance. To address this limitation, this study proposes Boamente Prisma , a human-in-the-loop decision-support system that employs a dual generative-model architecture integrating a suicidal ideation classifier with an explanation model that generates natural language justifications for MHP review. The research comprises two complementary studies combining computational model evaluation and user-centred assessment. Study 1 evaluated the classification performance of instruction-tuned LLMs from different model families, fine-tuned on the Boamente dataset using stratified 5-fold cross-validation and Quantized Low-Rank Adaptation. The Qwen 3 model family achieved superior classification results. Study 2 investigated MHPs’ perceived explanation quality and trust by comparing explanations generated through Chain-of-Thought reasoning and direct responses. These outcomes were measured using a self-report questionnaire and analysed statistically. Although textual explanations were well received by MHPs in a controlled experimental setting, explicit reasoning alone did not significantly increase trust, while perceived consistency emerged as the main factor associated MHPs’ acceptance of Boamente Prisma . Efficient small-scale LLMs combined with consistency-oriented natural language explanations can facilitate acceptance of the proposed tool.",
+    "ai_reason": "以LLM分析用户文本中的自杀意念，并提供临床人员决策支持。",
+    "ai_score": 5,
+    "ai_type_tags": [
+      "llm_genai",
+      "nlp",
+      "digital_phenotyping"
+    ],
+    "authors": [
+      "Adonias Caetano de Oliveira",
+      "João Pedro Cavalcanti Azevedo",
+      "Rayele Moreira",
+      "Francisco Silva",
+      "Luciano Coutinho",
+      "Silmar Silva Teixeira",
+      "Ariel Soares Teles"
+    ],
+    "authors_full": [
+      {
+        "name": "Adonias Caetano de Oliveira"
+      },
+      {
+        "name": "João Pedro Cavalcanti Azevedo"
+      },
+      {
+        "name": "Rayele Moreira"
+      },
+      {
+        "name": "Francisco Silva"
+      },
+      {
+        "name": "Luciano Coutinho"
+      },
+      {
+        "name": "Silmar Silva Teixeira"
+      },
+      {
+        "name": "Ariel Soares Teles"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "以LLM分析用户文本中的自杀意念，并提供临床人员决策支持。",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "nlp",
+        "digital_phenotyping"
+      ],
+      "domain_score": 5,
+      "evidence_stage": "user_study",
+      "risk_tags": [
+        "overreliance",
+        "transparency_accountability"
+      ],
+      "tldr": "微调LLM结合解释模型可在受控实验中支持自杀意念识别，但临床效用与安全性尚未验证。",
+      "topic_tags": [
+        "suicide_self_harm",
+        "crisis_detection",
+        "clinical_decision_support",
+        "safety_ethics",
+        "clinicians"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "internal",
+    "date": "2026-12-01",
+    "doi": "10.1016/j.artmed.2026.103591",
+    "domain_score": 5,
+    "evidence_stage": "user_study",
+    "ground_truth_quality": "unknown",
+    "id": "W7250719551",
+    "journal": "Artificial Intelligence in Medicine",
+    "mh_profile": {
+      "ai_reason": "以LLM分析用户文本中的自杀意念，并提供临床人员决策支持。",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "nlp",
+        "digital_phenotyping"
+      ],
+      "clinical_validation": "internal",
+      "controlled_tags": {
+        "ai_types": [
+          "llm_genai",
+          "nlp",
+          "digital_phenotyping"
+        ],
+        "applications": [
+          "crisis_detection",
+          "clinical_decision_support",
+          "safety_ethics"
+        ],
+        "conditions": [
+          "suicide_self_harm"
+        ],
+        "populations": [
+          "clinicians"
+        ],
+        "risks": [
+          "overreliance",
+          "transparency_accountability"
+        ]
+      },
+      "domain_score": 5,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "分类性能、解释质量、信任、接受度及一致性评价",
+        "sample": null,
+        "study_design": "分层五折交叉验证的模型评估联合心理健康专业人员用户中心实验"
+      },
+      "evidence_stage": "user_study",
+      "ground_truth_quality": "unknown",
+      "local_recall_audit": {
+        "ai_matches": [
+          "artificial intelligence",
+          "large language models",
+          "LLM",
+          "digital phenotyping"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "mental health",
+          "suicide",
+          "suicidal"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [
+        "overreliance",
+        "transparency_accountability"
+      ],
+      "safety_evaluated": false,
+      "tldr": "微调LLM结合解释模型可在受控实验中支持自杀意念识别，但临床效用与安全性尚未验证。",
+      "topic_tags": [
+        "suicide_self_harm",
+        "crisis_detection",
+        "clinical_decision_support",
+        "safety_ethics",
+        "clinicians"
+      ]
+    },
+    "openalex_id": "W7250719551",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0933365726002435/pdf",
+    "real_world_deployment": false,
+    "risk_tags": [
+      "overreliance",
+      "transparency_accountability"
+    ],
+    "safety_evaluated": false,
+    "source": {
+      "id": "S42468263",
+      "ingest_mode": "query",
+      "key": "artificial_intelligence_in_medicine",
+      "layer": "query",
+      "type": "journal"
+    },
+    "title": "Boamente Prisma: An LLM-based digital phenotyping tool for detection and explanation of suicidal ideation in user-generated text",
+    "title_zh": "Boamente Prisma：基于LLM的数字表型工具，用于用户生成文本中的自杀意念检测与解释",
+    "tldr": "微调LLM结合解释模型可在受控实验中支持自杀意念识别，但临床效用与安全性尚未验证。",
+    "topic_tags": [
+      "suicide_self_harm",
+      "crisis_detection",
+      "clinical_decision_support",
+      "safety_ethics",
+      "clinicians"
+    ],
+    "url": "https://doi.org/10.1016/j.artmed.2026.103591",
     "year": 2026
   },
   {
