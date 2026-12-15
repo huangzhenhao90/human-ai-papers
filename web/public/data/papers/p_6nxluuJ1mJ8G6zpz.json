@@ -1,0 +1,63 @@
+{
+  "abstract": "At busy religious and heritage sites, crowd operators see people counts from Internet of Things (IoT) sensors, but safety depends on how densely people are packed inside a site. We present Count-to-Decision (C2D), which turns these counts into safety-aware advice on moving visitors between sites. C2D estimates each site's occupancy, checks each sensor's reliability, forecasts the next few hours, and plans moves that aim to keep each site under its safe density limit. Language-model assistants read operator instructions but cannot act alone: a fixed checker approves every plan and accepts only rules that tighten limits. We test C2D on three public count datasets (a campus gym, a building entrance and two tourist sites in Japan) and, since no Madinah counts exist yet, on a simulator of four of its historical sites that follows real prayer times. All hypotheses were fixed before the main runs, and we report those not supported. Counting entries and exits alone cannot show how many people are inside, but one head count per window can; with mixed sensors the error is 0.23% of capacity. The ready-made forecaster Chronos-2 has the lowest or tied-lowest error on all four datasets. Our first planner cut overcrowding (people-hours above the safe limit) by 12-34% against doing nothing. The final planner cut it further in every overload setting and kept receiving sites safer than simpler planners when visitors followed advice more than expected, although a simple threshold rule did better when few followed it.",
+  "ai_type_tags": [
+    "LLM",
+    "机器学习",
+    "算法决策",
+    "AI治理"
+  ],
+  "arxiv_id": "2612.21325",
+  "authors": [
+    "Aeshah Alsughayyir",
+    "Amil Khanzada",
+    "Ahmad Showail"
+  ],
+  "authors_full": [
+    {
+      "name": "Aeshah Alsughayyir"
+    },
+    {
+      "name": "Amil Khanzada"
+    },
+    {
+      "name": "Ahmad Showail"
+    }
+  ],
+  "channel_profiles": {
+    "ob": {
+      "ai_reason": "以受控LLM代理支持人群疏散决策",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "面向宗教与遗产景点拥堵，C2D融合物联网人数计数、占用估计、可靠性校验、短期预测与分流规划，由LLM读取操作指令并受固定安全检查器约束。公开数据及麦地那模拟显示，混合传感误差仅占容量0.23%，规划较不干预减少12%—34%的超密度人时。",
+      "topic_tags": [
+        "IoT",
+        "人群管理",
+        "公共安全",
+        "决策支持"
+      ]
+    }
+  },
+  "channels": [
+    "ob"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-14",
+  "doi": null,
+  "id": "p_6nxluuJ1mJ8G6zpz",
+  "issue": null,
+  "journal": "arXiv:eess.SY",
+  "pdf_url": "https://arxiv.org/pdf/2612.21325v1",
+  "source_refs": [
+    {
+      "channel": "ob",
+      "legacy_id": 89178,
+      "revision": "ef0f0006189afaaa638a8557630ce5a1f0692715"
+    }
+  ],
+  "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
+  "title_zh": "基于IoT人员计数的人群安全再分配决策：完整性监测与受约束LLM智能体",
+  "unified_ingested_at": "2026-12-15T21:20:23.564886Z",
+  "url": "https://arxiv.org/abs/2612.21325v1",
+  "volume": null,
+  "year": 2026
+}

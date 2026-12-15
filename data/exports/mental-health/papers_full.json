@@ -1,5 +1,305 @@
 [
   {
+    "abstract": "Background Social isolation is associated with adverse health outcomes, including depression and suicidality. It is often captured in unstructured clinical narratives and requires specialized natural language processing (NLP) for extraction. Recent advancements in large language models (LLMs) have improved identification of social isolation from clinical narratives, which vary widely in linguistic patterns and documentation practices. However, LLMs fine-tuned on a single dataset often show reduced performance when applied to different health care settings or clinical note types. Rigorous evaluation of cross-site generalizability and fairness is therefore essential to ensure accurate and equitable detection of social isolation across diverse populations and clinical contexts. Objective This study aimed to evaluate a span-level Fine-tuned Language Net-Text-to-Text Transfer Transformer (FLAN-T5)-Large model for extracting “social isolation” indicators from unstructured clinical text and to assess its generalizability and fairness across diverse populations and health care data sources. Methods A total of 2967 unique annotated spans from 9578 clinical notes across 3 health care systems were used to fine-tune a FLAN-T5-Large model using a contextualized span classification framework. A Gemma-2-2B model was evaluated in a sensitivity analysis to assess architecture-related performance differences. Performance was assessed using precision, recall, and macro- F 1. Fairness was evaluated across demographic variables, social vulnerability strata, and note types using statistical parity difference (SPD) and equal opportunity difference (EOD). Population-level performance was assessed using inverse-probability weighting (IPW) on a manually reviewed prediction-stratified audit sample. Results Incorporating contextual windows around annotated spans improved macro- F 1 from 0.90 to 0.94 during validation. In full-note evaluation of a manually reviewed prediction-stratified audit sample of 900 notes, FLAN-T5-Large achieved site-specific macro- F 1 values ranging from 0.69 to 0.81. Similar overall performance was observed in IPW analyses of the underlying population (macro- F 1 0.65; 95% CI 0.59‐0.74). For social isolation, recall decreased from 0.96 in the prediction-stratified audit sample to 0.31 (95% CI 0.18‐0.64) after IPW adjustment; however, precision remained relatively high at 0.76 (95% CI 0.69‐0.82). While fairness metrics in the prediction-stratified audit sample suggested minimal demographic disparities, in IPW analyses, SPDs remained minimal across demographic and social vulnerability groups (SPD 0.00‐0.03), whereas EODs were larger, especially across note types; however, these estimates should be interpreted cautiously because some strata contained few social isolation cases. Conclusions Fine-tuned FLAN-T5-Large demonstrated moderate capability for detecting “social isolation” and other social context information from clinical narratives. Prevalence-adjusted analyses revealed substantially lower sensitivity, underscoring challenges in complete case ascertainment and generalizability. Although prevalence-adjusted EOD values were larger, especially for note type and race, sparse subgroup counts warrant cautious interpretation. Additional validation using larger subgroup-specific samples is needed to more precisely characterize equity in model performance.",
+    "ai_reason": "以LLM从临床文本提取社会隔离，并开展跨站点公平性验证",
+    "ai_score": 5,
+    "ai_type_tags": [
+      "llm_genai",
+      "nlp"
+    ],
+    "authors": [
+      "Lokesh K. Chinthala",
+      "Arash Shaban‐Nejad",
+      "Hua Xu",
+      "Cindy Lemon",
+      "Gregory Farage",
+      "Robert Davis",
+      "Charisse Madlock‐Brown"
+    ],
+    "authors_full": [
+      {
+        "name": "Lokesh K. Chinthala"
+      },
+      {
+        "name": "Arash Shaban‐Nejad"
+      },
+      {
+        "name": "Hua Xu"
+      },
+      {
+        "name": "Cindy Lemon"
+      },
+      {
+        "name": "Gregory Farage"
+      },
+      {
+        "name": "Robert Davis"
+      },
+      {
+        "name": "Charisse Madlock‐Brown"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "以LLM从临床文本提取社会隔离，并开展跨站点公平性验证",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "nlp"
+      ],
+      "domain_score": 4,
+      "evidence_stage": "retrospective_validation",
+      "risk_tags": [
+        "bias_fairness"
+      ],
+      "tldr": "多站点回顾性评测显示模型有中等提取能力，但患病率校正后敏感度明显下降且部分群体差异较大。",
+      "topic_tags": [
+        "wellbeing_loneliness",
+        "screening_assessment",
+        "clinical_patients"
+      ]
+    },
+    "cited_by": 1,
+    "clinical_validation": "external",
+    "date": "2026-12-14",
+    "doi": "10.2196/99394",
+    "domain_score": 4,
+    "evidence_stage": "retrospective_validation",
+    "ground_truth_quality": "unknown",
+    "id": "W7159669816",
+    "journal": "JMIR Mental Health",
+    "mh_profile": {
+      "ai_reason": "以LLM从临床文本提取社会隔离，并开展跨站点公平性验证",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "nlp"
+      ],
+      "clinical_validation": "external",
+      "controlled_tags": {
+        "ai_types": [
+          "llm_genai",
+          "nlp"
+        ],
+        "applications": [
+          "screening_assessment"
+        ],
+        "conditions": [
+          "wellbeing_loneliness"
+        ],
+        "populations": [
+          "clinical_patients"
+        ],
+        "risks": [
+          "bias_fairness"
+        ]
+      },
+      "domain_score": 4,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "精确率、召回率、宏F1、SPD、EOD及IPW校正后的群体性能",
+        "sample": "9578份临床记录、2967个标注片段；人工审计含900份完整记录",
+        "study_design": "多站点回顾性模型开发、人工审计与患病率校正分析"
+      },
+      "evidence_stage": "retrospective_validation",
+      "ground_truth_quality": "unknown",
+      "local_recall_audit": {
+        "ai_matches": [
+          "large language models",
+          "natural language processing"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "depression"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [
+        "bias_fairness"
+      ],
+      "safety_evaluated": false,
+      "tldr": "多站点回顾性评测显示模型有中等提取能力，但患病率校正后敏感度明显下降且部分群体差异较大。",
+      "topic_tags": [
+        "wellbeing_loneliness",
+        "screening_assessment",
+        "clinical_patients"
+      ]
+    },
+    "openalex_id": "W7159669816",
+    "pdf_url": null,
+    "real_world_deployment": false,
+    "risk_tags": [
+      "bias_fairness"
+    ],
+    "safety_evaluated": false,
+    "source": {
+      "id": "S2764449704",
+      "ingest_mode": "full",
+      "key": "jmir_mental_health",
+      "layer": "full",
+      "type": "journal"
+    },
+    "title": "Evaluating Fairness and Generalizability of Large Language Models for Social Isolation Extraction From Electronic Health Records: Multisite Evaluation",
+    "title_zh": "评估大型语言模型从电子健康记录提取社会隔离的公平性与泛化能力：多站点评估",
+    "tldr": "多站点回顾性评测显示模型有中等提取能力，但患病率校正后敏感度明显下降且部分群体差异较大。",
+    "topic_tags": [
+      "wellbeing_loneliness",
+      "screening_assessment",
+      "clinical_patients"
+    ],
+    "url": "https://doi.org/10.2196/99394",
+    "year": 2026
+  },
+  {
+    "abstract": "Background Chronic stress is a risk factor for serious medical conditions. Data-driven stress monitoring systems can ease the burden on individuals by providing insights and proactive support. Electrodermal activity (EDA) is a biosignal that can underpin such systems: it is mediated by sympathetic nervous system activity, and it can be recorded longitudinally using wearables. While many studies have examined the relationship between acute stress and EDA, its usefulness for monitoring chronic stress in ambulatory settings remains understudied. Objective This study aimed to evaluate the feasibility of using the EDA biosignal to monitor chronic stress in a real-world occupational context. Methods We analyzed a large EDA dataset provided by 381 office workers, containing 247,942 hours of signal and 1693 self-reported stress measures, with a per participant median of 389 (IQR 184‐735) hours of wearable data and a median of 4 (IQR 3‐6) survey responses. EDA is recorded from a wrist-worn sensor with concurrent accelerometer and skin temperature measurements. Perceived stress was measured with the 10-item Perceived Stress Scale (PSS10), which asks how often over the past month a person has found their life unpredictable, uncontrollable, or overloaded. Wearable features from working hours were aggregated over the 7-day and 28-day windows preceding each PSS10 response. We test for exploratory associations between EDA properties and perceived stress using a generalized linear mixed modeling framework. We then perform a multimodal machine learning analysis using EDA, accelerometer, and skin temperature features to test whether stress can be estimated using only passively sensed wearable features. Results Several features of the EDA signal were found to be nominally associated with self-reported perceived stress. Furthermore, using machine learning on purely the wearable features demonstrated feasibility, with stress estimated on held-out participants with a mild but significant lift over a chance baseline. Conclusions Given the dataset scale, this study provides an important evidence base on the feasibility of using EDA for longitudinal monitoring of chronic stress. Its findings can inform future research and design on real-world stress monitoring and management systems.",
+    "ai_reason": "利用可穿戴皮电等多模态特征纵向监测职业人群慢性压力",
+    "ai_score": 4,
+    "ai_type_tags": [
+      "machine_learning",
+      "multimodal",
+      "digital_phenotyping"
+    ],
+    "authors": [
+      "Robert Lewis",
+      "Terumi Umematsu",
+      "Szymon Fedor",
+      "Masanori Tsujikawa",
+      "Tasuku Kitade",
+      "Kei Shibuya",
+      "Rosalind W. Picard"
+    ],
+    "authors_full": [
+      {
+        "name": "Robert Lewis"
+      },
+      {
+        "name": "Terumi Umematsu"
+      },
+      {
+        "name": "Szymon Fedor"
+      },
+      {
+        "name": "Masanori Tsujikawa"
+      },
+      {
+        "name": "Tasuku Kitade"
+      },
+      {
+        "name": "Kei Shibuya"
+      },
+      {
+        "name": "Rosalind W. Picard"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "利用可穿戴皮电等多模态特征纵向监测职业人群慢性压力",
+      "ai_score": 4,
+      "ai_type_tags": [
+        "machine_learning",
+        "multimodal",
+        "digital_phenotyping"
+      ],
+      "domain_score": 4,
+      "evidence_stage": "user_study",
+      "risk_tags": [],
+      "tldr": "职业人群观察性研究表明多模态可穿戴特征可初步估计自报压力，但效果提升有限，尚非临床验证。",
+      "topic_tags": [
+        "monitoring",
+        "workers"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "none",
+    "date": "2026-12-14",
+    "doi": "10.2196/103282",
+    "domain_score": 4,
+    "evidence_stage": "user_study",
+    "ground_truth_quality": "self_report",
+    "id": "W7252241960",
+    "journal": "JMIR Mental Health",
+    "mh_profile": {
+      "ai_reason": "利用可穿戴皮电等多模态特征纵向监测职业人群慢性压力",
+      "ai_score": 4,
+      "ai_type_tags": [
+        "machine_learning",
+        "multimodal",
+        "digital_phenotyping"
+      ],
+      "clinical_validation": "none",
+      "controlled_tags": {
+        "ai_types": [
+          "machine_learning",
+          "multimodal",
+          "digital_phenotyping"
+        ],
+        "applications": [
+          "monitoring"
+        ],
+        "conditions": [],
+        "populations": [
+          "workers"
+        ],
+        "risks": []
+      },
+      "domain_score": 4,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "PSS10感知压力及留出参与者上的压力估计表现",
+        "sample": "381名办公室工人，共247942小时信号及1693份自报压力测量",
+        "study_design": "纵向观察性可穿戴研究及探索性混合模型与机器学习分析"
+      },
+      "evidence_stage": "user_study",
+      "ground_truth_quality": "self_report",
+      "local_recall_audit": {
+        "ai_matches": [
+          "machine learning"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "stress"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [],
+      "safety_evaluated": false,
+      "tldr": "职业人群观察性研究表明多模态可穿戴特征可初步估计自报压力，但效果提升有限，尚非临床验证。",
+      "topic_tags": [
+        "monitoring",
+        "workers"
+      ]
+    },
+    "openalex_id": "W7252241960",
+    "pdf_url": null,
+    "real_world_deployment": false,
+    "risk_tags": [],
+    "safety_evaluated": false,
+    "source": {
+      "id": "S2764449704",
+      "ingest_mode": "full",
+      "key": "jmir_mental_health",
+      "layer": "full",
+      "type": "journal"
+    },
+    "title": "Longitudinal Monitoring of Chronic Stress Using Electrodermal Activity Sensing: Observational Study",
+    "title_zh": "利用皮电活动感测进行慢性压力纵向监测：观察性研究",
+    "tldr": "职业人群观察性研究表明多模态可穿戴特征可初步估计自报压力，但效果提升有限，尚非临床验证。",
+    "topic_tags": [
+      "monitoring",
+      "workers"
+    ],
+    "url": "https://doi.org/10.2196/103282",
+    "year": 2026
+  },
+  {
     "abstract": "Background Conversational AI chatbots designed for mental health may offer an accessible, scalable avenue for supporting psychological well-being, yet prior evaluations have largely focused on clinical symptom reduction rather than broader indicators of day-to-day functioning, and have rarely monitored for potential harms such as inflated self-perception. Objective We examined within-person change in psychological functioning indicators among real-world users of Ash, a purpose-built conversational AI for mental health support, over the first four weeks of use, and whether these changes were associated with engagement metrics. Methods In this single-arm observational cohort study, new users ( n = 2071) completed in-app single-item measures of psychological functioning (life satisfaction, relationship satisfaction, sleep quality, days left home), working alliance, and grandiosity (inflated self-perception), at baseline and Week 4. Paired-sample t -tests examined within-person change. Hierarchical linear regression models examined engagement-outcome associations at Week 4, controlling for baseline. Results At baseline, participants reported below-average life satisfaction and fair sleep quality. Significant within-person improvements emerged across all functioning indicators and working alliance (adjusted ps < 0.001; d = 0.13–0.28), with no change in grandiosity. Controlling for baseline, active days was consistently associated with Week 4 psychological functioning indicators and working alliance (adjusted ps ≤ 0.032, ΔR 2 = 0.23–1.87%), whereas user message volume was not associated with any functioning indicator. Conclusion Findings suggest that use of an evidence-based conversational AI for mental health is associated with small improvements in psychological functioning, extending the existing literature beyond symptom-based outcomes.",
     "ai_reason": "专用心理健康对话AI是核心干预，并评估真实用户功能变化及潜在伤害",
     "ai_score": 5,
@@ -150,6 +450,137 @@
       "general_population"
     ],
     "url": "https://doi.org/10.1016/j.invent.2026.101035",
+    "year": 2026
+  },
+  {
+    "abstract": "Motivational Interviewing (MI) is an evidence-based counseling approach in which client response patterns through Change Talk (CT), Sustain Talk (ST) and Neutral Talk (NT) reflect the important indicators of the therapeutic session. While prior work has largely focused on utterance-level behavioral coding, session-level CT/ST/NT identification remains underexplored due to the complexity in interpreting ambivalence, therapist influence and behavioral shifts across full MI sessions. This paper introduces \\textbf{AnnoMI-STaR}, a session-level expert-annotated MI dataset derived from AnnoMI, containing original MI sessions and corresponding LLM-generated MI sessions, all annotated for CT/ST/NT using a Motivational Interviewing Treatment Integrity (MITI)-informed, Motivational Interviewing Skills Code (MISC)-aligned protocol. Inter-annotator agreement (IAA) on a shared pool of 15 sessions yielded Fleiss's kappa = 0.58$, confirming the task is difficult but reliably annotatable. Using this resource, we address two questions: whether LLM-generated MI sessions preserve the motivational orientation of their source MI sessions, and whether contemporary LLMs can approximate expert session-level annotations under session-only and quality-grounded (cues) prompting conditions. Preservation analysis across 97 training sessions shows that Gemini preserves orientation in 82.5% of cases while ChatGPT preserves only 54.6\\%, revealing model-specific motivational drift. In annotation experiments on a test set comprised of 34 sessions, the best LLM F1-score reaches 49.80 (Grok-3), and providing MI quality as contextual grounding does not consistently improve performance. In several models, cues as a source of domain knowledge degrade agreement, pointing to shortcut reasoning rather than deeper motivational understanding.",
+    "ai_reason": "以专家标注动机式访谈数据评测LLM对治疗对话编码的逼近能力",
+    "ai_score": 5,
+    "ai_type_tags": [
+      "llm_genai",
+      "nlp"
+    ],
+    "authors": [
+      "Vivek Kumar",
+      "Amlan Basu",
+      "Pushpraj Singh Rajawat",
+      "Ashish Kumar Jha"
+    ],
+    "authors_full": [
+      {
+        "name": "Vivek Kumar"
+      },
+      {
+        "name": "Amlan Basu"
+      },
+      {
+        "name": "Pushpraj Singh Rajawat"
+      },
+      {
+        "name": "Ashish Kumar Jha"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "以专家标注动机式访谈数据评测LLM对治疗对话编码的逼近能力",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "nlp"
+      ],
+      "domain_score": 4,
+      "evidence_stage": "benchmark_development",
+      "risk_tags": [],
+      "tldr": "新基准显示LLM生成访谈存在模型特异性动机漂移，且会话级专家标注逼近的最佳F1仅为49.80。",
+      "topic_tags": [
+        "supportive_conversation",
+        "treatment_support"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "none",
+    "date": "2026-12-12",
+    "doi": null,
+    "domain_score": 4,
+    "evidence_stage": "benchmark_development",
+    "ground_truth_quality": "clinician_assessed",
+    "id": "W7252306757",
+    "journal": "arXiv",
+    "mh_profile": {
+      "ai_reason": "以专家标注动机式访谈数据评测LLM对治疗对话编码的逼近能力",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "nlp"
+      ],
+      "clinical_validation": "none",
+      "controlled_tags": {
+        "ai_types": [
+          "llm_genai",
+          "nlp"
+        ],
+        "applications": [
+          "supportive_conversation",
+          "treatment_support"
+        ],
+        "conditions": [],
+        "populations": [],
+        "risks": []
+      },
+      "domain_score": 4,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "动机取向保持率、CT/ST/NT会话级F1及Fleiss κ",
+        "sample": "训练集97场会话、测试集34场会话；15场共享会话用于标注者一致性",
+        "study_design": "专家标注数据集与基准开发研究"
+      },
+      "evidence_stage": "benchmark_development",
+      "ground_truth_quality": "clinician_assessed",
+      "local_recall_audit": {
+        "ai_matches": [
+          "large language models",
+          "LLM",
+          "ChatGPT"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "counseling",
+          "therapist"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [],
+      "safety_evaluated": false,
+      "tldr": "新基准显示LLM生成访谈存在模型特异性动机漂移，且会话级专家标注逼近的最佳F1仅为49.80。",
+      "topic_tags": [
+        "supportive_conversation",
+        "treatment_support"
+      ]
+    },
+    "openalex_id": "W7252306757",
+    "pdf_url": "https://arxiv.org/pdf/2612.19552",
+    "real_world_deployment": false,
+    "risk_tags": [],
+    "safety_evaluated": false,
+    "source": {
+      "id": "S4306400194",
+      "ingest_mode": "query",
+      "key": "arxiv",
+      "layer": "arxiv",
+      "type": "repository"
+    },
+    "title": "Towards Empathetic AI: MITI-Guided Evaluation of Large Language Models for Motivational Interviewing",
+    "title_zh": "迈向共情型AI：基于MITI的大型语言模型动机式访谈评估",
+    "tldr": "新基准显示LLM生成访谈存在模型特异性动机漂移，且会话级专家标注逼近的最佳F1仅为49.80。",
+    "topic_tags": [
+      "supportive_conversation",
+      "treatment_support"
+    ],
+    "url": "https://arxiv.org/abs/2612.19552",
     "year": 2026
   },
   {

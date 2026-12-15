@@ -75523,6 +75523,407 @@
     "year": 2026
   },
   {
+    "abstract": "The global labor market is in constant flux, driven by technological advancement, demographic change, and evolving skill dynamics. These shifts intensify the complexity of workforce analysis, as organizations seek to answer nuanced, multi-step questions concerning hiring bottlenecks, competitive signals, emerging skill needs, and organizational redesign. Yet today's analytics remain dominated by fixed dashboards and coarse supply-demand views; they rarely handle open-ended queries or produce decision-ready answers with reproducible provenance. We introduce Ishara, a novel agentic system for workforce and labor-market question answering. Ishara connects to a large-scale, governed data lake of job postings, resumes, and company metadata, augmented by specialized workforce tools. It interprets natural-language questions, decomposes them into executable analytical plans, invokes labor market tools, generates Text2SQL, and applies structural guardrails through a SQL-to-AST pipeline to ensure consistency across standardized organizational taxonomies and the safe querying of databases. The results are synthesized into dynamic, interactive visualizations and narrative reports grounded in traceable empirical data. We detail the system architecture and key engineering decisions underpinning its design, positioning Ishara to catalyze the next generation of autonomous, data-driven workforce intelligence systems.",
+    "ai_reason": "核心是代理式AI与劳动力市场分析",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "AI智能体",
+      "Text2SQL",
+      "数据分析"
+    ],
+    "authors": [
+      "Raghav Gupta",
+      "Mohan Reddy",
+      "Yuri Yerastov"
+    ],
+    "authors_full": [
+      {
+        "name": "Raghav Gupta"
+      },
+      {
+        "name": "Mohan Reddy"
+      },
+      {
+        "name": "Yuri Yerastov"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-11",
+    "doi": "https://doi.org/10.1109/bigdata66926.2025.11400733",
+    "domain_score": 5.0,
+    "id": 89175,
+    "ingested_at": "2026-12-15T21:10:38.827632",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2612.19497v1",
+    "scored_at": "2026-12-15T21:11:05.294387",
+    "title": "A Workforce Agent for Labor Market Question and Answering",
+    "title_zh": "面向劳动力市场问答的劳动力智能体",
+    "tldr": "面向招聘瓶颈、技能需求等开放式劳动力市场问题，Ishara将自然语言问题拆解为分析计划，调用劳动力工具并生成Text2SQL，经SQL-to-AST校验后输出可追溯的可视化与报告，支持可复现的组织决策。",
+    "topic_tags": [
+      "HR",
+      "决策",
+      "劳动力市场",
+      "组织变革"
+    ],
+    "url": "https://arxiv.org/abs/2612.19497v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Patients increasingly rely on AI for health management, yet generic systems may lack clinical accountability and risk eroding patient-provider trust. We introduce AI expert proxies, clinician-authored agents that reflect an individual clinician's practice philosophies, communication styles, and professional values. Through a survey (N=48) and interviews (N=6) with dietitians, we derived design requirements for proxy authoring and auditing and embodied them in ExTENDS, an AI-powered interactive system supporting non-technical domain experts in proxy creation and evaluation. Dietitians (N=12 system evaluation) preferred ExTENDS's structured scaffolding in authoring AI proxies and found ExTENDS-authored proxies better reflected clinicians' voice and clinical scope and inspired greater deployment confidence than a chat-based baseline. Separately (N=8 double-blind proxy evaluation), ExTENDS-authored proxies were rated higher in scope appropriateness, empathy, and deployment confidence than an unprompted LLM. This work contributes to human-AI collaboration in healthcare by demonstrating how clinician-authored proxies can preserve clinician characteristics while extending asynchronous, personalized care.",
+    "ai_reason": "聚焦临床人员定制AI代理与服务设计",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "GenAI",
+      "AI代理",
+      "人机交互"
+    ],
+    "authors": [
+      "Ray-Yuan Chung",
+      "Muying Li",
+      "Millie Wu",
+      "Ari Pollack",
+      "Wanda Pratt"
+    ],
+    "authors_full": [
+      {
+        "name": "Ray-Yuan Chung"
+      },
+      {
+        "name": "Muying Li"
+      },
+      {
+        "name": "Millie Wu"
+      },
+      {
+        "name": "Ari Pollack"
+      },
+      {
+        "name": "Wanda Pratt"
+      },
+      {
+        "name": "Lena Mamykina"
+      },
+      {
+        "name": "Xuhai Orson Xu"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-11",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 89177,
+    "ingested_at": "2026-12-15T21:10:38.829735",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2612.19399v1",
+    "scored_at": "2026-12-15T21:11:04.152969",
+    "title": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+    "title_zh": "ExTENDS：赋能领域专家构建用于异步患者照护的个性化AI代理",
+    "tldr": "为解决通用医疗AI缺乏临床问责并可能损害信任的问题，通过营养师调查与访谈提炼代理设计要求，开发支持临床专家创建和评估个性化AI代理的ExTENDS；其结构化方法生成的代理在声音、职责范围、共情及部署信心方面优于无提示LLM。",
+    "topic_tags": [
+      "医疗健康",
+      "个性化医疗",
+      "医患沟通",
+      "信任"
+    ],
+    "url": "https://arxiv.org/abs/2612.19399v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "At busy religious and heritage sites, crowd operators see people counts from Internet of Things (IoT) sensors, but safety depends on how densely people are packed inside a site. We present Count-to-Decision (C2D), which turns these counts into safety-aware advice on moving visitors between sites. C2D estimates each site's occupancy, checks each sensor's reliability, forecasts the next few hours, and plans moves that aim to keep each site under its safe density limit. Language-model assistants read operator instructions but cannot act alone: a fixed checker approves every plan and accepts only rules that tighten limits. We test C2D on three public count datasets (a campus gym, a building entrance and two tourist sites in Japan) and, since no Madinah counts exist yet, on a simulator of four of its historical sites that follows real prayer times. All hypotheses were fixed before the main runs, and we report those not supported. Counting entries and exits alone cannot show how many people are inside, but one head count per window can; with mixed sensors the error is 0.23% of capacity. The ready-made forecaster Chronos-2 has the lowest or tied-lowest error on all four datasets. Our first planner cut overcrowding (people-hours above the safe limit) by 12-34% against doing nothing. The final planner cut it further in every overload setting and kept receiving sites safer than simpler planners when visitors followed advice more than expected, although a simple threshold rule did better when few followed it.",
+    "ai_reason": "以受控LLM代理支持人群疏散决策",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "机器学习",
+      "算法决策",
+      "AI治理"
+    ],
+    "authors": [
+      "Aeshah Alsughayyir",
+      "Amil Khanzada",
+      "Ahmad Showail"
+    ],
+    "authors_full": [
+      {
+        "name": "Aeshah Alsughayyir"
+      },
+      {
+        "name": "Amil Khanzada"
+      },
+      {
+        "name": "Ahmad Showail"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-14",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 89178,
+    "ingested_at": "2026-12-15T21:10:38.830234",
+    "issue": null,
+    "journal": "arXiv:eess.SY",
+    "pdf_url": "https://arxiv.org/pdf/2612.21325v1",
+    "scored_at": "2026-12-15T21:10:59.986573",
+    "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
+    "title_zh": "基于IoT人员计数的人群安全再分配决策：完整性监测与受约束LLM智能体",
+    "tldr": "面向宗教与遗产景点拥堵，C2D融合物联网人数计数、占用估计、可靠性校验、短期预测与分流规划，由LLM读取操作指令并受固定安全检查器约束。公开数据及麦地那模拟显示，混合传感误差仅占容量0.23%，规划较不干预减少12%—34%的超密度人时。",
+    "topic_tags": [
+      "IoT",
+      "人群管理",
+      "公共安全",
+      "决策支持"
+    ],
+    "url": "https://arxiv.org/abs/2612.21325v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "How can we measure the similarity of two occupations? This question is relevant for a wide range of applications in vocational education and training (VET) and labor-market research. Methods for the automatic classification of job titles, the extraction of occupations from textual documents, or the analysis of vocational terminology all require a similarity metric in the background; they must be able to robustly determine whether two occupational expressions refer to closely related occupations or not.   In this paper, we propose an approach for measuring the similarity of occupations, taking into account two complementary types of similarity: lexical and semantic similarity. Lexical similarity captures how similar two occupational titles are with respect to their string representations. It is useful for handling spelling variants, typographical errors, and minor differences. For example, electrician and electricain (including a typo) have a high lexical similarity, as they differ only by one swapped letter. However, lexical similarity alone is insufficient for many occupational use cases, since different expressions may refer to the same or to highly similar occupations while being lexically different, for instance, software developer and programmer.   To address this limitation, we combine lexical and semantic similarity. While lexical similarity can be computed directly from the string representations of two occupations, semantic similarity is calculated on the basis of vector representations. Occupational titles are embedded into a numerical vector space such that semantic similarity is preserved.   To demonstrate the approach in practice, we also provide an online demo: https://uni-ko.de/similarity-occupations",
+    "ai_reason": "语义相似度用于职业与劳动力研究",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "自然语言处理",
+      "机器学习",
+      "文本嵌入",
+      "语义相似度"
+    ],
+    "authors": [
+      "Alexander M. Esser",
+      "Thomas Reiser",
+      "Jan Jürjens",
+      "Jens Dörpinghaus"
+    ],
+    "authors_full": [
+      {
+        "name": "Alexander M. Esser"
+      },
+      {
+        "name": "Thomas Reiser"
+      },
+      {
+        "name": "Jan Jürjens"
+      },
+      {
+        "name": "Jens Dörpinghaus"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-11",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 89181,
+    "ingested_at": "2026-12-15T21:10:38.831495",
+    "issue": null,
+    "journal": "arXiv:cs.CL",
+    "pdf_url": "https://arxiv.org/pdf/2612.19405v1",
+    "scored_at": "2026-12-15T21:11:04.152793",
+    "title": "On the Similarity of Occupations",
+    "title_zh": "论职业的相似性",
+    "tldr": "面向职业教育与劳动力市场中的职业分类和匹配需求，融合职业名称的词汇相似度与语义相似度，同时处理拼写变体、错别字及“软件开发者—程序员”等语义相近但表述不同的职业。",
+    "topic_tags": [
+      "职业教育",
+      "教育",
+      "劳动力市场",
+      "职业分类"
+    ],
+    "url": "https://arxiv.org/abs/2612.19405v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "When AI is used to automate a workflow, the standard approach to human oversight is to have a human reviewer checking the system's outputs. This approach has well-documented limitations: reviewers develop automation bias, vigilance declines within minutes, and the skills needed to detect errors degrade over time. The operating environment is also non-stationary: distributions shift, regulations update, and new failure modes emerge. Most research on human-AI collaboration focuses on improving the review interaction itself, through better explanations or calibration aids, without questioning where in the pipeline humans should be placed. We call this placement variable leverage: the number of downstream decisions materially changed by a single human action. Our framework defines four tiers of human involvement organized by leverage, from individual output review to strategic constraint specification, and introduces the Sustainable Intervention Point Score (SIPS) to compare configurations across quality, cognitive load, skill preservation, learning signal, and human error amplification. Because the best configuration depends on the specific system and changes as it evolves, the framework is designed for repeated empirical evaluation. We illustrate with credit risk assessment and AI-assisted content management.",
+    "ai_reason": "聚焦人机协作中的岗位与监督设计",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "人机协作",
+      "算法决策",
+      "AI治理"
+    ],
+    "authors": [
+      "Eduardo Baena",
+      "Gabriela Torres",
+      "Angelica Chíncaro"
+    ],
+    "authors_full": [
+      {
+        "name": "Eduardo Baena"
+      },
+      {
+        "name": "Gabriela Torres"
+      },
+      {
+        "name": "Angelica Chíncaro"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-12",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 89187,
+    "ingested_at": "2026-12-15T21:10:38.833855",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.20213v1",
+    "scored_at": "2026-12-15T21:11:04.152109",
+    "title": "Sustainable Intervention Points: A Framework for Designing High-Leverage Human Roles in AI Pipelines",
+    "title_zh": "可持续干预点：AI流水线中高杠杆人类角色设计框架",
+    "tldr": "针对人工复核易产生自动化偏误、警觉衰减和技能退化的问题，提出按干预杠杆划分四级人工作用，并以SIPS从质量、认知负荷、技能保持、学习信号及错误放大等维度比较配置，强调随系统演化持续评估。",
+    "topic_tags": [
+      "人机协作",
+      "工作设计",
+      "决策"
+    ],
+    "url": "https://arxiv.org/abs/2612.20213v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Occupational authority rests on expertise and on the capacity to make it recognizable to the audiences that grant deference. For knowledge occupations, recognition has long depended partly on artifacts of skilled labor, which audiences read as evidence of competence. Generative AI (GenAI) makes plausible versions of such artifacts cheap to produce, shifting the burden of proof from the output to the process behind it. Drawing on 120 interviews from 2023 and 2025 with software engineers, UX designers, and journalists, we examine how occupational members respond when artifacts become less reliable signals of expertise. Participants in all three occupations described GenAI as reaching the same point: artifact production. Because artifacts had served as evidence differently in each occupation, members emphasized distinct modes of credentialing to defend their authority. Software engineers emphasized technical credentialing, relocating expertise to verifying and owning AI-assisted work; UX designers emphasized interpretive credentialing, staking claims on problem framing and evaluative judgment; journalists emphasized moral credentialing, grounding claims in public accountability. These are emphases rather than exclusive types. Members tied accountability to the contribution they claimed: who can audit (engineers), justify (designers), or publicly defend (journalists) the work. They saw these claims as provisional, holding only while audiences found the expertise legible. We theorize occupational credentialing as the evidentiary work through which members seek to sustain authority under technological disruption. We argue that an occupation's vulnerability to AI depends on how much its standing rests on artifacts AI can imitate, not only on which tasks AI can perform.",
+    "ai_reason": "研究生成式AI冲击下的职业权威",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "人机协作"
+    ],
+    "authors": [
+      "Qing Xiao",
+      "Hancheng Cao",
+      "Arvind Karunakaran"
+    ],
+    "authors_full": [
+      {
+        "name": "Qing Xiao"
+      },
+      {
+        "name": "Hancheng Cao"
+      },
+      {
+        "name": "Arvind Karunakaran"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-14",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 89188,
+    "ingested_at": "2026-12-15T21:10:38.834221",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.22768v1",
+    "scored_at": "2026-12-15T21:10:59.986072",
+    "title": "Defending Authority When Artifacts No Longer Certify Expertise: Occupational Credentialing after Generative AI",
+    "title_zh": "当证书不再证明专业能力时：生成式AI时代职业资格认证的权威维护",
+    "tldr": "基于对软件工程师、UX设计师和记者的120次访谈，考察生成式AI令专业成果难以证明能力后，职业成员如何重建权威。合法性正从产出转向过程与问责：工程师强调验证和担责，设计师强调问题界定与评价，记者强调公共责任。",
+    "topic_tags": [
+      "职业权威",
+      "专业认证",
+      "生成式AI",
+      "问责制"
+    ],
+    "url": "https://arxiv.org/abs/2612.22768v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "AI Impact Assessment (AIIA) has become central to trustworthy AI governance, yet remains difficult to operationalize at scale. We introduce SCOPE, an LLM-assisted framework for scenario-based AIIA that integrates document reasoning, taxonomy-grounded event generation, simulation, and criteria-based impact reporting. Rather than generating assessments directly from source materials describing the AI system, SCOPE simulates how events arising within an AI system's workflow can propagate through operational processes and produce broader ethical and social impacts. We evaluate SCOPE across four AI systems in child welfare, industrial safety, generative AI, and business support. SCOPE identifies a broader range of impacts and affected stakeholders than approaches that generate reports or scenarios directly from system documentation. A comparison with a version of SCOPE that does not use simulation further shows that simulation helps reveal downstream consequences and indirectly affected stakeholder groups. In a separate human evaluation on two public-sector systems, 28 evaluators trained in AI ethics and impact assessment prefer SCOPE over direct report generation in 86% of Thoroughness and 82% of Practical Usefulness judgments. By generating inspectable scenarios and identifying affected stakeholders, SCOPE supports human-led AIIA without replacing human judgment.",
+    "ai_reason": "以LLM模拟AI影响评估，核心AI治理",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "AI治理",
+      "可解释AI"
+    ],
+    "authors": [
+      "Yuna Park",
+      "Seunggeun Lee",
+      "Heejin Kim"
+    ],
+    "authors_full": [
+      {
+        "name": "Yuna Park"
+      },
+      {
+        "name": "Seunggeun Lee"
+      },
+      {
+        "name": "Heejin Kim"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-14",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 89189,
+    "ingested_at": "2026-12-15T21:10:38.834580",
+    "issue": null,
+    "journal": "arXiv:cs.CY",
+    "pdf_url": "https://arxiv.org/pdf/2612.21973v1",
+    "scored_at": "2026-12-15T21:10:59.985887",
+    "title": "SCOPE: LLM-Driven Scenario Simulation for AI Impact Assessment",
+    "title_zh": "SCOPE：LLM驱动的AI影响评估情景模拟",
+    "tldr": "针对AI影响评估难以规模化的问题，SCOPE以LLM整合文档推理、事件生成、情景模拟与准则报告。四类系统实验及28名专家评审显示，该框架能识别更广泛影响与间接利益相关者，并在全面性和实用性上优于直接报告生成，支持人主导治理。",
+    "topic_tags": [
+      "AI治理",
+      "伦理",
+      "风险评估",
+      "人机协作"
+    ],
+    "url": "https://arxiv.org/abs/2612.21973v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "The rapid adoption of artificial intelligence and machine learning in chemistry coincides with mounting structural pressures on academic research, including funding constraints, talent competition, and changing attitudes toward scientific careers. In this Perspective, we argue that this combination of trends may reshape how and by whom chemical knowledge is produced, rather than simply increase research productivity. We discuss recent developments in the automation of experimentation and self-driving labs, ML-based modeling and digital twins, and the use of large language models for literature search, manuscript preparation, and review, and place them against the current financial and social pressures on universities. We outline these trends in the hope of softening the transition for the chemical research community and urging researchers, institutions, and funders to make their research ecosystems more resilient. Finally, we discuss possible shifts in the composition and structure of research groups and in the balance between universities, industry, and government laboratories, raising the central question: who will produce chemical knowledge in the research landscape changed by the wider adoption of artificial intelligence technologies?",
+    "ai_reason": "聚焦化学研究AI应用与科研生态",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "机器学习",
+      "自动化实验",
+      "数字孪生",
+      "LLM"
+    ],
+    "authors": [
+      "Daniil A. Boiko",
+      "Mikhail V. Polynski"
+    ],
+    "authors_full": [
+      {
+        "name": "Daniil A. Boiko"
+      },
+      {
+        "name": "Mikhail V. Polynski"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-10",
+    "doi": "https://doi.org/10.1002/chem.202503630",
+    "domain_score": 3.0,
+    "id": 89190,
+    "ingested_at": "2026-12-15T21:10:38.835038",
+    "issue": null,
+    "journal": "arXiv:physics.chem-ph",
+    "pdf_url": "https://arxiv.org/pdf/2612.19186v1",
+    "scored_at": "2026-12-15T21:11:05.295042",
+    "title": "Pondering the Future of Chemical Research Amid the Wider Adoption of Artificial Intelligence Technologies",
+    "title_zh": "人工智能技术广泛采用背景下化学研究的未来展望",
+    "tldr": "从自动化实验、自驱实验室、机器学习、数字孪生和大语言模型切入，讨论AI普及与资金、人才及职业结构压力如何共同重塑化学知识生产，并预见大学、产业和政府实验室权责与研究团队结构的变化。",
+    "topic_tags": [
+      "组织变革",
+      "工作未来",
+      "知识管理",
+      "科研组织"
+    ],
+    "url": "https://arxiv.org/abs/2612.19186v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": null,
     "ai_reason": "用AI分析AMJ期刊运营，AI是核心议题",
     "ai_score": 5.0,
@@ -112086,6 +112487,72 @@
     "year": 2018
   },
   {
+    "abstract": null,
+    "ai_reason": "聚焦社交机器人参与与错误传播",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "社交机器人",
+      "情感分析",
+      "自然语言处理"
+    ],
+    "authors": [
+      "Shiying Zhang",
+      "Qing Ke",
+      "Linyi Zhang",
+      "Xuhong Zhang",
+      "Aijie Li"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Shiying Zhang",
+        "orcid": "https://orcid.org/0009-0008-3389-6145"
+      },
+      {
+        "affiliation": [],
+        "name": "Qing Ke",
+        "orcid": "https://orcid.org/0000-0002-6300-2682"
+      },
+      {
+        "affiliation": [],
+        "name": "Linyi Zhang",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Xuhong Zhang",
+        "orcid": "https://orcid.org/0009-0009-5508-2094"
+      },
+      {
+        "affiliation": [],
+        "name": "Aijie Li",
+        "orcid": "https://orcid.org/0009-0004-9411-7193"
+      }
+    ],
+    "cited_by": 4,
+    "date": "2026-03",
+    "doi": "10.1016/j.chb.2025.108865",
+    "domain_score": 4.0,
+    "id": 89113,
+    "ingested_at": "2026-12-15T21:10:26.541192",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-15T21:11:05.295685",
+    "title": "Human-bot symbiosis and misinformation propagation: Exploring the mechanisms of social bot participation from the perspective of emotional contagion",
+    "title_zh": "人机共生与错误信息传播：从情绪传染视角探索社交机器人参与机制",
+    "tldr": "从情绪传染视角考察人机共生情境中社交机器人的参与机制，重点分析机器人与人类互动如何通过情绪传递推动错误信息扩散，揭示人机协同传播的关键环节。",
+    "topic_tags": [
+      "人机协作",
+      "错误信息",
+      "情绪传染",
+      "社交媒体"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2025.108865",
+    "volume": "176",
+    "year": 2026
+  },
+  {
     "abstract": "Artificial intelligence (AI) has become part and parcel of scientific knowledge production since the latest iterations of generative AI models (e.g., ChatGPT, DeepSeek, Claude, or Gemini) became widely available. Given AI has rapidly evolved since the initial release of ChatGPT in 2022, researching how AI’s capabilities impact organizations and how researchers make use of AI tools can be likened to a moving target. In this editorial essay, we explore the implications of the introduction of AI in the context of academic research, both as the subject of investigation (i.e., research\n                    on\n                    AI) and as a research tool to facilitate academic writing, data generation, or the peer review process (i.e., research\n                    with\n                    AI). Specifically, concerning research\n                    on\n                    AI, we consider issues around clarity regarding both existing definitions and concepts in the AI literature and how these are influenced by the rapid technological evolution of AI’s capabilities. In regard to research\n                    with\n                    AI, we reflect on the advantages and disadvantages of the use of AI as a research tool and discuss the\n                    Human Relations AI Usage Policy\n                    . Overall, our aim is not to be overly prescriptive on how to conduct research on and with AI but to encourage authors to reflect on how to best capture AI as a moving target in the context of their research endeavors.",
     "ai_reason": "核心议题为AI对学术研究和组织的影响",
     "ai_score": 5.0,
@@ -131625,7 +132092,7 @@
     "year": 2016
   },
   {
-    "abstract": null,
+    "abstract": "As organizations integrate generative artificial intelligence (Gen-AI) to improve efficiency, emerging research suggests that it may paradoxically undermine employees’ work motivation. Integrating self-regulation and self-determination theories, we examine the dual mechanisms through which Gen-AI adoption promotes or discourages quiet quitting—the practice of deliberatively limiting effort to the minimum job requirements. Through a field experiment, we found that internal work locus of control shapes how employees resolve the attributional ambiguity embedded in human–AI collaboration. Specifically, as Gen-AI adoption increases, highly internal employees experience competence need satisfaction, which enhances their perceived growth opportunities and reduces self-doubt. Conversely, those with lower internal work locus of control experience stronger competence need frustration, diminishing their perceived growth opportunities and increasing self-doubt. A follow-up four-wave field survey validated these mechanisms and extended the model to behavioral outcomes, demonstrating that these diverging psychological paths ultimately lead to either decreased or increased quiet quitting, respectively. These findings offer theoretical and practical insights for organizations seeking to effectively integrate Gen-AI while fostering employee work effort. (PsycInfo Database Record (c) 2026 APA, all rights reserved)",
     "ai_reason": "核心研究生成式AI采用与员工怠工",
     "ai_score": 5.0,
     "ai_type_tags": [
@@ -131642,22 +132109,26 @@
       {
         "affiliation": [],
         "name": "Minya Xu",
-        "orcid": null
+        "orcid": "https://orcid.org/0000-0001-8686-7067",
+        "position": "first"
       },
       {
         "affiliation": [],
         "name": "Shengming Liu",
-        "orcid": null
+        "orcid": "https://orcid.org/0000-0003-3516-7081",
+        "position": "middle"
       },
       {
         "affiliation": [],
         "name": "Ying Wang",
-        "orcid": null
+        "orcid": "https://orcid.org/0000-0002-0259-9147",
+        "position": "middle"
       },
       {
         "affiliation": [],
         "name": "Liping Chen",
-        "orcid": null
+        "orcid": null,
+        "position": "last"
       }
     ],
     "cited_by": 0,
@@ -167428,20 +167899,22 @@
     "authors_full": [
       {
         "affiliation": [
-          "Fox School of Business, Temple University, Philadelphia, Pennsylvania 19122"
+          "Temple University"
         ],
         "name": "Xiaoxiao Wang",
-        "orcid": "https://orcid.org/0009-0003-4157-8458"
+        "orcid": "https://orcid.org/0000-0002-5851-3525",
+        "position": "first"
       },
       {
         "affiliation": [
-          "Simon Business School, University of Rochester, Rochester, New York 14627"
+          "University of Rochester"
         ],
         "name": "Jinyang Zheng",
-        "orcid": "https://orcid.org/0000-0001-5028-4193"
+        "orcid": "https://orcid.org/0000-0001-5028-4193",
+        "position": "last"
       }
     ],
-    "cited_by": 0,
+    "cited_by": 9,
     "date": "2026-12-14",
     "doi": "10.1287/mnsc.2024.05263",
     "domain_score": 5.0,
@@ -167449,7 +167922,7 @@
     "ingested_at": "2026-12-14T16:50:01.549443",
     "issue": null,
     "journal": "MgmtSci",
-    "pdf_url": null,
+    "pdf_url": "https://doi.org/10.2139/ssrn.4750326",
     "scored_at": "2026-12-14T16:50:48.436246",
     "title": "Can Banning AI-Generated Content Save User-Generated Q&amp;A Platforms?",
     "title_zh": "禁止AI生成内容能否挽救用户生成式问答平台？",

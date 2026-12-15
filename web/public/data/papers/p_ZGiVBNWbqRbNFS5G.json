@@ -1,0 +1,83 @@
+{
+  "abstract": "Background Social isolation is associated with adverse health outcomes, including depression and suicidality. It is often captured in unstructured clinical narratives and requires specialized natural language processing (NLP) for extraction. Recent advancements in large language models (LLMs) have improved identification of social isolation from clinical narratives, which vary widely in linguistic patterns and documentation practices. However, LLMs fine-tuned on a single dataset often show reduced performance when applied to different health care settings or clinical note types. Rigorous evaluation of cross-site generalizability and fairness is therefore essential to ensure accurate and equitable detection of social isolation across diverse populations and clinical contexts. Objective This study aimed to evaluate a span-level Fine-tuned Language Net-Text-to-Text Transfer Transformer (FLAN-T5)-Large model for extracting “social isolation” indicators from unstructured clinical text and to assess its generalizability and fairness across diverse populations and health care data sources. Methods A total of 2967 unique annotated spans from 9578 clinical notes across 3 health care systems were used to fine-tune a FLAN-T5-Large model using a contextualized span classification framework. A Gemma-2-2B model was evaluated in a sensitivity analysis to assess architecture-related performance differences. Performance was assessed using precision, recall, and macro- F 1. Fairness was evaluated across demographic variables, social vulnerability strata, and note types using statistical parity difference (SPD) and equal opportunity difference (EOD). Population-level performance was assessed using inverse-probability weighting (IPW) on a manually reviewed prediction-stratified audit sample. Results Incorporating contextual windows around annotated spans improved macro- F 1 from 0.90 to 0.94 during validation. In full-note evaluation of a manually reviewed prediction-stratified audit sample of 900 notes, FLAN-T5-Large achieved site-specific macro- F 1 values ranging from 0.69 to 0.81. Similar overall performance was observed in IPW analyses of the underlying population (macro- F 1 0.65; 95% CI 0.59‐0.74). For social isolation, recall decreased from 0.96 in the prediction-stratified audit sample to 0.31 (95% CI 0.18‐0.64) after IPW adjustment; however, precision remained relatively high at 0.76 (95% CI 0.69‐0.82). While fairness metrics in the prediction-stratified audit sample suggested minimal demographic disparities, in IPW analyses, SPDs remained minimal across demographic and social vulnerability groups (SPD 0.00‐0.03), whereas EODs were larger, especially across note types; however, these estimates should be interpreted cautiously because some strata contained few social isolation cases. Conclusions Fine-tuned FLAN-T5-Large demonstrated moderate capability for detecting “social isolation” and other social context information from clinical narratives. Prevalence-adjusted analyses revealed substantially lower sensitivity, underscoring challenges in complete case ascertainment and generalizability. Although prevalence-adjusted EOD values were larger, especially for note type and race, sparse subgroup counts warrant cautious interpretation. Additional validation using larger subgroup-specific samples is needed to more precisely characterize equity in model performance.",
+  "ai_type_tags": [
+    "llm_genai",
+    "nlp"
+  ],
+  "arxiv_id": null,
+  "authors": [
+    "Lokesh K. Chinthala",
+    "Arash Shaban‐Nejad",
+    "Hua Xu",
+    "Cindy Lemon",
+    "Gregory Farage",
+    "Robert Davis",
+    "Charisse Madlock‐Brown"
+  ],
+  "authors_full": [
+    {
+      "name": "Lokesh K. Chinthala"
+    },
+    {
+      "name": "Arash Shaban‐Nejad"
+    },
+    {
+      "name": "Hua Xu"
+    },
+    {
+      "name": "Cindy Lemon"
+    },
+    {
+      "name": "Gregory Farage"
+    },
+    {
+      "name": "Robert Davis"
+    },
+    {
+      "name": "Charisse Madlock‐Brown"
+    }
+  ],
+  "channel_profiles": {
+    "mh": {
+      "ai_reason": "以LLM从临床文本提取社会隔离，并开展跨站点公平性验证",
+      "ai_score": 5,
+      "clinical_validation": "external",
+      "domain_score": 4,
+      "evidence_stage": "retrospective_validation",
+      "ground_truth_quality": "unknown",
+      "real_world_deployment": false,
+      "risk_tags": [
+        "bias_fairness"
+      ],
+      "safety_evaluated": false,
+      "tldr": "多站点回顾性评测显示模型有中等提取能力，但患病率校正后敏感度明显下降且部分群体差异较大。",
+      "topic_tags": [
+        "wellbeing_loneliness",
+        "screening_assessment",
+        "clinical_patients"
+      ]
+    }
+  },
+  "channels": [
+    "mh"
+  ],
+  "cited_by": 1,
+  "date": "2026-12-14",
+  "doi": "10.2196/99394",
+  "id": "p_ZGiVBNWbqRbNFS5G",
+  "issue": null,
+  "journal": "JMIR Mental Health",
+  "pdf_url": null,
+  "source_refs": [
+    {
+      "channel": "mh",
+      "legacy_id": "W7159669816"
+    }
+  ],
+  "title": "Evaluating Fairness and Generalizability of Large Language Models for Social Isolation Extraction From Electronic Health Records: Multisite Evaluation",
+  "title_zh": "评估大型语言模型从电子健康记录提取社会隔离的公平性与泛化能力：多站点评估",
+  "unified_ingested_at": "2026-12-15T21:20:23.564886Z",
+  "url": "https://doi.org/10.2196/99394",
+  "volume": null,
+  "year": 2026
+}

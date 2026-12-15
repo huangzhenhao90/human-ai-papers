@@ -1,5 +1,125 @@
 [
   {
+    "ai_reason": "以LLM从临床文本提取社会隔离，并开展跨站点公平性验证",
+    "ai_score": 5,
+    "ai_type_tags": [
+      "llm_genai",
+      "nlp"
+    ],
+    "authors": [
+      "Lokesh K. Chinthala",
+      "Arash Shaban‐Nejad",
+      "Hua Xu",
+      "Cindy Lemon",
+      "Gregory Farage",
+      "Robert Davis",
+      "Charisse Madlock‐Brown"
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "以LLM从临床文本提取社会隔离，并开展跨站点公平性验证",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "nlp"
+      ],
+      "domain_score": 4,
+      "evidence_stage": "retrospective_validation",
+      "risk_tags": [
+        "bias_fairness"
+      ],
+      "tldr": "多站点回顾性评测显示模型有中等提取能力，但患病率校正后敏感度明显下降且部分群体差异较大。",
+      "topic_tags": [
+        "wellbeing_loneliness",
+        "screening_assessment",
+        "clinical_patients"
+      ]
+    },
+    "cited_by": 1,
+    "clinical_validation": "external",
+    "date": "2026-12-14",
+    "doi": "10.2196/99394",
+    "domain_score": 4,
+    "evidence_stage": "retrospective_validation",
+    "ground_truth_quality": "unknown",
+    "id": "W7159669816",
+    "journal": "JMIR Mental Health",
+    "pdf_url": null,
+    "real_world_deployment": false,
+    "risk_tags": [
+      "bias_fairness"
+    ],
+    "safety_evaluated": false,
+    "title": "Evaluating Fairness and Generalizability of Large Language Models for Social Isolation Extraction From Electronic Health Records: Multisite Evaluation",
+    "title_zh": "评估大型语言模型从电子健康记录提取社会隔离的公平性与泛化能力：多站点评估",
+    "tldr": "多站点回顾性评测显示模型有中等提取能力，但患病率校正后敏感度明显下降且部分群体差异较大。",
+    "topic_tags": [
+      "wellbeing_loneliness",
+      "screening_assessment",
+      "clinical_patients"
+    ],
+    "url": "https://doi.org/10.2196/99394",
+    "year": 2026
+  },
+  {
+    "ai_reason": "利用可穿戴皮电等多模态特征纵向监测职业人群慢性压力",
+    "ai_score": 4,
+    "ai_type_tags": [
+      "machine_learning",
+      "multimodal",
+      "digital_phenotyping"
+    ],
+    "authors": [
+      "Robert Lewis",
+      "Terumi Umematsu",
+      "Szymon Fedor",
+      "Masanori Tsujikawa",
+      "Tasuku Kitade",
+      "Kei Shibuya",
+      "Rosalind W. Picard"
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "利用可穿戴皮电等多模态特征纵向监测职业人群慢性压力",
+      "ai_score": 4,
+      "ai_type_tags": [
+        "machine_learning",
+        "multimodal",
+        "digital_phenotyping"
+      ],
+      "domain_score": 4,
+      "evidence_stage": "user_study",
+      "risk_tags": [],
+      "tldr": "职业人群观察性研究表明多模态可穿戴特征可初步估计自报压力，但效果提升有限，尚非临床验证。",
+      "topic_tags": [
+        "monitoring",
+        "workers"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "none",
+    "date": "2026-12-14",
+    "doi": "10.2196/103282",
+    "domain_score": 4,
+    "evidence_stage": "user_study",
+    "ground_truth_quality": "self_report",
+    "id": "W7252241960",
+    "journal": "JMIR Mental Health",
+    "pdf_url": null,
+    "real_world_deployment": false,
+    "risk_tags": [],
+    "safety_evaluated": false,
+    "title": "Longitudinal Monitoring of Chronic Stress Using Electrodermal Activity Sensing: Observational Study",
+    "title_zh": "利用皮电活动感测进行慢性压力纵向监测：观察性研究",
+    "tldr": "职业人群观察性研究表明多模态可穿戴特征可初步估计自报压力，但效果提升有限，尚非临床验证。",
+    "topic_tags": [
+      "monitoring",
+      "workers"
+    ],
+    "url": "https://doi.org/10.2196/103282",
+    "year": 2026
+  },
+  {
     "ai_reason": "专用心理健康对话AI是核心干预，并评估真实用户功能变化及潜在伤害",
     "ai_score": 5,
     "ai_type_tags": [
@@ -62,6 +182,59 @@
       "general_population"
     ],
     "url": "https://doi.org/10.1016/j.invent.2026.101035",
+    "year": 2026
+  },
+  {
+    "ai_reason": "以专家标注动机式访谈数据评测LLM对治疗对话编码的逼近能力",
+    "ai_score": 5,
+    "ai_type_tags": [
+      "llm_genai",
+      "nlp"
+    ],
+    "authors": [
+      "Vivek Kumar",
+      "Amlan Basu",
+      "Pushpraj Singh Rajawat",
+      "Ashish Kumar Jha"
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "以专家标注动机式访谈数据评测LLM对治疗对话编码的逼近能力",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "llm_genai",
+        "nlp"
+      ],
+      "domain_score": 4,
+      "evidence_stage": "benchmark_development",
+      "risk_tags": [],
+      "tldr": "新基准显示LLM生成访谈存在模型特异性动机漂移，且会话级专家标注逼近的最佳F1仅为49.80。",
+      "topic_tags": [
+        "supportive_conversation",
+        "treatment_support"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "none",
+    "date": "2026-12-12",
+    "doi": null,
+    "domain_score": 4,
+    "evidence_stage": "benchmark_development",
+    "ground_truth_quality": "clinician_assessed",
+    "id": "W7252306757",
+    "journal": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.19552",
+    "real_world_deployment": false,
+    "risk_tags": [],
+    "safety_evaluated": false,
+    "title": "Towards Empathetic AI: MITI-Guided Evaluation of Large Language Models for Motivational Interviewing",
+    "title_zh": "迈向共情型AI：基于MITI的大型语言模型动机式访谈评估",
+    "tldr": "新基准显示LLM生成访谈存在模型特异性动机漂移，且会话级专家标注逼近的最佳F1仅为49.80。",
+    "topic_tags": [
+      "supportive_conversation",
+      "treatment_support"
+    ],
+    "url": "https://arxiv.org/abs/2612.19552",
     "year": 2026
   },
   {
