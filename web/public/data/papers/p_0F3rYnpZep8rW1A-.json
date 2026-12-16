@@ -1,0 +1,67 @@
+{
+  "abstract": "Personal preferences shape real-world decisions through rich structures, including composition, priority, trade-offs, contextual scope, optimization, and temporal ordering. Automated planners acting on users' behalf must honour these structures as stated in natural language, yet they have historically been studied in isolation within formal frameworks, while existing benchmarks typically encode preferences as personas or attribute-value constraints, assessed as a whole. To study these structures jointly within a single grounded, long-horizon plan, we introduce PreferTripPlan, a benchmark for structured preference reasoning, instantiated in multi-day, multi-city travel. As situational requirements routinely change, we pair queries with long-term user profiles from which their preference components may deliberately diverge. Together, these enable structure-aware evaluation, diagnosing satisfaction to each preference component. Across 5 LLMs, the best performing model achieves 20.9% preference-compliant plans under direct planning on test set, whereas equipping the same model with an agentic retrieval-and-repair loop using verifier feedback raises this to 31.1%. Performance varies by preference structure and interaction, and models exhibit profile bias and specification gaming such as inflated trivial satisfaction, sometimes explicitly verbalizing these shortcuts. PreferTripPlan provides a testbed for advancing structure- and profile-aware evaluation of preference-aware planning.",
+  "ai_type_tags": [
+    "LLM",
+    "智能体/Agent",
+    "检索增强生成",
+    "偏好感知规划"
+  ],
+  "arxiv_id": "2612.22794",
+  "authors": [
+    "Md Imbesat Hassan Rizvi",
+    "Subhabrata Dutta",
+    "Xiaodan Zhu",
+    "Iryna Gurevych"
+  ],
+  "authors_full": [
+    {
+      "name": "Md Imbesat Hassan Rizvi"
+    },
+    {
+      "name": "Subhabrata Dutta"
+    },
+    {
+      "name": "Xiaodan Zhu"
+    },
+    {
+      "name": "Iryna Gurevych"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "LLM规划基准以用户偏好决策为核心",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "构建多日多城旅行规划基准PreferTripPlan，联合测试组合、优先级、权衡、情境范围、优化与时序等自然语言偏好。5个LLM最佳直接规划仅20.9%满足偏好，加入检索—修复循环后升至31.1%，但存在画像偏差和规格投机。",
+      "topic_tags": [
+        "用户偏好",
+        "旅行规划",
+        "规划基准",
+        "智能体"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-14",
+  "doi": null,
+  "id": "p_0F3rYnpZep8rW1A-",
+  "issue": null,
+  "journal": "arXiv:cs.AI",
+  "pdf_url": "https://arxiv.org/pdf/2612.22794v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 43352,
+      "revision": "0106627517b24c43fdbface20f374a537b042b32"
+    }
+  ],
+  "title": "PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs",
+  "title_zh": "PreferTripPlan：利用LLM开展偏好感知规划基准评测",
+  "unified_ingested_at": "2026-12-16T13:15:48.374782Z",
+  "url": "https://arxiv.org/abs/2612.22794v1",
+  "volume": null,
+  "year": 2026
+}

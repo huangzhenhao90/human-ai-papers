@@ -1,0 +1,58 @@
+{
+  "abstract": "Does post-training impose a measurable \"humor tax\" on language models? We start by separating three outcomes often conflated in humor evaluation: failure to produce a usable joke, funniness conditional on a valid attempt, and the repetition of responses elicited by the same prompt. Eleven open checkpoints spanning Tulu 3 and OLMo 3.1 training sequences, a Qwen2.5 base-instruct pair, and a same-base Llama-Tulu comparison generate repeated samples for 100 constrained clean and dark prompts. We use a human study of 2,330 pairwise judgments from 64 raters to compare base and final checkpoints and calibrate an LLM judge. Its prespecified OLMo/Qwen endpoint contrast provides confirmatory evidence; the calibrated LLM tournament maps intermediate stages, while embeddings and structured annotations measure diversity. The confirmatory OLMo/Qwen final-minus-base win-probability difference, combining human votes with deterministic scores for unusable outputs, is +0.262 (95 percent CI [+0.192, +0.331]); the LLM judge favors later checkpoints on five of seven adjacent comparisons among valid attempts. Yet semantic diversity contracts on six of seven transitions, and template reuse often increases. Darker instructions increase content intensity, but we detect no systematic moderation of relative checkpoint effects. Chain-of-thought narrows diversity without improving humor, whereas persona modestly broadens it with model-specific quality effects. The measurable tradeoff is higher conditional quality accompanied by lower within-prompt semantic dispersion and some template convergence.",
+  "ai_type_tags": [
+    "LLM",
+    "后训练",
+    "AI 评测"
+  ],
+  "arxiv_id": "2612.21459",
+  "authors": [
+    "Killian Dunne",
+    "Jatin Agrawal"
+  ],
+  "authors_full": [
+    {
+      "name": "Killian Dunne"
+    },
+    {
+      "name": "Jatin Agrawal"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "LLM幽默后训练，含大规模人工评分",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "对11个开源检查点和100组提示重复采样，并以2330次人工判断校准LLM评审。后训练显著提升有效笑话的趣味性，却普遍收缩语义多样性、增加模板复用；思维链进一步缩窄多样性，人格提示仅能小幅拓宽。",
+      "topic_tags": [
+        "大语言模型评测",
+        "计算幽默",
+        "模型后训练",
+        "生成多样性"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-14",
+  "doi": null,
+  "id": "p_uLuUQF7Mqtilqzmz",
+  "issue": null,
+  "journal": "arXiv:cs.CL",
+  "pdf_url": "https://arxiv.org/pdf/2612.21459v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 43353,
+      "revision": "0106627517b24c43fdbface20f374a537b042b32"
+    }
+  ],
+  "title": "Humor Tax: Post-Training Improves LLM Humor But At What Cost?",
+  "title_zh": "Humor Tax：后训练提升LLM幽默能力但代价何在？",
+  "unified_ingested_at": "2026-12-16T13:15:48.374782Z",
+  "url": "https://arxiv.org/abs/2612.21459v1",
+  "volume": null,
+  "year": 2026
+}

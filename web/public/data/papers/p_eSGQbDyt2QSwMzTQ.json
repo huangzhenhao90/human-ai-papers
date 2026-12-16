@@ -1,0 +1,59 @@
+{
+  "abstract": "Employees paste operational text into cloud language models, and the sensitivity of such text is a level assigned by the policy of the organization, not a data type that a pattern can match. This paper presents a benchmark of 4,600 synthetic prompts in Modern Standard Arabic, Iraqi dialect, Arabizi, mixed script and English. In this benchmark, every topic of a reference policy for an oil company appears at every sensitivity level, so the topic carries no information about the level (TopicLeak = 0.025, the structural floor of the design). Two external annotators failed to agree on the benchmark (Cohen's kappa = 0.251). Two expert authors agreed on the binary decision (kappa = 0.721) but not on the four levels (kappa = 0.403), and their adjudicated labels on 460 prompts are the reference. The results show that off-the-shelf PII tools do not separate the sensitive prompts from the non-sensitive ones (Presidio flags 85% of the non-sensitive prompts). A local model of 7 billion parameters used as a judge reaches F1 = 0.752 at 8.6 s per prompt, while a linear classifier trained on the benchmark with the test topic held out reaches F1 = 0.896 at 1.3 ms. However, a one-line rule, \"the prompt contains a number\", reaches F1 = 0.779. Thus, the benchmark removes the topic shortcut but still contains a number shortcut, which is measured and reported. Therefore, the classifier result holds on this benchmark only and is not a claim about real prompts.",
+  "ai_type_tags": [
+    "LLM",
+    "自然语言处理",
+    "机器学习",
+    "数据泄漏防护"
+  ],
+  "arxiv_id": "2612.23242",
+  "authors": [
+    "Mustafa S. Aljumaily",
+    "Nawar S. Alseelawi"
+  ],
+  "authors_full": [
+    {
+      "name": "Mustafa S. Aljumaily"
+    },
+    {
+      "name": "Nawar S. Alseelawi"
+    }
+  ],
+  "channel_profiles": {
+    "ob": {
+      "ai_reason": "聚焦大模型提示泄露防护基准",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "构建4,600条阿拉伯语—英语合成提示基准，使业务主题与组织政策赋予的敏感等级相互独立；标注一致性偏低，传统PII工具难以区分敏感提示。7B本地模型F1为0.752，线性分类器达0.896，但“含数字”规则亦达0.779，表明仍存捷径，结论仅适用于该基准。",
+      "topic_tags": [
+        "隐私",
+        "数据治理",
+        "AI治理",
+        "组织政策"
+      ]
+    }
+  },
+  "channels": [
+    "ob"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-14",
+  "doi": null,
+  "id": "p_eSGQbDyt2QSwMzTQ",
+  "issue": null,
+  "journal": "arXiv:cs.CR",
+  "pdf_url": "https://arxiv.org/pdf/2612.23242v1",
+  "source_refs": [
+    {
+      "channel": "ob",
+      "legacy_id": 89255,
+      "revision": "0ced052690c8f5a92ee1808340d03c2a2af10e14"
+    }
+  ],
+  "title": "Sensitivity Is Not a Topic: A Topic-Decorrelated Arabic-English Benchmark for Prompt Data-Leakage Guardrails and the Shortcut It Still Contains",
+  "title_zh": "敏感性并非主题：面向提示数据泄漏防护的主题去相关阿英基准及其残余捷径",
+  "unified_ingested_at": "2026-12-16T13:15:48.374782Z",
+  "url": "https://arxiv.org/abs/2612.23242v1",
+  "volume": null,
+  "year": 2026
+}

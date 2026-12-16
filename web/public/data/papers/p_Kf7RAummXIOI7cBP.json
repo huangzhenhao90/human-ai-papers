@@ -1,0 +1,92 @@
+{
+  "abstract": "Large language models are being studied for psychiatric diagnosis, but accuracy does not reveal what a diagnosis rests on. A patient's account mixes clinical evidence (symptoms and their time course) with self-reported diagnoses, emotional expression and unrelated details. We introduce a placebo-controlled audit that measures the influence of each information type on one scale, pairing every targeted edit with a control edit to remove the effect of editing. Across ten models, a diagnosis named by the patient was the strongest non-clinical influence and often outweighed an individual criterion, whereas emotional expression had little influence once editing was controlled; which symptoms were reported mattered more than how long they had lasted. Instructions, criteria lists and existing diagnostic agents did not remove the self-label influence, because their deciding models still read the whole account. We propose the Evidence-Bottleneck Agent, which extracts typed notes sentence by sentence, links each note to its source and gives the deciding model only the resulting evidence record. On MentalBench, LingxiDiag and E-DAIC, the agent reduced the influence of self-reported diagnoses and irrelevant sentences. Across four readers on MentalBench, the influence of a wrong self-label fell from 1.62--3.60 to 0.00--0.18 log-odds units, while time-course sensitivity and accuracy increased. Two psychiatrists judged more than 91% of the notes accurate and the criterion judgements consistent with their own. Restricting what the deciding model reads was more effective than instructing it what to ignore, and the record lets clinicians check what each diagnosis rests on. The code is publicly available.",
+  "ai_type_tags": [
+    "llm_genai",
+    "nlp"
+  ],
+  "arxiv_id": "2612.23655",
+  "authors": [
+    "Jian Sun",
+    "Min Hu",
+    "Zongjun Zang",
+    "Yu Wang",
+    "Junhao Chen",
+    "Zhiqian Yang",
+    "En Zhang",
+    "Bowen Wang"
+  ],
+  "authors_full": [
+    {
+      "name": "Jian Sun"
+    },
+    {
+      "name": "Min Hu"
+    },
+    {
+      "name": "Zongjun Zang"
+    },
+    {
+      "name": "Yu Wang"
+    },
+    {
+      "name": "Junhao Chen"
+    },
+    {
+      "name": "Zhiqian Yang"
+    },
+    {
+      "name": "En Zhang"
+    },
+    {
+      "name": "Bowen Wang"
+    }
+  ],
+  "channel_profiles": {
+    "mh": {
+      "ai_reason": "以LLM证据瓶颈实现精神科诊断并系统审计决策依据",
+      "ai_score": 5,
+      "clinical_validation": "internal",
+      "domain_score": 5,
+      "evidence_stage": "benchmark_development",
+      "ground_truth_quality": "clinician_assessed",
+      "real_world_deployment": false,
+      "risk_tags": [
+        "overreliance",
+        "transparency_accountability",
+        "clinical_harm"
+      ],
+      "safety_evaluated": false,
+      "tldr": "安慰剂对照审计与多项基准实验显示，证据瓶颈智能体可降低患者自报诊断对模型判断的影响，但不能据此推断临床部署效果。",
+      "topic_tags": [
+        "transdiagnostic",
+        "clinical_decision_support",
+        "screening_assessment",
+        "safety_ethics",
+        "clinical_patients",
+        "clinicians"
+      ]
+    }
+  },
+  "channels": [
+    "mh"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-15",
+  "doi": null,
+  "id": "p_Kf7RAummXIOI7cBP",
+  "issue": null,
+  "journal": "arXiv",
+  "pdf_url": "https://arxiv.org/pdf/2612.23655",
+  "source_refs": [
+    {
+      "channel": "mh",
+      "legacy_id": "W7252495737"
+    }
+  ],
+  "title": "Evidence-Bottleneck Agent for Psychiatric Diagnosis: Measuring and Restricting What Moves the Decision",
+  "title_zh": "精神障碍诊断的证据瓶颈智能体：测量并限制影响决策的因素",
+  "unified_ingested_at": "2026-12-16T13:15:48.374782Z",
+  "url": "https://arxiv.org/abs/2612.23655",
+  "volume": null,
+  "year": 2026
+}

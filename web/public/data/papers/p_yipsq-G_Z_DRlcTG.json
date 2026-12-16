@@ -1,0 +1,78 @@
+{
+  "abstract": "The emergence of Large Language Models (LLMs) has made user simulation a promising paradigm for evaluating recommendation strategies without costly online experiments. Short-video recommendation is especially challenging because users watch continuous video sequences within each visit while exhibiting persistent consumption patterns across sessions. Existing LLM-based simulators rely on prompting or token-level fine-tuning to model item-level or single-session responses, leaving cross-session behavioral consistency unmodeled in the training objective. Through an empirical analysis of longitudinal short-video logs, we observe substantial cross-session persistence in user consumption intensity. Grounded in economic habit-formation theory, where past consumption accumulates into a habit stock that shapes current utility, we propose HabitSim, a habit-aware LLM user simulator. HabitSim formulates a surrogate reward that integrates concave intra-session gratification utility with a session-level habit bonus governed by the user's historical habit stock. To make parameter estimation reliable on real-world interaction logs, we introduce a multi-task denoising module that extracts a calibrated engagement target from noisy click and completion feedback, and design a reliability-weighted hybrid reward that interpolates between population-level and personalized utility parameters according to user-level data support. Initialized via supervised fine-tuning, HabitSim optimizes session-level watch-time trajectories with Group Relative Policy Optimization (GRPO). Extensive experiments on two real-world datasets demonstrate that HabitSim outperforms traditional watch-time predictors and representative LLM-based simulators across video-level, session-level, and distributional metrics, while providing informative signals for downstream policy analysis and cold-start recommendation.",
+  "ai_type_tags": [
+    "LLM",
+    "用户模拟",
+    "AI 推荐"
+  ],
+  "arxiv_id": "2612.21573",
+  "authors": [
+    "Zhipeng Yi",
+    "Ruizi Wang",
+    "Chen Xu",
+    "Chuyuan Wang",
+    "Xiaoshuang Chen"
+  ],
+  "authors_full": [
+    {
+      "name": "Zhipeng Yi"
+    },
+    {
+      "name": "Ruizi Wang"
+    },
+    {
+      "name": "Chen Xu"
+    },
+    {
+      "name": "Chuyuan Wang"
+    },
+    {
+      "name": "Xiaoshuang Chen"
+    },
+    {
+      "name": "Kaiqiao Zhan"
+    },
+    {
+      "name": "Yongqi Liu"
+    },
+    {
+      "name": "Wenjie Wang"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "以LLM模拟用户并建模消费习惯",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "纵向日志显示短视频消费强度具有显著跨会话持续性。将习惯存量、即时效用与可靠性加权奖励引入LLM用户模拟，并结合反馈去噪和监督微调，使模拟行为更贴合用户跨会话习惯。",
+      "topic_tags": [
+        "推荐系统",
+        "用户画像",
+        "消费者行为"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-14",
+  "doi": null,
+  "id": "p_yipsq-G_Z_DRlcTG",
+  "issue": null,
+  "journal": "arXiv:cs.IR",
+  "pdf_url": "https://arxiv.org/pdf/2612.21573v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 43364,
+      "revision": "0106627517b24c43fdbface20f374a537b042b32"
+    }
+  ],
+  "title": "HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation",
+  "title_zh": "HabitSim：面向短视频推荐用户模拟的习惯感知LLM",
+  "unified_ingested_at": "2026-12-16T13:15:48.374782Z",
+  "url": "https://arxiv.org/abs/2612.21573v1",
+  "volume": null,
+  "year": 2026
+}
