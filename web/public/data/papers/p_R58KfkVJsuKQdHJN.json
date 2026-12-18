@@ -1,10 +1,10 @@
 {
   "abstract": "Patients increasingly rely on AI for health management, yet generic systems may lack clinical accountability and risk eroding patient-provider trust. We introduce AI expert proxies, clinician-authored agents that reflect an individual clinician's practice philosophies, communication styles, and professional values. Through a survey (N=48) and interviews (N=6) with dietitians, we derived design requirements for proxy authoring and auditing and embodied them in ExTENDS, an AI-powered interactive system supporting non-technical domain experts in proxy creation and evaluation. Dietitians (N=12 system evaluation) preferred ExTENDS's structured scaffolding in authoring AI proxies and found ExTENDS-authored proxies better reflected clinicians' voice and clinical scope and inspired greater deployment confidence than a chat-based baseline. Separately (N=8 double-blind proxy evaluation), ExTENDS-authored proxies were rated higher in scope appropriateness, empathy, and deployment confidence than an unprompted LLM. This work contributes to human-AI collaboration in healthcare by demonstrating how clinician-authored proxies can preserve clinician characteristics while extending asynchronous, personalized care.",
   "ai_type_tags": [
+    "智能体/Agent",
     "LLM",
-    "GenAI",
-    "AI代理",
-    "人机交互"
+    "AI 助手",
+    "人机协作"
   ],
   "arxiv_id": "2612.19399",
   "authors": [
@@ -49,10 +49,23 @@
         "医患沟通",
         "信任"
       ]
+    },
+    "ur": {
+      "ai_reason": "结合问卷访谈及系统评估的医疗AI设计",
+      "ai_score": 5.0,
+      "domain_score": 5.0,
+      "tldr": "针对通用医疗AI缺乏临床责任、可能削弱患者与医生信任的问题，ExTENDS让临床专家构建体现其理念、沟通风格与价值观的个性化AI代理。基于营养师问卷、访谈及系统评估，结构化脚手架比聊天式基线更能保留专家声音、临床边界与共情，并提升部署信心。",
+      "topic_tags": [
+        "用户研究方法",
+        "访谈",
+        "问卷",
+        "医疗健康"
+      ]
     }
   },
   "channels": [
-    "ob"
+    "ob",
+    "ur"
   ],
   "cited_by": 0,
   "date": "2026-12-11",
@@ -65,11 +78,16 @@
     {
       "channel": "ob",
       "legacy_id": 89177,
-      "revision": "0ced052690c8f5a92ee1808340d03c2a2af10e14"
+      "revision": "c4947a3eb4fd0e70ea5db6a0af75c38fa72bad58"
+    },
+    {
+      "channel": "ur",
+      "legacy_id": 43348,
+      "revision": "4895d29728aae39e9c833faae9ece4b5a6fd88bb"
     }
   ],
   "title": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
-  "title_zh": "ExTENDS：赋能领域专家构建用于异步患者照护的个性化AI代理",
+  "title_zh": "ExTENDS：赋能领域专家构建个性化AI代理以支持异步患者照护",
   "unified_ingested_at": "2026-12-15T21:20:23.564886Z",
   "url": "https://arxiv.org/abs/2612.19399v1",
   "volume": null,

@@ -76343,7 +76343,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.24531v1",
     "scored_at": "2026-12-16T13:13:33.179311",
     "title": "The Politics of Verification in Frontier AI Governance",
-    "title_zh": null,
+    "title_zh": "前沿AI治理中的验证政治",
     "tldr": "提出前沿AI核验的“政治学”分析框架，将技术监测置于监控、判断、回应与战略背景中，并以第三方审计、芯片监控等方案说明其隐含假设。核验能否有效取决于可接受的监督权限、可信监管主体、可信的违规后果，以及机制与具体合作问题的匹配。",
     "topic_tags": [
       "AI治理",
@@ -76432,7 +76432,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.24667v1",
     "scored_at": "2026-12-16T13:13:33.178772",
     "title": "Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0",
-    "title_zh": null,
+    "title_zh": "实用、普及、不均：Google's AI & Economy ATLAS 2.0",
     "tldr": "基于Gemini等平台6000万次匿名交互，分析151个国家AI在职业、家庭与学习中的扩散。发现AI覆盖广但使用浅：250项活动贡献73%的工作使用，AI通常只触及职位少数环节；国家差距主要来自普及广度而非使用深度，数字接入、年龄和城乡差异显著影响采用。",
     "topic_tags": [
       "工作未来",
@@ -76441,6 +76441,405 @@
       "数字鸿沟"
     ],
     "url": "https://arxiv.org/abs/2612.24667v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "We evaluate the predictive fidelity of DeepMimic, a synthetic-sociology platform that builds populations of large-language-model respondents conditioned on generated life histories, against the July 2026 Consumer Confidence survey of the Spanish Centro de Investigaciones Sociológicas (CIS, study 3575). The synthetic sample (20,000 respondents) was produced without any information from that survey, and the survey is used exactly as published, with its official weights and no adjustment by the authors. The comparison covers 22 variables and 124 response categories: household economic situation and expectations, and the full sociodemographic profile. Questions on the national economy, the labour market and prices are excluded, because such assessments are known to be conditioned by partisanship and the CIS sample does not reproduce the political composition of the electorate: recalled 2023 vote over-represents the governing party by ten points. On the retained variables the prediction shares 98.1% of each response distribution with the survey (mean overlap index), 21 of the 22 variables reach very high similarity, the correlation between predicted and observed category shares is 0.999, the mean absolute error is 0.66 percentage points, 95% of all categories fall within two points, and the most frequent answer is the same in all 22 variables. These results show that DeepMimic's synthetic estimation procedure can be used to estimate the results of the CIS survey accurately, and support synthetic sociology as a powerful technique for social research.",
+    "ai_reason": "以LLM模拟受访者预测消费者信心",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "合成数据",
+      "仿真"
+    ],
+    "authors": [
+      "Jose Luis Florez",
+      "Veronica Lezana"
+    ],
+    "authors_full": [
+      {
+        "name": "Jose Luis Florez"
+      },
+      {
+        "name": "Veronica Lezana"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-16",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 89331,
+    "ingested_at": "2026-12-17T08:08:32.734005",
+    "issue": null,
+    "journal": "arXiv:physics.soc-ph",
+    "pdf_url": "https://arxiv.org/pdf/2612.26238v1",
+    "scored_at": "2026-12-17T08:09:08.300827",
+    "title": "Predicting a National Survey Without Its Data",
+    "title_zh": "无数据条件下的全国性调查预测",
+    "tldr": "检验DeepMimic以生成式生活史驱动2万名LLM受访者，在不接触真实调查数据时预测西班牙消费者信心调查。22项变量响应分布平均重合98.1%，类别占比相关系数0.999、平均绝对误差0.66个百分点；但党派构成偏差限制了其政治经济预测用途。",
+    "topic_tags": [
+      "消费者行为",
+      "社会调查",
+      "预测方法"
+    ],
+    "url": "https://arxiv.org/abs/2612.26238v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Problem definition: A differentiating feature of AI, compared with other information technologies, is that it forces clarity in decision rights: which operational decisions are retained by humans and which are delegated to an AI system. A retained decision is executed only after human approval; a delegated decision is executed and later checked by human verifiers. As more decisions are delegated to AI, this verification can become the scarce resource.   Methodology/results: We model a firm that decides what share of decisions to delegate to AI in each of two linked tasks: task 1 proposes actions (e.g., plans and diagnoses), and task 2 commits resources to them (e.g., orders and treatments). We show that when the same verifiers handle both tasks, more valuable proposals lead the firm to delegate more of task 1. Checking the delegated decisions raises the verification load, so the firm requires approval for more commitments in task 2. When the firm learns by delegating task 1, this learning effect leads it to delegate more of that task, requiring approval for more commitments. More readily verifiable proposals can produce a verification rebound, in which the firm's verification load increases.   Managerial implications: Better AI in one task can call for less autonomy in a linked task. When tasks share verifiers, managers left siloed can grant AI more autonomy than the firm would. A firm should therefore set autonomy for the whole workflow or charge each manager for verifier capacity at its marginal cost. Delegation decisions should weigh how readily AI's output can be verified along with how valuable it is. We also propose six Operations Autonomy Levels, from AI that only reports (level 0) to AI that controls a whole domain (level 5); better AI in task 1 can move a workflow to a lower autonomy level.",
+    "ai_reason": "聚焦企业AI委托决策权与运营管理",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "算法决策",
+      "AI治理",
+      "人机协作"
+    ],
+    "authors": [
+      "Tinglong Dai",
+      "Jayashankar M. Swaminathan"
+    ],
+    "authors_full": [
+      {
+        "name": "Tinglong Dai"
+      },
+      {
+        "name": "Jayashankar M. Swaminathan"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-11",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 89334,
+    "ingested_at": "2026-12-17T08:08:32.735924",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2612.25861v1",
+    "scored_at": "2026-12-17T08:09:08.301836",
+    "title": "Autonomy Levels of AI in Business Operations",
+    "title_zh": "AI在业务运营中的自主性水平",
+    "tldr": "以两项关联任务建模企业向AI委托决策及人工核验的权衡。更有价值或更易核验的方案会扩大前一任务授权，却增加验证负荷，迫使企业保留后一任务审批，并产生验证反弹；AI自主权应按完整工作流统一配置。",
+    "topic_tags": [
+      "决策权",
+      "算法管理",
+      "工作设计",
+      "组织治理"
+    ],
+    "url": "https://arxiv.org/abs/2612.25861v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Identifying promising investment targets from regional enterprise databases is difficult: company features are multi-source, incomplete, and too numerous for exhaustive manual review. We present SmartInvest, a practical enterprise investment discovery and analysis system. SmartInvest builds profiles from registration, innovation, recruitment, risk, news, and financing signals, ranks companies at regional scale, and provides an Enterprise Discovery Dashboard that combines statistical overview, high-potential lead charts, and ranked enterprise lists. It also provides an enterprise investment consultation agent that rewrites analyst questions, selects database tables, generates SQL, executes queries, and synthesizes grounded answers, and supports single-company assessment and batch portfolio analysis. SmartInvest has scored more than 150,000 recent-five-year Ningbo enterprises for professional investment review. We evaluate SmartInvest on a hidden-positive ranking task: 52 high-quality Ningbo enterprises that entered formal review in the past three years are hidden inside 10,263 candidate companies, and each method is judged by how early it ranks them. Among label-free methods, SmartInvest Score (SIS) achieves the best Recall@100 and mean rank, improving Recall@100 from 21.2\\% for the strongest heuristic baseline to 25.0\\%. Our supervised Multi-View Enterprise Ranker (MVER), which fuses a tabular tree ranker and a language-model ranker, achieves 92.3\\% Recall@100, outperforming LambdaMART by 7.7 percentage points and reducing mean hidden-positive rank from 72.4 to 59.3. These results demonstrate scalable enterprise screening, interpretable feature presentation, and LLM-assisted investment analysis in a practical discovery workflow.",
+    "ai_reason": "以LLM代理支持企业投资分析",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "LLM",
+      "机器学习",
+      "算法决策",
+      "人机交互"
+    ],
+    "authors": [
+      "Jinchang Zhang",
+      "Jian Fang",
+      "Xiaojian Sun",
+      "Gongsheng Yuan",
+      "Cheng Peng"
+    ],
+    "authors_full": [
+      {
+        "name": "Jinchang Zhang"
+      },
+      {
+        "name": "Jian Fang"
+      },
+      {
+        "name": "Xiaojian Sun"
+      },
+      {
+        "name": "Gongsheng Yuan"
+      },
+      {
+        "name": "Cheng Peng"
+      },
+      {
+        "name": "Haobo Wang"
+      },
+      {
+        "name": "Chaonan Lu"
+      },
+      {
+        "name": "Ziquan Wang"
+      },
+      {
+        "name": "Yibo Wang"
+      },
+      {
+        "name": "Zhenxi Liu"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-17",
+    "doi": "https://doi.org/10.1007/978-981-92-6916-7_8",
+    "domain_score": 3.0,
+    "id": 89402,
+    "ingested_at": "2026-12-18T07:47:17.173422",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2612.28321v1",
+    "scored_at": "2026-12-18T07:47:35.523769",
+    "title": "SmartInvest: Multi-view Enterprise Ranking and LLM-Assisted Investment Analysis",
+    "title_zh": "SmartInvest：多视角企业排序与LLM辅助的投资分析",
+    "tldr": "SmartInvest整合工商、创新、招聘、风险、新闻与融资等多源数据，对宁波15万余家企业排序，并以LLM智能体重写问题、生成SQL和综合答案。多视图排序器融合树模型与语言模型，在1.0263万家企业中将52个优质目标的Recall@100提升至92.3%。",
+    "topic_tags": [
+      "决策",
+      "创业",
+      "创新"
+    ],
+    "url": "https://arxiv.org/abs/2612.28321v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can make teaming hard. We model a team as two partners who each adapt to the other through a mental model of the other. We build on a decomposition of game dynamics from the study of learning in multi-agent systems. Our key insight is that the team's joint update splits into a pull toward equilibrium and a curl, a rotation that appears when the two mental models disagree, even when both partners share the goal. Misaligned goals also create curl when the partners' models of the task let their actions interact. When the disagreement is large enough, the curl turns the team around its equilibrium on every round, and with large enough steps the team spirals outward. We show that settling, model repair, and continued responsiveness are distinct properties of a team. We derive a correction that the robot alone applies, which lets the team settle at larger step sizes under stated conditions without changing either partner's model. We also construct two teams whose object settles at the same final position, one in which both partners keep adapting and one in which the human holds a fixed push. These results motivate evaluating how a team adapted alongside its task performance. We propose a model-dependent teaming index and call for experiments that test whether the model describes how people and agents adapt. Connections to over-reliance, sycophancy, and algorithm aversion, the tendency to abandon an algorithm after seeing the algorithm err, remain hypotheses rather than explanations of prior findings.",
+    "ai_reason": "核心研究人机团队协同与相互适应",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "人机协作",
+      "机器人",
+      "多智能体系统"
+    ],
+    "authors": [
+      "Matthew Gombolay"
+    ],
+    "authors_full": [
+      {
+        "name": "Matthew Gombolay"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-17",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 89403,
+    "ingested_at": "2026-12-18T07:47:17.174185",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2612.29398v1",
+    "scored_at": "2026-12-18T07:47:35.523569",
+    "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+    "title_zh": "协作而不妥协：人机团队共同适应性的度量",
+    "tldr": "对106项实验的元分析发现，人机团队总体优于人类，却通常不及最佳成员。数学模型指出，双方心理模型不一致会产生“旋转”效应并导致协作失控；由机器人实施纠偏，可在不改变双方模型的前提下提升协同稳定性。",
+    "topic_tags": [
+      "团队",
+      "人机协作",
+      "工作未来"
+    ],
+    "url": "https://arxiv.org/abs/2612.29398v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "The rapid adoption of large language models (LLMs) has created new opportunities for AI-enabled services while raising important concerns about their economic sustainability. As competition intensifies and deployment costs remain substantial, providers must develop monetization strategies that generate sustainable revenues while maintaining user engagement. Advertising offers an opportunity to subsidize user access and diversify revenues beyond subscriptions and usage-based pricing. This study examines advertising-based monetization in LLM ecosystems from a revenue management perspective. It makes three contributions. First, it develops a taxonomy of twelve revenue models grouped into five categories. Second, it examines the strategic role of advertising as a complementary revenue source within diversified monetization portfolios. Third, it introduces an agent-based simulation model to evaluate the economic consequences of advertising-based and hybrid strategies. The simulation results indicate that advertising can become a significant revenue source for LLM providers, but its effectiveness depends on customer retention. While aggressive advertising may increase short-term revenues, excessive advertising can increase user attrition and reduce long-term profitability. Hybrid strategies combining advertising with subscription-based access may achieve superior long-term performance by balancing monetization intensity with user retention. Sensitivity analyses show that the relative attractiveness of monetization strategies depends on user responses to advertising and resulting churn dynamics. The study contributes to the literature on revenue management in AI-driven services by identifying the opportunities and limitations of advertising-based monetization. The findings provide managerial insights into the design of sustainable and diversified revenue strategies for LLM providers.",
+    "ai_reason": "研究大模型广告变现与收入管理",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM"
+    ],
+    "authors": [
+      "Grzegorz Chodak",
+      "Kamil Adamczewski",
+      "Wiktoria Mieleszczenko-Kowszewicz",
+      "Tomasz Kajdanowicz",
+      "Jan Kocoń"
+    ],
+    "authors_full": [
+      {
+        "name": "Grzegorz Chodak"
+      },
+      {
+        "name": "Kamil Adamczewski"
+      },
+      {
+        "name": "Wiktoria Mieleszczenko-Kowszewicz"
+      },
+      {
+        "name": "Tomasz Kajdanowicz"
+      },
+      {
+        "name": "Jan Kocoń"
+      },
+      {
+        "name": "Maciej Piasecki"
+      },
+      {
+        "name": "Przemysław Kazienko"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-17",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 89404,
+    "ingested_at": "2026-12-18T07:47:17.174742",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2612.28760v1",
+    "scored_at": "2026-12-18T07:47:35.523350",
+    "title": "The Commercial Future of Large Language Models: Revenue Diversification through Advertising-Based Monetization",
+    "title_zh": "大型语言模型（LLM）的商业未来：通过广告变现实现收入多元化",
+    "tldr": "针对LLM服务商如何实现可持续变现，构建包含五类、12种广告收入模式的分类体系，并运用基于主体的模拟评估广告与混合策略。结果显示，广告可成为重要收入来源，但激进投放会加剧用户流失、损害长期利润；广告与订阅结合的混合策略长期表现更优。",
+    "topic_tags": [
+      "营销",
+      "商业模式",
+      "收入管理",
+      "用户留存"
+    ],
+    "url": "https://arxiv.org/abs/2612.28760v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Visual analytics began with a cognitive ambition rather than a graphical one: it was defined as the science of analytical reasoning carried out through a principled combination of interactivity and visual representations of data. That ambition needs to be reoriented in the modern AI era. The goal of this paper is to recalibrate what analytical reasoning looks like in human-AI collaboration, because that recalibration is what tells us how to evaluate and design these systems: a chart, a caption, or an interaction log can look thoroughly reasoned while a person did little more than approve what a model produced, and the visible trace gives no sign of the difference. What it cannot show is who actually paid the cost of the reasoning. Instead of judging critical thinking by the coherence of the final artifact, we judge it by how the cost of reasoning is borne, passed on, or lost at each handoff. The handoffs are not chosen ad hoc; they are the encode-decode transitions, where intent becomes encoding, encoding becomes artifact, and artifact becomes interpretation. As it crosses a handoff, a reasoning element can sit in one of four states: transmitted, when the human bore the cost and the trace says so; offloaded, when the model bore it in the open; misattributed, when the model bore it, but the trace credits the human; and evaporated, when no one bore it, yet the artifact carries it anyway. Three of these four states can leave behind the same visible trace, so an evaluator who reads only the finished output cannot tell the reasoning an analyst genuinely did from the convincing appearance of reasoning that no one did. Asking the analyst does not rescue the judgment either: whoever is best placed to report on a handoff usually took part in it. In high-consequence settings, tracking who paid at each handoff is what turns a trace into a diagnosis of collaboration gone wrong.",
+    "ai_reason": "核心讨论人类与AI协作推理",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "人机协作",
+      "人机交互",
+      "可解释 AI"
+    ],
+    "authors": [
+      "Aritra Dasgupta",
+      "Naga Datha Saikiran Battula"
+    ],
+    "authors_full": [
+      {
+        "name": "Aritra Dasgupta"
+      },
+      {
+        "name": "Naga Datha Saikiran Battula"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-16",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 89409,
+    "ingested_at": "2026-12-18T07:47:17.176811",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.27451v1",
+    "scored_at": "2026-12-18T07:47:40.285685",
+    "title": "Who Paid for It? Evaluating Reasoning Cost in AI-Mediated Visual Analytics",
+    "title_zh": "谁为其买单？评估AI介导视觉分析中的推理成本",
+    "tldr": "AI参与可视化分析时，图表或交互轨迹的合理性会掩盖人类实际承担了多少推理。框架沿意图—编码—制品—解释的交接，将推理成本划分为已传递、已卸载、错误归属和蒸发四态，指出三种状态可留下相同轨迹，仅凭最终制品无法评价人的批判性思考。",
+    "topic_tags": [
+      "人机协作",
+      "决策",
+      "人机交互",
+      "伦理"
+    ],
+    "url": "https://arxiv.org/abs/2612.27451v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Generative artificial intelligence (AI) can complete many assignments intended for beginner and intermediate language learners. In August 2025, we conducted an anonymous online survey of 535 Japanese university students who had used generative AI for foreign language learning. Overall, 36.3% reported submitting unedited AI output as their answer to a foreign language assignment. This figure exceeded those reported in surveys of general coursework in the UK, the US, Italy, and Japan (0.3%-25.8%), although differences in sampling and question wording limit direct comparison. In a logistic regression of 296 complete cases, greater trust in AI output, more frequent comparison of outputs across tools, and greater anxiety when AI was unavailable were independently associated with higher odds of verbatim submission. Students who compared outputs were more likely to trust AI and reported more hours of AI use per week. Such comparisons may not always reflect critical evaluation, although respondents' reasons for comparing outputs were not assessed. As reasons for verbatim submission, respondents cited time pressure, the lack of an explicit prohibition, and difficulty completing assignments independently. The findings have implications for assignment design, explicit AI-use policies, and process-based assessment.",
+    "ai_reason": "聚焦学生使用生成式AI完成作业的行为",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "人机协作"
+    ],
+    "authors": [
+      "Sachiko Kimura",
+      "Shin-nosuke Ishikawa"
+    ],
+    "authors_full": [
+      {
+        "name": "Sachiko Kimura"
+      },
+      {
+        "name": "Shin-nosuke Ishikawa"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-17",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 89411,
+    "ingested_at": "2026-12-18T07:47:17.177629",
+    "issue": null,
+    "journal": "arXiv:cs.CY",
+    "pdf_url": "https://arxiv.org/pdf/2612.27893v1",
+    "scored_at": "2026-12-18T07:47:35.522570",
+    "title": "Attitudinal and Behavioral Correlates of Verbatim AI-Output Submission: A Survey of 535 Japanese University Students",
+    "title_zh": "AI输出逐字提交的态度与行为相关因素：535名日本大学生调查",
+    "tldr": "调查535名使用生成式AI学习外语的日本大学生，36.3%曾原样提交AI答案。回归分析显示，对AI越信任、越频繁跨工具比较及断供焦虑越强，原样提交概率越高；主要原因是时间压力、规则不明确和独立完成任务困难，凸显明确使用规范与过程性评价的必要性。",
+    "topic_tags": [
+      "教育",
+      "学术诚信",
+      "AI伦理",
+      "学习行为"
+    ],
+    "url": "https://arxiv.org/abs/2612.27893v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "The rapid speed of AI advancement raised concerns about whether the labor market can adapt quickly enough. In this paper, we examine how students are adjusting their career expectations and university study choices in recent years. We combine PISA (Programme for International Student Assessment) surveys from more than 50 countries, recording detailed demographics and occupations 15-year-olds expect to hold at age 30, with public data on undergraduate applications from 20 countries. Since 2022, teenagers' career expectations have moved away from AI-exposed occupations, falling 6% to 9% per standard deviation of exposure. In particular, we find a sizable decline in Computer Science and IT, and increases towards occupations in engineering, law, healthcare and skilled trades. The changes in expectations out of Computer Science are led by richer students and boys. Changes in university applications are lagging expectations: AI exposure tracks broad shifts less strongly than in PISA, but evidence from 2025 and 2026 suggests students are moving toward less AI-exposed degrees consistent with their beliefs. For example, in 2026, application shares in Computer Science fell by around a fifth relative to 2022, alongside rising demand for Engineering. These results suggest that entry-level workers adjust their human capital decisions in response to a changing economy. They also point to a new source of disparity: if more well-off students adjust earliest, and if these shifts align with future labor demand, the uneven adaptation could widen socioeconomic inequalities.",
+    "ai_reason": "研究AI职业暴露对学生人力资本选择的影响",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "机器学习",
+      "AI就业影响"
+    ],
+    "authors": [
+      "R. Maria del Rio-Chanona",
+      "Pedro Aldighieri",
+      "Julian Jacobs",
+      "Mihai Codreanu",
+      "Alex Imas"
+    ],
+    "authors_full": [
+      {
+        "name": "R. Maria del Rio-Chanona"
+      },
+      {
+        "name": "Pedro Aldighieri"
+      },
+      {
+        "name": "Julian Jacobs"
+      },
+      {
+        "name": "Mihai Codreanu"
+      },
+      {
+        "name": "Alex Imas"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-17",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 89412,
+    "ingested_at": "2026-12-18T07:47:17.177996",
+    "issue": null,
+    "journal": "arXiv:econ.GN",
+    "pdf_url": "https://arxiv.org/pdf/2612.29231v1",
+    "scored_at": "2026-12-18T07:47:35.521408",
+    "title": "How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions",
+    "title_zh": "学生如何适应技术变革：职业预期与人力资本决策",
+    "tldr": "考察AI冲击下学生如何调整职业预期与大学专业选择。合并50余国PISA调查及20国本科申请数据，发现2022年后，青少年每提高一单位AI职业暴露，目标职业占比下降6%—9%；至2026年，计算机科学申请较2022年下降约两成，工程等需求上升，且调整存在性别与经济资源差异。",
+    "topic_tags": [
+      "教育",
+      "人力资本",
+      "职业选择",
+      "公平性"
+    ],
+    "url": "https://arxiv.org/abs/2612.29231v1",
     "volume": null,
     "year": 2026
   },
@@ -130576,9 +130975,12 @@
     ],
     "authors_full": [
       {
-        "affiliation": [],
+        "affiliation": [
+          "Loyola Marymount University"
+        ],
         "name": "David W. Stewart",
-        "orcid": "https://orcid.org/0000-0002-6196-9355"
+        "orcid": "https://orcid.org/0000-0002-6196-9355",
+        "position": "first"
       }
     ],
     "cited_by": 0,
@@ -130589,10 +130991,10 @@
     "ingested_at": "2026-12-16T13:12:54.870428",
     "issue": null,
     "journal": "JAMS",
-    "pdf_url": null,
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11747-026-01227-4.pdf",
     "scored_at": "2026-12-16T13:13:33.177581",
     "title": "Beyond AI adoption: Extending return on AI through applications, implementation, and organizational structure",
-    "title_zh": null,
+    "title_zh": "超越AI采用：通过应用、实施与组织结构拓展AI投资回报",
     "tldr": "扩展营销AI投资的回报框架，区分底层技术、应用与组织实施，并以三项命题解释价值实现条件：保留员工实质判断可减少营销能力侵蚀；决策权与实施责任匹配可提升应用绩效向增量现金流的转化；组织结构分散会增加协调成本，整合机制可予缓释。",
     "topic_tags": [
       "营销",
@@ -168497,6 +168899,69 @@
       "生成式AI治理"
     ],
     "url": "https://doi.org/10.1287/mnsc.2024.05263",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "We empirically test a theory of artificial intelligence (AI) overreliance/underreliance in a delegated and AI-assisted decision-making environment that endogenizes institutional incentives for decision makers (DMs) to rely on algorithmic recommendations; because algorithms produce case-specific and auditable reference points for managerial judgments of decisions and outcomes, they provide the conditions for managers to blame DMs for algorithm overrides and DMs to exercise their discretion (to override algorithms) defensively. We develop a model that captures these dynamics and provide empirical support for its key behavioral mechanisms and predictions. We find that DMs are able to reap (some) benefits from their private knowledge in the absence of organizational context, but when decisions are judged by a manager, they often fail to override an algorithm when they have more precise evidence to the contrary (i.e., they lower performance in the very informational state that in many settings, provides the most compelling reason for keeping the human in the loop in the first place).\n                  This paper was accepted by Elena Katok, operations management.\n                  Funding: This work was supported by the Deutsche Forschungsgemeinschaft [Grant 494799258].\n                  Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07861 .",
+    "ai_reason": "核心研究管理者对AI建议的过度依赖",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "算法决策",
+      "人机协作",
+      "AI治理"
+    ],
+    "authors": [
+      "Hossein Nikpayam",
+      "Mirko Kremer",
+      "Francis de Véricourt"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Frankfurt School of Finance & Management"
+        ],
+        "name": "Hossein Nikpayam",
+        "orcid": "https://orcid.org/0000-0002-6805-967X",
+        "position": "first"
+      },
+      {
+        "affiliation": [
+          "Frankfurt School of Finance & Management"
+        ],
+        "name": "Mirko Kremer",
+        "orcid": "https://orcid.org/0000-0002-0722-757X",
+        "position": "middle"
+      },
+      {
+        "affiliation": [
+          "European School of Management and Technology"
+        ],
+        "name": "Francis de Véricourt",
+        "orcid": "https://orcid.org/0000-0003-2832-0738",
+        "position": "last"
+      }
+    ],
+    "cited_by": 5,
+    "date": "2026-12-16",
+    "doi": "10.1287/mnsc.2024.07861",
+    "domain_score": 5.0,
+    "id": 89311,
+    "ingested_at": "2026-12-17T08:08:22.069270",
+    "issue": null,
+    "journal": "MgmtSci",
+    "pdf_url": "http://dx.doi.org/10.2139/ssrn.4966186",
+    "scored_at": "2026-12-17T08:09:08.301171",
+    "title": "Managerial Blame and Defensive Adherence: How Organizations Create Artificial Intelligence Overreliance",
+    "title_zh": "管理者归责与防御性遵从：组织如何催生人工智能过度依赖",
+    "tldr": "构建并实证检验管理者责备与防御性服从机制：组织允许管理者归咎于员工推翻算法，员工即使掌握更精确证据也倾向于遵守推荐，形成AI过度依赖并降低决策绩效。",
+    "topic_tags": [
+      "算法管理",
+      "决策",
+      "组织激励",
+      "人机协作"
+    ],
+    "url": "https://doi.org/10.1287/mnsc.2024.07861",
     "volume": null,
     "year": 2026
   },

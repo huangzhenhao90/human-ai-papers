@@ -2,8 +2,7 @@
   "abstract": "When AI is used to automate a workflow, the standard approach to human oversight is to have a human reviewer checking the system's outputs. This approach has well-documented limitations: reviewers develop automation bias, vigilance declines within minutes, and the skills needed to detect errors degrade over time. The operating environment is also non-stationary: distributions shift, regulations update, and new failure modes emerge. Most research on human-AI collaboration focuses on improving the review interaction itself, through better explanations or calibration aids, without questioning where in the pipeline humans should be placed. We call this placement variable leverage: the number of downstream decisions materially changed by a single human action. Our framework defines four tiers of human involvement organized by leverage, from individual output review to strategic constraint specification, and introduces the Sustainable Intervention Point Score (SIPS) to compare configurations across quality, cognitive load, skill preservation, learning signal, and human error amplification. Because the best configuration depends on the specific system and changes as it evolves, the framework is designed for repeated empirical evaluation. We illustrate with credit risk assessment and AI-assisted content management.",
   "ai_type_tags": [
     "人机协作",
-    "算法决策",
-    "AI治理"
+    "AI 治理"
   ],
   "arxiv_id": "2612.20213",
   "authors": [
@@ -33,10 +32,23 @@
         "工作设计",
         "决策"
       ]
+    },
+    "ur": {
+      "ai_reason": "人机协作框架，聚焦AI流程中的人类角色",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "针对仅审核AI输出易引发自动化偏见、警觉衰减和技能退化的问题，框架以“杠杆”界定人对流程的影响，划分四级参与层级，并提出SIPS比较质量、认知负荷、技能保持、学习信号与错误放大。框架主张根据系统演化持续开展实证评估，并以信贷风控和内容管理为例。",
+      "topic_tags": [
+        "人机协作",
+        "人机交互(HCI)",
+        "AI 治理",
+        "工作流设计"
+      ]
     }
   },
   "channels": [
-    "ob"
+    "ob",
+    "ur"
   ],
   "cited_by": 0,
   "date": "2026-12-12",
@@ -49,7 +61,12 @@
     {
       "channel": "ob",
       "legacy_id": 89187,
-      "revision": "0ced052690c8f5a92ee1808340d03c2a2af10e14"
+      "revision": "c4947a3eb4fd0e70ea5db6a0af75c38fa72bad58"
+    },
+    {
+      "channel": "ur",
+      "legacy_id": 43347,
+      "revision": "4895d29728aae39e9c833faae9ece4b5a6fd88bb"
     }
   ],
   "title": "Sustainable Intervention Points: A Framework for Designing High-Leverage Human Roles in AI Pipelines",
