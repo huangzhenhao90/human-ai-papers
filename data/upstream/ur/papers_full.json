@@ -56111,6 +56111,112 @@
     "year": 2026
   },
   {
+    "abstract": "The tendency of large language model (LLM) chatbots to produce authoritative but incorrect statements has motivated research into quantifying and communicating their uncertainty. Recent works focus on linguistic means, either through epistemic markers (e.g. very likely, it might be the case that) or numbers (e.g. 100 %, confidence: 5/10). While intuitive, their interpretation differs between users based on personal, cultural, and conversational context, and teaching them to LLMs can be challenging. We propose a new framework, uncertainty tags (or simply, u-tags), that encodes the reliability of an LLM's response in markup. U-tags can be added without affecting the target model, express claim-based reliability, and can be rendered ad hoc to the user, enabling personalization. We show that choosing u-tags consistent with model beliefs enables application to long-response tasks, and that it places tags more appropriately and consistently than baselines across four tested datasets and four white or black-box models. We also analyze cost-performance trade-offs of different u-tagging methods, and in a human user study, we further demonstrate that rendered u-tags and additional explanations can increase user confidence in distinguishing correct and incorrect claims.",
+    "ai_reason": "聚焦LLM不确定性表达与人机交互",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "可解释 AI"
+    ],
+    "authors": [
+      "Dennis Ulmer",
+      "Rochelle Choenni",
+      "Ivan Titov"
+    ],
+    "authors_full": [
+      {
+        "name": "Dennis Ulmer"
+      },
+      {
+        "name": "Rochelle Choenni"
+      },
+      {
+        "name": "Ivan Titov"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-12",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 43358,
+    "ingested_at": "2026-12-15T21:06:13.240770",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2612.20219v1",
+    "scored_at": "2026-12-19T07:17:33.712298",
+    "title": "U-tagging: Estimating & Communicating Claim-Level Uncertainty in Language Models via Markup",
+    "title_zh": "U-tagging：通过标记估计与传达语言模型的断言级不确定性",
+    "tldr": "提出以标记形式表达语言模型逐项主张可靠性的u-tagging框架，无需修改目标模型，并可按用户情境个性化呈现。四个数据集和四个模型上的标注位置与一致性优于基线；用户研究显示，u标记配合解释有助于区分正确与错误主张。",
+    "topic_tags": [
+      "可解释性",
+      "信任",
+      "人机交互",
+      "可视化"
+    ],
+    "url": "https://arxiv.org/abs/2612.20219v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Mobile GUI agents now navigate confidently across apps, but a capability one level above navigation remains unmeasured: once at the right screens, do they use the information there in a way that reflects the user's preferences? We call this preference-conditioned selective information use: inferring preferences from indirect on-device signals and acting only on the information they make relevant. We introduce PrefGUI-Bench, an offline benchmark that isolates it. Each task pairs user logs that carry preferences only through behavior, a cross-app trajectory ending at a single messaging step, and per-source atomic-fact supervision labelling each fact as to-be-used or to-be-ignored. The agent composes one outbound message, scored for precision over preference-aligned content and recall over the substance it should report. An automated pipeline exploiting the asymmetry between forward generation and backward inference scales the benchmark to over 1,800 tasks across 661 personas. Across seven mobile-capable models, the best precision is only 49.9% and recall 18.8% despite near-saturated type-action accuracy: knowing where to type is largely solved; knowing what to type is not.",
+    "ai_reason": "核心为GUI智能体及用户偏好评测",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "智能体/Agent",
+      "AI 助手",
+      "可用性 AI"
+    ],
+    "authors": [
+      "Hannuo Zhang",
+      "Zhixiang Chi",
+      "Seyed Mehdi Ayyoubzadeh",
+      "Yuanhao Yu",
+      "Yang Wang"
+    ],
+    "authors_full": [
+      {
+        "name": "Hannuo Zhang"
+      },
+      {
+        "name": "Zhixiang Chi"
+      },
+      {
+        "name": "Seyed Mehdi Ayyoubzadeh"
+      },
+      {
+        "name": "Yuanhao Yu"
+      },
+      {
+        "name": "Yang Wang"
+      },
+      {
+        "name": "Xinxin Zuo"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-12",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 43359,
+    "ingested_at": "2026-12-15T21:06:13.241933",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2612.20095v1",
+    "scored_at": "2026-12-19T07:17:33.711792",
+    "title": "PrefGUI: Evaluating Preference-Conditioned Selective Information Use in Mobile GUI Agents",
+    "title_zh": "PrefGUI：评估移动GUI智能体的偏好条件化选择性信息使用",
+    "tldr": "构建移动GUI智能体基准PrefGUI-Bench，依据设备行为日志推断用户偏好，并评估智能体是否只提取应纳入消息的信息。七款模型虽能准确完成界面操作，但偏好内容精确率最高仅49.9%、召回率18.8%，表明“知道输入什么”仍具挑战。",
+    "topic_tags": [
+      "智能体",
+      "个性化",
+      "人机交互",
+      "可用性"
+    ],
+    "url": "https://arxiv.org/abs/2612.20095v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "As software systems become more complex and opaque, explainability becomes an important non-functional requirement. Eliciting explainability requirements is challenging because users may overreport needs and because elicitation methods produce different kinds of data. We compared focus groups, interviews, and an online survey in a case study of web-based personnel management software at a large German IT consulting company. The study involved two focus groups, 18 interviews, and 188 valid survey responses. We also examined how the timing of taxonomy introduction relates to elicitation outcomes and how consistently participants applied the taxonomy. Interviews yielded the most distinct needs per participant and the highest time- and effort-normalized yields, while the survey elicited the most needs overall, with more repetition. In interviews and focus groups, delayed taxonomy introduction was associated with more distinct needs per participant. The timing comparison included nine interviews and one focus group per condition, and the survey used only the delayed procedure. Participant--analyst agreement was descriptively higher with delayed introduction, though the difference in interview medians was small and some categories remained difficult to distinguish. These findings support further evaluation of an open elicitation phase followed by taxonomy-based prompting and categorization. Combining interviews and surveys may balance yield per participant with broader participation.",
     "ai_reason": "聚焦XAI解释性需求，含焦点小组等用研",
     "ai_score": 4.0,
@@ -56597,6 +56703,154 @@
       "认知卸载"
     ],
     "url": "https://arxiv.org/abs/2612.27451v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Generative artificial intelligence (AI) can complete many assignments intended for beginner and intermediate language learners. In August 2025, we conducted an anonymous online survey of 535 Japanese university students who had used generative AI for foreign language learning. Overall, 36.3% reported submitting unedited AI output as their answer to a foreign language assignment. This figure exceeded those reported in surveys of general coursework in the UK, the US, Italy, and Japan (0.3%-25.8%), although differences in sampling and question wording limit direct comparison. In a logistic regression of 296 complete cases, greater trust in AI output, more frequent comparison of outputs across tools, and greater anxiety when AI was unavailable were independently associated with higher odds of verbatim submission. Students who compared outputs were more likely to trust AI and reported more hours of AI use per week. Such comparisons may not always reflect critical evaluation, although respondents' reasons for comparing outputs were not assessed. As reasons for verbatim submission, respondents cited time pressure, the lack of an explicit prohibition, and difficulty completing assignments independently. The findings have implications for assignment design, explicit AI-use policies, and process-based assessment.",
+    "ai_reason": "调查535名大学生，分析AI使用行为与信任",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI"
+    ],
+    "authors": [
+      "Sachiko Kimura",
+      "Shin-nosuke Ishikawa"
+    ],
+    "authors_full": [
+      {
+        "name": "Sachiko Kimura"
+      },
+      {
+        "name": "Shin-nosuke Ishikawa"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-17",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43559,
+    "ingested_at": "2026-12-18T07:37:14.562472",
+    "issue": null,
+    "journal": "arXiv:cs.CY",
+    "pdf_url": "https://arxiv.org/pdf/2612.27893v1",
+    "scored_at": "2026-12-19T07:17:23.896326",
+    "title": "Attitudinal and Behavioral Correlates of Verbatim AI-Output Submission: A Survey of 535 Japanese University Students",
+    "title_zh": "AI输出逐字提交的态度与行为相关因素：535名日本大学生调查",
+    "tldr": "对535名使用生成式AI学习外语的日本大学生开展问卷调查，36.3%曾原样提交AI答案。对AI的信任、跨工具比较输出及无AI时的焦虑与原样提交显著相关；时间压力、规则不明确和独立完成任务困难是主要动因。",
+    "topic_tags": [
+      "问卷",
+      "AI 采用",
+      "AI 依赖",
+      "学术诚信"
+    ],
+    "url": "https://arxiv.org/abs/2612.27893v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Teaching search algorithms through physical robots can help students connect AI concepts to real-world applications, but introducing robotics middleware such as ROS 2 often shifts the learning focus from AI to software integration. This paper presents and evaluates a path-planning activity for undergraduate Artificial Intelligence courses that enables students to experience realistic robotic navigation while avoiding the complexity of robotics middleware. Students implement an $A^{*}$ based path planner through a single Python interface integrated with an instructor-maintained ROS 2 infrastructure, allowing them to address authentic path-planning challenges, including partial observability, obstacle clearance, replanning, and trajectory smoothing, without interacting directly with ROS 2. We describe the design of the activity and report student perceptions of learning, workload, and the educational value of abstracting the robotics infrastructure, based on a questionnaire completed by 26 of 40 students (65\\%) in a single course offering at one institution. Respondents generally perceived the approach as allowing them to focus on AI concepts while still engaging with important constraints of physical robotic systems.",
+    "ai_reason": "AI路径规划教学活动是主要研究对象",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "A* 搜索",
+      "路径规划",
+      "机器人学",
+      "ROS 2"
+    ],
+    "authors": [
+      "Fabricio Jailson Barth",
+      "Diego Pavan Soler",
+      "Rafael Corsi Ferrão"
+    ],
+    "authors_full": [
+      {
+        "name": "Fabricio Jailson Barth"
+      },
+      {
+        "name": "Diego Pavan Soler"
+      },
+      {
+        "name": "Rafael Corsi Ferrão"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-17",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 43562,
+    "ingested_at": "2026-12-18T07:37:14.570237",
+    "issue": null,
+    "journal": "arXiv:cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2612.28887v1",
+    "scored_at": "2026-12-19T07:17:23.895847",
+    "title": "Teaching Artificial Intelligence through Physical Robot Path Planning without Prior ROS Knowledge",
+    "title_zh": "通过实体机器人路径规划开展人工智能教学：无需ROS先验知识",
+    "tldr": "为无ROS 2基础的本科生设计实体机器人路径规划教学活动，以单一Python接口封装教师维护的ROS 2，学生用A*处理局部可观测、避障、重规划和轨迹平滑。26份问卷显示，学生认为该抽象能聚焦AI概念、体验真实机器人约束，并认可其学习价值。",
+    "topic_tags": [
+      "AI 教育",
+      "人机交互(HCI)",
+      "路径规划",
+      "教学界面设计"
+    ],
+    "url": "https://arxiv.org/abs/2612.28887v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Large language models (LLMs) are increasingly used to simulate persona-conditioned human behavior. However, whether behavioral fidelity observed in a single scenario transfers to new environments remains underexplored. We study this question in cold-start e-commerce advertising, using real Google Ads outcomes as ground truth for segment-level click behavior. Starting from a persona simulator developed on one product, we freeze its configuration and evaluate it under temporal and product shifts. Under a four-month temporal shift on the same product, the simulator remains relatively robust, achieving an MAE of 31.2, 53% lower than the best tested cold-start non-LLM baseline. In contrast, it fails to transfer reliably across two held-out products, producing errors approximately 16x and 1.8x those of their respective best non-LLM baselines. Additional stress tests show that reversing the injected behavioral cue substantially alters population ordering, prompt paraphrases can yield large performance variation, and calibration can fail across LLMs. These results show that strong in-scenario accuracy does not by itself establish behavioral validity, motivating evaluation across held-out scenarios, behavioral-prior interventions, prompts, and models.",
+    "ai_reason": "以广告点击行为验证消费者模拟效度",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "AI 用户画像",
+      "角色模拟",
+      "提示工程"
+    ],
+    "authors": [
+      "Jiwoo Choi",
+      "In Ik Lee",
+      "Woo Sung Seo",
+      "Minho Lee",
+      "Yun Young Choi"
+    ],
+    "authors_full": [
+      {
+        "name": "Jiwoo Choi"
+      },
+      {
+        "name": "In Ik Lee"
+      },
+      {
+        "name": "Woo Sung Seo"
+      },
+      {
+        "name": "Minho Lee"
+      },
+      {
+        "name": "Yun Young Choi"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-17",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 43563,
+    "ingested_at": "2026-12-18T07:37:14.571040",
+    "issue": null,
+    "journal": "arXiv:cs.LG",
+    "pdf_url": "https://arxiv.org/pdf/2612.27857v1",
+    "scored_at": "2026-12-19T07:17:23.895682",
+    "title": "When Can We Trust LLM Personas? Stress-Testing Behavioral Validity Beyond a Single Scenario",
+    "title_zh": "何时可以信任LLM人格：超越单一情境的行为效度压力测试",
+    "tldr": "以冷启动电商广告点击率为基准，检验冻结后的LLM角色模拟器跨时间与跨商品泛化。同一商品四个月后误差较最佳非LLM基线低53%，但迁移至留出商品时误差达基线1.8—16倍；提示改写、行为线索反转和模型校准也会改变表现，说明单场景准确性不足以保证行为效度。",
+    "topic_tags": [
+      "AI 用户画像",
+      "消费者行为",
+      "广告",
+      "行为模拟"
+    ],
+    "url": "https://arxiv.org/abs/2612.27857v1",
     "volume": null,
     "year": 2026
   },
@@ -84880,6 +85134,67 @@
     "year": 2019
   },
   {
+    "abstract": "Open narrative questions in web surveys have the great potential to obtain rich and in-depth information from respondents. However, open narrative questions administered through web surveys frequently suffer from short, uninterpretable, or no responses at all. This especially applies to mobile web surveys, such as smartphone surveys, bearing the risk of not obtaining sufficient information to answer the research question(s) under investigation. Advances in Generative Artificial Intelligence (GenAI) make it possible to enhance respondents’ web survey experience by resembling in-person interactions in a self-administered setting. Building on these advances, we investigate web surveys in which open narrative questions are asked through embodied interviewing agents, incorporating features of in-person interviews in web surveys. While the presence of an interviewing agent can encourage more considerate and meaningful responses, it can also introduce social desirability. In this study, we therefore address the following research question:\n                    How do embodied interviewing agents affect responses to sensitive open narrative questions?\n                    We conducted a mobile web survey and randomly assigned respondents to interviewing agents varying in gender (male or female) or a text-based web survey interface without an agent. We employed two open narrative questions on sensitive topics: one on women’s role in the workplace and one on family relations. The results of the quantitative text analyses indicate that there are no differences with respect to response length. However, open narrative responses to the male interviewing agent include more topics. There are no differences when it comes to sentiments (or extremity of responses), indicating that social desirability plays a minor role.",
+    "ai_reason": "以生成式AI智能体开展网络访谈",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "对话式 AI",
+      "AI 助手",
+      "人机交互"
+    ],
+    "authors": [
+      "Jan Karem Höhne",
+      "Cornelia Neuert",
+      "Joshua Claassen"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Leibniz University Hannover, German Centre for Higher Education Research and Science Studies (DZHW), Research Infrastructure and Methods Division, Hannover, Germany"
+        ],
+        "name": "Jan Karem Höhne",
+        "orcid": "https://orcid.org/0000-0003-1467-1975"
+      },
+      {
+        "affiliation": [
+          "GESIS – Leibniz Institute for the Social Sciences, Survey Design and Methodology Department, Mannheim, Germany"
+        ],
+        "name": "Cornelia Neuert",
+        "orcid": "https://orcid.org/0000-0001-9855-5618"
+      },
+      {
+        "affiliation": [
+          "Leibniz University Hannover, German Centre for Higher Education Research and Science Studies (DZHW), Research Infrastructure and Methods Division, Hannover, Germany"
+        ],
+        "name": "Joshua Claassen",
+        "orcid": "https://orcid.org/0009-0002-5492-4439"
+      }
+    ],
+    "cited_by": 1,
+    "date": "2025-11-11",
+    "doi": "10.1177/14707853251388213",
+    "domain_score": 5.0,
+    "id": 43626,
+    "ingested_at": "2026-12-19T07:16:58.890555",
+    "issue": "1",
+    "journal": "IJMR",
+    "pdf_url": null,
+    "scored_at": "2026-12-19T07:17:45.062570",
+    "title": "Effects of Embodied Interviewing Agents on Open Narrative Responses",
+    "title_zh": "具身访谈智能体对开放式叙事回答的影响",
+    "tldr": "针对移动网页开放题回答过短或缺失的问题，随机实验以不同性别的具身访谈代理对照纯文本界面，检验其对敏感开放叙述的影响；代理可能提升回答审慎性，也会带来社会赞许风险。",
+    "topic_tags": [
+      "问卷",
+      "用户研究方法",
+      "访谈",
+      "对话式 AI"
+    ],
+    "url": "https://doi.org/10.1177/14707853251388213",
+    "volume": "68",
+    "year": 2025
+  },
+  {
     "abstract": null,
     "ai_reason": "自动驾驶AI接管性能，HCI用户评估研究",
     "ai_score": 3.0,
@@ -106865,6 +107180,75 @@
     "year": 2026
   },
   {
+    "abstract": "Effective language learning requires sustained engagement with the target language, yet teacher shortages and large class sizes limit opportunities for personalised practice in schools. This paper introduces a social robot for French language learning that combines the engagement potential of social robots with the adaptive capacities of generative AI. The system offers interactive storytelling with visual support, wherein the robot initiates a narrative, weaves learning targets into the story and encourages the user to decide on the story's progression. We developed two versions of the system, differing in the degree of user control over the story's content; both use generative AI to dynamically adapt the narrative and provide visual scaffolding. A third condition, run online, presented the story as text only. A user study involving adult learners (\n                    \n                      \\(n=72\\)\n                    \n                    ) assessed learning outcomes on 20 target words, affect, and engagement across the three versions. All three versions yielded meaningful learning gains (\n                    \n                      \\(12\\%\\)\n                    \n                    for all participants) without resorting to translation or explanations of the words, showing the importance of exposure to the target language. Learners who could steer the narrative reported higher affective engagement than those who only read the story, and felt more creative than those without narrative control. Participants who only read the story reported more boredom. Results also highlight the importance of tailoring the interaction to the learners’ language level. This study shows how social robots and generative artificial intelligence can be combined to create an engaging, adaptive learning interaction. Longer interactions and further adaptation to individual proficiency levels could further enhance learning and engagement.",
+    "ai_reason": "生成式AI社交机器人，评估语言学习体验",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "对话式 AI",
+      "多模态交互",
+      "社交机器人"
+    ],
+    "authors": [
+      "Eva Verhelst",
+      "Ruben Janssens",
+      "Vanessa De Wilde",
+      "Tony Belpaeme"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Ghent University - imec, Belgium"
+        ],
+        "name": "Eva Verhelst",
+        "orcid": "https://orcid.org/0009-0009-4734-1551"
+      },
+      {
+        "affiliation": [
+          "KTH Royal Institute of Technology, Sweden &amp; Ghent University, Belgium"
+        ],
+        "name": "Ruben Janssens",
+        "orcid": "https://orcid.org/0000-0002-1790-9531"
+      },
+      {
+        "affiliation": [
+          "Ghent University, Belgium"
+        ],
+        "name": "Vanessa De Wilde",
+        "orcid": "https://orcid.org/0000-0003-3005-9620"
+      },
+      {
+        "affiliation": [
+          "Ghent University - imec, Belgium"
+        ],
+        "name": "Tony Belpaeme",
+        "orcid": "https://orcid.org/0000-0001-5207-7745"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-18",
+    "doi": "10.1145/3874848",
+    "domain_score": 5.0,
+    "id": 43597,
+    "ingested_at": "2026-12-19T07:16:58.091088",
+    "issue": null,
+    "journal": "TiiS",
+    "pdf_url": null,
+    "scored_at": "2026-12-19T07:17:23.893172",
+    "title": "Il était une fois… a Storytelling Robot that used Generative AI for Engaging Language Practice",
+    "title_zh": "从前……：利用生成式AI促进语言练习的叙事机器人",
+    "tldr": "将生成式AI社交机器人与互动叙事、视觉提示结合，用于法语学习，并比较用户主导、机器人主导和纯文本三种条件。72名成人学习者的词汇成绩均提升；能够掌控叙事者情感投入和创造性感受更强，表明生成式叙事有助于持续语言练习。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "AI 教育",
+      "语言学习",
+      "用户研究方法"
+    ],
+    "url": "https://doi.org/10.1145/3874848",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": null,
     "ai_reason": "以AI预测模型关联社媒传播与评论行为",
     "ai_score": 3.0,
@@ -118168,6 +118552,66 @@
     "url": "https://doi.org/10.1080/0144929x.2022.2070078",
     "volume": "42",
     "year": 2022
+  },
+  {
+    "abstract": null,
+    "ai_reason": "考察人类与AI在团队中的道德评价",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "人机交互",
+      "人机协作",
+      "伦理 AI"
+    ],
+    "authors": [
+      "Daniel B. Shank",
+      "Matthew Dew",
+      "Fatima Sajjad"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Missouri University of Science and Technology"
+        ],
+        "name": "Daniel B. Shank",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Missouri University of Science and Technology"
+        ],
+        "name": "Matthew Dew",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Missouri University of Science and Technology"
+        ],
+        "name": "Fatima Sajjad",
+        "orcid": null
+      }
+    ],
+    "cited_by": 4,
+    "date": "2024-10-21",
+    "doi": "10.1080/0144929x.2024.2403651",
+    "domain_score": 4.0,
+    "id": 43457,
+    "ingested_at": "2026-12-17T08:07:05.963303",
+    "issue": "11",
+    "journal": "BIT",
+    "pdf_url": null,
+    "scored_at": "2026-12-19T07:17:45.064039",
+    "title": "Moral behaviour alters impressions of humans and AIs on teams: unethical AIs are more powerful while ethical humans are nicer",
+    "title_zh": "道德行为改变团队中对人类与AI的印象：不道德的AI更强大，道德的人类更友善",
+    "tldr": "考察团队成员对人类与AI道德行为的评价，发现不道德AI反而被视为更有权力，道德人类则显得更友善，显示道德表现会重塑团队中的权力、亲和力与整体印象。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "人机协作",
+      "信任",
+      "伦理"
+    ],
+    "url": "https://doi.org/10.1080/0144929x.2024.2403651",
+    "volume": "44",
+    "year": 2024
   },
   {
     "abstract": null,
@@ -142917,6 +143361,59 @@
   },
   {
     "abstract": null,
+    "ai_reason": "系统综述推荐系统中的用户偏好",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "推荐算法",
+      "AI 推荐"
+    ],
+    "authors": [
+      "Dongxiao Li",
+      "Annelien Smets",
+      "Heritiana Ranaivoson"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Dongxiao Li",
+        "orcid": "https://orcid.org/0000-0003-1641-5545"
+      },
+      {
+        "affiliation": [],
+        "name": "Annelien Smets",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Heritiana Ranaivoson",
+        "orcid": null
+      }
+    ],
+    "cited_by": 2,
+    "date": "2026-02",
+    "doi": "10.1016/j.ijhcs.2026.103741",
+    "domain_score": 5.0,
+    "id": 43593,
+    "ingested_at": "2026-12-19T07:16:58.024261",
+    "issue": null,
+    "journal": "IJHCS",
+    "pdf_url": null,
+    "scored_at": "2026-12-19T07:17:45.062047",
+    "title": "Understanding user preferences in recommender systems: A systematic review with a user-centric perspective in the audiovisual domain",
+    "title_zh": "推荐系统中的用户偏好理解：音视频领域以用户为中心的系统综述",
+    "tldr": "从以用户为中心的视角系统综述音频视频推荐系统中的用户偏好研究，归纳偏好获取、表示与建模方式，为理解推荐个性化基础及改进用户体验提供综合证据。",
+    "topic_tags": [
+      "推荐系统",
+      "个性化",
+      "用户画像",
+      "用户体验(UX)"
+    ],
+    "url": "https://doi.org/10.1016/j.ijhcs.2026.103741",
+    "volume": "209",
+    "year": 2026
+  },
+  {
+    "abstract": null,
     "ai_reason": "人机协作中工人心理生理研究，HCI核心方法",
     "ai_score": 3.0,
     "ai_type_tags": [
@@ -148671,7 +149168,7 @@
     "year": 2026
   },
   {
-    "abstract": null,
+    "abstract": "Artificial intelligence has shifted personalisation from data-driven recommendations to real-time behavioural prediction, often referred to as hyper-personalisation. While hyper-personalisation increases relevance and convenience, it may also raise privacy concerns by creating the perception that algorithms infer intimate personal information. Drawing on the personalisation–privacy paradox, this research examines how hyper-personalisation influences consumer purchase intention through privacy concern and algorithm concealment tendency. Across two experimental studies, results show that hyper-personalisation increases privacy concern, which in turn reduces purchase intention. Study 1, using a behavioural online shopping experiment, showed that hyper-personalised recommendations increased product exploration, but this did not translate into stronger purchase-related behaviour. Study 2 replicates the mechanism and demonstrates that the negative effect of hyper-personalisation is weaker among consumers with higher algorithm concealment tendency. These findings extend the personalisation–privacy paradox to AI-driven hyper-personalisation and highlight the importance of designing transparent and autonomy-supportive AI personalisation systems.",
     "ai_reason": "算法个性化下隐私顾虑与购买意愿研究",
     "ai_score": 4.0,
     "ai_type_tags": [
@@ -148684,36 +149181,40 @@
       "Eunmi Jeon",
       "Jeanette Hauff",
       "Jonas Nilsson",
-      "Younjung Park"
+      "YounJung Park"
     ],
     "authors_full": [
       {
         "affiliation": [
-          "Gothenburg University"
+          "University of Gothenburg"
         ],
         "name": "Eunmi Jeon",
-        "orcid": null
+        "orcid": "https://orcid.org/0000-0003-1330-6810",
+        "position": "first"
       },
       {
         "affiliation": [
-          "Gothenburg University"
+          "University of Gothenburg"
         ],
         "name": "Jeanette Hauff",
-        "orcid": null
+        "orcid": null,
+        "position": "middle"
       },
       {
         "affiliation": [
-          "Gothenburg University"
+          "University of Gothenburg"
         ],
         "name": "Jonas Nilsson",
-        "orcid": null
+        "orcid": "https://orcid.org/0000-0001-6667-9149",
+        "position": "middle"
       },
       {
         "affiliation": [
           "Sungshin Women's University"
         ],
-        "name": "Younjung Park",
-        "orcid": null
+        "name": "YounJung Park",
+        "orcid": "https://orcid.org/0000-0002-1959-3921",
+        "position": "last"
       }
     ],
     "cited_by": 0,

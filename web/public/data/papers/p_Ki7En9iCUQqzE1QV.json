@@ -1,0 +1,71 @@
+{
+  "abstract": "Large language models (LLMs) are increasingly used to simulate persona-conditioned human behavior. However, whether behavioral fidelity observed in a single scenario transfers to new environments remains underexplored. We study this question in cold-start e-commerce advertising, using real Google Ads outcomes as ground truth for segment-level click behavior. Starting from a persona simulator developed on one product, we freeze its configuration and evaluate it under temporal and product shifts. Under a four-month temporal shift on the same product, the simulator remains relatively robust, achieving an MAE of 31.2, 53% lower than the best tested cold-start non-LLM baseline. In contrast, it fails to transfer reliably across two held-out products, producing errors approximately 16x and 1.8x those of their respective best non-LLM baselines. Additional stress tests show that reversing the injected behavioral cue substantially alters population ordering, prompt paraphrases can yield large performance variation, and calibration can fail across LLMs. These results show that strong in-scenario accuracy does not by itself establish behavioral validity, motivating evaluation across held-out scenarios, behavioral-prior interventions, prompts, and models.",
+  "ai_type_tags": [
+    "LLM",
+    "AI 用户画像",
+    "角色模拟",
+    "提示工程"
+  ],
+  "arxiv_id": "2612.27857",
+  "authors": [
+    "Jiwoo Choi",
+    "In Ik Lee",
+    "Woo Sung Seo",
+    "Minho Lee",
+    "Yun Young Choi"
+  ],
+  "authors_full": [
+    {
+      "name": "Jiwoo Choi"
+    },
+    {
+      "name": "In Ik Lee"
+    },
+    {
+      "name": "Woo Sung Seo"
+    },
+    {
+      "name": "Minho Lee"
+    },
+    {
+      "name": "Yun Young Choi"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "以广告点击行为验证消费者模拟效度",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "以冷启动电商广告点击率为基准，检验冻结后的LLM角色模拟器跨时间与跨商品泛化。同一商品四个月后误差较最佳非LLM基线低53%，但迁移至留出商品时误差达基线1.8—16倍；提示改写、行为线索反转和模型校准也会改变表现，说明单场景准确性不足以保证行为效度。",
+      "topic_tags": [
+        "AI 用户画像",
+        "消费者行为",
+        "广告",
+        "行为模拟"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-17",
+  "doi": null,
+  "id": "p_Ki7En9iCUQqzE1QV",
+  "issue": null,
+  "journal": "arXiv:cs.LG",
+  "pdf_url": "https://arxiv.org/pdf/2612.27857v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 43563,
+      "revision": "ea997bd935ac835baa986831c635dc99a107475a"
+    }
+  ],
+  "title": "When Can We Trust LLM Personas? Stress-Testing Behavioral Validity Beyond a Single Scenario",
+  "title_zh": "何时可以信任LLM人格：超越单一情境的行为效度压力测试",
+  "unified_ingested_at": "2026-12-19T07:33:51.696474Z",
+  "url": "https://arxiv.org/abs/2612.27857v1",
+  "volume": null,
+  "year": 2026
+}
