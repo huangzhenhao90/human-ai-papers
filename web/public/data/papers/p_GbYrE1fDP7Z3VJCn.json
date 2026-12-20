@@ -1,0 +1,70 @@
+{
+  "abstract": "Seventy-three percent of U.S. adults report experiencing an online scam or attack. Yet automated detectors and human-facing interventions are typically developed separately, leaving unclear whether the same representation can support both cross-domain detection and users' scam recognition under deployment constraints. Our key insight is that, despite the changing content, Psychological Techniques (PTs), such as urgency and authority, recur across scam domains and explain how messages manipulate recipients.   We present SCAMBRIDGE, which represents a message by the PTs it deploys, each with its evidence span and intended effect, using one structure to ground both model detection and human-facing explanations. SCAMBRIDGE lets small language models learn from PT-structured reasoning traces, improving out-of-distribution detection F1 by 19.9 percentage points over vanilla fine-tuning. In a between-subjects user study with 196 participants and 5,096 message-level trials, participants receiving PT explanations improve their subsequent unaided detection accuracy from 0.794 to 0.842 ($p=0.020$). Compared with prior large language model-based scam detection, SCAMBRIDGE is 120$\\times$ smaller and 26$\\times$ faster, and is able to run locally on a smartphone, showing that one PT representation can help both machine and human scam detection in a single deployable system. SCAMBRIDGE is open-source at https://github.com/ZhiqiEliWang/scambridge .",
+  "ai_type_tags": [
+    "LLM",
+    "自然语言处理",
+    "可解释 AI"
+  ],
+  "arxiv_id": "2612.26774",
+  "authors": [
+    "Zhiqi Wang",
+    "Yichi Zhang",
+    "Xiaozhi Yang",
+    "Dongwon Lee",
+    "Yuchen Yang"
+  ],
+  "authors_full": [
+    {
+      "name": "Zhiqi Wang"
+    },
+    {
+      "name": "Yichi Zhang"
+    },
+    {
+      "name": "Xiaozhi Yang"
+    },
+    {
+      "name": "Dongwon Lee"
+    },
+    {
+      "name": "Yuchen Yang"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "以LLM诈骗检测及人类识别为核心",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "SCAMBRIDGE以紧迫性、权威性等心理操纵手法及证据片段统一表示诈骗消息，同时支持模型检测与用户解释。跨域检测F1提升19.9个百分点，解释帮助参与者无辅助识别准确率由0.794升至0.842，且系统可在手机本地运行。",
+      "topic_tags": [
+        "诈骗检测",
+        "可解释性",
+        "人机协作",
+        "用户研究"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-16",
+  "doi": null,
+  "id": "p_GbYrE1fDP7Z3VJCn",
+  "issue": null,
+  "journal": "arXiv:cs.CR",
+  "pdf_url": "https://arxiv.org/pdf/2612.26774v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 43475,
+      "revision": "a513cf7630189f02d6feb2f1664d20a696d31d39"
+    }
+  ],
+  "title": "SCAMBRIDGE: Bridging Language Models and Humans in Scam Detection through Psychological Techniques",
+  "title_zh": "SCAMBRIDGE：通过心理技术弥合语言模型与人类在诈骗检测中的鸿沟",
+  "unified_ingested_at": "2026-12-20T07:44:09.953349Z",
+  "url": "https://arxiv.org/abs/2612.26774v1",
+  "volume": null,
+  "year": 2026
+}

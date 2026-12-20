@@ -1,0 +1,63 @@
+{
+  "abstract": "E-commerce product ranking systems traditionally rely on aggregate star ratings, which fail to capture the diverse needs of users with different usage contexts. In this paper, we present AspectRank, a framework that enriches product ranking with purpose-aware ratings derived from large language model (LLM) annotations of user reviews. We collect a dataset of 50,949 reviews covering 4,834 products from major e-commerce platforms. Using an LLM, we automatically annotate each review with one of six user-purpose categories -- Student, Gaming, Professional, Creative, Travel, and Personal -- validated against 1,500 manual annotations from two independent annotators (inter-rater Cohen's kappa = 0.55; LLM-human agreement = 64.7%, kappa = 0.58). We then compute purpose-aware ratings per product by aggregating review-level purpose signals via a weighted scoring formula that accounts for review count, purpose-specific rating, and overall product rating. To evaluate the practical utility of AspectRank, we conduct a user study (N=50) via Prolific, presenting 20 interleaved laptops ranked either by a Bayesian average baseline (10 laptops) or by our purpose-aware ranking (10 laptops). Our ranking yields a statistically significant improvement in nDCG@10 in the Student purpose condition (N=32, delta=+0.058, W=57.0, p<0.001, d=0.97, large effect) and in the Professional condition (N=18, delta=+0.044, p<0.001, d=1.34). These results demonstrate that purpose-aware ratings can be a relevant signal for product rankings, leveraging important but often not utilized additional information from customer reviews.",
+  "ai_type_tags": [
+    "LLM",
+    "AI 推荐",
+    "文本分类",
+    "AI 用户画像"
+  ],
+  "arxiv_id": "2612.20691",
+  "authors": [
+    "Kunal Kunal",
+    "Norbert Fuhr",
+    "Andrea Papenmeier"
+  ],
+  "authors_full": [
+    {
+      "name": "Kunal Kunal"
+    },
+    {
+      "name": "Norbert Fuhr"
+    },
+    {
+      "name": "Andrea Papenmeier"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "LLM标注评论并构建用户导向商品排序",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "针对电商总星级无法反映不同使用目的的局限，AspectRank用LLM从评论标注六类用途，聚合生成面向目的的评分，并在50人实验中按用途重排商品。学生和专业场景的nDCG@10均显著提升，表明用途感知排序更具相关性。",
+      "topic_tags": [
+        "推荐系统",
+        "个性化",
+        "电商",
+        "用户研究方法"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-13",
+  "doi": null,
+  "id": "p_7fLoddBvdrjUDa9S",
+  "issue": null,
+  "journal": "arXiv:cs.IR",
+  "pdf_url": "https://arxiv.org/pdf/2612.20691v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 43341,
+      "revision": "a513cf7630189f02d6feb2f1664d20a696d31d39"
+    }
+  ],
+  "title": "Purpose-Aware Product Ranking via LLM-Annotated Aspect Ratings: A User-Centric Evaluation",
+  "title_zh": "用途感知产品排序：基于LLM标注的方面评分，以用户为中心评估",
+  "unified_ingested_at": "2026-12-20T07:44:09.953349Z",
+  "url": "https://arxiv.org/abs/2612.20691v1",
+  "volume": null,
+  "year": 2026
+}

@@ -1,0 +1,113 @@
+{
+  "abstract": "Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate models. Beyond configuring fine-tuning, there are critical machine learning methodological design decisions that existing low-code solutions do not address, such as selecting appropriate data splits, metrics, and optimization strategies. To study whether an agentic system can make this process both accessible and methodologically sound, we developed Model Specializer, an agentic system that enables domain experts to specialize LLMs on their own data through natural language interaction. Operating through state-gated verification steps, the system automates data analysis, partitioning, metric selection, and baseline evaluation before routing to Supervised Fine-Tuning (SFT) or Automated Prompt Optimization (APO). We evaluate across 14 datasets spanning biosciences, clinical medicine, online safety, and more, adapting both API-based and open-weight models. Under stress testing with 150 adversarial simulated-user runs, built-in preconditions block unsound requests while response auditing cuts failures from 15% to 5%. Across 50 runs on 5 primary tasks, the system improves held-out performance in 76% of runs. Open models gain 11.7 percentage points on average and API-based models gain 7.5, matching human ML expert configurations in controlled sweeps. Taken together, these results in a simplified simulated environment show that verification-guided agents can outperform naive baselines and match human ML expert setups--establishing a foundation for scaling to more complex workflows and empowering domain experts to train effective models at scale.",
+  "ai_type_tags": [
+    "智能体/Agent",
+    "LLM",
+    "监督微调",
+    "提示优化"
+  ],
+  "arxiv_id": "2612.25603",
+  "authors": [
+    "Chufan Gao",
+    "Timo Kohlberger",
+    "Tiffany Chen",
+    "Maddie Traverse",
+    "Fayaz Jamil"
+  ],
+  "authors_full": [
+    {
+      "name": "Chufan Gao"
+    },
+    {
+      "name": "Timo Kohlberger"
+    },
+    {
+      "name": "Tiffany Chen"
+    },
+    {
+      "name": "Maddie Traverse"
+    },
+    {
+      "name": "Fayaz Jamil"
+    },
+    {
+      "name": "Liron Yatziv"
+    },
+    {
+      "name": "Dave Steiner"
+    },
+    {
+      "name": "Mike Schaekermann"
+    },
+    {
+      "name": "Yun Liu"
+    },
+    {
+      "name": "Tiya Tiyasirichokchai"
+    },
+    {
+      "name": "Shravya Shetty"
+    },
+    {
+      "name": "Kavi Goel"
+    },
+    {
+      "name": "Dale Webster"
+    },
+    {
+      "name": "Avinatan Hassadim"
+    },
+    {
+      "name": "Yossi Matias"
+    },
+    {
+      "name": "Katherine Chou"
+    },
+    {
+      "name": "Quang Duong"
+    },
+    {
+      "name": "Daniel Golden"
+    },
+    {
+      "name": "Peggy Bui"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "以自然语言交互降低专家微调门槛",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "Model Specializer让领域专家通过自然语言完成数据切分、指标选择、基线评估及微调或提示优化，并以状态门控和响应审计约束流程。14个数据集测试中，76%的运行取得更好留出表现；150次对抗模拟中失败率由15%降至5%。",
+      "topic_tags": [
+        "智能体",
+        "人机协作",
+        "AI 治理",
+        "专业领域适配"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-15",
+  "doi": null,
+  "id": "p_hQUYLR1ZYk4M4t8u",
+  "issue": null,
+  "journal": "arXiv:cs.AI",
+  "pdf_url": "https://arxiv.org/pdf/2612.25603v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 43485,
+      "revision": "a513cf7630189f02d6feb2f1664d20a696d31d39"
+    }
+  ],
+  "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+  "title_zh": "Model Specializer：推动 LLM 微调普惠的智能体系统",
+  "unified_ingested_at": "2026-12-20T07:44:09.953349Z",
+  "url": "https://arxiv.org/abs/2612.25603v1",
+  "volume": null,
+  "year": 2026
+}

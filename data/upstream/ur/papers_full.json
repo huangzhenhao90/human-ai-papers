@@ -55743,6 +55743,212 @@
     "year": 2026
   },
   {
+    "abstract": "Providers of AI assistants routinely replace the model behind an assistant's name without telling its users. Research on AI use, grounded in instance-based learning, holds that people learn a system from experience and adapt their use. We observe what users of a free chatbot service built on large language models did at seven unannounced replacements and two announced ones, dated by the service's public code history and observed in its public conversation logs (866,527 conversations, April 2023 to September 2024). The answers changed every time: a text classifier separates replies written before and after a replacement with an AUC of 0.70 to 0.88, against 0.57 at dates without one, while users' requests alone do not separate the two weeks. At single replacements, \"As an AI language model\" openings fell from 5.0% to 0.8% of first replies, and coding requests answered with code free of placeholders rose from 35.0% to 42.9%. Use did not follow. Across the five replacements of the GPT-4 model the share of conversations with a follow-up changed by +0.2 points, with the effect placed between -1.0 and +2.9 points, and experienced and first-time visitors responded alike. Visitors who had met the old model's gaps in code kept asking for complete code, and a search for remarks that the assistant had changed finds 11. Use did follow single answers: conversations that begin with a declining reply are 10.7 points less likely to continue. Use registered the answer at hand, not the model behind it: no visitor had enough conversations to tell the versions apart, and experience with the old model carried over in no way the logs can show. Measures of the answers flag 5 of the 7 silent replacements at a 5% false-alarm budget; measures of engagement flag none.",
+    "ai_reason": "基于真实日志研究模型更新后的用户反应",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "对话式 AI",
+      "文本分类",
+      "行为日志分析"
+    ],
+    "authors": [
+      "Zihan Chen",
+      "Di Zhu",
+      "Lei Nico Zheng"
+    ],
+    "authors_full": [
+      {
+        "name": "Zihan Chen"
+      },
+      {
+        "name": "Di Zhu"
+      },
+      {
+        "name": "Lei Nico Zheng"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-14",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43340,
+    "ingested_at": "2026-12-15T21:06:13.201883",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.22758v1",
+    "scored_at": "2026-12-20T07:28:11.466387",
+    "title": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
+    "title_zh": "你会注意到吗：LLM 助手被静默更新时用户的反应",
+    "tldr": "基于2023—2024年86.6万段公开对话及版本记录，比较聊天助手静默与公开更新后的用户反应。分类器可区分更新前后的回复，但用户整体使用和追问行为未随模型替换系统变化；用户更会依据当前回答是否可用来决定是否继续。",
+    "topic_tags": [
+      "AI 助手",
+      "AI 采用",
+      "人机交互",
+      "用户行为"
+    ],
+    "url": "https://arxiv.org/abs/2612.22758v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "E-commerce product ranking systems traditionally rely on aggregate star ratings, which fail to capture the diverse needs of users with different usage contexts. In this paper, we present AspectRank, a framework that enriches product ranking with purpose-aware ratings derived from large language model (LLM) annotations of user reviews. We collect a dataset of 50,949 reviews covering 4,834 products from major e-commerce platforms. Using an LLM, we automatically annotate each review with one of six user-purpose categories -- Student, Gaming, Professional, Creative, Travel, and Personal -- validated against 1,500 manual annotations from two independent annotators (inter-rater Cohen's kappa = 0.55; LLM-human agreement = 64.7%, kappa = 0.58). We then compute purpose-aware ratings per product by aggregating review-level purpose signals via a weighted scoring formula that accounts for review count, purpose-specific rating, and overall product rating. To evaluate the practical utility of AspectRank, we conduct a user study (N=50) via Prolific, presenting 20 interleaved laptops ranked either by a Bayesian average baseline (10 laptops) or by our purpose-aware ranking (10 laptops). Our ranking yields a statistically significant improvement in nDCG@10 in the Student purpose condition (N=32, delta=+0.058, W=57.0, p<0.001, d=0.97, large effect) and in the Professional condition (N=18, delta=+0.044, p<0.001, d=1.34). These results demonstrate that purpose-aware ratings can be a relevant signal for product rankings, leveraging important but often not utilized additional information from customer reviews.",
+    "ai_reason": "LLM标注评论并构建用户导向商品排序",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "AI 推荐",
+      "文本分类",
+      "AI 用户画像"
+    ],
+    "authors": [
+      "Kunal Kunal",
+      "Norbert Fuhr",
+      "Andrea Papenmeier"
+    ],
+    "authors_full": [
+      {
+        "name": "Kunal Kunal"
+      },
+      {
+        "name": "Norbert Fuhr"
+      },
+      {
+        "name": "Andrea Papenmeier"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-13",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 43341,
+    "ingested_at": "2026-12-15T21:06:13.204006",
+    "issue": null,
+    "journal": "arXiv:cs.IR",
+    "pdf_url": "https://arxiv.org/pdf/2612.20691v1",
+    "scored_at": "2026-12-20T07:28:10.435777",
+    "title": "Purpose-Aware Product Ranking via LLM-Annotated Aspect Ratings: A User-Centric Evaluation",
+    "title_zh": "用途感知产品排序：基于LLM标注的方面评分，以用户为中心评估",
+    "tldr": "针对电商总星级无法反映不同使用目的的局限，AspectRank用LLM从评论标注六类用途，聚合生成面向目的的评分，并在50人实验中按用途重排商品。学生和专业场景的nDCG@10均显著提升，表明用途感知排序更具相关性。",
+    "topic_tags": [
+      "推荐系统",
+      "个性化",
+      "电商",
+      "用户研究方法"
+    ],
+    "url": "https://arxiv.org/abs/2612.20691v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Augmented Reality (AR) meetings enable immersive collaboration but impose high cognitive load because speech, visual context, and 3D spatial interactions aretransientanddifficulttoreview.Thisworkinvestigateswhetherreal- time summarization combined with spatial playback can improve understanding in synchronous AR collaboration. We propose ARM-RSPA, an AR meeting system that integrates Whisper, CLIP, LLaVA-Next, retrieval-augmented gener- ation, and an application-specific multi-agent orchestration pipeline. The system synchronizes user-specific views, records interaction events, retrieves relevant meeting segments from user queries, and reconstructs 3D object manipula- tions for contextual playback. A controlled user study (N=11) compared ARM-RSPA with traditional video meetings and AR-only meetings. ARM-RSPA significantly improved information recall (p <0.05) and usability while reducing cognitive load measured through the NASA Task Load Index (NASA-TLX). The results show that integrating multimodal summarization with spatial playback can mitigate the split-attention effect in AR meetings and provide an effective external memory mechanism for reviewing collaborative 3D interactions.",
+    "ai_reason": "AR会议系统并开展对照用户研究",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "多模态",
+      "生成式 AI",
+      "检索增强生成",
+      "智能体/Agent"
+    ],
+    "authors": [
+      "Yu-Hsiang Chen",
+      "Xing-You Chen",
+      "Hsing-Yuan Wang",
+      "Ting-Hao Chiu",
+      "Robin Fischer"
+    ],
+    "authors_full": [
+      {
+        "name": "Yu-Hsiang Chen"
+      },
+      {
+        "name": "Xing-You Chen"
+      },
+      {
+        "name": "Hsing-Yuan Wang"
+      },
+      {
+        "name": "Ting-Hao Chiu"
+      },
+      {
+        "name": "Robin Fischer"
+      },
+      {
+        "name": "Li-Chen Fu"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-13",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43342,
+    "ingested_at": "2026-12-15T21:06:13.205101",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.20534v1",
+    "scored_at": "2026-12-20T07:28:11.468589",
+    "title": "ARM-RSPA: Augmented Reality Meeting with Real-Time Summarization and Playback Assistant",
+    "title_zh": "ARM-RSPA：集成实时摘要与回放助手的增强现实会议",
+    "tldr": "针对AR会议中语音、视觉与3D操作难以回看的问题，ARM-RSPA结合实时多模态摘要、检索增强生成、多智能体编排与空间回放。11人对照研究发现，相较视频及纯AR会议，其提升了信息回忆和可用性，并降低认知负荷。",
+    "topic_tags": [
+      "增强现实",
+      "人机协作",
+      "可用性测试",
+      "认知负荷"
+    ],
+    "url": "https://arxiv.org/abs/2612.20534v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Relying on generative artificial intelligence (AI) may weaken critical thinking, but studies name, define and measure reliance differently. This systematic review compares these approaches and maps which links between the two have been tested. Searches with no start date, up to August 2026, yielded 69 empirical studies. AI dependence and AI reliance were the most common terms. More than half of the studies gave no definition, and the same terms were defined either as excessive or harmful use or as a neutral extent of reliance. Most studies used self-report; only 15 of 43 questionnaire studies reported their items. The link from AI reliance to critical thinking was tested often but almost always cross-sectionally, while its reverse direction, change over time and proposed explanations were rarely or never tested. The review offers a taxonomy of terms, definitions and measures, an item-level questionnaire inventory and a map of tested and assumed links.",
+    "ai_reason": "系统综述AI依赖、批判思维及测量",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "AI依赖",
+      "人机交互"
+    ],
+    "authors": [
+      "Sahar Babaei",
+      "Saeed Nosratabadi",
+      "Parisa Omidmand"
+    ],
+    "authors_full": [
+      {
+        "name": "Sahar Babaei"
+      },
+      {
+        "name": "Saeed Nosratabadi"
+      },
+      {
+        "name": "Parisa Omidmand"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-13",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 43344,
+    "ingested_at": "2026-12-15T21:06:13.208730",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.20512v1",
+    "scored_at": "2026-12-20T07:28:11.468283",
+    "title": "AI Reliance and Critical Thinking: A Taxonomy of Definitions and Measures",
+    "title_zh": "AI依赖与批判性思维：定义与测量的分类体系",
+    "tldr": "系统综述69项实证研究，比较生成式AI依赖与批判性思维研究的术语、定义和测量方式。多数研究未定义依赖、偏重自陈且多采用横截面设计，因果方向、纵向变化及机制证据不足，并形成分类、量表条目清单与假设关系图。",
+    "topic_tags": [
+      "AI依赖",
+      "批判性思维",
+      "测量方法",
+      "系统综述"
+    ],
+    "url": "https://arxiv.org/abs/2612.20512v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "Occupational authority rests on expertise and on the capacity to make it recognizable to the audiences that grant deference. For knowledge occupations, recognition has long depended partly on artifacts of skilled labor, which audiences read as evidence of competence. Generative AI (GenAI) makes plausible versions of such artifacts cheap to produce, shifting the burden of proof from the output to the process behind it. Drawing on 120 interviews from 2023 and 2025 with software engineers, UX designers, and journalists, we examine how occupational members respond when artifacts become less reliable signals of expertise. Participants in all three occupations described GenAI as reaching the same point: artifact production. Because artifacts had served as evidence differently in each occupation, members emphasized distinct modes of credentialing to defend their authority. Software engineers emphasized technical credentialing, relocating expertise to verifying and owning AI-assisted work; UX designers emphasized interpretive credentialing, staking claims on problem framing and evaluative judgment; journalists emphasized moral credentialing, grounding claims in public accountability. These are emphases rather than exclusive types. Members tied accountability to the contribution they claimed: who can audit (engineers), justify (designers), or publicly defend (journalists) the work. They saw these claims as provisional, holding only while audiences found the expertise legible. We theorize occupational credentialing as the evidentiary work through which members seek to sustain authority under technological disruption. We argue that an occupation's vulnerability to AI depends on how much its standing rests on artifacts AI can imitate, not only on which tasks AI can perform.",
     "ai_reason": "访谈三类职业者，分析生成AI下权威重构",
     "ai_score": 5.0,
@@ -55786,6 +55992,46 @@
       "信任"
     ],
     "url": "https://arxiv.org/abs/2612.22768v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "What are we? A person using conversational AI may never have to answer this question: the product can assign the AI a role before the two have even spoken. Drawing on relationship anarchy and queer theories of orientation and futurity, I examine how software gives effect to expectations about what people and AI are to one another and what their relationships ought to become. These expectations can arise from past conversations as well as from the purposes for which a system is designed. Through the lens of queer joy, I consider what people already find to do with AI without necessarily having a particular relationship or its future in mind. This paper questions whether designing the technologies through which people relate needs to entail designing their relationships, and considers what this means for the evaluation of conversational AI and the purposes of HCI research.",
+    "ai_reason": "以理论视角分析人机关系与用户期待",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "对话式 AI",
+      "人机交互",
+      "AI 伦理"
+    ],
+    "authors": [
+      "Mingjie Bao"
+    ],
+    "authors_full": [
+      {
+        "name": "Mingjie Bao"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-13",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 43346,
+    "ingested_at": "2026-12-15T21:06:13.215702",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.20786v1",
+    "scored_at": "2026-12-20T07:28:11.467977",
+    "title": "Whatever We Are: Queering Human-AI Relationships",
+    "title_zh": "无论我们是谁：人机关系的酷儿化",
+    "tldr": "以关系无政府主义和酷儿理论审视软件如何预设人与对话式AI的身份、关系及未来，结合“酷儿喜悦”关注用户对AI的自发挪用，并追问技术设计是否等同于关系设计，由此反思对话式AI评估与HCI研究目的。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "酷儿理论",
+      "AI 伦理",
+      "用户关系"
+    ],
+    "url": "https://arxiv.org/abs/2612.20786v1",
     "volume": null,
     "year": 2026
   },
@@ -56111,6 +56357,51 @@
     "year": 2026
   },
   {
+    "abstract": "A conversational AI system is perceived as more humanlike when it exhibits a sense of humour. To achieve this, the system must not only generate humorous utterances but also recognise them and assess how funny a typical human would find them, enabling appropriate reactions to them. While prior work has advanced binary humour detection, little progress has been made in developing robust automated systems to measure the degree of funniness. To address this research gap, this paper compares methods for measuring how funny short texts are likely to be perceived by typical American adults. Those methods include numerical ratings by crowdsourced human evaluators, by naive and humour-theory-specific large language models, and by a hybrid AI system introduced in this paper, Witrater, which achieved the strongest overall agreement with the JEST funniness benchmark, ranking first on quadratic weighted $κ$ and among the top AI systems on Spearman's $ρ$. Additionally, our findings suggest that AI systems could assess the perceived funniness of short texts more effectively than crowdsourced human evaluators in some contexts, potentially advancing the development of conversational systems that can mimic a sense of humour so as to enhance human-computer interaction.",
+    "ai_reason": "以众包人类评分比较机器幽默评价",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "对话式 AI",
+      "幽默识别",
+      "人机交互"
+    ],
+    "authors": [
+      "Joe Toplyn",
+      "Ori Amir"
+    ],
+    "authors_full": [
+      {
+        "name": "Joe Toplyn"
+      },
+      {
+        "name": "Ori Amir"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-13",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 43356,
+    "ingested_at": "2026-12-15T21:06:13.230450",
+    "issue": null,
+    "journal": "arXiv:cs.CL",
+    "pdf_url": "https://arxiv.org/pdf/2612.21158v1",
+    "scored_at": "2026-12-20T07:28:11.467369",
+    "title": "Can we make AI laugh? Comparing funniness ratings given by humans and machines",
+    "title_zh": "我们能让AI发笑吗：人类与机器趣味性评分的比较",
+    "tldr": "比较众包人类、通用及幽默理论型大模型与混合系统Witrater对短文本有趣程度的评分；Witrater在JEST基准的二次加权κ上居首，并在Spearman相关中位列领先AI系统，表明AI在特定情境可更贴近美国成年人对幽默的感知。",
+    "topic_tags": [
+      "对话式 AI",
+      "幽默感知",
+      "人机交互",
+      "情感计算"
+    ],
+    "url": "https://arxiv.org/abs/2612.21158v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "The tendency of large language model (LLM) chatbots to produce authoritative but incorrect statements has motivated research into quantifying and communicating their uncertainty. Recent works focus on linguistic means, either through epistemic markers (e.g. very likely, it might be the case that) or numbers (e.g. 100 %, confidence: 5/10). While intuitive, their interpretation differs between users based on personal, cultural, and conversational context, and teaching them to LLMs can be challenging. We propose a new framework, uncertainty tags (or simply, u-tags), that encodes the reliability of an LLM's response in markup. U-tags can be added without affecting the target model, express claim-based reliability, and can be rendered ad hoc to the user, enabling personalization. We show that choosing u-tags consistent with model beliefs enables application to long-response tasks, and that it places tags more appropriately and consistently than baselines across four tested datasets and four white or black-box models. We also analyze cost-performance trade-offs of different u-tagging methods, and in a human user study, we further demonstrate that rendered u-tags and additional explanations can increase user confidence in distinguishing correct and incorrect claims.",
     "ai_reason": "聚焦LLM不确定性表达与人机交互",
     "ai_score": 5.0,
@@ -56273,6 +56564,55 @@
       "问卷"
     ],
     "url": "https://arxiv.org/abs/2612.19366v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Is human-AI collaboration in software engineering helping professionals become better problem solvers, or simply making it easier to complete tasks without fully understanding them? As AI becomes part of everyday software development, understanding how professionals engage with technical reasoning and evaluate generated solutions becomes important. To investigate this relationship, we surveyed 239 software professionals from 30 countries, capturing different levels of AI usage frequency. We investigated two research questions: how professionals perceive AI's influence on their technical understanding, problem solving, and critical evaluation practices, and how these perceptions vary with usage frequency. Our findings show that most participants perceive improvements in technical understanding and problem solving, although many also acknowledge completing tasks without fully understanding them and spending less effort on technical details. Most professionals report critically evaluating AI outputs and treating them as starting points rather than final solutions. However, those who use AI more frequently are more likely to report completing work without full understanding and less likely to report critical evaluation. Greater usage frequency does not consistently correspond to greater perceived improvements in problem solving. These findings point to a tension in human-AI collaboration: AI may support technical work without necessarily strengthening the knowledge needed to perform it independently. As AI systems assume greater responsibility for software development tasks, understanding how professionals retain technical judgment and exercise meaningful oversight becomes an important research direction.",
+    "ai_reason": "问卷调查软件从业者的AI协作认知",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "AI 助手",
+      "人机协作",
+      "AI 依赖"
+    ],
+    "authors": [
+      "Italo Santos",
+      "Cleyton Magalhaes",
+      "Ronnie de Souza Santos"
+    ],
+    "authors_full": [
+      {
+        "name": "Italo Santos"
+      },
+      {
+        "name": "Cleyton Magalhaes"
+      },
+      {
+        "name": "Ronnie de Souza Santos"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-13",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43363,
+    "ingested_at": "2026-12-15T21:06:13.261671",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2612.21032v1",
+    "scored_at": "2026-12-20T07:28:11.466709",
+    "title": "Software Professionals and AI: A Thinking Partner or a Substitute for Human Reasoning?",
+    "title_zh": "软件专业人员与AI：思维伙伴还是人类推理的替代者？",
+    "tldr": "对30国239名软件从业者的问卷显示，多数人认为AI提升了技术理解与问题解决，也会批判性检查输出并将其作为起点；但高频使用者更常在未充分理解时完成任务、减少细节投入和批判评估，使用越多也未稳定对应更强的问题解决能力。",
+    "topic_tags": [
+      "用户研究方法",
+      "问卷",
+      "人机协作",
+      "AI 依赖"
+    ],
+    "url": "https://arxiv.org/abs/2612.21032v1",
     "volume": null,
     "year": 2026
   },
@@ -56497,6 +56837,161 @@
       "问卷"
     ],
     "url": "https://arxiv.org/abs/2612.23580v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Seventy-three percent of U.S. adults report experiencing an online scam or attack. Yet automated detectors and human-facing interventions are typically developed separately, leaving unclear whether the same representation can support both cross-domain detection and users' scam recognition under deployment constraints. Our key insight is that, despite the changing content, Psychological Techniques (PTs), such as urgency and authority, recur across scam domains and explain how messages manipulate recipients.   We present SCAMBRIDGE, which represents a message by the PTs it deploys, each with its evidence span and intended effect, using one structure to ground both model detection and human-facing explanations. SCAMBRIDGE lets small language models learn from PT-structured reasoning traces, improving out-of-distribution detection F1 by 19.9 percentage points over vanilla fine-tuning. In a between-subjects user study with 196 participants and 5,096 message-level trials, participants receiving PT explanations improve their subsequent unaided detection accuracy from 0.794 to 0.842 ($p=0.020$). Compared with prior large language model-based scam detection, SCAMBRIDGE is 120$\\times$ smaller and 26$\\times$ faster, and is able to run locally on a smartphone, showing that one PT representation can help both machine and human scam detection in a single deployable system. SCAMBRIDGE is open-source at https://github.com/ZhiqiEliWang/scambridge .",
+    "ai_reason": "以LLM诈骗检测及人类识别为核心",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "自然语言处理",
+      "可解释 AI"
+    ],
+    "authors": [
+      "Zhiqi Wang",
+      "Yichi Zhang",
+      "Xiaozhi Yang",
+      "Dongwon Lee",
+      "Yuchen Yang"
+    ],
+    "authors_full": [
+      {
+        "name": "Zhiqi Wang"
+      },
+      {
+        "name": "Yichi Zhang"
+      },
+      {
+        "name": "Xiaozhi Yang"
+      },
+      {
+        "name": "Dongwon Lee"
+      },
+      {
+        "name": "Yuchen Yang"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-16",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 43475,
+    "ingested_at": "2026-12-17T08:07:12.055081",
+    "issue": null,
+    "journal": "arXiv:cs.CR",
+    "pdf_url": "https://arxiv.org/pdf/2612.26774v1",
+    "scored_at": "2026-12-20T07:28:11.464590",
+    "title": "SCAMBRIDGE: Bridging Language Models and Humans in Scam Detection through Psychological Techniques",
+    "title_zh": "SCAMBRIDGE：通过心理技术弥合语言模型与人类在诈骗检测中的鸿沟",
+    "tldr": "SCAMBRIDGE以紧迫性、权威性等心理操纵手法及证据片段统一表示诈骗消息，同时支持模型检测与用户解释。跨域检测F1提升19.9个百分点，解释帮助参与者无辅助识别准确率由0.794升至0.842，且系统可在手机本地运行。",
+    "topic_tags": [
+      "诈骗检测",
+      "可解释性",
+      "人机协作",
+      "用户研究"
+    ],
+    "url": "https://arxiv.org/abs/2612.26774v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate models. Beyond configuring fine-tuning, there are critical machine learning methodological design decisions that existing low-code solutions do not address, such as selecting appropriate data splits, metrics, and optimization strategies. To study whether an agentic system can make this process both accessible and methodologically sound, we developed Model Specializer, an agentic system that enables domain experts to specialize LLMs on their own data through natural language interaction. Operating through state-gated verification steps, the system automates data analysis, partitioning, metric selection, and baseline evaluation before routing to Supervised Fine-Tuning (SFT) or Automated Prompt Optimization (APO). We evaluate across 14 datasets spanning biosciences, clinical medicine, online safety, and more, adapting both API-based and open-weight models. Under stress testing with 150 adversarial simulated-user runs, built-in preconditions block unsound requests while response auditing cuts failures from 15% to 5%. Across 50 runs on 5 primary tasks, the system improves held-out performance in 76% of runs. Open models gain 11.7 percentage points on average and API-based models gain 7.5, matching human ML expert configurations in controlled sweeps. Taken together, these results in a simplified simulated environment show that verification-guided agents can outperform naive baselines and match human ML expert setups--establishing a foundation for scaling to more complex workflows and empowering domain experts to train effective models at scale.",
+    "ai_reason": "以自然语言交互降低专家微调门槛",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "智能体/Agent",
+      "LLM",
+      "监督微调",
+      "提示优化"
+    ],
+    "authors": [
+      "Chufan Gao",
+      "Timo Kohlberger",
+      "Tiffany Chen",
+      "Maddie Traverse",
+      "Fayaz Jamil"
+    ],
+    "authors_full": [
+      {
+        "name": "Chufan Gao"
+      },
+      {
+        "name": "Timo Kohlberger"
+      },
+      {
+        "name": "Tiffany Chen"
+      },
+      {
+        "name": "Maddie Traverse"
+      },
+      {
+        "name": "Fayaz Jamil"
+      },
+      {
+        "name": "Liron Yatziv"
+      },
+      {
+        "name": "Dave Steiner"
+      },
+      {
+        "name": "Mike Schaekermann"
+      },
+      {
+        "name": "Yun Liu"
+      },
+      {
+        "name": "Tiya Tiyasirichokchai"
+      },
+      {
+        "name": "Shravya Shetty"
+      },
+      {
+        "name": "Kavi Goel"
+      },
+      {
+        "name": "Dale Webster"
+      },
+      {
+        "name": "Avinatan Hassadim"
+      },
+      {
+        "name": "Yossi Matias"
+      },
+      {
+        "name": "Katherine Chou"
+      },
+      {
+        "name": "Quang Duong"
+      },
+      {
+        "name": "Daniel Golden"
+      },
+      {
+        "name": "Peggy Bui"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-15",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 43485,
+    "ingested_at": "2026-12-17T08:07:12.079282",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2612.25603v1",
+    "scored_at": "2026-12-20T07:28:11.466058",
+    "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+    "title_zh": "Model Specializer：推动 LLM 微调普惠的智能体系统",
+    "tldr": "Model Specializer让领域专家通过自然语言完成数据切分、指标选择、基线评估及微调或提示优化，并以状态门控和响应审计约束流程。14个数据集测试中，76%的运行取得更好留出表现；150次对抗模拟中失败率由15%降至5%。",
+    "topic_tags": [
+      "智能体",
+      "人机协作",
+      "AI 治理",
+      "专业领域适配"
+    ],
+    "url": "https://arxiv.org/abs/2612.25603v1",
     "volume": null,
     "year": 2026
   },
@@ -64114,6 +64609,59 @@
   },
   {
     "abstract": null,
+    "ai_reason": "聚焦AI决策解释、价值一致与信任校准",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "可解释 AI",
+      "信任校准",
+      "价值对齐",
+      "人机交互"
+    ],
+    "authors": [
+      "Shivansh Singh",
+      "Dominik Siemon"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "LUT University"
+        ],
+        "name": "Shivansh Singh",
+        "orcid": "https://orcid.org/0009-0004-0661-0608"
+      },
+      {
+        "affiliation": [
+          "LUT University"
+        ],
+        "name": "Dominik Siemon",
+        "orcid": "https://orcid.org/0000-0002-2945-4167"
+      }
+    ],
+    "cited_by": 1,
+    "date": "2026-04-30",
+    "doi": "10.1080/0144929x.2026.2662402",
+    "domain_score": 4.0,
+    "id": 43644,
+    "ingested_at": "2026-12-20T07:27:32.107329",
+    "issue": null,
+    "journal": "BIT",
+    "pdf_url": null,
+    "scored_at": "2026-12-20T07:28:10.438151",
+    "title": "Aligning explanations with human values: context-sensitive trust calibration in AI decision systems",
+    "title_zh": "使解释与人类价值观对齐：AI决策系统中的情境敏感信任校准",
+    "tldr": "聚焦AI决策系统中的解释与人类价值错配，关注情境依赖的信任校准：解释应依据用户背景、任务情境和价值偏好调整可信度与采纳边界，避免对AI建议产生无条件接受或排斥。",
+    "topic_tags": [
+      "可解释性",
+      "信任",
+      "伦理",
+      "人机交互"
+    ],
+    "url": "https://doi.org/10.1080/0144929x.2026.2662402",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": null,
     "ai_reason": "检验自主性、拟人化对用户隐私焦虑的影响",
     "ai_score": 4.0,
     "ai_type_tags": [
@@ -65080,6 +65628,60 @@
     "url": "https://doi.org/10.1109/thms.2022.3222021",
     "volume": "53",
     "year": 2023
+  },
+  {
+    "abstract": null,
+    "ai_reason": "以交互界面教授模糊推理并用于教育",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "模糊推理",
+      "人机交互",
+      "教育 AI"
+    ],
+    "authors": [
+      "Irene A. Ioannidou",
+      "Stephanos Paraskevopoulos",
+      "Panagiotis Tzionas"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Irene A. Ioannidou",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Stephanos Paraskevopoulos",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Panagiotis Tzionas",
+        "orcid": null
+      }
+    ],
+    "cited_by": 14,
+    "date": "2006-07",
+    "doi": "10.1016/j.intcom.2005.10.007",
+    "domain_score": 4.0,
+    "id": 43642,
+    "ingested_at": "2026-12-20T07:27:32.055807",
+    "issue": "4",
+    "journal": "IwC",
+    "pdf_url": null,
+    "scored_at": "2026-12-20T07:28:24.517511",
+    "title": "An interactive computer graphics interface for the introduction of fuzzy inference in environmental education",
+    "title_zh": "将模糊推理引入环境教育的交互式计算机图形界面",
+    "tldr": "面向环境教育开发交互式计算机图形界面，将模糊推理引入课程学习，通过图形化方式呈现环境知识、推理规则与结果，帮助学习者理解不确定信息下的分析决策过程；标题未说明具体教学效果。",
+    "topic_tags": [
+      "交互式可视化",
+      "模糊推理",
+      "教育技术",
+      "环境教育"
+    ],
+    "url": "https://doi.org/10.1016/j.intcom.2005.10.007",
+    "volume": "18",
+    "year": 2006
   },
   {
     "abstract": "We present two mixed-factorial experimental studies that examine the use of computer-generated speech reading long-form professional, declarative content in the context of car reviews and weather reports. We investigate the effect of perceived age and gender of synthetic voices on four variables: competence, informativeness, quality, and credibility. The long-form professional, declarative content presented by an older synthetic voice was perceived as less credible and of lower quality, with the older synthetic voice perceived as less competent and informative. The findings from these studies indicate that age stereotypes may be replicated in people's interactions with synthetic voices and that age-stereotypes may outweigh gender stereotypes when using computer-generated speech to convey professional, declarative long-form content. These findings fill an empirical gap in the literature about the complex interplay of age and gender-based stereotypes in computer-generated speech, providing directions for further research and development of future voice-based technologies.",
@@ -77980,6 +78582,50 @@
     "year": 2026
   },
   {
+    "abstract": "Convergent lines of evidence indicate that anthropomorphic robots are represented using neurocognitive mechanisms typically employed in social reasoning about other people. Relatedly, a growing literature documents that contexts of threat can exacerbate coalitional biases in social perceptions. Integrating these research programs, the present studies test whether cues of violent intergroup conflict modulate perceptions of the intelligence, emotional experience, or overall personhood of robots. In Studies 1 and 2, participants evaluated a large, bipedal all-terrain robot; in Study 3, participants evaluated a small, social robot with humanlike facial and vocal characteristics. Across all studies, cues of violent conflict caused significant decreases in perceived robotic personhood, and these shifts were mediated by parallel reductions in emotional connection with the robot (with no significant effects of threat on attributions of intelligence/skill). In addition, in Study 2, participants in the conflict condition estimated the large bipedal robot to be less effective in military combat, and this difference was mediated by the reduction in perceived robotic personhood. These results are discussed as they motivate future investigation into the links among threat, coalitional bias and human–robot interaction.",
+    "ai_reason": "多实验测量用户对机器人人格与智能感知",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "人机交互",
+      "社会机器人",
+      "拟人化交互"
+    ],
+    "authors": [
+      "Colin Holbrook"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "University of California, Merced, CA, USA"
+        ],
+        "name": "Colin Holbrook",
+        "orcid": null
+      }
+    ],
+    "cited_by": 3,
+    "date": "2018-11-19",
+    "doi": "10.1145/3181674",
+    "domain_score": 5.0,
+    "id": 43514,
+    "ingested_at": "2026-12-18T07:37:07.505990",
+    "issue": "4",
+    "journal": "TiiS",
+    "pdf_url": null,
+    "scored_at": "2026-12-20T07:28:29.530664",
+    "title": "Cues of Violent Intergroup Conflict Diminish Perceptions of Robotic Personhood",
+    "title_zh": "暴力群体间冲突线索削弱对机器人人格性的感知",
+    "tldr": "三项研究发现，暴力群体冲突线索会降低机器人被视为“人”的程度，这一变化由情感连接下降中介；威胁未显著降低智力或技能评价，却使大型机器人被认为军事战斗效能较低，机器人拟人感知亦中介该判断。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "社会机器人",
+      "机器人拟人化",
+      "群际偏见"
+    ],
+    "url": "https://doi.org/10.1145/3181674",
+    "volume": "8",
+    "year": 2018
+  },
+  {
     "abstract": null,
     "ai_reason": "AI邮件沟通中的文化与情感，无摘要推定用户视角",
     "ai_score": 4.0,
@@ -84567,6 +85213,66 @@
     ],
     "url": "https://doi.org/10.1109/thms.2022.3172516",
     "volume": "52",
+    "year": 2022
+  },
+  {
+    "abstract": null,
+    "ai_reason": "聚焦职场人机自动化交互专题",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "人机交互",
+      "人机协作",
+      "智能自动化"
+    ],
+    "authors": [
+      "Jenny S. Wesche",
+      "Markus Langer",
+      "Andreas Sonderegger",
+      "Richard N. Landers"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Jenny S. Wesche",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Markus Langer",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Andreas Sonderegger",
+        "orcid": "https://orcid.org/0000-0003-0054-0544"
+      },
+      {
+        "affiliation": [],
+        "name": "Richard N. Landers",
+        "orcid": null
+      }
+    ],
+    "cited_by": 10,
+    "date": "2022-09",
+    "doi": "10.1016/j.chb.2022.107335",
+    "domain_score": 3.0,
+    "id": 43582,
+    "ingested_at": "2026-12-19T07:16:57.834120",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-20T07:28:32.687114",
+    "title": "Editorial to the virtual Special Issue: Human-automation interaction in the workplace: A broadened scope of paradigms",
+    "title_zh": "虚拟专刊编者按：工作场所中的人机交互：范式范围的拓展",
+    "tldr": "作为工作场所人机自动化交互虚拟专刊导言，概述并拓展相关研究范式，强调自动化系统与人的协作、监督及组织情境，推动多范式整合与工作场景设计。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "人机协作",
+      "工作场所",
+      "组织行为"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2022.107335",
+    "volume": "134",
     "year": 2022
   },
   {
@@ -113433,6 +114139,60 @@
     "year": 2025
   },
   {
+    "abstract": null,
+    "ai_reason": "分析玩家聊天以评估学习体验",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "自然语言处理",
+      "对话分析",
+      "玩家行为分析"
+    ],
+    "authors": [
+      "Mohammad Mahdi Rezapour",
+      "Afsaneh Fatemi",
+      "Mohammad Ali Nematbakhsh"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Mohammad Mahdi Rezapour",
+        "orcid": "https://orcid.org/0000-0002-4233-2412"
+      },
+      {
+        "affiliation": [],
+        "name": "Afsaneh Fatemi",
+        "orcid": "https://orcid.org/0000-0003-1184-5917"
+      },
+      {
+        "affiliation": [],
+        "name": "Mohammad Ali Nematbakhsh",
+        "orcid": null
+      }
+    ],
+    "cited_by": 15,
+    "date": "2024-02",
+    "doi": "10.1016/j.chb.2023.108003",
+    "domain_score": 4.0,
+    "id": 43584,
+    "ingested_at": "2026-12-19T07:16:57.868702",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-20T07:28:11.242131",
+    "title": "Learning experience assessment through players chat content in multiplayer online games",
+    "title_zh": "基于多人在线游戏玩家聊天内容的学习体验评估",
+    "tldr": "面向多人在线游戏，利用玩家聊天内容表征互动与学习过程，评估学习体验并识别影响参与和体验的信号，为游戏内学习支持与体验优化提供依据。",
+    "topic_tags": [
+      "在线社区",
+      "游戏化学习",
+      "学习分析",
+      "用户体验(UX)"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2023.108003",
+    "volume": "151",
+    "year": 2024
+  },
+  {
     "abstract": "ABSTRACT\n                  This study investigates whether generative AI educational content, specifically ChatGPT‐generated financial education materials, can enhance self‐reported financial knowledge and well‐being in the domains of budgeting, debt management, and investing. Using an experimental design, we find that AI‐generated financial educational content increases self‐reported knowledge, but the benefits are unevenly distributed: individuals with higher baseline financial literacy gain more than those with limited prior knowledge. Mediation analyses further show that these perceptual gains do not consistently translate into improvements in financial well‐being, particularly, in the context of debt stress, where worry continues to exert a strong negative influence. Together, the findings underscore both the promise and the limitations of generative AI in financial education, highlighting the need for more inclusive, adaptive, and emotionally supportive interventions.",
     "ai_reason": "实验检验生成式金融教育内容的知识与福祉效应",
     "ai_score": 5.0,
@@ -119871,6 +120631,72 @@
   },
   {
     "abstract": null,
+    "ai_reason": "人类驾驶者实证及自动车隐式通信建模",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "人机交互",
+      "自动驾驶",
+      "认知建模"
+    ],
+    "authors": [
+      "Arkady Zgonnikov",
+      "Niek Beckers",
+      "Ashwin George",
+      "David Abbink",
+      "Catholijn Jonker"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Arkady Zgonnikov",
+        "orcid": "https://orcid.org/0000-0002-6593-6948"
+      },
+      {
+        "affiliation": [],
+        "name": "Niek Beckers",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Ashwin George",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "David Abbink",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Catholijn Jonker",
+        "orcid": null
+      }
+    ],
+    "cited_by": 13,
+    "date": "2024-05",
+    "doi": "10.1016/j.ijhcs.2024.103224",
+    "domain_score": 5.0,
+    "id": 43592,
+    "ingested_at": "2026-12-19T07:16:58.007150",
+    "issue": null,
+    "journal": "IJHCS",
+    "pdf_url": null,
+    "scored_at": "2026-12-20T07:28:10.439731",
+    "title": "Nudging human drivers via implicit communication by automated vehicles: Empirical evidence and computational cognitive modeling",
+    "title_zh": "自动车辆通过隐式通信引导人类驾驶员：实证证据与计算认知建模",
+    "tldr": "聚焦自动驾驶车辆如何通过非显式提示影响驾驶行为，结合实证研究与计算认知建模，考察注意力、信任和决策机制，为隐性沟通及安全交互设计提供依据。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "人机协作",
+      "信任",
+      "自动驾驶"
+    ],
+    "url": "https://doi.org/10.1016/j.ijhcs.2024.103224",
+    "volume": "185",
+    "year": 2024
+  },
+  {
+    "abstract": null,
     "ai_reason": "知识工作者压力/专注度预测，ML为核心方法之一，HCI野外研究",
     "ai_score": 3.0,
     "ai_type_tags": [
@@ -125849,6 +126675,51 @@
     "url": "https://doi.org/10.1016/j.chb.2020.106554",
     "volume": "114",
     "year": 2021
+  },
+  {
+    "abstract": "ABSTRACT\n                  Consumer Socialization Theory (CST) was formulated around parents, peers, schools, and mass media, yet consumers increasingly learn the marketplace through influencers, recommender systems, and conversational assistants. This paper asks whether the agent category still discriminates among such influences and what follows for consumer protection. A theory‐development systematic review using SPAR‐4‐SLR identified 119 eligible empirical studies, which were partitioned by citation lineage rather than reduced by it: 60 studies citing both foundational works were coded from full text, and 59 studies passing every other criterion were coded from abstracts. The literature is highly concentrated. Twenty‐two of fifty‐five fully coded studies share one configuration, only 22 of 60 measure or partly measure the mechanism they invoke, 43 rest on single‐wave self‐report, and one study occupies the algorithmic‐curation position. Relaxing the lineage criterion enlarges the relational region and adds no study occupying that position, while a supplementary search locates 17 studies measuring curation properties outside the tradition's vocabulary. The paper distinguishes the features currently fused within the agent concept, separates two definitional conditions from four dimensions of variation, reconceives agents as positions in a mechanism space, and develops four ideal types and 10 evidence‐classified propositions. Consumer protection is presented as an implication of the synthesized learning evidence rather than as a reviewed outcome.",
+    "ai_reason": "系统综述人机市场消费者学习与保护",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "推荐算法",
+      "对话式 AI",
+      "人机交互",
+      "AI 治理"
+    ],
+    "authors": [
+      "Hediye Aydoğan"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Faculty of Communication, Department of Advertising Akdeniz University  Antalya Türkiye"
+        ],
+        "name": "Hediye Aydoğan",
+        "orcid": "https://orcid.org/0000-0001-9696-8742"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12",
+    "doi": "10.1111/joca.70092",
+    "domain_score": 5.0,
+    "id": 43653,
+    "ingested_at": "2026-12-20T07:27:32.455155",
+    "issue": "4",
+    "journal": "JCA",
+    "pdf_url": null,
+    "scored_at": "2026-12-20T07:28:10.437255",
+    "title": "Reconceptualizing the Socialization Agent: A Mechanism‐Level Framework for Consumer Learning and Protection in Human‐Algorithmic Marketplaces",
+    "title_zh": "重构社会化代理：人类—算法市场中消费者学习与保护的机制层面框架",
+    "tldr": "针对传统消费者社会化理论难以区分网红、推荐系统与对话助手等影响源的问题，系统综述119项研究并按作用机制重构“社会化主体”，形成四种理想类型及消费者保护命题，同时揭示机制测量不足、证据依赖单次自报和研究路径集中。",
+    "topic_tags": [
+      "消费者行为",
+      "推荐系统",
+      "人机交互",
+      "伦理"
+    ],
+    "url": "https://doi.org/10.1111/joca.70092",
+    "volume": "60",
+    "year": 2026
   },
   {
     "abstract": "Voice assistants are adopted widely, but they have proven challenging for advertisers because persuasive communication via this new medium has evoked negative user reactions. As a potential solution, this study examines four information tailoring techniques that may reduce ad reactance by affording more control to users: ad customization, overt ad personalization, voice deletion, and voice recognition. To do so, a 16-condition full-factorial experiment was conducted, using a voice-assistant app developed for this study (N = 405). Ad customization reduced ad reactance via increased sense of control and decreased threat to freedom, but only when accompanied by covert (rather than overt) ad personalization. When voice deletion was offered, the presence (or absence) of both ad customization and voice recognition led to lower ad reactance. On the other hand, when voice deletion was not offered, ad customization tended to decrease ad reactance regardless of the presence of voice recognition. Theoretically, the findings highlight the role of control afforded by customization as a precursor to reactance reduction by alleviating threat to freedom. Practically, the findings inform ways to secure the positive effects of ad customization, by employing more transparent and effective personalization and privacy features.",
@@ -135533,6 +136404,66 @@
     "url": "https://doi.org/10.1093/jcr/ucaf013",
     "volume": "52",
     "year": 2025
+  },
+  {
+    "abstract": null,
+    "ai_reason": "核心是对话式UX与自然语言交互",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "对话式 AI",
+      "自然语言理解",
+      "人机交互"
+    ],
+    "authors": [
+      "Robert J. Moore",
+      "Sungeun An",
+      "Guang-Jie Ren"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Almaden Lab, IBM Research, San Jose, California, USA"
+        ],
+        "name": "Robert J. Moore",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "School of Interactive Computing, Georgia Tech, Atlanta, Georgia, USA"
+        ],
+        "name": "Sungeun An",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Almaden Lab, IBM Research, San Jose, California, USA"
+        ],
+        "name": "Guang-Jie Ren",
+        "orcid": null
+      }
+    ],
+    "cited_by": 26,
+    "date": "2022-06-13",
+    "doi": "10.1080/07370024.2022.2081571",
+    "domain_score": 5.0,
+    "id": 43500,
+    "ingested_at": "2026-12-18T07:37:07.044649",
+    "issue": "3-4",
+    "journal": "HCI",
+    "pdf_url": null,
+    "scored_at": "2026-12-20T07:28:32.688249",
+    "title": "The IBM natural conversation framework: a new paradigm for conversational UX design",
+    "title_zh": "IBM自然对话框架：对话式用户体验设计的新范式",
+    "tldr": "聚焦自然语言交互中的对话式用户体验，IBM自然对话框架试图以统一方法指导对话流程、交互逻辑与体验设计；标题未提供实证结果，具体方法与成效仍需正文验证。",
+    "topic_tags": [
+      "用户体验(UX)",
+      "人机交互(HCI)",
+      "对话式 AI",
+      "自然语言交互"
+    ],
+    "url": "https://doi.org/10.1080/07370024.2022.2081571",
+    "volume": "38",
+    "year": 2022
   },
   {
     "abstract": null,
@@ -150151,6 +151082,65 @@
     "url": "https://doi.org/10.1080/00218499.2025.2496606",
     "volume": "65",
     "year": 2025
+  },
+  {
+    "abstract": null,
+    "ai_reason": "在线购物暗模式及AI支持的用户干预",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "AI 助手",
+      "人机交互"
+    ],
+    "authors": [
+      "Chia-Hsin Lee",
+      "Hsuen-Chi Chiu",
+      "Tzu-Ching Lai",
+      "Chien Wen Yuan"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Chia-Hsin Lee",
+        "orcid": "https://orcid.org/0009-0004-4858-4102"
+      },
+      {
+        "affiliation": [],
+        "name": "Hsuen-Chi Chiu",
+        "orcid": "https://orcid.org/0009-0005-2446-8630"
+      },
+      {
+        "affiliation": [],
+        "name": "Tzu-Ching Lai",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Chien Wen Yuan",
+        "orcid": "https://orcid.org/0000-0003-0807-2714"
+      }
+    ],
+    "cited_by": 2,
+    "date": "2026-01",
+    "doi": "10.1016/j.ijhcs.2025.103697",
+    "domain_score": 4.0,
+    "id": 43641,
+    "ingested_at": "2026-12-20T07:27:32.030171",
+    "issue": null,
+    "journal": "IJHCS",
+    "pdf_url": null,
+    "scored_at": "2026-12-20T07:28:10.438565",
+    "title": "Who has your back? Countering dark patterns in online shopping using interpersonal and AI-delivered support",
+    "title_zh": "谁在背后支持你：利用人际支持与AI支持应对网络购物中的暗黑模式",
+    "tldr": "聚焦在线购物暗黑模式对消费者自主决策的操纵，考察人际支持与AI辅助支持如何帮助用户识别诱导性设计、纠偏选择并改善购物体验，强调两类支持机制的互补作用。",
+    "topic_tags": [
+      "伦理",
+      "消费者行为",
+      "人机交互",
+      "在线社区"
+    ],
+    "url": "https://doi.org/10.1016/j.ijhcs.2025.103697",
+    "volume": "208",
+    "year": 2026
   },
   {
     "abstract": null,
