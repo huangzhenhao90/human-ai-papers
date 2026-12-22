@@ -1,0 +1,58 @@
+{
+  "abstract": "Accurately assessing intrinsic cognitive load in immersive virtual reality (VR) remains challenging. Many studies treat cognitive load as a single construct, limiting the isolation of mental demands arising from task difficulty. This study focuses on intrinsic cognitive load by systematically manipulating task difficulty while minimizing extraneous demands. The framework incorporates three progressively challenging VR tasks targeting attention, memory, and reasoning. This design enables assessment across different cognitive functions rather than relying on a single task. Eye-tracking and task- performance data were collected from 35 participants. Intrinsic Cognitive load was formulated as a binary classification problem, with task performance serving as an objective proxy. Machine-learning classifiers were evaluated using engineered eye-movement features, while deep-learning models learned temporal representations from raw gaze time series. The best-performing machine-learning configuration, a Random Forest classifier combining correlation-based filtering and ANOVA feature selection, achieved 82.29% accuracy, 80.56% macro-F1, and 0.860 ROC-AUC. The best-performing deep-learning model, a Transformer classifier, achieved 84.53% accuracy, 82.34% macro-F1, and 0.8773 ROC-AUC. These findings demonstrate the potential of eye tracking to estimate intrinsic cognitive load across diverse cognitive tasks and provide a foundation for adaptive VR systems. We also provides an open-source experimental framework and dataset to support reproducibility and future research.",
+  "ai_type_tags": [
+    "眼动 AI",
+    "机器学习",
+    "深度学习"
+  ],
+  "arxiv_id": "2612.32665",
+  "authors": [
+    "Tuga Yousif",
+    "Abdullah Bulbul"
+  ],
+  "authors_full": [
+    {
+      "name": "Tuga Yousif"
+    },
+    {
+      "name": "Abdullah Bulbul"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "35人VR眼动实验，机器学习用于分类",
+      "ai_score": 3.0,
+      "domain_score": 5.0,
+      "tldr": "构建三类难度递进的VR任务，以35名参与者的眼动与任务表现估计任务难度带来的内在认知负荷。Transformer取得84.53%准确率和0.8773 ROC-AUC，表明眼动时序可跨注意、记忆与推理任务识别认知负荷，为自适应VR系统提供依据。",
+      "topic_tags": [
+        "人机交互(HCI)",
+        "认知负荷",
+        "眼动追踪",
+        "沉浸式虚拟现实"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-19",
+  "doi": null,
+  "id": "p_o4b036smNaKkScW7",
+  "issue": null,
+  "journal": "arXiv:cs.HC",
+  "pdf_url": "https://arxiv.org/pdf/2612.32665v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 43757,
+      "revision": "8c327350cc488a6e28d01a4d2228ae2bb49ada4e"
+    }
+  ],
+  "title": "Assessing Intrinsic Cognitive Load in Immersive Environments using Eye Movement Dynamics: A Data-Driven Approach with a Novel Dataset",
+  "title_zh": null,
+  "unified_ingested_at": "2026-12-22T08:34:52.591931Z",
+  "url": "https://arxiv.org/abs/2612.32665v1",
+  "volume": null,
+  "year": 2026
+}

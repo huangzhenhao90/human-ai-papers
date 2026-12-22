@@ -1,0 +1,78 @@
+{
+  "abstract": "Despite their strong reasoning capabilities, large language models (LLMs) lack situational awareness in physical environments. Without knowledge of a user's ongoing actions, task progress, or surrounding context, LLMs can only produce generic responses, a crucial limitation for augmented reality (AR) assistance and training applications, where users require timely, contextually grounded guidance during complex, safety-critical tasks. In this work, we investigate what types of contextual information matter most for LLM-generated AR task guidance, through a controlled empirical study of structured multimodal context injection via prompt engineering. Specifically, we compare four model configurations receiving progressively richer contextual signals—ranging from minimal task metadata to temporally aligned hand-action annotations—to examine how each additional signal influences response quality. All models operate under an online information constraint, where responses are generated using only information available at the moment a question is asked, without access to future observations. Using the HoloAssist dataset, we evaluate model responses through a three-pronged assessment framework combining lexical similarity metrics, LLM-as-a-judge evaluation, and human evaluation. Our results show that progressively richer contextual grounding significantly improves response quality, with dynamic contextual signals—particularly current task step and hand-action data—providing the largest gains in situational understanding. Ablation studies further quantify the individual contribution of each contextual signal, revealing the dominant role of fine-grained action cues in enabling accurate and contextually relevant guidance. Additionally, a 71.5% overlap in winner selection between human raters and LLM judge indicates that LLM-based evaluation provides a reliable and scalable proxy for manual assessment. Overall, our findings demonstrate that structured multimodal context injection significantly improves the accuracy, relevance, and consistency of LLM-generated task guidance, providing actionable design insights for building context-aware AR/VR-based assistance and training applications, while highlighting real-time perception, sensing uncertainty, and live user studies as important directions for future work.",
+  "ai_type_tags": [
+    "LLM",
+    "多模态",
+    "提示工程",
+    "人机交互"
+  ],
+  "arxiv_id": null,
+  "authors": [
+    "Mahya Qorbani",
+    "Kamran Paynabar",
+    "Mohsen Moghaddam"
+  ],
+  "authors_full": [
+    {
+      "affiliation": [
+        "Georgia Institute of Technology"
+      ],
+      "name": "Mahya Qorbani",
+      "orcid": "https://orcid.org/0000-0002-5653-8673",
+      "position": "first"
+    },
+    {
+      "affiliation": [
+        "Georgia Institute of Technology"
+      ],
+      "name": "Kamran Paynabar",
+      "orcid": "https://orcid.org/0000-0002-6906-3611",
+      "position": "middle"
+    },
+    {
+      "affiliation": [
+        "Georgia Institute of Technology"
+      ],
+      "name": "Mohsen Moghaddam",
+      "orcid": "https://orcid.org/0000-0002-3201-6010",
+      "position": "last"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "LLM增强现实指导的受控用户实证研究",
+      "ai_score": 5.0,
+      "domain_score": 5.0,
+      "tldr": "LLM在AR任务指导中因缺乏实时情境信息而只能给出泛化建议。控制实验比较四类逐步丰富的上下文，结合词汇指标、LLM评审与人工评估发现，当前任务步骤和手部动作对提升指导质量最关键。",
+      "topic_tags": [
+        "人机交互(HCI)",
+        "增强现实(AR)",
+        "情境感知",
+        "任务指导"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-19",
+  "doi": "10.1145/3875428",
+  "id": "p_BM-bbubXm4Nfc_rZ",
+  "issue": null,
+  "journal": "TiiS",
+  "pdf_url": null,
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 43643,
+      "revision": "8c327350cc488a6e28d01a4d2228ae2bb49ada4e"
+    }
+  ],
+  "title": "What Context Matters for LLM-Based AR Task Guidance? A Controlled Empirical Study",
+  "title_zh": "基于LLM的AR任务指导：何种上下文至关重要？受控实证研究",
+  "unified_ingested_at": "2026-12-22T08:34:52.591931Z",
+  "url": "https://doi.org/10.1145/3875428",
+  "volume": null,
+  "year": 2026
+}

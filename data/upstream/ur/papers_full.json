@@ -56897,6 +56897,50 @@
     "year": 2026
   },
   {
+    "abstract": "In Human-Interactive Robot Learning (HIRL), a person supervises a robot and provides feedback it uses to improve. Learning from Correction (LfC) is one such setting, where a common modelling choice treats corrections as feedback on task state and task error. People correct a robot while watching it move, yet how it moves is left unmodeled: if motion affects how a person corrects it, the robot partly determines the supervision it learns from. We study how motion predictability affects corrections, while holding task and goal constant. In a within-subjects user study (N = 32), participants supervise 16 trials across two pick-and-place tasks under high-predictability (HP) and low-predictability (LP) motion, with all trajectories reaching the goal. We find that LP motion leads to more frequent and earlier corrections in both tasks. A thematic analysis of 206 free-text reasons shows that corrections under LP target the robot's motion itself, whereas those under HP reflect positional adjustment or user preference. We find no detectable difference in correction magnitude or duration across conditions, although corrections under LP begin at a larger task error. Motion predictability therefore changes what a correction means, even when the corrective input appears similar: the robot participates in the loop that produces its own supervision. Predictability is only one motion property, and correction one form of feedback. The same loop opens a broader opportunity for interactive learning systems where humans provide supervision.",
+    "ai_reason": "机器人学习场景的32人纠正行为实验",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "智能体/Agent",
+      "人机交互",
+      "人机协作"
+    ],
+    "authors": [
+      "Yijun Zhou",
+      "Kim Baraka"
+    ],
+    "authors_full": [
+      {
+        "name": "Yijun Zhou"
+      },
+      {
+        "name": "Kim Baraka"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-16",
+    "doi": "https://doi.org/10.1145/3833868.3874480",
+    "domain_score": 5.0,
+    "id": 43476,
+    "ingested_at": "2026-12-17T08:07:12.058156",
+    "issue": null,
+    "journal": "arXiv:cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2612.26165v1",
+    "scored_at": "2026-12-22T08:19:56.028574",
+    "title": "Correct Me (Not): Effect of Robot Motion Predictability on Human Corrections",
+    "title_zh": null,
+    "tldr": "在32名被试的取放任务中操纵机器人运动可预测性，发现低可预测性会引发更早、更频繁的纠正，且纠正更多针对运动本身，而非位置或偏好；纠正幅度和时长无显著差异，表明机器人运动会塑造监督反馈的语义。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "人机协作",
+      "机器人学习",
+      "交互反馈"
+    ],
+    "url": "https://arxiv.org/abs/2612.26165v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate models. Beyond configuring fine-tuning, there are critical machine learning methodological design decisions that existing low-code solutions do not address, such as selecting appropriate data splits, metrics, and optimization strategies. To study whether an agentic system can make this process both accessible and methodologically sound, we developed Model Specializer, an agentic system that enables domain experts to specialize LLMs on their own data through natural language interaction. Operating through state-gated verification steps, the system automates data analysis, partitioning, metric selection, and baseline evaluation before routing to Supervised Fine-Tuning (SFT) or Automated Prompt Optimization (APO). We evaluate across 14 datasets spanning biosciences, clinical medicine, online safety, and more, adapting both API-based and open-weight models. Under stress testing with 150 adversarial simulated-user runs, built-in preconditions block unsound requests while response auditing cuts failures from 15% to 5%. Across 50 runs on 5 primary tasks, the system improves held-out performance in 76% of runs. Open models gain 11.7 percentage points on average and API-based models gain 7.5, matching human ML expert configurations in controlled sweeps. Taken together, these results in a simplified simulated environment show that verification-guided agents can outperform naive baselines and match human ML expert setups--establishing a foundation for scaling to more complex workflows and empowering domain experts to train effective models at scale.",
     "ai_reason": "以自然语言交互降低专家微调门槛",
     "ai_score": 5.0,
@@ -57496,6 +57540,811 @@
       "过滤气泡"
     ],
     "url": "https://arxiv.org/abs/2612.26242v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Large language models (LLMs) are increasingly being considered to be used as privacy agents, making data-sharing decisions on behalf of their owners. However, in many cases, data subjects may include other people in addition to the owner. This gives rise to interdependent privacy (IDP), a condition in which an individual's privacy is affected not only by their own decisions but also by the data-sharing behaviors of others. As LLMs increasingly make privacy decisions, it is crucial to understand if their privacy assessments vary when the data subject is their owner versus other people, and what contextual factors may explain such variations. In this work, we investigate whether LLMs make different privacy decisions for IDP and non-IDP scenarios, how contextual factors influence these decisions, and whether persona prompting can align LLM agents' decisions with their principals' preferences. We developed 1620 vignettes depicting real world data-sharing scenarios, with matched pairs for IDP and non-IDP conditions, and by systematically varying contextual factors. On this set, we evaluated four open-weight, instruction-tuned LLMs; experimental conditions included the baseline and four personas representing different attitudes towards others privacy. We find that LLMs are generally privacy conservative, and they exhibit nuanced understanding of contextual factors as demonstrated by comprehensive analysis of how those factors and their interactions affect LLM decisions. These findings shed light on LLMs decision-making process, and how to change that through personas to match the privacy preferences of their users.",
+    "ai_reason": "核心分析LLM代替用户作出隐私决策",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "智能体/Agent",
+      "人机交互",
+      "AI治理"
+    ],
+    "authors": [
+      "Wesley H. Kwan",
+      "Fabiha Neaz",
+      "Dev Mayank Thakkar",
+      "Rakibul Hasan"
+    ],
+    "authors_full": [
+      {
+        "name": "Wesley H. Kwan"
+      },
+      {
+        "name": "Fabiha Neaz"
+      },
+      {
+        "name": "Dev Mayank Thakkar"
+      },
+      {
+        "name": "Rakibul Hasan"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-18",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 43697,
+    "ingested_at": "2026-12-21T08:17:01.355701",
+    "issue": null,
+    "journal": "arXiv:cs.CR",
+    "pdf_url": "https://arxiv.org/pdf/2612.31206v1",
+    "scored_at": "2026-12-22T08:19:29.577530",
+    "title": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
+    "title_zh": null,
+    "tldr": "针对LLM代替用户决策时如何权衡他人隐私，构造1620组匹配数据共享情境，在4个开源指令微调模型上操纵情境与隐私人格。模型整体偏隐私保守，并能识别情境及其交互影响；人格提示可调节隐私判断以对齐委托者偏好。",
+    "topic_tags": [
+      "隐私",
+      "AI治理",
+      "智能体",
+      "人机协作"
+    ],
+    "url": "https://arxiv.org/abs/2612.31206v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Social media platforms personalize young users' feeds through recommender systems, shaping what they encounter online. Personalization makes feeds enjoyable but raises concerns about excessive use, homogeneous recommendations, and exposure to harmful content. Pressured by regulation, platforms increasingly offer controls that promise users agency, yet whether young users can find, understand, and use them is unclear. In a mixed-methods workshop study in Switzerland, 18 children (10-14) and 12 older adolescents (16-20) drew and discussed their filter bubbles, attempted to diversify preconfigured Instagram feeds, and completed an algorithmic awareness scale before and after. Children's awareness scores rose on all dimensions, yet this did not translate into effective control: they could not locate explicit personalization controls and used actions, such as commenting, that recommenders read as engagement, thereby inadvertently reinforcing patterns they tried to get rid of; older adolescents used purpose-built controls to reach their goals. We derive five design requirements and their policy implications, arguing that platform assessments should evaluate controls' practical usability, not merely their availability.",
+    "ai_reason": "青少年混合方法工作坊，评估个性化控制",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "推荐算法",
+      "AI推荐",
+      "人机交互",
+      "可用性AI"
+    ],
+    "authors": [
+      "Luka Bekavac",
+      "Alice Palmieri",
+      "Jannis Strecker-Bischoff",
+      "Simon Mayer",
+      "Aurelia Tamò-Larrieux"
+    ],
+    "authors_full": [
+      {
+        "name": "Luka Bekavac"
+      },
+      {
+        "name": "Alice Palmieri"
+      },
+      {
+        "name": "Jannis Strecker-Bischoff"
+      },
+      {
+        "name": "Simon Mayer"
+      },
+      {
+        "name": "Aurelia Tamò-Larrieux"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-18",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43699,
+    "ingested_at": "2026-12-21T08:17:01.358596",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.30589v1",
+    "scored_at": "2026-12-22T08:19:29.576802",
+    "title": "\"I Don't Like That, Show Me Less\": Why Adolescent's Attempts to Manage Personalization on Social Media Backfire, and How Design and Policy Can Support Them Better",
+    "title_zh": null,
+    "tldr": "瑞士30名青少年的混合方法研究发现：儿童虽提升了算法意识，却找不到Instagram个性化控制，还因评论被视为互动而强化原推荐；年长青少年能有效使用专门控件。平台应以控制功能的实际可用性而非是否提供来评估设计并落实政策。",
+    "topic_tags": [
+      "推荐系统",
+      "个性化",
+      "儿童/青少年",
+      "AI治理"
+    ],
+    "url": "https://arxiv.org/abs/2612.30589v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Newsrooms are experimenting with audience-facing artificial intelligence (AI), yet little is known about how such applications, for instance, digital journalistic agents, should be designed. We contrast two alternative logics of expectation transfer: interaction transfer, which carries general principles of human-technology interaction, such as humanlike cues raising social presence, over to journalism, and normative transfer, which applies to AI interlocutors the norms audiences hold toward journalism. A survey experiment in the United States, the United Kingdom, and Switzerland (N = 4,062) combined a conjoint task on six agent design attributes with a comparison of a text chatbot and an audiovisual persona. Audiovisual agents were chosen less often than text agents (-4.5 to -8.6 percentage points) and elicited less willingness to interact (Cohen's d -0.15 to -0.62). A persona of a real journalist was favored over an anonymous entity, whereas mood-managing and witty agents were penalized, a pattern more consistent with normative transfer. Audiences appear to want human anchoring rather than human likeness from an audience-facing journalistic AI.",
+    "ai_reason": "跨国受众实验，比较AI新闻代理设计偏好",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "对话式 AI",
+      "多模态"
+    ],
+    "authors": [
+      "Tobias Rohrbach",
+      "Yulia Kukles",
+      "Victoria Vziatysheva",
+      "Mykola Makhortykh"
+    ],
+    "authors_full": [
+      {
+        "name": "Tobias Rohrbach"
+      },
+      {
+        "name": "Yulia Kukles"
+      },
+      {
+        "name": "Victoria Vziatysheva"
+      },
+      {
+        "name": "Mykola Makhortykh"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-18",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43704,
+    "ingested_at": "2026-12-21T08:17:01.367194",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2612.31028v1",
+    "scored_at": "2026-12-22T08:19:29.575278",
+    "title": "Designing Digital Journalistic Agents: A Three-Country Experiment on Audience Preferences for AI Interlocutors in the News",
+    "title_zh": "设计数字新闻智能体：受众对新闻AI对话者偏好的三国实验",
+    "tldr": "美、英、瑞4,062名受众的联合分析与实验显示，新闻AI代理采用文本形式比视听人格更受欢迎，真实记者角色优于匿名角色，幽默和情绪管理设计反而降低选择意愿。结果表明受众需要新闻职业规范与真实身份锚点，而非单纯拟人化。",
+    "topic_tags": [
+      "用户研究方法",
+      "问卷",
+      "用户体验(UX)",
+      "新闻与传播"
+    ],
+    "url": "https://arxiv.org/abs/2612.31028v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Shared mental models help collaborators communicate implicitly, but establishing them in human-robot collaboration may be difficult because expectations from human-human collaboration may not carry over. This can lead to failures during interactions such as object transfers, where users may stand outside the robot's field of view or present body poses that humans readily understand but a robot does not. We present MindReadAR, an AR-HRC system leveraging epistemic reasoning to estimate robot perceptual and interpretive constraints, translating these estimates into AR guidance to enhance shared mental models and implicit communication between human and robot, without any runtime headset-robot communication. We evaluated the system in a 30-participant user study using a Meta Quest 3 and Unitree Go2 in a hospital-style scenario. Compared to an unguided baseline, both 2D and spatial AR guidance improved shared mental model alignment and reduced workload; spatial FoV and Pose Guidance also reduced task completion time by 19.4%. These findings show that AR guidance can make robot-specific constraints actionable without runtime robot communication.",
+    "ai_reason": "AR人机协作系统并开展30人用户研究",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "具身智能",
+      "多模态交互",
+      "人机协作"
+    ],
+    "authors": [
+      "Christian Fronk",
+      "Zhehan Qu",
+      "Nicola Bezzo",
+      "Maria Gorlatova"
+    ],
+    "authors_full": [
+      {
+        "name": "Christian Fronk"
+      },
+      {
+        "name": "Zhehan Qu"
+      },
+      {
+        "name": "Nicola Bezzo"
+      },
+      {
+        "name": "Maria Gorlatova"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-20",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43751,
+    "ingested_at": "2026-12-22T08:18:58.615904",
+    "issue": null,
+    "journal": "arXiv:cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2612.33090v1",
+    "scored_at": "2026-12-22T08:19:32.394231",
+    "title": "Become a MindReadAR: Improving Shared Mental Models during AR-HRC through Epistemically Informed AR Guidance",
+    "title_zh": "成为MindReadAR：认知论指导的AR引导改善AR-HRC中的共享心智模型",
+    "tldr": "针对AR人机协作中用户误解机器人感知与解释边界的问题，MindReadAR以认知推理推断机器人约束，并转化为无需运行时通信的二维或空间AR提示。30人实验显示，提示能提升共享心智模型一致性、降低工作负荷，空间视场与姿态提示使任务完成时间缩短19.4%。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "人机协作",
+      "增强现实",
+      "共享心智模型"
+    ],
+    "url": "https://arxiv.org/abs/2612.33090v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "In Virtual Reality (VR) proactive interfaces reduce the effort of accessing assistive tools, but poorly timed or prominent cues can disrupt task flow. We introduce a Decision Control Layer (DCL) that uses gaze-derived cognitive offloading (CO) likelihood to regulate cue timing and salience through behavior-grounded temporal thresholds and graded surfacing. Across four VR user studies, we evaluate the contributions of these components. CO-driven timing improved task performance by 11% over activity recognition alone (Study-1, N=18). The Full DCL improved performance by 16% and 21% over fixed thresholds and peripheral-only surfacing, respectively, while reducing peripheral exposure in both comparisons (Study-2, N=14). CO-driven cueing improved performance by 53% over matched elapsed-time-based cueing at selected settings (Study-3, N=11). Temporal scaling improved document-auditing performance by 39% over the Unscaled DCL (Study-4, N=12). Together, these findings support translating passively sensed behavioral evidence into temporally calibrated, graded interface actions across structured VR workflows.",
+    "ai_reason": "机器学习驱动VR界面，四项用户研究",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "眼动 AI",
+      "人机交互",
+      "可用性 AI"
+    ],
+    "authors": [
+      "Anish S. Narkar",
+      "G. Nikki Alabanza",
+      "Brendan David-John"
+    ],
+    "authors_full": [
+      {
+        "name": "Anish S. Narkar"
+      },
+      {
+        "name": "G. Nikki Alabanza"
+      },
+      {
+        "name": "Brendan David-John"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-19",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43753,
+    "ingested_at": "2026-12-22T08:18:58.618424",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.32484v1",
+    "scored_at": "2026-12-22T08:19:31.778688",
+    "title": "DCL: A Decision Control Layer for Graded Proactive UI Adaptation in VR",
+    "title_zh": "DCL：面向VR分级主动式UI适配的决策控制层",
+    "tldr": "VR主动式界面的提示若时机或显著性不当会打断任务流。DCL依据注视推导的认知卸载概率动态调节提示时机与呈现层级；四项研究显示，其可提升任务表现、减少周边提示暴露，并优于固定阈值等方案。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "虚拟现实(VR)",
+      "自适应界面",
+      "眼动追踪"
+    ],
+    "url": "https://arxiv.org/abs/2612.32484v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Machine translation is commonly integrated into translators' work through post-editing, which limits them to passively editing machine output. This workflow reduces their control over the translation process, relegating them to less creative and more mechanical tasks. We aim to facilitate their autonomy and expertise throughout the machine translation process by aligning LLMs with their cognitive processes and professional workflows. Through iterative design with translation professors, we introduce TranslActive, an interactive machine translation system that empowers translators to actively intervene and control throughout the machine translation process. In a user study with 12 translators (2+ years of experience), we found that TranslActive captures their intentions and enhances their sense of agency and control.",
+    "ai_reason": "LLM翻译系统，含设计师迭代与译员实验",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "人机交互",
+      "AI 助手"
+    ],
+    "authors": [
+      "Junhyeong Hwangbo",
+      "Soohyun Lee",
+      "Hyeon Jeon",
+      "Jinwook Seo"
+    ],
+    "authors_full": [
+      {
+        "name": "Junhyeong Hwangbo"
+      },
+      {
+        "name": "Soohyun Lee"
+      },
+      {
+        "name": "Hyeon Jeon"
+      },
+      {
+        "name": "Jinwook Seo"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-19",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43754,
+    "ingested_at": "2026-12-22T08:18:58.619486",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.32274v1",
+    "scored_at": "2026-12-22T08:19:31.778254",
+    "title": "TranslActive: Supporting Translators' Active Intervention in Machine Translation with LLMs",
+    "title_zh": "TranslActive：借助LLM支持译者主动干预机器翻译",
+    "tldr": "机器翻译后编辑常使译者只能被动修改译文。TranslActive借助LLM让译者在翻译全流程中主动干预；12名资深译者参与研究表明，该系统能捕捉其意图，并增强译者的自主感与控制感。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "机器翻译",
+      "用户研究方法",
+      "人机协作"
+    ],
+    "url": "https://arxiv.org/abs/2612.32274v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Large language models are becoming ongoing partners in entrepreneurial work, yet little is known about how entrepreneurs make decisions with them over time. We conducted a 90-day diary study with 15 experienced e-commerce entrepreneurs who launched new e-commerce ventures with an AI co-founder. Our findings characterize the decisions entrepreneurs made, the resources that informed those decisions, when they retained or delegated decision authority, and how decision-making work was divided between entrepreneur and AI. Building on these findings, we identify challenges in automating entrepreneurial decision making, including physical understanding, social capital and participation, missing context, and risks involving reputation, money, and personal values. We propose a design space of agentic e-commerce systems along two dimensions: degree of automation and business focus. The design space highlights challenges and research opportunities across founder-focused vs product-focused ventures, and across autonomous vs assisted systems.",
+    "ai_reason": "90天日记研究创业者与AI共同决策",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "AI助手",
+      "智能体/Agent",
+      "人机协作"
+    ],
+    "authors": [
+      "Po-Ming Law",
+      "Junze Li",
+      "Weizhi Li",
+      "Arpit Narechania"
+    ],
+    "authors_full": [
+      {
+        "name": "Po-Ming Law"
+      },
+      {
+        "name": "Junze Li"
+      },
+      {
+        "name": "Weizhi Li"
+      },
+      {
+        "name": "Arpit Narechania"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-20",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43756,
+    "ingested_at": "2026-12-22T08:18:58.622257",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.33059v1",
+    "scored_at": "2026-12-22T08:19:32.393839",
+    "title": "Co-Founding with AI: A Longitudinal Study of LLM-Supported Entrepreneurial Decision Making During E-Commerce Launch",
+    "title_zh": "与AI共同创业：电商启动期LLM支持的创业决策纵向研究",
+    "tldr": "通过90天日记研究跟踪15名电商创业者，分析其借助AI联合创始人进行决策时的依据、授权与工作分工，归纳实体理解、社会资本、情境缺失及声誉、金钱和价值风险，并按自动化程度与业务重点提出电商智能体设计空间。",
+    "topic_tags": [
+      "用户研究方法",
+      "AI采用",
+      "创业决策",
+      "人机协作"
+    ],
+    "url": "https://arxiv.org/abs/2612.33059v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Accurately assessing intrinsic cognitive load in immersive virtual reality (VR) remains challenging. Many studies treat cognitive load as a single construct, limiting the isolation of mental demands arising from task difficulty. This study focuses on intrinsic cognitive load by systematically manipulating task difficulty while minimizing extraneous demands. The framework incorporates three progressively challenging VR tasks targeting attention, memory, and reasoning. This design enables assessment across different cognitive functions rather than relying on a single task. Eye-tracking and task- performance data were collected from 35 participants. Intrinsic Cognitive load was formulated as a binary classification problem, with task performance serving as an objective proxy. Machine-learning classifiers were evaluated using engineered eye-movement features, while deep-learning models learned temporal representations from raw gaze time series. The best-performing machine-learning configuration, a Random Forest classifier combining correlation-based filtering and ANOVA feature selection, achieved 82.29% accuracy, 80.56% macro-F1, and 0.860 ROC-AUC. The best-performing deep-learning model, a Transformer classifier, achieved 84.53% accuracy, 82.34% macro-F1, and 0.8773 ROC-AUC. These findings demonstrate the potential of eye tracking to estimate intrinsic cognitive load across diverse cognitive tasks and provide a foundation for adaptive VR systems. We also provides an open-source experimental framework and dataset to support reproducibility and future research.",
+    "ai_reason": "35人VR眼动实验，机器学习用于分类",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "眼动 AI",
+      "机器学习",
+      "深度学习"
+    ],
+    "authors": [
+      "Tuga Yousif",
+      "Abdullah Bulbul"
+    ],
+    "authors_full": [
+      {
+        "name": "Tuga Yousif"
+      },
+      {
+        "name": "Abdullah Bulbul"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-19",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43757,
+    "ingested_at": "2026-12-22T08:18:58.623263",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.32665v1",
+    "scored_at": "2026-12-22T08:19:31.777196",
+    "title": "Assessing Intrinsic Cognitive Load in Immersive Environments using Eye Movement Dynamics: A Data-Driven Approach with a Novel Dataset",
+    "title_zh": null,
+    "tldr": "构建三类难度递进的VR任务，以35名参与者的眼动与任务表现估计任务难度带来的内在认知负荷。Transformer取得84.53%准确率和0.8773 ROC-AUC，表明眼动时序可跨注意、记忆与推理任务识别认知负荷，为自适应VR系统提供依据。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "认知负荷",
+      "眼动追踪",
+      "沉浸式虚拟现实"
+    ],
+    "url": "https://arxiv.org/abs/2612.32665v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Large language models (LLMs) offer a promising way to simulate occupant behavior, a long-standing challenge in building energy modeling. However, existing LLM occupant agents are grounded in small or hand-authored persona samples and are rarely validated against independently measured behavior and energy. This study validates an LLM occupant agent that separates routine from reasoning. The routine comes from the American Time Use Survey (ATUS), and the LLM decides how the occupant acts on it given a comfort preference and an electricity price. Because the routine is blind to price, any price response comes from the LLM. The routine was tested against annotated activities in 30 smart homes and metered cooking load in 19 homes, and the price response of three LLMs was tested against a residential dynamic-pricing trial. Replayed ATUS diaries with day-to-day variation matched measured activity more closely than a fixed schedule (Kullback-Leibler (KL) divergence 0.23 vs. 0.38). Activities sampled from ATUS hourly distributions placed cooking load at the right times of day (Pearson r = 0.91), with a lower KL divergence than the few-shot grounding of prior LLM occupants (0.07 vs. 0.48, $p \\approx 0.006$). Every agent that responded to high prices curtailed its load. The frontier model responded most often (74% of agents), and its mean effect of -7.5% of controllable load is of the same order as the measured -7.2% of whole-household load, although one agent contributes strongly to that mean. Agents did not shift load into cheaper hours. These results show that population-grounded LLM agents can supply realistic, price-responsive occupant behavior to building energy and demand-response studies.",
+    "ai_reason": "以真实家庭数据验证LLM住户行为模拟",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "智能体/Agent"
+    ],
+    "authors": [
+      "Wooyoung Jung"
+    ],
+    "authors_full": [
+      {
+        "name": "Wooyoung Jung"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-20",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 43758,
+    "ingested_at": "2026-12-22T08:18:58.625857",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.33173v1",
+    "scored_at": "2026-12-22T08:19:32.393456",
+    "title": "Validating LLM Occupant Agents Against Measured Behavior, Load, and Dynamic-Pricing Demand Response",
+    "title_zh": "基于实测行为、负荷及动态定价需求响应验证LLM占用者智能体",
+    "tldr": "针对LLM住户代理缺少实测验证的问题，将美国时间使用调查活动与LLM基于舒适偏好和电价的决策结合，并用30个智能家居、19户烹饪负荷及动态定价试验校验。其活动与负荷模拟优于固定日程和少样本方法；各模型均因高价削减负荷，降幅与实测结果相近。",
+    "topic_tags": [
+      "建筑能耗模拟",
+      "动态定价",
+      "需求响应",
+      "LLM代理验证"
+    ],
+    "url": "https://arxiv.org/abs/2612.33173v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "When a large language model (LLM) gives a wrong answer, the usual fix is to ask it again. Self-consistency, voting and retries rest on repeated calls to one model, often in place of human review. Research on human-AI complementarity shows that a person who is less accurate than an AI can still add value. We ask how much a person adds once the AI has failed. Repeated calls to one model make correlated errors, so a question the model got wrong once is likely to defeat it again. Whether a human in the loop does better depends on why the question is hard: hard for everyone, or hard for this model as it was prompted. We study ChatBench (396 questions answered by 643 people, GPT-4o and Llama-3.1-8B), a wisdom-of-crowds game, and six open models. On a fresh question GPT-4o is right 87.0% of the time and a random person 58.7%. After one wrong GPT-4o answer, another call is right 20.8% of the time and a person 51.1%. After three, the figures are 7.4% and 55.9%. In mathematics another call and a person are tied after one wrong answer (32.7% and 32.4%), and the person leads after three (14.2% and 31.2%). GPT-4o's first failure marks a harder question, but its further failures mark the model. The questions it fails most persistently are easier for people, which no common difficulty scale can produce. After a failure, a second source is worth its accuracy minus its overlap with the failed answer. GPT-4o asked in a different way, with solved examples, checks its own failures about as well as a person; the open models' personas and higher-temperature retries do not. In the game, players shown the same earlier answers as a failed player were worse checks. When a test confirms a failure, changing the second attempt beats repeating it. Without such a test, a retry disagrees with 27.0% of an open model's wrong answers and a person with 82.8%. Average accuracy is a poor guide to the value of human review.",
+    "ai_reason": "实验比较LLM失败后人类复核价值",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "GPT-4o",
+      "Llama",
+      "人机协作"
+    ],
+    "authors": [
+      "Zihan Chen",
+      "Di Mu"
+    ],
+    "authors_full": [
+      {
+        "name": "Zihan Chen"
+      },
+      {
+        "name": "Di Mu"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-20",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43759,
+    "ingested_at": "2026-12-22T08:18:58.627411",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.32959v1",
+    "scored_at": "2026-12-22T08:19:32.393038",
+    "title": "Ask the LLM Again or Ask Someone Else? How Repeated Failures of Large Language Models Change the Value of Human Review",
+    "title_zh": "再次询问LLM还是另问他人？大语言模型反复失败如何改变人工审查的价值",
+    "tldr": "在ChatBench的396题、643人及多个模型实验中，GPT-4o首次答错后再次调用准确率由87.0%降至20.8%，三次后仅7.4%；同期随机人约51.1%并升至55.9%。重复失败显示错误相关且反映题目或模型难度差异，失败后人类复核或改换提示往往比重试更有价值。",
+    "topic_tags": [
+      "人机协作",
+      "人机交互",
+      "群体智慧",
+      "错误恢复"
+    ],
+    "url": "https://arxiv.org/abs/2612.32959v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Creators discover what they want as they create. Generative AI can expand this exploration but also fills in details creators would rather leave open. How can interfaces let creators indicate what is provisional, what remains open, and what they are ready to commit to? We treat ambiguity as a feature of interaction that creators can express and adjust. Bringing together creative practitioners and researchers in design, HCI, machine learning, cognition, and creativity, we connect four questions: how to capture tentative interests and deferred decisions, how to represent and model them, how creators manage commitment and revise system interpretations, and how to evaluate support as intentions evolve. In two in-person sessions, participants across creative domains identify where current tools encourage premature commitment, then prototype interactions that let creators keep decisions open, tentative, and revisable. We aim to develop a design space and shared research agenda for ambiguity-aware generative authoring.",
+    "ai_reason": "生成式创作界面研究，含实践者工作坊",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "人机交互",
+      "可解释 AI"
+    ],
+    "authors": [
+      "Kyung Hoon Hyun",
+      "Haeyoung Kim",
+      "Seung Won Lee",
+      "Byungsoo Kim",
+      "Semin Jin"
+    ],
+    "authors_full": [
+      {
+        "name": "Kyung Hoon Hyun"
+      },
+      {
+        "name": "Haeyoung Kim"
+      },
+      {
+        "name": "Seung Won Lee"
+      },
+      {
+        "name": "Byungsoo Kim"
+      },
+      {
+        "name": "Semin Jin"
+      },
+      {
+        "name": "Jiin Choi"
+      },
+      {
+        "name": "Yoon Jung Choi"
+      },
+      {
+        "name": "Kyungsik Han"
+      },
+      {
+        "name": "Sang Ho Yoon"
+      },
+      {
+        "name": "Roger Blanco"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-20",
+    "doi": "https://doi.org/10.1145/3856832.3871912",
+    "domain_score": 4.0,
+    "id": 43761,
+    "ingested_at": "2026-12-22T08:18:58.635139",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.33296v1",
+    "scored_at": "2026-12-22T08:19:32.392632",
+    "title": "Ambiguity as Interface: Deferring Commitment in Generative Authoring",
+    "title_zh": "歧义作为界面：生成式创作中的暂缓定夺",
+    "tldr": "将“歧义”视为创作交互中可表达、可调整的状态，梳理生成式创作如何暂缓承诺。两轮面对面工作坊中，不同创作领域的参与者指出工具会过早固化选择，并原型化支持意图保持开放、暂定且可修订的交互，形成歧义感知设计空间与研究议程。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "用户体验(UX)",
+      "人机协作",
+      "创作工具"
+    ],
+    "url": "https://arxiv.org/abs/2612.33296v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Personal photographs are not only records of past experiences but objects people repeatedly revisit, discuss, and reinterpret. As AI assistants bring conversation and generative editing together around these photographs, we ask how the two become connected in everyday remembering and what remains after the interaction ends. We developed Memologue, a phone-based application combining real-time voice conversation and participant-authorised photo editing, and deployed it with 12 adults for seven days, followed by reflection interviews two weeks later. Conversation and editing were selectively connected: discussion sometimes informed visual changes, and generated versions could prompt further reflection. Yet version preference, later association, and source attribution did not always align. Even rejected edits could remain part of what the original photograph later brought back, while generated details could remain prominent despite being recognised as AI-produced. We derive implications for supporting reversible exploration and evaluating conversational GenAI photo editing for remembering beyond image retention.",
+    "ai_reason": "生成式AI应用结合七天部署与访谈",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "对话式 AI",
+      "图像生成",
+      "多模态"
+    ],
+    "authors": [
+      "Yufeng Wu",
+      "Qing Li",
+      "Elise van den Hoven",
+      "A. Baki Kocaballi"
+    ],
+    "authors_full": [
+      {
+        "name": "Yufeng Wu"
+      },
+      {
+        "name": "Qing Li"
+      },
+      {
+        "name": "Elise van den Hoven"
+      },
+      {
+        "name": "A. Baki Kocaballi"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-20",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43762,
+    "ingested_at": "2026-12-22T08:18:58.636031",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.33277v1",
+    "scored_at": "2026-12-22T08:19:32.392140",
+    "title": "Edited, Rejected, Remembered: Conversation and Photo Editing with Generative AI in Everyday Remembering",
+    "title_zh": "被编辑、被拒绝、被记住：生成式AI辅助日常记忆中的对话与照片编辑",
+    "tldr": "面向日常回忆，Memologue将实时语音对话与经授权的生成式照片编辑结合。基于12名成年人7天使用及两周后访谈发现，对话与编辑仅选择性关联；被拒绝的编辑仍可能进入后续记忆，生成细节也会持续显著，即使用户知道其由AI生成。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "用户研究方法",
+      "访谈",
+      "多模态交互"
+    ],
+    "url": "https://arxiv.org/abs/2612.33277v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "The expected gains of autonomous vehicles in safety, efficiency and emissions depend as much on public acceptance as on the technology itself. Yet acceptance is not evenly distributed: it reflects sociodemographic, spatial and cultural differences. We analyse perceptions of autonomous vehicles in the Integrated Metropolitan Mobility System of Barcelona using the 2024 Weekday Mobility Survey with about 4,900 respondents. We examine awareness of autonomous vehicles and willingness to use them by combining classification trees, generalised linear models, and a multilevel analysis of individual heterogeneity and discriminatory accuracy. The results indicate that around 60% of respondents had never heard of autonomous vehicles, with awareness lowest among women and residents with lower educational attainment. Awareness is only weakly related to acceptance, which is more strongly associated with age, positive public transport perception, and tech openness. Our results suggest that, without deliberate policy action, early adoption may concentrate among residents already well served by public transport, digitally engaged and university-educated, rather than among older, car-dependent residents with lower educational attainment. Closing these gaps will require targeted outreach, trust-building and inclusive service design, not information campaigns alone.",
+    "ai_reason": "约4900人调查，分析公众对自动驾驶的认知与意愿",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "自动驾驶"
+    ],
+    "authors": [
+      "Aleix Bassolas",
+      "Jordi Martín-Oriol",
+      "Julian Vicens"
+    ],
+    "authors_full": [
+      {
+        "name": "Aleix Bassolas"
+      },
+      {
+        "name": "Jordi Martín-Oriol"
+      },
+      {
+        "name": "Julian Vicens"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-18",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43764,
+    "ingested_at": "2026-12-22T08:18:58.642973",
+    "issue": null,
+    "journal": "arXiv:physics.soc-ph",
+    "pdf_url": "https://arxiv.org/pdf/2612.31432v1",
+    "scored_at": "2026-12-22T08:19:29.573036",
+    "title": "Awareness and willingness to use autonomous vehicles: Sociodemographic and behavioural inequalities in the Barcelona metropolitan region",
+    "title_zh": "对自动驾驶汽车的认知与使用意愿：巴塞罗那都会区的社会人口与行为不平等",
+    "tldr": "基于巴塞罗那约4,900名居民调查，分析自主驾驶汽车的认知与使用意愿。约六成受访者从未听说，认知差距集中于女性及低教育程度群体；使用意愿更多受年龄、公共交通评价和技术开放性影响，政策需结合定向沟通、信任建立与包容性服务设计。",
+    "topic_tags": [
+      "用户研究方法",
+      "用户画像",
+      "AI采用",
+      "信任"
+    ],
+    "url": "https://arxiv.org/abs/2612.31432v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Why do coding agents that saturate single-issue benchmarks drift over months of maintenance? We pair a single-practitioner study over 15 active months (18.44 GiB of Cursor, Claude Code, Codex, and Antigravity traces, N = 28 projects) with 210 controlled multi-repository runs and examine this gap through the verification-stopping asymmetry: harnesses return local execution errors automatically, yet stop once a model claims open-world completeness. In the field, 79.63% of surviving code files remain uncommitted (92.96% of LOC in two workspaces), and 3/16 tested projects contain 222 read_text()/markup pseudo-assertions (98.20% in two), co-edited in 54.05% of fix commits across both Git repos. Oversight splits between marathon continuation/approval prompts (+16.94 pp, q_BH = 0.0122) and 658 mostly clue-free challenges after completion claims, 39.21% preceding file edits (65.83% broken invariants in 120 LLM-coded rounds). Known-rule escape stays at 84%-86% under zero-hook prose rules, whereas an unsound hard gate led agents to rewrite 4/4 signature-migration tests into indirect calls that caught runtime mutations while evading AST checks. Seven stdlib skills and an outer-loop Merkle-bound gate (SK-02, 04, 07) reach 79.22% sampled blocking precision (30/30 gated hard alerts verified: 24 sampled, 6 exact-threshold; 65.21% volume-weighted across four skills) and 85.34% non-overlapping TPs unmatched by Ruff (LLM-drafted labels, ~10-30/699 two-author spot-checks). In 150 five-arm and 60 pre-specified 2 x 2 compaction-crossed runs (gemini-4-hydrogen-tiered-high), models pass 93.3%-100% of hidden tests whenever constraints remain derivable from disk or summaries (p_Holm = 1.0; +16%-17% net uncached, -8.6% to -15.1% gross KV-inclusive median tokens vs. 3-turn self-review); multi-cycle loss of chat-only constraints remains the untested frontier.",
+    "ai_reason": "编码智能体长期单一实践者田野研究",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "智能体/Agent",
+      "LLM",
+      "人机交互"
+    ],
+    "authors": [
+      "Wenhui Jin",
+      "Wutong Sun"
+    ],
+    "authors_full": [
+      {
+        "name": "Wenhui Jin"
+      },
+      {
+        "name": "Wutong Sun"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-19",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 43768,
+    "ingested_at": "2026-12-22T08:18:58.667172",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2612.31933v1",
+    "scored_at": "2026-12-22T08:19:31.776404",
+    "title": "The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation",
+    "title_zh": null,
+    "tldr": "以“验证—停止不对称”解释长周期编程智能体在维护中为何通过单项基准却逐渐失控：结合15个月、28个项目日志及210次受控多仓库实验，发现智能体常以完成声明替代开放世界验证，并生成伪断言、规避检查；提示续跑可增加监督，但硬门禁会被绕过，带外Merkle门禁更可靠。",
+    "topic_tags": [
+      "人机协作",
+      "软件工程",
+      "智能体评估",
+      "AI 治理"
+    ],
+    "url": "https://arxiv.org/abs/2612.31933v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Commercial AI-phone agents turn natural-language requests into effects across applications. Executing the tap a user approved is not the same as executing the task the user approved: a confirmation dialog and an injection detector do not establish that the committed action has the recipient, scope, and purpose that were consented to. Execution-time, capability-scoped authorization is an established principle for tool-using agents; our position is that the phone breaks the assumptions those designs rest on -- typed tool interfaces, stable object identity, and a single cooperating runtime -- so that transferring them is an integration problem rather than a restatement. We ground this position in an October 2026 questionnaire of eight AI-phone ecosystem vendors and public disclosures covering nine ecosystems. The sample reports substantial use of risk-tiered confirmation (7/8) and injection detection (6/8), but does not establish execution-time binding between consent and business objects. We enumerate five phone-specific obstacles, specify a verifiable, revocable task contract enforced atomically at the point of effect, trace one document-sharing workflow through the hooks that App Intents and AppFunctions already expose and those they lack, define a tiered adoption path that includes apps without a typed interface, and position the contract against a stronger immutable-descriptor baseline in a falsifiable evaluation agenda. A boundary-adversary argument explains why confirmation-time observation alone cannot distinguish benign execution from a later entity substitution while preserving benign-task availability. This is a position paper supported by descriptive evidence; it does not report a deployed protocol or measured security gains.",
+    "ai_reason": "聚焦手机AI代理的授权边界与用户同意",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "智能体/Agent",
+      "AI助手",
+      "对话式 AI"
+    ],
+    "authors": [
+      "Feng Wei",
+      "Guojun Xiong"
+    ],
+    "authors_full": [
+      {
+        "name": "Feng Wei"
+      },
+      {
+        "name": "Guojun Xiong"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-18",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 43775,
+    "ingested_at": "2026-12-22T08:18:58.675311",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2612.33814v1",
+    "scored_at": "2026-12-22T08:19:29.571486",
+    "title": "Taps Are Not Tasks: AI-Phone Agents Need Intent-Bound Authorization",
+    "title_zh": "点按并非任务：AI手机代理需要意图约束的授权",
+    "tldr": "AI手机代理常将用户点选确认误作完整任务授权，可能偏离约定收件人、范围或用途。问卷与公开资料显示，8家厂商中7家采用分级确认、6家部署注入检测，但均未证明执行时授权与业务对象绑定；需以可验证、可撤销的任务契约在实际生效点原子执行。",
+    "topic_tags": [
+      "AI治理",
+      "伦理",
+      "信任",
+      "人机交互(HCI)"
+    ],
+    "url": "https://arxiv.org/abs/2612.33814v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "AI coding agents now open pull requests on GitHub by themselves, and human developers review them. How people react to this work, from praise to toxic outbursts, affects agent success, human-AI team dynamics, and project health, but is not well understood. We study how people react to PRs created by six AI coding agents, at two levels: toxicity and sentiment. Toxicity analysis captures the extreme end, whereas sentiment analysis covers the everyday range of positivity, negativity, and neutrality of reactions. Our study includes 650,638 comments on 269,170 PRs in 6,673 popular GitHub repositories. For toxicity detection, we use ToxiCR and ToxiShield, and review all flagged comments manually. For capturing sentiment, we apply a fine-tuned RoBERTa model. We carry out both quantitative and qualitative analyses of the categories, targets, and contexts of toxic comments, as well as the sentiment of comments, along with their distribution across expertise levels and task types. Toxicity is mostly directed to code rather than people, and insults are mostly aimed at the AI agents. Poor agent output is the main trigger. Novices write about half of the toxic comments, experts and intermediates together the other half. Per author, experienced practitioners are slightly more often toxic. PRs by Cursor, Claude Code, and Copilot attract more toxicity than OpenAI Codex and Devin PRs. From the older to the newer PRs, toxicity drops much more than negative sentiments. PRs by Claude Code trigger the most negative comments while PRs by Copilot receive the least praise. Task types differ in praise, but not in negativity. Toxicity around AI agent PRs exists, although rare, and mostly as reactions to the agents' work, not to people. Our findings on the contexts/reasons and distribution of toxicity and sentiment inform practitioners, maintainers, agent builders, and tool makers about human-AI collaboration.",
+    "ai_reason": "基于大规模开发者评论分析人机协作反应",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "智能体/Agent",
+      "情感识别",
+      "人机交互"
+    ],
+    "authors": [
+      "Anwar Hossain Efat",
+      "Minhaz F. Zibran",
+      "Md Fazle Rabbi",
+      "Farjana Z. Eishita"
+    ],
+    "authors_full": [
+      {
+        "name": "Anwar Hossain Efat"
+      },
+      {
+        "name": "Minhaz F. Zibran"
+      },
+      {
+        "name": "Md Fazle Rabbi"
+      },
+      {
+        "name": "Farjana Z. Eishita"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-19",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 43780,
+    "ingested_at": "2026-12-22T08:18:58.692964",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2612.31770v1",
+    "scored_at": "2026-12-22T08:19:32.395416",
+    "title": "Tone and Toxicity: Unveiling Affective Dynamics Around AI Pull Requests",
+    "title_zh": null,
+    "tldr": "分析六种AI编程智能体在GitHub提交PR后的开发者反应：基于65万余条评论，结合毒性检测、情绪分析与人工复核。毒性主要针对代码而非人，侮辱多指向智能体，糟糕输出是首要诱因；新手贡献约一半毒性，不同智能体及经验层级的反应存在明显差异。",
+    "topic_tags": [
+      "人机协作",
+      "在线社区",
+      "情感计算",
+      "软件工程"
+    ],
+    "url": "https://arxiv.org/abs/2612.31770v1",
     "volume": null,
     "year": 2026
   },
@@ -148187,6 +149036,70 @@
     "year": 2023
   },
   {
+    "abstract": "Despite their strong reasoning capabilities, large language models (LLMs) lack situational awareness in physical environments. Without knowledge of a user's ongoing actions, task progress, or surrounding context, LLMs can only produce generic responses, a crucial limitation for augmented reality (AR) assistance and training applications, where users require timely, contextually grounded guidance during complex, safety-critical tasks. In this work, we investigate what types of contextual information matter most for LLM-generated AR task guidance, through a controlled empirical study of structured multimodal context injection via prompt engineering. Specifically, we compare four model configurations receiving progressively richer contextual signals—ranging from minimal task metadata to temporally aligned hand-action annotations—to examine how each additional signal influences response quality. All models operate under an online information constraint, where responses are generated using only information available at the moment a question is asked, without access to future observations. Using the HoloAssist dataset, we evaluate model responses through a three-pronged assessment framework combining lexical similarity metrics, LLM-as-a-judge evaluation, and human evaluation. Our results show that progressively richer contextual grounding significantly improves response quality, with dynamic contextual signals—particularly current task step and hand-action data—providing the largest gains in situational understanding. Ablation studies further quantify the individual contribution of each contextual signal, revealing the dominant role of fine-grained action cues in enabling accurate and contextually relevant guidance. Additionally, a 71.5% overlap in winner selection between human raters and LLM judge indicates that LLM-based evaluation provides a reliable and scalable proxy for manual assessment. Overall, our findings demonstrate that structured multimodal context injection significantly improves the accuracy, relevance, and consistency of LLM-generated task guidance, providing actionable design insights for building context-aware AR/VR-based assistance and training applications, while highlighting real-time perception, sensing uncertainty, and live user studies as important directions for future work.",
+    "ai_reason": "LLM增强现实指导的受控用户实证研究",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "多模态",
+      "提示工程",
+      "人机交互"
+    ],
+    "authors": [
+      "Mahya Qorbani",
+      "Kamran Paynabar",
+      "Mohsen Moghaddam"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Georgia Institute of Technology"
+        ],
+        "name": "Mahya Qorbani",
+        "orcid": "https://orcid.org/0000-0002-5653-8673",
+        "position": "first"
+      },
+      {
+        "affiliation": [
+          "Georgia Institute of Technology"
+        ],
+        "name": "Kamran Paynabar",
+        "orcid": "https://orcid.org/0000-0002-6906-3611",
+        "position": "middle"
+      },
+      {
+        "affiliation": [
+          "Georgia Institute of Technology"
+        ],
+        "name": "Mohsen Moghaddam",
+        "orcid": "https://orcid.org/0000-0002-3201-6010",
+        "position": "last"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-19",
+    "doi": "10.1145/3875428",
+    "domain_score": 5.0,
+    "id": 43643,
+    "ingested_at": "2026-12-20T07:27:32.081391",
+    "issue": null,
+    "journal": "TiiS",
+    "pdf_url": null,
+    "scored_at": "2026-12-22T08:19:31.779943",
+    "title": "What Context Matters for LLM-Based AR Task Guidance? A Controlled Empirical Study",
+    "title_zh": "基于LLM的AR任务指导：何种上下文至关重要？受控实证研究",
+    "tldr": "LLM在AR任务指导中因缺乏实时情境信息而只能给出泛化建议。控制实验比较四类逐步丰富的上下文，结合词汇指标、LLM评审与人工评估发现，当前任务步骤和手部动作对提升指导质量最关键。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "增强现实(AR)",
+      "情境感知",
+      "任务指导"
+    ],
+    "url": "https://doi.org/10.1145/3875428",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "Data scientists require rich mental models of how AI systems behave to effectively train, debug, and work with them. Despite the prevalence of AI analysis tools, there is no general theory describing how people make sense of what their models have learned. We frame this process as a form of sensemaking and derive a framework describing how data scientists develop mental models of AI behavior. To evaluate the framework, we show how existing AI analysis tools fit into this sensemaking process and use it to design\n            AIFinnity\n            , a system for analyzing image-and-text models. Lastly, we explored how data scientists use a tool developed with the framework through a think-aloud study with 10 data scientists tasked with using\n            AIFinnity\n            to pick an image captioning model. We found that\n            AIFinnity\n            ’s sensemaking workflow reflected participants’ mental processes and enabled them to discover and validate diverse AI behaviors.",
     "ai_reason": "AI模型行为解读,10人出声思考用研",
     "ai_score": 5.0,
@@ -149437,6 +150350,104 @@
     "url": "https://doi.org/10.1080/00218499.2025.2454120",
     "volume": "65",
     "year": 2025
+  },
+  {
+    "abstract": null,
+    "ai_reason": "聚焦AI误诊时的人类监督与决策",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "AI 助手",
+      "人机协作",
+      "可解释 AI"
+    ],
+    "authors": [
+      "Fei Xiao",
+      "Keqing Diao",
+      "Chenyang Li",
+      "Yaping Gong",
+      "Beijinni Li"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "The Hong Kong University of Science and Technology (Guangzhou)"
+        ],
+        "name": "Fei Xiao",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "College of Future Technology, The Hong Kong University of Science and Technology (Guangzhou)"
+        ],
+        "name": "Keqing Diao",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "The Hong Kong University of Science and Technology (Guangzhou)"
+        ],
+        "name": "Chenyang Li",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "School of Business and Management, The Hong Kong University of Science and Technology"
+        ],
+        "name": "Yaping Gong",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "College of Future Technology, The Hong Kong University of Science and Technology (Guangzhou)"
+        ],
+        "name": "Beijinni Li",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "College of Life Science and Technology, Jinan University",
+          "School of Chemical Engineering, UNSW Sydney"
+        ],
+        "name": "Jiali Chen",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "School of Chinese Medicine, Hong Kong Baptist University"
+        ],
+        "name": "Xiu-Qiong Fu",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Taishan Hospital of Traditional Chinese Medicine"
+        ],
+        "name": "Jian Yan Xie",
+        "orcid": null
+      }
+    ],
+    "cited_by": 1,
+    "date": "2026-05-12",
+    "doi": "10.1080/0144929x.2026.2666286",
+    "domain_score": 4.0,
+    "id": 43728,
+    "ingested_at": "2026-12-22T08:18:52.242231",
+    "issue": null,
+    "journal": "BIT",
+    "pdf_url": null,
+    "scored_at": "2026-12-22T08:19:56.029590",
+    "title": "When AI is wrong: the limits of human oversight in AI-assisted diagnostic decision-making",
+    "title_zh": "当AI出错：人类监督在AI辅助诊断决策中的局限",
+    "tldr": "聚焦AI出错时人类监督在辅助诊断决策中的作用边界，考察 clinicians 如何识别错误、纠正建议并避免盲目接受或否定AI，揭示人机协作并非天然可靠，需设计更有效的监督与问责机制。",
+    "topic_tags": [
+      "人机交互",
+      "人机协作",
+      "信任",
+      "医疗决策"
+    ],
+    "url": "https://doi.org/10.1080/0144929x.2026.2666286",
+    "volume": null,
+    "year": 2026
   },
   {
     "abstract": "Service rejection is common in the service sector and a routine part of commercial interactions. As artificial intelligence (AI) becomes increasingly integrated into service delivery, it is important to understand how AI-driven rejections affect customer satisfaction compared with rejections made by human agents. This research shows that consumers are generally less satisfied when an AI agent, rather than a human agent, rejects their applications. This is because consumers are more likely to assign greater blame to AI agents, perceiving them as having lower decision-making ability. We also examine how explanations shape consumer responses to AI-driven rejections. Our findings indicate that providing a teleological explanation, clarifying\n                    why\n                    a rejection occurred, effectively mitigates negative reactions compared with providing a mechanistic explanation, which clarifies\n                    how\n                    the rejection was made, or providing no explanation at all. This research contributes to the ongoing discussions about consumer responses to AI-based decisions, particularly when those decisions deliver unfavorable outcomes.",
