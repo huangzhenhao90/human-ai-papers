@@ -58349,6 +58349,216 @@
     "year": 2026
   },
   {
+    "abstract": "Large language models (LLMs) have been proposed as synthetic survey respondents (silicon sampling). However, their responses shift toward socially desirable answers and show reduced diversity. It is unclear whether prompt-based mitigation of social desirability bias works across models and languages, and whether it restores response diversity. In an anonymous survey, 246 Japanese university students selected the three most important factors that make a woman attractive to the opposite sex from 16 options. Three LLMs (Claude Opus 5.5, GPT-5.6 Sol, and Gemini 3.1 Pro Preview) answered the same question as 1,000 virtual respondents under five prompt conditions. The persona, prompt language (Japanese or English), and option order were manipulated (39,000 responses). Divergence from the human distribution was quantified by the Jensen-Shannon divergence, and response diversity by the number of distinct combinations. \"Face\" was selected by 72.0% of the human respondents, but by 2.9% and 6.8% of the Claude Opus 5.5 and GPT-5.6 Sol responses at baseline with the Japanese prompts, compared with 59.6% for Gemini 3.1 Pro Preview. This model also avoided \"face\" without a persona (2.7%) and with the English prompts (26.5%), and selected it for 97.8% of the personas of men but 22.1% of those of women (human men and women: 74.2% and 71.3%). The third-person reformulation reduced the divergence in five of six model-language combinations, whereas the preamble was effective mainly in Japanese. However, the number of distinct combinations did not exceed 25 in any condition (humans, 107). The avoidance of an appearance-related response depended on the model, persona, and prompt language. Prompt-based mitigation moved the center of the response distribution but did not widen it. The validity of silicon sampling should be examined for both the central tendency and the diversity of responses.",
+    "ai_reason": "真人问卷对照LLM合成受访者偏差与多样性",
+    "ai_score": 5.0,
+    "ai_type_tags": [],
+    "authors": [
+      "Shogo Arisawa",
+      "Satoshi Tanaka"
+    ],
+    "authors_full": [
+      {
+        "name": "Shogo Arisawa"
+      },
+      {
+        "name": "Satoshi Tanaka"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-22",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43862,
+    "ingested_at": "2026-12-23T08:20:04.507479",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.36546v1",
+    "scored_at": "2026-12-23T08:20:40.357604",
+    "title": "Avoidance of appearance-related responses and reduced response diversity in silicon sampling: A comparison of three large language models with Japanese university students",
+    "title_zh": "硅基采样对外貌相关回应的回避及回应多样性降低：三种LLM与日本大学生的比较",
+    "tldr": null,
+    "topic_tags": [],
+    "url": "https://arxiv.org/abs/2612.36546v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Tool-calling benchmarks evaluate agents with LLM simulators that homogenize user behavior into uniformly cooperative dialogues and judge mainly by final outcomes. In practice, real users raise concerns, withhold approval, revise constraints, and request verification during dialogue. Agents degrade sharply under these shifts, so homogenized simulators mask real failures. Prior non-collaborative benchmarks test only fixed traits such as impatience rather than modeling how users react across turns. Meanwhile, final outcomes alone miss intermediate failures that degrade interaction quality. Grounded in real human-agent conversations, we formalize a six-dimensional user interaction state unifying dynamic user simulation and turn-level evaluation. Adding seven fixed-goal user dynamics to $τ^3$-bench reduces task success across five agents by 7.97-14.95 percentage points. Turn-level evaluation exposes an illusion of task success: 71.0-91.8% of successful dynamics runs contain at least one local failure, showing that final outcomes alone are insufficient. Finally, fine-tuning solely on homogenized ordinary dialogues does not reliably improve dynamic performance and can even degrade it. By contrast, supervised fine-tuning (SFT) on dynamics trajectories raises single-trial dynamics success ($pass^1$) by 6.49-8.80 points and reduces local failures by 23.5-33.9% (relative). A 4B model then surpasses a base 27B model and outperforms ordinary SFT even on ordinary tasks.",
+    "ai_reason": "真实人机对话构建用户动态并评估交互",
+    "ai_score": 5.0,
+    "ai_type_tags": [],
+    "authors": [
+      "Yike Shi",
+      "Lyuxin Xue",
+      "Jiangming Yang",
+      "Wei Wu",
+      "Hua Shen"
+    ],
+    "authors_full": [
+      {
+        "name": "Yike Shi"
+      },
+      {
+        "name": "Lyuxin Xue"
+      },
+      {
+        "name": "Jiangming Yang"
+      },
+      {
+        "name": "Wei Wu"
+      },
+      {
+        "name": "Hua Shen"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-22",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43863,
+    "ingested_at": "2026-12-23T08:20:04.508105",
+    "issue": null,
+    "journal": "arXiv:cs.CL",
+    "pdf_url": "https://arxiv.org/pdf/2612.36176v1",
+    "scored_at": "2026-12-23T08:20:40.357348",
+    "title": "Human-Grounded User Dynamics for Evaluating and Training Tool-Calling Agents",
+    "title_zh": "基于人类交互的用户动态：评估与训练工具调用智能体",
+    "tldr": null,
+    "topic_tags": [],
+    "url": "https://arxiv.org/abs/2612.36176v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Conversational agents offer opportunities for companionship in residential care, yet how residents incorporate them into daily life and negotiate their roles remains underexplored. We present REDDI, a conversational AI speaker adapted through workshops with nine professional caregivers and deployed with 27 residents for two weeks. Drawing on 683 interaction sessions totaling 7,524.4 minutes, field observations, and 54 interviews, we examined everyday use and residents' interpretations of the agent. Music and casual conversation predominated, with engagement shaped by care routines, personal interests, and the availability of human interaction. Residents understood REDDI through overlapping roles, including a media device, helper, ambient presence, and companion. Familiarity developed through recurring activities, while conversational responsiveness and breakdowns shaped relational interpretations. Residents also adapted their speech and actively interrupted or redirected interactions. These findings inform the design of conversational agents that support flexible roles, accessible interaction, resident control, and clear capability boundaries within existing social relationships.",
+    "ai_reason": "工作坊、部署、观察与访谈评估居民使用",
+    "ai_score": 5.0,
+    "ai_type_tags": [],
+    "authors": [
+      "Yuxuan Ma",
+      "Qianyuan Zou",
+      "Zezheng Guan",
+      "Seungwoo Je"
+    ],
+    "authors_full": [
+      {
+        "name": "Yuxuan Ma"
+      },
+      {
+        "name": "Qianyuan Zou"
+      },
+      {
+        "name": "Zezheng Guan"
+      },
+      {
+        "name": "Seungwoo Je"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-22",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43867,
+    "ingested_at": "2026-12-23T08:20:04.511506",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.36299v1",
+    "scored_at": "2026-12-23T08:20:40.356493",
+    "title": "REDDI: Exploring the Everyday Uses and Roles of a Conversational Agent in Residential Care",
+    "title_zh": null,
+    "tldr": null,
+    "topic_tags": [],
+    "url": "https://arxiv.org/abs/2612.36299v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Romantic AI companion platforms facilitate intimate disclosure and relational engagement, yet governance of the associated data and risks remains underexplored. To address this, we examine 42 romantic AI companionship apps through policy analysis, task-based UX/UI walkthroughs, and a user-facing traceability analysis comparing policy statements to observable interface features. We find that platforms retain broad authority while users receive fragmented control over conversations, memories, and downstream data use. Policy and implementation correspond more closely for routine account management than for relationship-specific controls. We also find that most policies did not recognize intimate interaction as generating distinctive data-protection needs, a pattern we term an intimacy recognition gap. These findings reveal an imbalance between users' relational agency to shape companion relationships and their governance agency to understand and influence how relationships are governed. We offer implications for relationship-sensitive controls, traceable commitments, and accountable governance of AI-mediated intimacy.",
+    "ai_reason": "AI伴侣应用政策分析及UX界面走查",
+    "ai_score": 5.0,
+    "ai_type_tags": [],
+    "authors": [
+      "Xiao Zhan",
+      "Yifan Xu",
+      "Shijing He",
+      "Rongjun Ma",
+      "Jose Luis Martin-Navarro"
+    ],
+    "authors_full": [
+      {
+        "name": "Xiao Zhan"
+      },
+      {
+        "name": "Yifan Xu"
+      },
+      {
+        "name": "Shijing He"
+      },
+      {
+        "name": "Rongjun Ma"
+      },
+      {
+        "name": "Jose Luis Martin-Navarro"
+      },
+      {
+        "name": "Jose Such"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-22",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43869,
+    "ingested_at": "2026-12-23T08:20:04.514774",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.36989v1",
+    "scored_at": "2026-12-23T08:20:40.356213",
+    "title": "The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps",
+    "title_zh": null,
+    "tldr": null,
+    "topic_tags": [],
+    "url": "https://arxiv.org/abs/2612.36989v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Background: Large language model (LLM) counseling services usually run on one fixed prompt with no representation of where the conversation stands. Whether a server-held stage state fed back to the model changes conversations, and whether any difference follows the architecture or the model, is not known. Methods: We analyzed 8416 free-conversation sessions from Weromy, an AI counseling kiosk in Korean public sites (2025-2026). Three deployments ran identical persona prompts: Orange-public (single prompt, GPT-4o; 1486 sessions) and a stage-adaptive architecture, Four-Stage Deep Dialogue (FSDD), in which a server-held progress score is re-injected each turn, on GPT-4o (FSDD-4o; 63 completed sessions) and GPT-5.1 (FSDD-5.1; 1107 sessions). FSDD-4o vs Orange-public holds the model constant; FSDD-4o vs FSDD-5.1 holds the architecture constant. Outcomes: utterance length, lexical valence, classifier-rated affect (primary: KOTE negative) and AI reply features (Cliff's delta within age strata), and persistence in the two larger arms. Results: Users did not stay longer under FSDD-5.1. With the model held at GPT-4o, stage-adaptive users wrote longer utterances (delta 0.45 adolescents, 0.52 adults) with higher negative affect (0.43, 0.71) and distress (0.36, 0.59); the model contrast was smaller (negative affect 0.25, 95% CI -0.02 to 0.53; 0.47) and exceeded by the architecture contrast among adults (0.25, 0.13-0.38). Affect differences remained, attenuated, after length adjustment. Reply length differed mainly by model. Conclusions: With the persona constant, the stage-adaptive architecture was associated with more negative and distressed utterances under both models and longer utterances under GPT-4o, not with longer conversations. The GPT-4o arm is small and provider-selected, and whether more negative language in an unattended kiosk is benefit or risk cannot be decided from logs.",
+    "ai_reason": "真实咨询亭会话分析并比较模型架构",
+    "ai_score": 5.0,
+    "ai_type_tags": [],
+    "authors": [
+      "NEXV AI Team",
+      "June Christoph Kang"
+    ],
+    "authors_full": [
+      {
+        "name": "NEXV AI Team"
+      },
+      {
+        "name": "June Christoph Kang"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-22",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 43873,
+    "ingested_at": "2026-12-23T08:20:04.518855",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2612.36090v1",
+    "scored_at": "2026-12-23T08:20:40.355392",
+    "title": "Stage-adaptive versus single-prompt large language model counseling service with the same persona prompt under two conversation models in a public kiosk service",
+    "title_zh": null,
+    "tldr": null,
+    "topic_tags": [],
+    "url": "https://arxiv.org/abs/2612.36090v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": null,
     "ai_reason": "人-自主性团队协作，AI/HCI核心议题",
     "ai_score": 4.0,

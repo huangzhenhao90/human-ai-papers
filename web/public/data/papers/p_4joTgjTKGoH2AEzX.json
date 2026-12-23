@@ -1,0 +1,61 @@
+{
+  "abstract": "Tool-calling benchmarks evaluate agents with LLM simulators that homogenize user behavior into uniformly cooperative dialogues and judge mainly by final outcomes. In practice, real users raise concerns, withhold approval, revise constraints, and request verification during dialogue. Agents degrade sharply under these shifts, so homogenized simulators mask real failures. Prior non-collaborative benchmarks test only fixed traits such as impatience rather than modeling how users react across turns. Meanwhile, final outcomes alone miss intermediate failures that degrade interaction quality. Grounded in real human-agent conversations, we formalize a six-dimensional user interaction state unifying dynamic user simulation and turn-level evaluation. Adding seven fixed-goal user dynamics to $τ^3$-bench reduces task success across five agents by 7.97-14.95 percentage points. Turn-level evaluation exposes an illusion of task success: 71.0-91.8% of successful dynamics runs contain at least one local failure, showing that final outcomes alone are insufficient. Finally, fine-tuning solely on homogenized ordinary dialogues does not reliably improve dynamic performance and can even degrade it. By contrast, supervised fine-tuning (SFT) on dynamics trajectories raises single-trial dynamics success ($pass^1$) by 6.49-8.80 points and reduces local failures by 23.5-33.9% (relative). A 4B model then surpasses a base 27B model and outperforms ordinary SFT even on ordinary tasks.",
+  "ai_type_tags": [],
+  "arxiv_id": "2612.36176",
+  "authors": [
+    "Yike Shi",
+    "Lyuxin Xue",
+    "Jiangming Yang",
+    "Wei Wu",
+    "Hua Shen"
+  ],
+  "authors_full": [
+    {
+      "name": "Yike Shi"
+    },
+    {
+      "name": "Lyuxin Xue"
+    },
+    {
+      "name": "Jiangming Yang"
+    },
+    {
+      "name": "Wei Wu"
+    },
+    {
+      "name": "Hua Shen"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "真实人机对话构建用户动态并评估交互",
+      "ai_score": 5.0,
+      "domain_score": 5.0,
+      "tldr": null,
+      "topic_tags": []
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-22",
+  "doi": null,
+  "id": "p_4joTgjTKGoH2AEzX",
+  "issue": null,
+  "journal": "arXiv:cs.CL",
+  "pdf_url": "https://arxiv.org/pdf/2612.36176v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 43863,
+      "revision": "ce102b5031ff410ae864e3439bfae4a0d278ffe5"
+    }
+  ],
+  "title": "Human-Grounded User Dynamics for Evaluating and Training Tool-Calling Agents",
+  "title_zh": "基于人类交互的用户动态：评估与训练工具调用智能体",
+  "unified_ingested_at": "2026-12-23T08:30:19.931175Z",
+  "url": "https://arxiv.org/abs/2612.36176v1",
+  "volume": null,
+  "year": 2026
+}

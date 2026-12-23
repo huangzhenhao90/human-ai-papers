@@ -2,7 +2,8 @@
   "abstract": "Large language models (LLMs) offer a promising way to simulate occupant behavior, a long-standing challenge in building energy modeling. However, existing LLM occupant agents are grounded in small or hand-authored persona samples and are rarely validated against independently measured behavior and energy. This study validates an LLM occupant agent that separates routine from reasoning. The routine comes from the American Time Use Survey (ATUS), and the LLM decides how the occupant acts on it given a comfort preference and an electricity price. Because the routine is blind to price, any price response comes from the LLM. The routine was tested against annotated activities in 30 smart homes and metered cooking load in 19 homes, and the price response of three LLMs was tested against a residential dynamic-pricing trial. Replayed ATUS diaries with day-to-day variation matched measured activity more closely than a fixed schedule (Kullback-Leibler (KL) divergence 0.23 vs. 0.38). Activities sampled from ATUS hourly distributions placed cooking load at the right times of day (Pearson r = 0.91), with a lower KL divergence than the few-shot grounding of prior LLM occupants (0.07 vs. 0.48, $p \\approx 0.006$). Every agent that responded to high prices curtailed its load. The frontier model responded most often (74% of agents), and its mean effect of -7.5% of controllable load is of the same order as the measured -7.2% of whole-household load, although one agent contributes strongly to that mean. Agents did not shift load into cheaper hours. These results show that population-grounded LLM agents can supply realistic, price-responsive occupant behavior to building energy and demand-response studies.",
   "ai_type_tags": [
     "LLM",
-    "智能体/Agent"
+    "智能体",
+    "动态定价"
   ],
   "arxiv_id": "2612.33173",
   "authors": [
@@ -14,6 +15,18 @@
     }
   ],
   "channel_profiles": {
+    "ob": {
+      "ai_reason": "以LLM模拟住户行为并验证响应",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "将美国时间使用调查数据作为日常行为基线，由LLM依据舒适偏好和电价推理行动，并用30个智能家居活动标注、19个家庭烹饪负荷及住宅动态电价试验验证。变体日程更匹配实测活动，烹饪负荷时序相关达0.91；各模型均会因高价削减负荷，前沿模型平均削减7.5%，接近实测全屋负荷的7.2%。",
+      "topic_tags": [
+        "消费者行为",
+        "能源管理",
+        "需求响应",
+        "建筑能效"
+      ]
+    },
     "ur": {
       "ai_reason": "以真实家庭数据验证LLM住户行为模拟",
       "ai_score": 5.0,
@@ -28,6 +41,7 @@
     }
   },
   "channels": [
+    "ob",
     "ur"
   ],
   "cited_by": 0,
@@ -39,13 +53,18 @@
   "pdf_url": "https://arxiv.org/pdf/2612.33173v1",
   "source_refs": [
     {
+      "channel": "ob",
+      "legacy_id": 89635,
+      "revision": "a7600d4d6ee192246b7ef9e5c4c077cdb5790dd8"
+    },
+    {
       "channel": "ur",
       "legacy_id": 43758,
-      "revision": "8c327350cc488a6e28d01a4d2228ae2bb49ada4e"
+      "revision": "ce102b5031ff410ae864e3439bfae4a0d278ffe5"
     }
   ],
   "title": "Validating LLM Occupant Agents Against Measured Behavior, Load, and Dynamic-Pricing Demand Response",
-  "title_zh": "基于实测行为、负荷及动态定价需求响应验证LLM占用者智能体",
+  "title_zh": "依据实测行为、负荷及动态定价需求响应验证LLM占用者智能体",
   "unified_ingested_at": "2026-12-22T08:34:52.591931Z",
   "url": "https://arxiv.org/abs/2612.33173v1",
   "volume": null,
