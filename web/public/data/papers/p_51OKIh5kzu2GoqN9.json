@@ -1,0 +1,61 @@
+{
+  "abstract": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race. Although previous studies have examined demographic bias and mitigation, integrated evaluations across model architectures, demographic classifiers, and prompting contexts remain limited. This study presents a unified framework for demographic bias assessment and mitigation using 84,000 images generated from 420 occupational prompts across four T2I models. Gender, age, and racial representation are assessed using DeepFace, FairFace, and zero-shot CLIP, supported by human validation. Prompt-based and embedding-based approaches are evaluated for gender debiasing. Baseline results reveal substantial male overrepresentation, with female representation ranging from 6.9% to 15.7% across all prompting conditions. Under neutral occupational prompts, prompt-based mitigation increases female representation from 5.3-17.5% to 41.5-50.8%, reducing Mean Absolute Deviation (MAD) from gender parity by 81-98% across the four models. Religion-conditioned prompts show lower female representation than neutral prompts, highlighting the influence of contextual framing. These findings demonstrate that improved overall gender balance does not necessarily eliminate occupation-specific disparities, emphasizing the importance of culturally sensitive demographic auditing and responsible T2I evaluation.",
+  "ai_type_tags": [
+    "图像生成",
+    "生成式AI",
+    "算法偏见"
+  ],
+  "arxiv_id": "2612.37735",
+  "authors": [
+    "Adnan Faisal",
+    "Shiti Chowdhury",
+    "Ajwad Abrar"
+  ],
+  "authors_full": [
+    {
+      "name": "Adnan Faisal"
+    },
+    {
+      "name": "Shiti Chowdhury"
+    },
+    {
+      "name": "Ajwad Abrar"
+    }
+  ],
+  "channel_profiles": {
+    "ob": {
+      "ai_reason": "文生图人口偏差与缓解，属AI伦理",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "用4个文生图模型、420条职业提示生成84,000张图，并结合三类分类器与人工验证，评估性别、年龄和种族偏差及缓解策略。基线明显偏男性，女性占比仅6.9%—15.7%；提示去偏可将其提高至41.5%—50.8%，使性别均衡偏差降低81%—98%，但宗教情境会进一步降低女性代表性，总体改善也不必然消除职业特定偏差。",
+      "topic_tags": [
+        "公平性",
+        "偏见",
+        "职业刻板印象"
+      ]
+    }
+  },
+  "channels": [
+    "ob"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-22",
+  "doi": null,
+  "id": "p_51OKIh5kzu2GoqN9",
+  "issue": null,
+  "journal": "arXiv:cs.CV",
+  "pdf_url": "https://arxiv.org/pdf/2612.37735v1",
+  "source_refs": [
+    {
+      "channel": "ob",
+      "legacy_id": 89694,
+      "revision": "f9cb114abdfbb63751c2275405a49420c86488a1"
+    }
+  ],
+  "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+  "title_zh": "文本到图像生成中的人口统计偏差：职业刻板印象的跨模型评估与缓解策略",
+  "unified_ingested_at": "2026-12-24T08:26:59.961715Z",
+  "url": "https://arxiv.org/abs/2612.37735v1",
+  "volume": null,
+  "year": 2026
+}
