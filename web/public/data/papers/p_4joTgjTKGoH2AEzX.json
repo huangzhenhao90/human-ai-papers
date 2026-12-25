@@ -1,6 +1,11 @@
 {
   "abstract": "Tool-calling benchmarks evaluate agents with LLM simulators that homogenize user behavior into uniformly cooperative dialogues and judge mainly by final outcomes. In practice, real users raise concerns, withhold approval, revise constraints, and request verification during dialogue. Agents degrade sharply under these shifts, so homogenized simulators mask real failures. Prior non-collaborative benchmarks test only fixed traits such as impatience rather than modeling how users react across turns. Meanwhile, final outcomes alone miss intermediate failures that degrade interaction quality. Grounded in real human-agent conversations, we formalize a six-dimensional user interaction state unifying dynamic user simulation and turn-level evaluation. Adding seven fixed-goal user dynamics to $τ^3$-bench reduces task success across five agents by 7.97-14.95 percentage points. Turn-level evaluation exposes an illusion of task success: 71.0-91.8% of successful dynamics runs contain at least one local failure, showing that final outcomes alone are insufficient. Finally, fine-tuning solely on homogenized ordinary dialogues does not reliably improve dynamic performance and can even degrade it. By contrast, supervised fine-tuning (SFT) on dynamics trajectories raises single-trial dynamics success ($pass^1$) by 6.49-8.80 points and reduces local failures by 23.5-33.9% (relative). A 4B model then surpasses a base 27B model and outperforms ordinary SFT even on ordinary tasks.",
-  "ai_type_tags": [],
+  "ai_type_tags": [
+    "LLM",
+    "智能体/Agent",
+    "对话式 AI",
+    "人机协作"
+  ],
   "arxiv_id": "2612.36176",
   "authors": [
     "Yike Shi",
@@ -31,8 +36,13 @@
       "ai_reason": "真实人机对话构建用户动态并评估交互",
       "ai_score": 5.0,
       "domain_score": 5.0,
-      "tldr": null,
-      "topic_tags": []
+      "tldr": "针对工具调用智能体评测依赖同质化模拟器、只看最终成败的问题，基于真实人机对话构建六维用户交互状态和逐轮评估。动态用户令任务成功率下降7.97—14.95个百分点，71.0%—91.8%的表面成功仍含局部失败；用动态轨迹微调可显著改善，4B模型超过27B基座。",
+      "topic_tags": [
+        "用户研究方法",
+        "人机交互(HCI)",
+        "可用性",
+        "智能体"
+      ]
     }
   },
   "channels": [
@@ -49,7 +59,7 @@
     {
       "channel": "ur",
       "legacy_id": 43863,
-      "revision": "c2c4b84e26fb1ac018ae103ff84af9f6887b2bed"
+      "revision": "b5d3268e57ee8a772a58dfc4d49bce171b674129"
     }
   ],
   "title": "Human-Grounded User Dynamics for Evaluating and Training Tool-Calling Agents",

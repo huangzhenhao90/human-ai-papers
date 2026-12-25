@@ -1,0 +1,70 @@
+{
+  "abstract": "Gaze provides valuable insights into people's interests and can facilitate seamless interaction with computational systems. However, capturing natural gaze during dynamic motions with compact, low-cost, low-power wearables like earbuds is challenging. While gaze estimation using IMUs has been explored, it typically requires the user to remain still or relies on additional data such as posture, limiting its use in various scenarios. In this work, we propose HeadGaze, which estimates gaze also in walking postures only from a single IMU inside an earbud with an LSTM network. We hypothesized that the acceleration caused by walking can be utilized to estimate the head orientation. To estimate gaze from head orientation, we obtained the linear head-gaze relationship coefficients. Our user study, in which participants looked freely in various postures, showed that our method estimated gaze relative to the body with an error of 12.9 degrees in the yaw direction and 10.2 degrees in the pitch direction. HeadGaze enables gaze estimation using a single IMU inside a wearable device, such as earbuds and smartglasses worn on the head, making gaze interaction techniques available on various devices. Moreover, our method essentially requires only earbuds and a smartphone for user-specific data collection without requiring special equipment such as eye trackers.",
+  "ai_type_tags": [
+    "眼动 AI",
+    "深度学习",
+    "人机交互"
+  ],
+  "arxiv_id": "2612.38292",
+  "authors": [
+    "Ken Takaki",
+    "Mitsuhiro Kamezaki",
+    "Takuya Sasatani",
+    "Hiroaki Murakami",
+    "Yoshihiro Kawahara"
+  ],
+  "authors_full": [
+    {
+      "name": "Ken Takaki"
+    },
+    {
+      "name": "Mitsuhiro Kamezaki"
+    },
+    {
+      "name": "Takuya Sasatani"
+    },
+    {
+      "name": "Hiroaki Murakami"
+    },
+    {
+      "name": "Yoshihiro Kawahara"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "用用户实验评估注视估计准确性",
+      "ai_score": 4.0,
+      "domain_score": 3.0,
+      "tldr": "针对行走时难以用紧凑低成本耳机捕捉自然视线的问题，利用单耳塞IMU的步行加速度估计头部方向，再以线性头眼关系和LSTM推算视线；用户研究显示偏航与俯仰误差分别为12.9°和10.2°，无需眼动仪即可支持可穿戴视线交互。",
+      "topic_tags": [
+        "人机交互(HCI)",
+        "眼动追踪",
+        "可穿戴设备",
+        "自然交互"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-23",
+  "doi": "10.1109/jsen.2026.3661116",
+  "id": "p_LDRcboQcKJTtrmyd",
+  "issue": null,
+  "journal": "arXiv:cs.HC",
+  "pdf_url": "https://arxiv.org/pdf/2612.38292v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 43920,
+      "revision": "b5d3268e57ee8a772a58dfc4d49bce171b674129"
+    }
+  ],
+  "title": "HeadGaze: Natural Gaze Estimation While Walking From a Single IMU on Earbuds",
+  "title_zh": "HeadGaze：步行时利用耳戴设备上的单一IMU进行自然注视估计",
+  "unified_ingested_at": "2026-12-25T08:42:51.467953Z",
+  "url": "https://arxiv.org/abs/2612.38292v1",
+  "volume": null,
+  "year": 2026
+}

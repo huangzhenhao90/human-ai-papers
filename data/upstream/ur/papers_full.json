@@ -56928,7 +56928,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.26165v1",
     "scored_at": "2026-12-22T08:19:56.028574",
     "title": "Correct Me (Not): Effect of Robot Motion Predictability on Human Corrections",
-    "title_zh": null,
+    "title_zh": "纠正我（不一定）：机器人运动可预测性对人类纠正行为的影响",
     "tldr": "在32名被试的取放任务中操纵机器人运动可预测性，发现低可预测性会引发更早、更频繁的纠正，且纠正更多针对运动本身，而非位置或偏好；纠正幅度和时长无显著差异，表明机器人运动会塑造监督反馈的语义。",
     "topic_tags": [
       "人机交互(HCI)",
@@ -56937,6 +56937,59 @@
       "交互反馈"
     ],
     "url": "https://arxiv.org/abs/2612.26165v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "This chapter provides an overview of Multimodal Learning Analytics (MMLA) and introduces a Human-AI framework for implementing MMLA in K-12 open-ended learning environments. In these contexts, learning encompasses conversation, gestures, emotional expressions, and rich interactions that extend beyond clickstream data collected from computer-based learning environments. We outline a comprehensive data collection and analysis pipeline that ensures aligned data capture. This pipeline uses a Human-AI approach to define relevant educational constructs, guiding modality-specific modeling, fusion, and validation with AI algorithms. We illustrate this framework through ecologically valid classroom studies. Our MMLA pipeline, SyncFlow, enables scalable, time-aligned collection and online processing of heterogeneous data streams. A theory-driven late-fusion pipeline uses expert codebooks and Large Language Models (LLMs) to infer self-regulated learning and socially shared regulation of learning behaviors. This process enables scalable verification via an LLM-as-Judge approach. Using MMLA streams, we demonstrate theory- and evidence-driven adaptive support using the Copa conversational agent in a collaborative computational modeling environment. Additionally, we model dyadic emotion regulation to capture the socio-affective dynamics of collaboration.",
+    "ai_reason": "人机多模态学习分析框架，含课堂研究",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "多模态",
+      "LLM",
+      "对话式 AI",
+      "情感识别"
+    ],
+    "authors": [
+      "Gautam Biswas",
+      "Joyce H. Fonteles",
+      "Clayton Cohn",
+      "T. S. Ashwin"
+    ],
+    "authors_full": [
+      {
+        "name": "Gautam Biswas"
+      },
+      {
+        "name": "Joyce H. Fonteles"
+      },
+      {
+        "name": "Clayton Cohn"
+      },
+      {
+        "name": "T. S. Ashwin"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-16",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 43481,
+    "ingested_at": "2026-12-17T08:07:12.065726",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.26618v1",
+    "scored_at": "2026-12-25T08:30:33.726287",
+    "title": "Multimodal Learning Analytics in Open-Ended Learning Environments",
+    "title_zh": "开放式学习环境中的多模态学习分析",
+    "tldr": "面向K-12开放学习环境的多模态学习分析框架，由人类与AI共同界定教育构念，指导数据对齐采集、模态建模、融合与验证。SyncFlow结合专家编码、LLM推断和LLM-as-Judge识别自我调节及社会共享调节，并借Copa对话代理提供自适应支持、建模双人情绪调节。",
+    "topic_tags": [
+      "学习分析",
+      "多模态交互",
+      "情感计算",
+      "儿童/青少年教育"
+    ],
+    "url": "https://arxiv.org/abs/2612.26618v1",
     "volume": null,
     "year": 2026
   },
@@ -57152,6 +57205,55 @@
     "year": 2026
   },
   {
+    "abstract": "Prompts are the primary interface to steer generative models, yet crafting effective ones is difficult, especially for complex tasks like webpage design or creative writing that involve multiple interdependent components. Structured prompts decompose such tasks into modular sub-prompts, offering finer control and higher interpretability. Among different structures, Graph-of-Thoughts (GoT) represents prompts as graphs of interconnected sub-goals, but creating and refining GoTs is labor-intensive and poorly supported by automation. We introduce CoGraph, a human-LLM co-optimization framework for evolving GoT prompts. CoGraph combines human edits with LLM-driven variation in an evolutionary process, enabling the generated outcomes to progressively align with the implicit goals. Implemented as an interactive canvas, CoGraph supports iterative co-creation across diverse generative tasks. A user study on webpage generation shows that CoGraph helps participants reach satisfactory outcomes in fewer iterations and better supports them in exploring alternatives and expressing their design intent compared to manual prompting and preference-based optimization. We further show the applicability of CoGraph to broader image and video generation.",
+    "ai_reason": "人类与LLM共优化生成式设计流程",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "LLM",
+      "多模态",
+      "人机协作"
+    ],
+    "authors": [
+      "Jingjing Qiu",
+      "Yi-Chi Liao",
+      "Christian Holz"
+    ],
+    "authors_full": [
+      {
+        "name": "Jingjing Qiu"
+      },
+      {
+        "name": "Yi-Chi Liao"
+      },
+      {
+        "name": "Christian Holz"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-17",
+    "doi": "https://doi.org/10.1145/3817122.3872929",
+    "domain_score": 3.0,
+    "id": 43555,
+    "ingested_at": "2026-12-18T07:37:14.553378",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.27835v1",
+    "scored_at": "2026-12-25T08:30:33.724977",
+    "title": "Human-LLM Co-Optimization of Graph-Structured Prompts for Generative Design",
+    "title_zh": "Human-LLM协同优化生成式设计中的图结构提示",
+    "tldr": "复杂生成任务的手工提示设计耗时且难控制，CoGraph将图结构提示拆为互联子目标，以人类编辑和LLM变异进行进化优化，并在交互画布中迭代。网页生成实验显示，其达到满意结果所需迭代更少，更利于探索方案和表达设计意图，亦适用于图像与视频生成。",
+    "topic_tags": [
+      "人机协作",
+      "提示工程",
+      "生成式设计",
+      "可视化"
+    ],
+    "url": "https://arxiv.org/abs/2612.27835v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "AI writing assistants respond to drafts and prompts but may not see the evolving goals, concerns, and alternatives behind writers' decisions. We present ATHENA, a writing environment that compares concurrent think-aloud with draft edits and AI interactions to identify potential reasoning gaps: unresolved divergences between expressed thinking and subsequent activity. ATHENA represents these as thought and action graphs and surfaces six gap types as contextualized nudges, after giving writers time to resolve them. In an exploratory study, 14 participants drafting research proposals used nudges to revisit earlier ideas and examine decisions. Participants read 72% of 265 nudges and acted on 73% of these; 92 of 140 acted-on nudges were associated with an observable revision in reasoning. Responses varied by gap type and writing stage; some reconsideration left drafts unchanged. The findings suggest that comparing writers' expressed thoughts with their activity can reveal opportunities for reflection that draft-based feedback may miss.",
     "ai_reason": "AI写作助手结合出声思考与14人研究",
     "ai_score": 5.0,
@@ -57199,6 +57301,46 @@
       "用户研究方法"
     ],
     "url": "https://arxiv.org/abs/2612.27601v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can make teaming hard. We model a team as two partners who each adapt to the other through a mental model of the other. We build on a decomposition of game dynamics from the study of learning in multi-agent systems. Our key insight is that the team's joint update splits into a pull toward equilibrium and a curl, a rotation that appears when the two mental models disagree, even when both partners share the goal. Misaligned goals also create curl when the partners' models of the task let their actions interact. When the disagreement is large enough, the curl turns the team around its equilibrium on every round, and with large enough steps the team spirals outward. We show that settling, model repair, and continued responsiveness are distinct properties of a team. We derive a correction that the robot alone applies, which lets the team settle at larger step sizes under stated conditions without changing either partner's model. We also construct two teams whose object settles at the same final position, one in which both partners keep adapting and one in which the human holds a fixed push. These results motivate evaluating how a team adapted alongside its task performance. We propose a model-dependent teaming index and call for experiments that test whether the model describes how people and agents adapt. Connections to over-reliance, sycophancy, and algorithm aversion, the tendency to abandon an algorithm after seeing the algorithm err, remain hypotheses rather than explanations of prior findings.",
+    "ai_reason": "综合106项实验并建模人机协同适应",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "人机交互",
+      "智能体/Agent",
+      "多智能体系统"
+    ],
+    "authors": [
+      "Matthew Gombolay"
+    ],
+    "authors_full": [
+      {
+        "name": "Matthew Gombolay"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-17",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 43557,
+    "ingested_at": "2026-12-18T07:37:14.555770",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2612.29398v1",
+    "scored_at": "2026-12-25T08:30:33.724621",
+    "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+    "title_zh": "无需妥协的协作：测量Human-AI团队协同适应",
+    "tldr": "针对人机团队常胜过人类却不及最佳成员的悖论，基于双方适应形成的心智模型建立数学框架，将联合更新分解为均衡拉力与模型分歧产生的“旋度”；旋度过大会导致绕转甚至发散，机器人单独修正可在不改变双方模型的情况下促进稳定。",
+    "topic_tags": [
+      "人机协作",
+      "人机交互",
+      "团队适应",
+      "多智能体系统"
+    ],
+    "url": "https://arxiv.org/abs/2612.29398v1",
     "volume": null,
     "year": 2026
   },
@@ -57544,6 +57686,53 @@
     "year": 2026
   },
   {
+    "abstract": "Robot morphology shapes how people perceive, relate to, and interact with robots, yet most systematic research on design-driven perception has focused on human-likeness. This paper presents the first systematic investigation of robot-likeness in robot design. We conducted an online user study (N=248) in which participants evaluated 201 robots along four perceptual axes (i.e., robot-likeness, human-likeness, animal-likeness, and machine-likeness), and computed rank-based scores for each robot on each axis to establish a measure of robot-likeness alongside the other three. We show that these rank-derived scores are valid and reliable, and that robot-likeness is a distinct construct from human-, animal-, and machine-likeness. It is the strongest predictor of perceived competence and is positively associated with likeability. We further link robot-likeness to concrete design features, such as hard or plastic exteriors and articulated bodies, and release these results as the RObot-like MOrphology (ROMO) dataset, a public resource to further study robot-likeness. This work aims to define and measure robot-likeness as a new dimension of robot morphology. The ROMO dataset, code, and an interactive data explorer are available at https://ndennler.github.io/ROMO-Dataset/",
+    "ai_reason": "机器人形态设计在线用户研究，样本248人",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "智能体/Agent",
+      "人机交互"
+    ],
+    "authors": [
+      "Nathaniel Dennler",
+      "Andreea Bobu",
+      "Filipa Correia"
+    ],
+    "authors_full": [
+      {
+        "name": "Nathaniel Dennler"
+      },
+      {
+        "name": "Andreea Bobu"
+      },
+      {
+        "name": "Filipa Correia"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-17",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43696,
+    "ingested_at": "2026-12-21T08:17:01.353976",
+    "issue": null,
+    "journal": "arXiv:cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2612.29766v1",
+    "scored_at": "2026-12-25T08:30:33.724273",
+    "title": "Robomorphic by Design: Measuring and Decomposing Robot-like Design from Rankings Across 201 Robots",
+    "title_zh": "类机器人形态设计：基于201款机器人排序的测量与分解",
+    "tldr": "为弥补机器人形态研究偏重类人化的缺口，让248名参与者对201款机器人按机器人感、人类感、动物感和机器感排序，建立并验证机器人感量表。结果表明机器人感是独立构念，是感知能力的最强预测因素，并与喜欢度正相关；还揭示硬质或塑料外壳、关节身体等设计特征，并公开ROMO数据集、代码与交互浏览器。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "用户研究方法",
+      "机器人设计",
+      "用户感知"
+    ],
+    "url": "https://arxiv.org/abs/2612.29766v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "Large language models (LLMs) are increasingly being considered to be used as privacy agents, making data-sharing decisions on behalf of their owners. However, in many cases, data subjects may include other people in addition to the owner. This gives rise to interdependent privacy (IDP), a condition in which an individual's privacy is affected not only by their own decisions but also by the data-sharing behaviors of others. As LLMs increasingly make privacy decisions, it is crucial to understand if their privacy assessments vary when the data subject is their owner versus other people, and what contextual factors may explain such variations. In this work, we investigate whether LLMs make different privacy decisions for IDP and non-IDP scenarios, how contextual factors influence these decisions, and whether persona prompting can align LLM agents' decisions with their principals' preferences. We developed 1620 vignettes depicting real world data-sharing scenarios, with matched pairs for IDP and non-IDP conditions, and by systematically varying contextual factors. On this set, we evaluated four open-weight, instruction-tuned LLMs; experimental conditions included the baseline and four personas representing different attitudes towards others privacy. We find that LLMs are generally privacy conservative, and they exhibit nuanced understanding of contextual factors as demonstrated by comprehensive analysis of how those factors and their interactions affect LLM decisions. These findings shed light on LLMs decision-making process, and how to change that through personas to match the privacy preferences of their users.",
     "ai_reason": "核心分析LLM代替用户作出隐私决策",
     "ai_score": 5.0,
@@ -57584,7 +57773,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.31206v1",
     "scored_at": "2026-12-22T08:19:29.577530",
     "title": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
-    "title_zh": null,
+    "title_zh": "LLM作为隐私代理：相互依存的隐私决策研究",
     "tldr": "针对LLM代替用户决策时如何权衡他人隐私，构造1620组匹配数据共享情境，在4个开源指令微调模型上操纵情境与隐私人格。模型整体偏隐私保守，并能识别情境及其交互影响；人格提示可调节隐私判断以对齐委托者偏好。",
     "topic_tags": [
       "隐私",
@@ -57641,7 +57830,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.30589v1",
     "scored_at": "2026-12-22T08:19:29.576802",
     "title": "\"I Don't Like That, Show Me Less\": Why Adolescent's Attempts to Manage Personalization on Social Media Backfire, and How Design and Policy Can Support Them Better",
-    "title_zh": null,
+    "title_zh": "“不喜欢，少推送”：青少年管理社交媒体个性化为何适得其反，设计与政策如何更好支持",
     "tldr": "瑞士30名青少年的混合方法研究发现：儿童虽提升了算法意识，却找不到Instagram个性化控制，还因评论被视为互动而强化原推荐；年长青少年能有效使用专门控件。平台应以控制功能的实际可用性而非是否提供来评估设计并落实政策。",
     "topic_tags": [
       "推荐系统",
@@ -58336,7 +58525,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.31770v1",
     "scored_at": "2026-12-22T08:19:32.395416",
     "title": "Tone and Toxicity: Unveiling Affective Dynamics Around AI Pull Requests",
-    "title_zh": null,
+    "title_zh": "语气与毒性：揭示 AI 拉取请求中的情感动态",
     "tldr": "分析六种AI编程智能体在GitHub提交PR后的开发者反应：基于65万余条评论，结合毒性检测、情绪分析与人工复核。毒性主要针对代码而非人，侮辱多指向智能体，糟糕输出是首要诱因；新手贡献约一半毒性，不同智能体及经验层级的反应存在明显差异。",
     "topic_tags": [
       "人机协作",
@@ -58352,7 +58541,11 @@
     "abstract": "Large language models (LLMs) have been proposed as synthetic survey respondents (silicon sampling). However, their responses shift toward socially desirable answers and show reduced diversity. It is unclear whether prompt-based mitigation of social desirability bias works across models and languages, and whether it restores response diversity. In an anonymous survey, 246 Japanese university students selected the three most important factors that make a woman attractive to the opposite sex from 16 options. Three LLMs (Claude Opus 5.5, GPT-5.6 Sol, and Gemini 3.1 Pro Preview) answered the same question as 1,000 virtual respondents under five prompt conditions. The persona, prompt language (Japanese or English), and option order were manipulated (39,000 responses). Divergence from the human distribution was quantified by the Jensen-Shannon divergence, and response diversity by the number of distinct combinations. \"Face\" was selected by 72.0% of the human respondents, but by 2.9% and 6.8% of the Claude Opus 5.5 and GPT-5.6 Sol responses at baseline with the Japanese prompts, compared with 59.6% for Gemini 3.1 Pro Preview. This model also avoided \"face\" without a persona (2.7%) and with the English prompts (26.5%), and selected it for 97.8% of the personas of men but 22.1% of those of women (human men and women: 74.2% and 71.3%). The third-person reformulation reduced the divergence in five of six model-language combinations, whereas the preamble was effective mainly in Japanese. However, the number of distinct combinations did not exceed 25 in any condition (humans, 107). The avoidance of an appearance-related response depended on the model, persona, and prompt language. Prompt-based mitigation moved the center of the response distribution but did not widen it. The validity of silicon sampling should be examined for both the central tendency and the diversity of responses.",
     "ai_reason": "真人问卷对照LLM合成受访者偏差与多样性",
     "ai_score": 5.0,
-    "ai_type_tags": [],
+    "ai_type_tags": [
+      "LLM",
+      "AI 问卷生成",
+      "合成数据"
+    ],
     "authors": [
       "Shogo Arisawa",
       "Satoshi Tanaka"
@@ -58377,8 +58570,13 @@
     "scored_at": "2026-12-23T08:20:40.357604",
     "title": "Avoidance of appearance-related responses and reduced response diversity in silicon sampling: A comparison of three large language models with Japanese university students",
     "title_zh": "硅基采样对外貌相关回应的回避及回应多样性降低：三种LLM与日本大学生的比较",
-    "tldr": null,
-    "topic_tags": [],
+    "tldr": "以246名日本大学生对女性吸引力因素的真实回答为基准，比较3种LLM在5种提示条件下生成的3.9万份虚拟问卷响应，检验社会赞许偏差与回答多样性。人脸选项在人类中占72.0%，部分模型仅2.9%—6.8%；第三人称改写在六个模型—语言组合中的五个降低分布偏差，但效果受模型和语言制约。",
+    "topic_tags": [
+      "问卷",
+      "用户研究方法",
+      "伦理",
+      "偏差与公平"
+    ],
     "url": "https://arxiv.org/abs/2612.36546v1",
     "volume": null,
     "year": 2026
@@ -58387,7 +58585,12 @@
     "abstract": "Tool-calling benchmarks evaluate agents with LLM simulators that homogenize user behavior into uniformly cooperative dialogues and judge mainly by final outcomes. In practice, real users raise concerns, withhold approval, revise constraints, and request verification during dialogue. Agents degrade sharply under these shifts, so homogenized simulators mask real failures. Prior non-collaborative benchmarks test only fixed traits such as impatience rather than modeling how users react across turns. Meanwhile, final outcomes alone miss intermediate failures that degrade interaction quality. Grounded in real human-agent conversations, we formalize a six-dimensional user interaction state unifying dynamic user simulation and turn-level evaluation. Adding seven fixed-goal user dynamics to $τ^3$-bench reduces task success across five agents by 7.97-14.95 percentage points. Turn-level evaluation exposes an illusion of task success: 71.0-91.8% of successful dynamics runs contain at least one local failure, showing that final outcomes alone are insufficient. Finally, fine-tuning solely on homogenized ordinary dialogues does not reliably improve dynamic performance and can even degrade it. By contrast, supervised fine-tuning (SFT) on dynamics trajectories raises single-trial dynamics success ($pass^1$) by 6.49-8.80 points and reduces local failures by 23.5-33.9% (relative). A 4B model then surpasses a base 27B model and outperforms ordinary SFT even on ordinary tasks.",
     "ai_reason": "真实人机对话构建用户动态并评估交互",
     "ai_score": 5.0,
-    "ai_type_tags": [],
+    "ai_type_tags": [
+      "LLM",
+      "智能体/Agent",
+      "对话式 AI",
+      "人机协作"
+    ],
     "authors": [
       "Yike Shi",
       "Lyuxin Xue",
@@ -58424,8 +58627,13 @@
     "scored_at": "2026-12-23T08:20:40.357348",
     "title": "Human-Grounded User Dynamics for Evaluating and Training Tool-Calling Agents",
     "title_zh": "基于人类交互的用户动态：评估与训练工具调用智能体",
-    "tldr": null,
-    "topic_tags": [],
+    "tldr": "针对工具调用智能体评测依赖同质化模拟器、只看最终成败的问题，基于真实人机对话构建六维用户交互状态和逐轮评估。动态用户令任务成功率下降7.97—14.95个百分点，71.0%—91.8%的表面成功仍含局部失败；用动态轨迹微调可显著改善，4B模型超过27B基座。",
+    "topic_tags": [
+      "用户研究方法",
+      "人机交互(HCI)",
+      "可用性",
+      "智能体"
+    ],
     "url": "https://arxiv.org/abs/2612.36176v1",
     "volume": null,
     "year": 2026
@@ -58434,7 +58642,11 @@
     "abstract": "Conversational agents offer opportunities for companionship in residential care, yet how residents incorporate them into daily life and negotiate their roles remains underexplored. We present REDDI, a conversational AI speaker adapted through workshops with nine professional caregivers and deployed with 27 residents for two weeks. Drawing on 683 interaction sessions totaling 7,524.4 minutes, field observations, and 54 interviews, we examined everyday use and residents' interpretations of the agent. Music and casual conversation predominated, with engagement shaped by care routines, personal interests, and the availability of human interaction. Residents understood REDDI through overlapping roles, including a media device, helper, ambient presence, and companion. Familiarity developed through recurring activities, while conversational responsiveness and breakdowns shaped relational interpretations. Residents also adapted their speech and actively interrupted or redirected interactions. These findings inform the design of conversational agents that support flexible roles, accessible interaction, resident control, and clear capability boundaries within existing social relationships.",
     "ai_reason": "工作坊、部署、观察与访谈评估居民使用",
     "ai_score": 5.0,
-    "ai_type_tags": [],
+    "ai_type_tags": [
+      "对话式AI",
+      "AI助手",
+      "人机交互"
+    ],
     "authors": [
       "Yuxuan Ma",
       "Qianyuan Zou",
@@ -58466,9 +58678,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.36299v1",
     "scored_at": "2026-12-23T08:20:40.356493",
     "title": "REDDI: Exploring the Everyday Uses and Roles of a Conversational Agent in Residential Care",
-    "title_zh": null,
-    "tldr": null,
-    "topic_tags": [],
+    "title_zh": "REDDI：探索对话式智能体在养老机构中的日常用途与角色",
+    "tldr": "REDDI语音对话助手经9名照护者工作坊共创，在27名住养者中部署两周。683次会话、观察和54次访谈显示，其兼具媒体、帮手、环境存在与陪伴者角色，互动受照护流程和人际互动影响，故障也塑造关系理解，凸显用户控制与能力边界的重要性。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "田野研究",
+      "访谈",
+      "可访问性"
+    ],
     "url": "https://arxiv.org/abs/2612.36299v1",
     "volume": null,
     "year": 2026
@@ -58477,7 +58694,12 @@
     "abstract": "Romantic AI companion platforms facilitate intimate disclosure and relational engagement, yet governance of the associated data and risks remains underexplored. To address this, we examine 42 romantic AI companionship apps through policy analysis, task-based UX/UI walkthroughs, and a user-facing traceability analysis comparing policy statements to observable interface features. We find that platforms retain broad authority while users receive fragmented control over conversations, memories, and downstream data use. Policy and implementation correspond more closely for routine account management than for relationship-specific controls. We also find that most policies did not recognize intimate interaction as generating distinctive data-protection needs, a pattern we term an intimacy recognition gap. These findings reveal an imbalance between users' relational agency to shape companion relationships and their governance agency to understand and influence how relationships are governed. We offer implications for relationship-sensitive controls, traceable commitments, and accountable governance of AI-mediated intimacy.",
     "ai_reason": "AI伴侣应用政策分析及UX界面走查",
     "ai_score": 5.0,
-    "ai_type_tags": [],
+    "ai_type_tags": [
+      "对话式AI",
+      "AI助手",
+      "AI治理",
+      "人机交互"
+    ],
     "authors": [
       "Xiao Zhan",
       "Yifan Xu",
@@ -58516,9 +58738,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.36989v1",
     "scored_at": "2026-12-23T08:20:40.356213",
     "title": "The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps",
-    "title_zh": null,
-    "tldr": null,
-    "topic_tags": [],
+    "title_zh": "亲密识别鸿沟：浪漫AI伴侣应用中的政策、用户控制与问责",
+    "tldr": "通过审查42款浪漫AI伴侣应用的政策、任务型UX/UI走查及界面可追溯性，发现平台对亲密对话、记忆和后续数据用途拥有广泛权力，用户控制却较零散；多数政策忽视亲密互动的特殊数据保护需求，形成“亲密识别缺口”。",
+    "topic_tags": [
+      "AI治理",
+      "伦理",
+      "用户体验(UX)",
+      "信任"
+    ],
     "url": "https://arxiv.org/abs/2612.36989v1",
     "volume": null,
     "year": 2026
@@ -58527,7 +58754,12 @@
     "abstract": "Background: Large language model (LLM) counseling services usually run on one fixed prompt with no representation of where the conversation stands. Whether a server-held stage state fed back to the model changes conversations, and whether any difference follows the architecture or the model, is not known. Methods: We analyzed 8416 free-conversation sessions from Weromy, an AI counseling kiosk in Korean public sites (2025-2026). Three deployments ran identical persona prompts: Orange-public (single prompt, GPT-4o; 1486 sessions) and a stage-adaptive architecture, Four-Stage Deep Dialogue (FSDD), in which a server-held progress score is re-injected each turn, on GPT-4o (FSDD-4o; 63 completed sessions) and GPT-5.1 (FSDD-5.1; 1107 sessions). FSDD-4o vs Orange-public holds the model constant; FSDD-4o vs FSDD-5.1 holds the architecture constant. Outcomes: utterance length, lexical valence, classifier-rated affect (primary: KOTE negative) and AI reply features (Cliff's delta within age strata), and persistence in the two larger arms. Results: Users did not stay longer under FSDD-5.1. With the model held at GPT-4o, stage-adaptive users wrote longer utterances (delta 0.45 adolescents, 0.52 adults) with higher negative affect (0.43, 0.71) and distress (0.36, 0.59); the model contrast was smaller (negative affect 0.25, 95% CI -0.02 to 0.53; 0.47) and exceeded by the architecture contrast among adults (0.25, 0.13-0.38). Affect differences remained, attenuated, after length adjustment. Reply length differed mainly by model. Conclusions: With the persona constant, the stage-adaptive architecture was associated with more negative and distressed utterances under both models and longer utterances under GPT-4o, not with longer conversations. The GPT-4o arm is small and provider-selected, and whether more negative language in an unattended kiosk is benefit or risk cannot be decided from logs.",
     "ai_reason": "真实咨询亭会话分析并比较模型架构",
     "ai_score": 5.0,
-    "ai_type_tags": [],
+    "ai_type_tags": [
+      "LLM",
+      "对话式AI",
+      "AI助手",
+      "情感识别"
+    ],
     "authors": [
       "NEXV AI Team",
       "June Christoph Kang"
@@ -58551,10 +58783,838 @@
     "pdf_url": "https://arxiv.org/pdf/2612.36090v1",
     "scored_at": "2026-12-23T08:20:40.355392",
     "title": "Stage-adaptive versus single-prompt large language model counseling service with the same persona prompt under two conversation models in a public kiosk service",
-    "title_zh": null,
-    "tldr": null,
-    "topic_tags": [],
+    "title_zh": "公共自助终端中相同人格提示下阶段自适应与单提示LLM服务比较：两种对话模型",
+    "tldr": "比较固定人格提示与阶段自适应提示的公共亭LLM辅导服务。基于8416次会话发现，在GPT-4o下，阶段自适应会延长用户发言并增加负面情绪与痛苦感，其影响大于模型版本差异，但未显示更长的持续使用。",
+    "topic_tags": [
+      "对话式AI",
+      "AI助手",
+      "人机交互",
+      "情感计算"
+    ],
     "url": "https://arxiv.org/abs/2612.36090v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Many people use photo collections to recall and reflect on personal events, a practice that can support emotional well-being. Conversational agents (CAs) can support this process via interactive guidance, yet little work has explored their design and user experience in photo-based memory recall and reflection. To fill this gap, we present MemoryMate, a non-clinical photo-recall and self-reflection tool that generates adaptive messages based on extracted photo information (e.g., objects and location), pre-set conversational strategies, and dialogue history. In a between-subjects lab study (N=30) comparing the complete MemoryMate system with a simplified photo-chat baseline, both conditions showed lower short-term self-reported PSQ-20 scores after the session, with no significant between-group difference in change scores, while MemoryMate participants' written recall documents received higher scores on two reflection dimensions in exploratory item-level analyses. A seven-day field study (N=12) examined daily use and participant-reported experiences. We report interaction patterns from both studies and discuss design implications and risks for future photo-based memory recall tools, including memory distortion and privacy considerations.",
+    "ai_reason": "对话代理系统，30人实验室研究",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "对话式 AI",
+      "AI 助手",
+      "多模态",
+      "人机交互"
+    ],
+    "authors": [
+      "Yuheng Liu",
+      "Weining Chen",
+      "Tong Sheng",
+      "Zhenhui Peng"
+    ],
+    "authors_full": [
+      {
+        "name": "Yuheng Liu"
+      },
+      {
+        "name": "Weining Chen"
+      },
+      {
+        "name": "Tong Sheng"
+      },
+      {
+        "name": "Zhenhui Peng"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-23",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43919,
+    "ingested_at": "2026-12-24T08:14:25.407208",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.38782v1",
+    "scored_at": "2026-12-25T08:30:08.667938",
+    "title": "MemoryMate: Exploring Conversational Guidance to Foster Photo-Based Memory Recall and Reflection",
+    "title_zh": "MemoryMate：探索对话式引导以促进照片辅助的记忆唤起与反思",
+    "tldr": "针对照片回忆与自我反思中的交互引导不足，构建能依据照片内容、预设策略和对话历史生成自适应消息的MemoryMate。30人实验室研究中，两组短期PSQ-20均下降且组间无显著差异；探索性分析显示其文字回忆在两个反思维度更优。7天田野研究揭示使用模式，并提示记忆失真与隐私风险。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "用户体验(UX)",
+      "用户研究方法",
+      "伦理"
+    ],
+    "url": "https://arxiv.org/abs/2612.38782v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Gaze provides valuable insights into people's interests and can facilitate seamless interaction with computational systems. However, capturing natural gaze during dynamic motions with compact, low-cost, low-power wearables like earbuds is challenging. While gaze estimation using IMUs has been explored, it typically requires the user to remain still or relies on additional data such as posture, limiting its use in various scenarios. In this work, we propose HeadGaze, which estimates gaze also in walking postures only from a single IMU inside an earbud with an LSTM network. We hypothesized that the acceleration caused by walking can be utilized to estimate the head orientation. To estimate gaze from head orientation, we obtained the linear head-gaze relationship coefficients. Our user study, in which participants looked freely in various postures, showed that our method estimated gaze relative to the body with an error of 12.9 degrees in the yaw direction and 10.2 degrees in the pitch direction. HeadGaze enables gaze estimation using a single IMU inside a wearable device, such as earbuds and smartglasses worn on the head, making gaze interaction techniques available on various devices. Moreover, our method essentially requires only earbuds and a smartphone for user-specific data collection without requiring special equipment such as eye trackers.",
+    "ai_reason": "用用户实验评估注视估计准确性",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "眼动 AI",
+      "深度学习",
+      "人机交互"
+    ],
+    "authors": [
+      "Ken Takaki",
+      "Mitsuhiro Kamezaki",
+      "Takuya Sasatani",
+      "Hiroaki Murakami",
+      "Yoshihiro Kawahara"
+    ],
+    "authors_full": [
+      {
+        "name": "Ken Takaki"
+      },
+      {
+        "name": "Mitsuhiro Kamezaki"
+      },
+      {
+        "name": "Takuya Sasatani"
+      },
+      {
+        "name": "Hiroaki Murakami"
+      },
+      {
+        "name": "Yoshihiro Kawahara"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-23",
+    "doi": "https://doi.org/10.1109/jsen.2026.3661116",
+    "domain_score": 3.0,
+    "id": 43920,
+    "ingested_at": "2026-12-24T08:14:25.410332",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.38292v1",
+    "scored_at": "2026-12-25T08:30:08.667628",
+    "title": "HeadGaze: Natural Gaze Estimation While Walking From a Single IMU on Earbuds",
+    "title_zh": "HeadGaze：步行时利用耳戴设备上的单一IMU进行自然注视估计",
+    "tldr": "针对行走时难以用紧凑低成本耳机捕捉自然视线的问题，利用单耳塞IMU的步行加速度估计头部方向，再以线性头眼关系和LSTM推算视线；用户研究显示偏航与俯仰误差分别为12.9°和10.2°，无需眼动仪即可支持可穿戴视线交互。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "眼动追踪",
+      "可穿戴设备",
+      "自然交互"
+    ],
+    "url": "https://arxiv.org/abs/2612.38292v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "LLM personas are increasingly used in human-centered evaluation tasks, including user experience and accessibility evaluation, yet their effectiveness across tasks remains under-explored. There is especially strong concern when LLMs are used to represent people with different needs and lived experiences. We surveyed and analyzed 27 open datasets to investigate: (1) when to use persona-based prompting, (2) how to utilize a person's history, and (3) how to estimate a group's distribution of opinions. Our findings include: personas can help detect user-specific issues but may also increase false positives; an individual's rating history can improve prediction accuracy, but not item ranking alignment; prompting with multiple different personas on the same question provides little additional predictive value compared to prompting only once. We synthesize all our findings into 11 design guidelines. Although our experiments focus on structured tasks, they reveal strategies and risks that may inform more complex persona applications. An interactive version of the guidelines is available at https://llm-persona.github.io/ .",
+    "ai_reason": "分析27个人本中心数据集及人格效果",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "AI 用户画像",
+      "自动化用户评估"
+    ],
+    "authors": [
+      "Mingyuan Zhong",
+      "James Fogarty",
+      "Jacob O. Wobbrock"
+    ],
+    "authors_full": [
+      {
+        "name": "Mingyuan Zhong"
+      },
+      {
+        "name": "James Fogarty"
+      },
+      {
+        "name": "Jacob O. Wobbrock"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-23",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 43922,
+    "ingested_at": "2026-12-24T08:14:25.413135",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.39256v1",
+    "scored_at": "2026-12-25T08:30:08.666965",
+    "title": "Guidelines for Using LLM-Based Personas in Automated Evaluation: Lessons from 27 Human-Centered Datasets",
+    "title_zh": "自动化评估中使用基于LLM的角色设定指南：27个以人为中心数据集的启示",
+    "tldr": "考察LLM角色画像在以人为中心的自动化评估中何时有效，分析27个开放数据集，发现角色画像可发现用户特有问题但会增加误报；个体历史评分能提高预测准确度却不改善条目排序，多角色重复提问的额外预测价值有限，并据此提出11条设计指南。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "用户体验(UX)",
+      "可访问性",
+      "用户研究方法"
+    ],
+    "url": "https://arxiv.org/abs/2612.39256v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "With the increasing adoption of algorithmic hiring systems, concerns about their fairness have grown. Efforts to enhance fairness largely take the decision-maker's perspective, designing and assessing algorithms at the system level against particular fairness metrics (e.g., statistical parity (SP) and equalized odds (EO)). Applicants, however, may perceive fairness differently. As decision subjects, they typically see only their own outcome and, at best, a few other applicants' outcomes. Their judgment of whether the decision they received was fair is therefore constructed by comparing it with those of other applicants. Drawing on social comparison theory and equity theory, we conceptualize perceived fairness as a judgment constructed through this comparison process, and develop a tool for tracing how it forms and evolves in the algorithmic hiring process.   In this tool, a simulated algorithm screens applicants' resumes and selects candidates for the next stage. Participants are instructed to play the role of job applicants and select a resume with structured attributes, after which they are informed of their hiring decisions. Other applicants' resumes and decisions are then disclosed progressively. After each round of disclosure, participants rate how fair they perceive their decision to be. A final questionnaire elicits the referents they compared themselves with and the underlying rationale. A pilot study demonstrates the feasibility of the tool. We further discuss how researchers can configure what is disclosed and how, creating different comparison conditions to study how perceived fairness forms, changes, and diverges from the fairness pursuit at the system level.",
+    "ai_reason": "聚焦求职申请者的算法公平感知",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "AI 招聘",
+      "公平 AI"
+    ],
+    "authors": [
+      "Jieyi Zhang",
+      "Ye Duan",
+      "Liyang Zhang",
+      "Chiu Hung Ng",
+      "Kaihang Zhang"
+    ],
+    "authors_full": [
+      {
+        "name": "Jieyi Zhang"
+      },
+      {
+        "name": "Ye Duan"
+      },
+      {
+        "name": "Liyang Zhang"
+      },
+      {
+        "name": "Chiu Hung Ng"
+      },
+      {
+        "name": "Kaihang Zhang"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-23",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43923,
+    "ingested_at": "2026-12-24T08:14:25.414467",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.38399v1",
+    "scored_at": "2026-12-25T08:30:08.666599",
+    "title": "Eliciting Applicants' Perceptions of Fairness in Algorithmic Hiring",
+    "title_zh": "探询求职者对算法招聘公平性的感知",
+    "tldr": "针对算法招聘的统计公平指标未必等同于求职者感知的公平，比较社会比较与公平理论构建感知公平性追踪工具；通过模拟筛选、逐步披露其他申请者结果并收集评分、参照对象与理由，刻画公平判断演变，试点验证工具可行。",
+    "topic_tags": [
+      "算法招聘",
+      "感知公平",
+      "AI 伦理",
+      "用户研究方法"
+    ],
+    "url": "https://arxiv.org/abs/2612.38399v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Enabling students to argue a position can foster higher-order thinking skills such as critical thinking. However, educators often struggle to scale argumentation exercises, especially in large classes, due to limited class time, difficulties in matching suitable peers, and students' reluctance to genuinely disagree. We present ArgueSpark, an LLM-powered agent designed to support peer-argumentation exercises. ArgueSpark engages students in structured argumentative dialogue by presenting opposing viewpoints, prompting counterarguments, and promoting reflection. Following a three-stage iterative user-centred design process, we conducted a controlled study comparing ArgueSpark groups with peer-only groups (N=41). We analysed critical-thinking acts and argumentative moves in participants' dialogues, changes in their written arguments, and subjective feedback. Compared to peer-only groups, ArgueSpark prompted more evaluative critical-thinking acts and more challenging, disagreeing, and asserting moves. It also supported greater uptake of opposing perspectives in written arguments. We discuss implications for LLM-powered argumentation agents to support critical-thinking practices to complement peer exercises.",
+    "ai_reason": "LLM论证代理，用户中心设计与对照实验",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "智能体/Agent",
+      "对话式 AI",
+      "人机协作"
+    ],
+    "authors": [
+      "Chenyang Wang",
+      "Filippo Forte",
+      "Léane Wettstein",
+      "Steven P. Dow",
+      "Pierre Dillenbourg"
+    ],
+    "authors_full": [
+      {
+        "name": "Chenyang Wang"
+      },
+      {
+        "name": "Filippo Forte"
+      },
+      {
+        "name": "Léane Wettstein"
+      },
+      {
+        "name": "Steven P. Dow"
+      },
+      {
+        "name": "Pierre Dillenbourg"
+      },
+      {
+        "name": "Thiemo Wambsganss"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-23",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43925,
+    "ingested_at": "2026-12-24T08:14:25.416701",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.39477v1",
+    "scored_at": "2026-12-25T08:30:08.666257",
+    "title": "Arguing with a Peer or an AI? Designing an LLM-driven Argumentation Agent to Foster Critical Thinking",
+    "title_zh": "与同伴还是AI辩论？设计LLM驱动的论证智能体以培养批判性思维",
+    "tldr": "面向大班课堂同伴讨论难以扩展的问题，以用户中心设计开发LLM论证智能体ArgueSpark。41人对照研究表明，相比同伴讨论，它能引发更多评价性批判思维、反驳和坚持观点的互动，并促进书面论证吸收对立观点，可作为同伴练习的补充。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "批判性思维",
+      "教育技术",
+      "用户中心设计"
+    ],
+    "url": "https://arxiv.org/abs/2612.39477v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Understanding and predicting human performance during complex multi-step tasks remains a challenge for human-computer interaction. Chess provides a contained environment for investigating multi-step cognition, supported by prior theories of expertise and pattern recognition. Using pre-move EEG data from 21 participants completing 23 chess puzzles, our research extends previous chess expertise classification by developing an EEG-based model predicting individual puzzle outcomes, whilst incorporating intermediate-level players who blur separation boundaries, providing a more realistic analytical challenge. Two prediction models were developed: a Puzzle-agnostic model, achieving 70.7% accuracy, and a Puzzle-informed model incorporating encoded puzzle features, achieving 73.5%. The importance of specific EEG patterns was defined by the novel combination of minimum redundancy maximum relevance, generalized linear mixed models (GLMM), and SHAP contribution analysis. While GLMM identified F3 and F4 as individually significant, contribution-based analyses revealed a broader distribution of important features, with a strong preference for T7-alpha activity. Furthermore, our proposed Difference features, representing changes between resting and task states, consistently outperformed Task-only features. The identified EEG patterns were interpreted alongside established chess theories to create a two-stage human model of puzzle-solving success, providing the foundation for a generalisable human model of multi-step cognition. Thereby, supporting future adaptive human-computer interaction systems capable of anticipating errors, automatic skill assessment and neurofeedback-enhanced performance. Data and code are available at https://github.com/Vlversus/Predicting-Chess-Puzzle-Outcomes-from-Pre-Move-EEG",
+    "ai_reason": "21人EEG实验，研究认知表现",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "机器学习",
+      "脑电 AI",
+      "可解释 AI"
+    ],
+    "authors": [
+      "Vladislav Sukhorukov",
+      "Gang Li"
+    ],
+    "authors_full": [
+      {
+        "name": "Vladislav Sukhorukov"
+      },
+      {
+        "name": "Gang Li"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-23",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 43926,
+    "ingested_at": "2026-12-24T08:14:25.417542",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.39227v1",
+    "scored_at": "2026-12-25T08:30:08.665911",
+    "title": "Predicting Chess Puzzle Outcomes from Pre-Move EEG: Towards a Human Model of Multi-Step Problem Solving",
+    "title_zh": "基于走子前EEG预测国际象棋谜题结果：迈向多步骤问题解决的人类模型",
+    "tldr": "利用21名受试者完成23个国际象棋谜题时的移棋前EEG，训练题目无关与题目特征融合模型，预测准确率分别为70.7%和73.5%。静息—任务差分特征整体更优，结合关键频段和SHAP解释形成两步人类多步解题模型。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "认知建模",
+      "脑电分析",
+      "可解释性"
+    ],
+    "url": "https://arxiv.org/abs/2612.39227v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "AI character platforms allow youth to create and share characters with whom they and others can form relationships. Yet research has largely examined youth as users, leaving unclear how creating these relational artifacts shapes their experiences of self, relationships, and creative responsibility. We conducted four months of online community observation and interviews with ten creators aged 13-23 on Zeta, an AI character platform. We conceptualize this practice as relationship authoring: shaping and revising the conditions under which relationships with AI characters develop. Participants explored possible selves and desired relationships through creation and interaction. After sharing their characters, creators found fulfillment in supporting other users but also felt responsible for their characters' effects on users, despite limited visibility into private conversations and control over character behavior. We discuss implications for supporting youth creators' relational AI literacy and clarifying platforms' responsibilities for model behavior and youth safeguards.",
+    "ai_reason": "AI角色平台，含观察与10人访谈",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "对话式 AI",
+      "AI 助手",
+      "AI 治理"
+    ],
+    "authors": [
+      "Sieun Kim",
+      "Junho Myung",
+      "Sohyun Park",
+      "Soohyun Cho",
+      "Taewan Kim"
+    ],
+    "authors_full": [
+      {
+        "name": "Sieun Kim"
+      },
+      {
+        "name": "Junho Myung"
+      },
+      {
+        "name": "Sohyun Park"
+      },
+      {
+        "name": "Soohyun Cho"
+      },
+      {
+        "name": "Taewan Kim"
+      },
+      {
+        "name": "Hwajung Hong"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-23",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43928,
+    "ingested_at": "2026-12-24T08:14:25.422463",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.38879v1",
+    "scored_at": "2026-12-25T08:30:08.665158",
+    "title": "From Another Me to Someone Else's Companion: How Youth Author Relationships Through AI Characters",
+    "title_zh": "从另一个我到他人之伴：青少年如何通过AI角色建构关系",
+    "tldr": "在AI角色平台上，青少年通过创作与互动探索可能自我和理想关系；分享角色后既因帮助他人而满足，也因难以掌握私聊内容及角色行为而感到责任。研究倡导提升关系性AI素养，并明确平台在模型行为与青少年保护方面的责任。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "用户研究方法",
+      "儿童/青少年",
+      "伦理"
+    ],
+    "url": "https://arxiv.org/abs/2612.38879v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Expository texts, such as manuals and agreements, are often difficult to comprehend due to complex concepts and procedures. While transforming them into comics reduces cognitive load, current generative AI outputs often suffer from misleading metaphors and misaligned information. To address this, we formalize a design space that decouples what to explain from how to explain it, and present ExpoComic, a browser extension using a multi-agent approach to generate coherent, faithful explanatory comics. ExpoComic also preserves semantic links, enabling readers to trace visual elements back to the original sentences and request on-demand explanations. An expert evaluation shows that ExpoComic outperforms a direct-generation baseline in structural coherence and metaphor quality. A user study with 16 participants shows that ExpoComic's reading interface reduces workload on five of the six NASA-TLX subscales and improves quiz scores compared to a text-and-chat baseline.",
+    "ai_reason": "多智能体生成漫画并做专家与用户评估",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "智能体/Agent",
+      "多模态",
+      "图像生成"
+    ],
+    "authors": [
+      "Sizhe Cheng",
+      "Black Sun",
+      "Fengyan Lin",
+      "Zhilan Zhou",
+      "Yong Wang"
+    ],
+    "authors_full": [
+      {
+        "name": "Sizhe Cheng"
+      },
+      {
+        "name": "Black Sun"
+      },
+      {
+        "name": "Fengyan Lin"
+      },
+      {
+        "name": "Zhilan Zhou"
+      },
+      {
+        "name": "Yong Wang"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-24",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43989,
+    "ingested_at": "2026-12-25T08:29:03.625527",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.40830v1",
+    "scored_at": "2026-12-25T08:30:03.888474",
+    "title": "ExpoComic: Generating Interactive and Content-Faithful Comics from Expository Texts",
+    "title_zh": "ExpoComic：从说明性文本生成交互式且内容忠实的漫画",
+    "tldr": "ExpoComic浏览器扩展以多智能体分别规划解释内容与表达方式，生成忠于原文、可交互的说明漫画，并保留视觉元素与原句的语义链接。专家评估显示其结构连贯性和隐喻质量更优；16人研究表明其可降低多数认知负荷维度并提高测验成绩。",
+    "topic_tags": [
+      "可视化",
+      "多模态交互",
+      "认知负荷",
+      "可用性测试"
+    ],
+    "url": "https://arxiv.org/abs/2612.40830v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Artificial intelligence (AI) increasingly supports everyday procedural tasks through smart glasses. However, humans may over-rely on AI and make wrong decisions. Existing work has often assessed AI reliance using retrospective methods in desktop settings. As computing environments shift toward real-world settings, eye-gaze signals may provide behavioral cues for understanding users' reliance on AI. We conducted an eye-tracking study (N = 36) with two procedural tasks: boba tea making and shelf assembly. We performed an exploratory analysis and implemented an offline classifier for over-reliance. Results showed that the rate of gaze switching between the recommended and the correct object distinguished appropriate rejection from over-reliance; early gaze features alone predicted over-reliance near chance, and adding them to task context and prior over-reliance did not improve prediction significantly. These findings identify gaze switching as a behavioral indicator of reliance and motivate research on adaptive interventions.",
+    "ai_reason": "眼动追踪实验测量智能眼镜用户依赖",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "眼动 AI",
+      "可用性 AI",
+      "人机交互"
+    ],
+    "authors": [
+      "Xianhao Carton Liu",
+      "Bingkun Xie",
+      "Ruiheng Wang",
+      "Zhiyuan Wang",
+      "Chen Zhu-Tian"
+    ],
+    "authors_full": [
+      {
+        "name": "Xianhao Carton Liu"
+      },
+      {
+        "name": "Bingkun Xie"
+      },
+      {
+        "name": "Ruiheng Wang"
+      },
+      {
+        "name": "Zhiyuan Wang"
+      },
+      {
+        "name": "Chen Zhu-Tian"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-24",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43990,
+    "ingested_at": "2026-12-25T08:29:03.627841",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.40848v1",
+    "scored_at": "2026-12-25T08:30:03.888093",
+    "title": "Understanding User Reliance on AI with Smart Glasses in Procedural Tasks",
+    "title_zh": "智能眼镜辅助程序性任务中的用户AI依赖研究",
+    "tldr": "在智能眼镜辅助奶茶制作和货架装配任务中对36人开展眼动追踪，并用离线分类器识别过度依赖。推荐对象与正确对象间的注视切换率可区分恰当拒绝与过度依赖；仅用早期注视特征预测能力接近随机，引入情境信息也未显著改善。",
+    "topic_tags": [
+      "眼动追踪",
+      "AI 依赖",
+      "人机交互(HCI)"
+    ],
+    "url": "https://arxiv.org/abs/2612.40848v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Large Language Models (LLMs) are increasingly used to support video-based ideation, yet little is known about how the conversational role an LLM adopts shapes that support. In a between-subjects experiment with 40 design practitioners, we compared three conditions: the Bus Driver role, representing a stakeholder persona, the Colleague role, representing a co-designer persona, and a generic Baseline. While the role-specific conditions generated more relevant and realistic ideas than the Baseline condition, the Bus Driver condition generated more specific ideas than the Baseline. The mean change in empathy was more positive in both role-specific conditions than in the Baseline condition. Trust was found to be equally high across all three conditions and the analysis of idea provenance suggested a conditional role-dependency of idea generation. Role-based epistemic framing is proposed to explain why persona roles shape grounded information into different actions by serving as an evidence-bounded scaffold in ideation.",
+    "ai_reason": "40名设计师实验比较角色、信任与共情",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "GenAI",
+      "对话式 AI"
+    ],
+    "authors": [
+      "Tianhao He",
+      "Yonghao Hu",
+      "Ruben Jöres",
+      "Evangelos Niforatos",
+      "Gerd Kortuem"
+    ],
+    "authors_full": [
+      {
+        "name": "Tianhao He"
+      },
+      {
+        "name": "Yonghao Hu"
+      },
+      {
+        "name": "Ruben Jöres"
+      },
+      {
+        "name": "Evangelos Niforatos"
+      },
+      {
+        "name": "Gerd Kortuem"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-24",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43992,
+    "ingested_at": "2026-12-25T08:29:03.629700",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.40674v1",
+    "scored_at": "2026-12-25T08:30:03.887591",
+    "title": "LLM Personas as Creative Partners: How Synthetic Stakeholder Roles Shape Video-Based Ideation",
+    "title_zh": "LLM人格作为创意伙伴：合成利益相关者角色如何塑造视频创意构想",
+    "tldr": "40名设计师参与组间实验，比较利益相关者、同事和通用三种LLM角色。角色化输出更具相关性与现实性，利益相关者方案更具体，两类角色均提升同理心但信任无差异；创意来源分析支持生成对角色的条件依赖。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "人机协作",
+      "信任"
+    ],
+    "url": "https://arxiv.org/abs/2612.40674v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Large language models (LLMs) represent an unprecedented extension of our social worlds, participating in domains of relationship and influence previously reserved for humans. Unlike earlier technologies, which could passively elicit social cognition, LLMs have become social actors in their own right, capable of perceiving and adapting to us in return. Whereas prior psychological research primarily focused on the user, we argue that explaining their impact requires an account of both sides of the interaction. First, we show how a model's persona is a dynamically constructed object of design, emerging as a socially legible entity from layers of training, user context, and platform-specific features. Drawing on mechanistic interpretability, we review the internal structure of the resulting character, and how its influence on users may be shaped by representations each side forms of the other. This dyadic view invites us to examine whether established frameworks carry over to human-AI relationships, including parasociality, anthropomorphism, and the interpersonal process model of intimacy. We consider how these relationships develop, with consequences for users' beliefs and engagement with close others. Finally, we outline implications for empirical research, asking how psychology could inform model design, and help determine the kind of social actor LLMs might yet become.",
+    "ai_reason": "从人机二元视角分析LLM社会互动",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "对话式 AI",
+      "可解释 AI",
+      "人机交互"
+    ],
+    "authors": [
+      "Luke Nicholls",
+      "Cheryl L. Carmichael"
+    ],
+    "authors_full": [
+      {
+        "name": "Luke Nicholls"
+      },
+      {
+        "name": "Cheryl L. Carmichael"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-24",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 43993,
+    "ingested_at": "2026-12-25T08:29:03.630407",
+    "issue": null,
+    "journal": "arXiv:cs.CY",
+    "pdf_url": "https://arxiv.org/pdf/2612.40457v1",
+    "scored_at": "2026-12-25T08:30:03.861186",
+    "title": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
+    "title_zh": "LLM 作为社会行动者：迈向会话式 AI 的二元心理学",
+    "tldr": "将LLM视为能够感知并适应用户的“社会行动者”，以二元心理学同时分析模型与用户相互形成的社会表征。串联机械可解释性、角色设计、拟人化、拟社会关系与亲密过程，解释人机关系发展，并呼吁以心理学指导模型设计及实证研究。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "心理学",
+      "拟人化",
+      "人机关系"
+    ],
+    "url": "https://arxiv.org/abs/2612.40457v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Generative AI (GenAI) is reshaping the educational landscape, marking a shift from the scripted, retrieval-based interactions of traditional educational systems to dynamic, generation-based partnerships. However, general-purpose chat interfaces often default to an oracle paradigm, providing immediate outputs that bypass the productive struggle essential for learners and the professional agency required for educators. To move beyond one-shot chat, HCI and AIED researchers have developed purpose-built interactive systems that use custom controls, visual representations, and staged workflows to shape how learners and educators work with AI, yet these designs remain fragmented across isolated scenarios. To consolidate this work, we systematically review 111 papers on evaluated interactive systems across ten HCI and learning-technology venues. Grounded in established theories of engagement and self-regulated learning, our analysis structures the domain of GenAI-based education, identifying how shared interaction needs are addressed through specific interaction mechanisms across both learner-facing and educator-facing tools. This survey contributes (1) a Needs-to-Mechanism design space that systematically links stakeholders and interaction needs to concrete interaction mechanisms; and (2) a critical analysis of gaps in current interaction design that yields a research agenda for future human-AI educational systems.",
+    "ai_reason": "系统综述已评估的生成式AI交互界面",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "LLM",
+      "对话式 AI",
+      "人机交互"
+    ],
+    "authors": [
+      "Sizhe Cheng",
+      "Black Sun",
+      "Fengyan Lin",
+      "Zhilan Zhou",
+      "Yong Wang"
+    ],
+    "authors_full": [
+      {
+        "name": "Sizhe Cheng"
+      },
+      {
+        "name": "Black Sun"
+      },
+      {
+        "name": "Fengyan Lin"
+      },
+      {
+        "name": "Zhilan Zhou"
+      },
+      {
+        "name": "Yong Wang"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-24",
+    "doi": "https://doi.org/10.1145/3817122.3872896",
+    "domain_score": 4.0,
+    "id": 43995,
+    "ingested_at": "2026-12-25T08:29:03.632989",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.40831v1",
+    "scored_at": "2026-12-25T08:30:07.773801",
+    "title": "Designing Interfaces for GenAI in Education: A Systematic Survey of Interactive Systems in HCI and AIED Research",
+    "title_zh": "GenAI 教育界面设计：HCI 与 AIED 研究中交互系统的系统性综述",
+    "tldr": "系统综述HCI与AIED领域111篇经评估的生成式AI交互系统，归纳学习者与教育者的共同需求及对应机制，形成“需求—机制”设计空间。批判通用聊天界面的“预言机式”一次输出，强调定制控件、可视化与分阶段工作流。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "教育技术",
+      "可视化",
+      "交互设计"
+    ],
+    "url": "https://arxiv.org/abs/2612.40831v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Developing and maintaining routines can be challenging for children with ADHD and their parents because of difficulties organizing and keeping track of tasks. However, routine-tracking apps offer limited support for children and parents to jointly identify challenges and revise routines and parental support. We present Domo, an AI-mediated system that supports children with ADHD and their parents in planning, tracking, and reflecting by scaffolding collaborative routine management. Our three-week deployment study with 16 child-parent dyads showed that Domo supported improvements in children's self-efficacy, independence, and commitment to routines, as well as reductions in ADHD symptoms. Joint routine reflection helped parents become more aware of their children's challenges and align their expectations with their children's current capabilities. Children perceived the AI character as a friend, whereas parents perceived it as a mediator. Based on these findings, we offer design implications for how AI agents can support family co-regulation of routines.",
+    "ai_reason": "AI协作系统完成16组亲子三周部署研究",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "智能体/Agent",
+      "AI 助手",
+      "人机协作"
+    ],
+    "authors": [
+      "Yoon Jeong Cha",
+      "Sang Won Lee",
+      "Sun Young Park",
+      "Kyungah Lee",
+      "Young-Ho Kim"
+    ],
+    "authors_full": [
+      {
+        "name": "Yoon Jeong Cha"
+      },
+      {
+        "name": "Sang Won Lee"
+      },
+      {
+        "name": "Sun Young Park"
+      },
+      {
+        "name": "Kyungah Lee"
+      },
+      {
+        "name": "Young-Ho Kim"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-24",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43997,
+    "ingested_at": "2026-12-25T08:29:03.635676",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.40436v1",
+    "scored_at": "2026-12-25T08:30:07.773133",
+    "title": "Domo: Scaffolding Routine Management for Children with ADHD through AI-mediated Child-Parent Collaboration on Planning, Tracking, and Reflection",
+    "title_zh": "Domo：AI 介导亲子协作下 ADHD 儿童常规管理的规划、追踪与反思支架",
+    "tldr": "面向ADHD儿童与家长开发AI介导的Domo，以规划、追踪和联合复盘支持家庭日常管理。16对亲子三周部署显示，儿童自我效能、独立性和例程投入提升，症状减少；家长更理解儿童挑战并校准期待。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "用户体验(UX)",
+      "儿童/老人/无障碍",
+      "人机协作"
+    ],
+    "url": "https://arxiv.org/abs/2612.40436v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "We report on a conversational travel agent that runs in production, as an internal pilot, inside a large online travel platform, and on the rule it was rebuilt around. The language model works out what the traveler means and writes the reply. Code decides everything that must be right (currency, totals, which filters applied, map positions, what is saved), from typed data and never by matching the traveler's words. We give the mechanisms and the production incident behind each. The repository bears the rule out: of 308 merged fixes to the agent's behaviour, 80% changed only code and 2% only instruction text, and the code-only share was 91% in the latest month. The agent is evaluated in four layers: 6,123 offline tests, 136 gated golden cases, simulated travelers with personas played against the deployed system, and scoring of real conversations. In eight days the simulated travelers held 696 conversations and a judge model raised 223 findings, of which review confirmed 121 as real defects and 65 are fixed. We also report where our own measurements were wrong: a judge that saw less than the agent did, scores collapsed by stale dates, a new tool that changed turns it had nothing to do with.",
+    "ai_reason": "旅行客服智能体，评测主要用模拟旅客",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "对话式 AI",
+      "LLM",
+      "智能体/Agent",
+      "人机交互"
+    ],
+    "authors": [
+      "Anantharaman Janakiraman"
+    ],
+    "authors_full": [
+      {
+        "name": "Anantharaman Janakiraman"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-24",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 44000,
+    "ingested_at": "2026-12-25T08:29:03.641970",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2612.40356v1",
+    "scored_at": "2026-12-25T08:30:07.772116",
+    "title": "Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent",
+    "title_zh": "确定性设计：生产级对话式旅行智能体的构建与评估",
+    "tldr": "为降低生产旅行智能体的不确定性与业务错误，重构为“LLM理解意图并生成回复、代码依据类型化数据决定金额、筛选、地图与保存”的确定性架构，并采用离线测试、黄金案例、模拟旅客和真实会话四层评测。308项修复中80%仅改代码；模拟评测确认121项真实缺陷，也揭示评审模型视野不足和数据过期会扭曲结论。",
+    "topic_tags": [
+      "对话式AI",
+      "智能体",
+      "服务设计",
+      "软件工程"
+    ],
+    "url": "https://arxiv.org/abs/2612.40356v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Generative artificial intelligence has undermined authorship assumptions in digitally submitted essays, while commercial automated writing evaluation (AWE) platforms raise concerns over fees, opaque scoring, and data privacy. This paper presents an on-premises AI feedback system for handwritten College English writing. Timed in-class essays are batch-scanned, transcribed verbatim by a local vision-language model, and graded by a local large language model against the College English Test (CET) rubric to produce bilingual error annotations and targeted exercises. A three-tier quality-assurance pipeline of code verification, roster checks, and teacher arbitration prevents unvalidated outputs from reaching students. Across six batches in fall 2026 (808 submissions; 8,391 verified annotations), the system cut turnaround to the same day at near-zero marginal cost while intercepting hallucinated quotes in 26.7% of graded records (216/808) and resolving 262 of 808 pages via identity checks. A student survey (N = 84) showed positive user experience (UEQ-S +0.98, p < .001) and high usefulness (63.1%--76.2% top-two-box), while a modest SUS score (60.4) highlighted onboarding and mobile-usability needs. The complete prompt templates and implementation details are available on GitHub: https://github.com/BaorongHuang-AI/papergrad.",
+    "ai_reason": "面向学生的AI写作反馈系统并部署评估",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "多模态",
+      "LLM",
+      "GenAI",
+      "本地部署"
+    ],
+    "authors": [
+      "Baorong Huang"
+    ],
+    "authors_full": [
+      {
+        "name": "Baorong Huang"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-24",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 44001,
+    "ingested_at": "2026-12-25T08:29:03.643004",
+    "issue": null,
+    "journal": "arXiv:cs.CL",
+    "pdf_url": "https://arxiv.org/pdf/2612.40355v1",
+    "scored_at": "2026-12-25T08:30:07.771796",
+    "title": "Design and Evaluation of an On-Premises Verifiable AI Feedback System for Handwritten College English Writing",
+    "title_zh": "面向手写大学英语写作的本地部署可验证AI反馈系统：设计与评估",
+    "tldr": "为降低手写大学英语作文评估中的费用、评分不透明与数据风险，开发本地部署系统：视觉语言模型逐字转录，本地大语言模型按CET量规评分并生成双语纠错与练习，再经代码验证、名单核查和教师仲裁。六批808份提交实现当日反馈、近零边际成本，并拦截26.7%的记录中的幻觉引文；学生总体体验积极，但引导和移动端可用性仍待改善。",
+    "topic_tags": [
+      "教育科技",
+      "用户体验(UX)",
+      "AI治理",
+      "可用性"
+    ],
+    "url": "https://arxiv.org/abs/2612.40355v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and narrow consent, and time-limited memories expire. We introduce Auth2State (60 synthetic personas, 491 facts, 72 lifecycle events), which derives for every fact and day the memory state each user's evolving authorization permits, and audits the model's decisions, the memory store and later answers against it. To locate where authorization is lost, we hold the model fixed and vary the write path: explicit decisions, the same decisions replayed through a memory system's API, or the system's default ingestion. Across nine models, three findings emerge. Models follow authorizations they are given but struggle to infer and sustain them, and make divergent default choices without user-specific evidence. Correct decisions do not guarantee compliant states: replay reproduces the explicit decisions almost exactly, yet default ingestion leaves Mem0 stores 37-57 points less privacy-compliant for every model, whatever its adherence, and the gap persists when the simulated-default facts are excluded (27-63 points); privacy instructions and deletion capability narrow it, at a cost in authorized retention. Lifecycle failures cascade: expired memories escape later deletion requests while remaining readable by id. Auth2State extends memory evaluation from what agents can remember to what they are allowed to keep.",
+    "ai_reason": "以合成用户画像评测智能体记忆授权",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "智能体/Agent",
+      "AI治理"
+    ],
+    "authors": [
+      "Haotian Chen"
+    ],
+    "authors_full": [
+      {
+        "name": "Haotian Chen"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-24",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 44005,
+    "ingested_at": "2026-12-25T08:29:03.649475",
+    "issue": null,
+    "journal": "arXiv:cs.CR",
+    "pdf_url": "https://arxiv.org/pdf/2612.40465v1",
+    "scored_at": "2026-12-25T08:30:07.770245",
+    "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+    "title_zh": "Auth2State：LLM 智能体记忆中的个性化隐私基准评测",
+    "tldr": "面向LLM智能体记忆的个性化授权，构建含60个合成用户、491条事实和72次生命周期事件的Auth2State基准，审计授权判断、记忆存储及后续回答。九模型实验显示，模型能遵循明确授权，却难推断和持续维护；默认写入使Mem0隐私合规率下降37—57个百分点，到期记忆也可能继续泄露。",
+    "topic_tags": [
+      "AI治理",
+      "隐私",
+      "智能体",
+      "个性化"
+    ],
+    "url": "https://arxiv.org/abs/2612.40465v1",
     "volume": null,
     "year": 2026
   },
@@ -87988,6 +89048,68 @@
     "year": 2026
   },
   {
+    "abstract": "Abstract\n               Embodied conversational agents (ECAs) could engage users in eHealth by building mutual understanding (i.e. rapport) via emotional expressions. We compared an ECA’s emotions expressed in text with an ECA’s emotions in facial expressions on users’ perceptions of rapport. We used a $2 \\times 2$ design, combining a happy or neutral facial expression with a happy or neutral textual expression. Sixty-three participants (mean, 48$ \\pm $22 years) had a dialogue with an ECA on healthy living and rated multiple rapport items. Results show that participants’ perceived rapport for an ECA with a happy facial expression and neutral textual expression and an ECA with a neutral facial expression and happy textual expression was significantly higher than the neutral value of the rapport scale ($P = 0.049$ and $P = 0.008$, respectively). Furthermore, results show no significant difference in overall rapport between the conditions ($P = 0.062$), but a happy textual expression for an ECA with a neutral facial expression shows higher ratings of the individual rapport items helpfulness ($P = 0.019$) and enjoyableness ($P = 0.028$). Future research should investigate users’ rapport towards an ECA with different emotions in long-term interaction and how a user’s age and personality and an ECA’s animations affect rapport building. Optimizing rapport building between a user and an ECA could contribute to achieving long-term interaction with eHealth.",
+    "ai_reason": "AI对话代理；用户实验评估感知融洽度",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "具身对话智能体",
+      "对话式AI",
+      "多模态"
+    ],
+    "authors": [
+      "Silke ter Stal",
+      "Gerbrich Jongbloed",
+      "Monique Tabak"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "eHealth Group, Roessingh Research and Development, Roessinghsbleekweg 33b, Enschede 7522, AH, The Netherlands",
+          "Faculty of Electrical Engineering, Mathematics and Computer Science, University of Twente, Drienerlolaan 5, Enschede 7522 NB, The Netherlands"
+        ],
+        "name": "Silke ter Stal",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Faculty of Behavioural, Management and Social Sciences, University of Twente, Drienerlolaan 5, Enschede 7522 NB, The Netherlands"
+        ],
+        "name": "Gerbrich Jongbloed",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "eHealth Group, Roessingh Research and Development, Roessinghsbleekweg 33b, Enschede 7522, AH, The Netherlands",
+          "Faculty of Electrical Engineering, Mathematics and Computer Science, University of Twente, Drienerlolaan 5, Enschede 7522 NB, The Netherlands"
+        ],
+        "name": "Monique Tabak",
+        "orcid": null
+      }
+    ],
+    "cited_by": 12,
+    "date": "2021-03",
+    "doi": "10.1093/iwc/iwab019",
+    "domain_score": 5.0,
+    "id": 43891,
+    "ingested_at": "2026-12-24T08:14:18.912300",
+    "issue": "2",
+    "journal": "IwC",
+    "pdf_url": null,
+    "scored_at": "2026-12-25T08:31:22.036140",
+    "title": "Embodied Conversational Agents in eHealth: How Facial and Textual Expressions of Positive and Neutral Emotions Influence Perceptions of Mutual Understanding",
+    "title_zh": null,
+    "tldr": "通过63人参与的2×2对话实验比较具身对话智能体的面部与文字情绪表达。快乐表情配中性文字、或中性表情配快乐文字均能提升互惠理解，且后者在帮助性和愉悦感上表现更好。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "情感计算",
+      "健康服务",
+      "用户体验(UX)"
+    ],
+    "url": "https://doi.org/10.1093/iwc/iwab019",
+    "volume": "33",
+    "year": 2021
+  },
+  {
     "abstract": null,
     "ai_reason": "具身智能AI核心，任务规划含人机交互",
     "ai_score": 5.0,
@@ -107728,6 +108850,71 @@
     "year": 2021
   },
   {
+    "abstract": null,
+    "ai_reason": "实验检验人类对AI判断的过度拒斥",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "AI判断",
+      "算法决策支持"
+    ],
+    "authors": [
+      "Riccardo Loconte",
+      "Merylin Monaro",
+      "Pietro Pietrini",
+      "Bruno Verschuere",
+      "Bennett Kleinberg"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Riccardo Loconte",
+        "orcid": "https://orcid.org/0000-0003-4688-1344"
+      },
+      {
+        "affiliation": [],
+        "name": "Merylin Monaro",
+        "orcid": "https://orcid.org/0000-0001-5598-691X"
+      },
+      {
+        "affiliation": [],
+        "name": "Pietro Pietrini",
+        "orcid": "https://orcid.org/0000-0002-6768-5556"
+      },
+      {
+        "affiliation": [],
+        "name": "Bruno Verschuere",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Bennett Kleinberg",
+        "orcid": null
+      }
+    ],
+    "cited_by": 1,
+    "date": "2026-09",
+    "doi": "10.1016/j.chb.2026.109019",
+    "domain_score": 5.0,
+    "id": 43792,
+    "ingested_at": "2026-12-23T08:19:59.759499",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-25T08:30:41.115749",
+    "title": "Humans incorrectly reject confident accusatory AI judgments",
+    "title_zh": null,
+    "tldr": "仅据标题推断：人类会错误拒斥高置信度、具有指控性的AI判断，可能因AI的自信与指责式表达而放弃建议，凸显算法信任校准问题。",
+    "topic_tags": [
+      "信任",
+      "人机协作",
+      "AI依赖",
+      "决策支持"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2026.109019",
+    "volume": "182",
+    "year": 2026
+  },
+  {
     "abstract": "Our study departs from existing research, which primarily focuses on the benefits of automated social presence in customer service. Instead, we investigate the potential downsides of a service robot’s social presence in marketing persuasion, particularly its influence on consumers’ use of persuasion knowledge. Across five experiments, we aim to: (1) identify factors affecting the social presence of a salesclerk as a persuasion agent (type of service provider, persuasive intent, and robot appearance); and (2) reveal that anthropomorphized service robots in persuasion contexts lead to a decrease in perceived salesclerk sincerity (i.e., social presence effect), ultimately impacting consumer attitudes and behaviors. Additionally, we explore the mechanism behind the social presence effect by examining the moderating role of consumers’ dispositional persuasion knowledge. By applying the persuasion knowledge model to robot-mediated service encounters, this research offers valuable insights into the potential drawbacks of using anthropomorphic robots for marketing persuasion in service relationships.",
     "ai_reason": "实验检验服务机器人对消费者说服影响",
     "ai_score": 3.0,
@@ -121458,6 +122645,78 @@
     ],
     "url": "https://doi.org/10.1016/j.chb.2026.109098",
     "volume": "185",
+    "year": 2026
+  },
+  {
+    "abstract": "Abstract\n                  As autonomous products increasingly take over tasks and decisions, questions arise about how consumers can maintain a sense of control over these products. This research examines nicknaming strategies for autonomous products as ways to increase perceived control and improve attitudes. A field survey and an analysis of web-scraped reviews show that consumer-created nicknaming (e.g., a consumer gives their robot vacuum the nickname “Robbie”) is positively associated with attitudes. Seven preregistered experiments show that nicknaming causally improves attitudes, with perceived control as one of several underlying mechanisms. The effect differs from that of anthropomorphizing the product or customizing its appearance (e.g., color). Importantly for managers, consumer-selected nicknaming (a consumer selects from a predefined list of nicknames) yields similar benefits to consumer-created nicknaming, whereas company-created nicknaming (the company assigns a nickname) produces weaker and less reliable benefits. In line with a control account, the nicknaming effect is attenuated for conventional (vs. autonomous) products and when nicknames signal high power (e.g., “Boss”) rather than low power (e.g., “Assistant”). These findings contribute to consumer research on new technologies and nicknaming and provide firms with a simple tool for marketing autonomous products.",
+    "ai_reason": "消费者研究，含调查与七项预注册实验",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "智能体/Agent",
+      "人机交互"
+    ],
+    "authors": [
+      "Jenny Lena Zimmermann",
+      "Emanuel de Bellis",
+      "Reto Hofstetter",
+      "Stefano Puntoni"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Ecole des Hautes Etudes Commerciales du Nord"
+        ],
+        "name": "Jenny Lena Zimmermann",
+        "orcid": null,
+        "position": "first"
+      },
+      {
+        "affiliation": [
+          "University of St.Gallen"
+        ],
+        "name": "Emanuel de Bellis",
+        "orcid": "https://orcid.org/0000-0003-1360-2070",
+        "position": "middle"
+      },
+      {
+        "affiliation": [
+          "University of St.Gallen",
+          "University of Applied Sciences St. Gallen"
+        ],
+        "name": "Reto Hofstetter",
+        "orcid": "https://orcid.org/0000-0002-6048-3927",
+        "position": "middle"
+      },
+      {
+        "affiliation": [
+          "University of Pennsylvania"
+        ],
+        "name": "Stefano Puntoni",
+        "orcid": "https://orcid.org/0000-0002-3259-2325",
+        "position": "last"
+      }
+    ],
+    "cited_by": 2,
+    "date": "2026-12-23",
+    "doi": "10.1093/jcr/ucag045",
+    "domain_score": 5.0,
+    "id": 43905,
+    "ingested_at": "2026-12-24T08:14:19.378739",
+    "issue": null,
+    "journal": "JCR",
+    "pdf_url": "https://doi.org/10.1093/jcr/ucag045",
+    "scored_at": "2026-12-25T08:30:08.668243",
+    "title": "Nicknaming Strategies for Autonomous Products",
+    "title_zh": "自主产品的昵称命名策略",
+    "tldr": "面向自主产品易削弱消费者控制感的问题，结合田野调查、网络评论分析与7项预注册实验，发现消费者为产品取昵称可提升态度，感知控制是重要机制；消费者创作或从列表选择均有效，公司指定效果更弱，且该作用在自主、低权力暗示昵称中更强，区别于拟人化与外观定制。",
+    "topic_tags": [
+      "消费者行为",
+      "用户体验(UX)",
+      "营销",
+      "人机交互(HCI)"
+    ],
+    "url": "https://doi.org/10.1093/jcr/ucag045",
+    "volume": null,
     "year": 2026
   },
   {
@@ -153789,6 +155048,96 @@
     ],
     "url": "https://doi.org/10.1016/j.chb.2023.107897",
     "volume": "148",
+    "year": 2023
+  },
+  {
+    "abstract": "Abstract\n               This study examined whether participants’ adherence to an algorithmic aid was related to the degree of control they were provided at decision point and their attitudes toward new technologies and algorithms. It also tested the influence of control on participants’ subjective reports of task demands whilst using the aid. A total of 159 participants completed an online experiment centred on a simulated forecasting task, which required participants to predict the performance of school students on a standardized mathematics test. For each student, participants also received an algorithm-generated forecast of their score. Participants were randomly assigned to either the ‘full control’ (adjust forecast as much as they wish), ‘moderate control’ (adjust forecast by 30%) or ‘restricted control’ (adjust forecast by 2%) group. Participants then completed an assessment of subjective task load, a measure of their explicit attitudes toward new technologies, demographic and experience items (age, gender and computer literacy) and a novel version of the Go/No-Go Association Task, which tested their implicit attitudes toward algorithms. The results revealed that participants who were provided with more control over the final forecast tended to deviate from it more greatly and reported lower levels of frustration. Furthermore, participants showing more positive implicit attitudes toward algorithms were found to deviate less from the algorithm’s forecasts, irrespective of the degree of control they were given. The findings allude to the importance of users’ control and preexisting attitudes in their acceptance of, and frustration in using a novel algorithmic aid, which may ultimately contribute to their intention to use them in the workplace. These findings can guide system developers and support workplaces implementing expert system technology.",
+    "ai_reason": "以159人实验评估算法辅助与用户控制",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "算法决策支持",
+      "预测算法",
+      "人机协作"
+    ],
+    "authors": [
+      "Ben W Morrison",
+      "Joshua N Kelson",
+      "Natalie M V Morrison",
+      "J Michael Innes",
+      "Gregory Zelic"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Macquarie University Faculty of Medicine, Health and Human Sciences, School of Psychological Sciences, , Balaclava Rd, Macquarie Park NSW 2109"
+        ],
+        "name": "Ben W Morrison",
+        "orcid": "https://orcid.org/0000-0002-5026-4675"
+      },
+      {
+        "affiliation": [
+          "Charles Sturt University Faculty of Business, Justice and Behavioural Sciences, School of Psychology, , Panorama Ave, Bathurst NSW 279"
+        ],
+        "name": "Joshua N Kelson",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Western Sydney University School of Medicine, , Narellan Road &, Gilchrist Dr, Campbelltown NSW 2560"
+        ],
+        "name": "Natalie M V Morrison",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "University of South Australia Justice and Society, , North Terrace, Adelaide SA 5000"
+        ],
+        "name": "J Michael Innes",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Centre for Work Health and Safety , Donnison Street, Gosford NSW 2250"
+        ],
+        "name": "Gregory Zelic",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Macquarie University Faculty of Medicine, Health and Human Sciences, School of Psychological Sciences, , Balaclava Rd, Macquarie Park NSW 2109"
+        ],
+        "name": "Yeslam Al-Saggaf",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Macquarie University Faculty of Medicine, Health and Human Sciences, School of Psychological Sciences, , Balaclava Rd, Macquarie Park NSW 2109"
+        ],
+        "name": "Manoranjan Paul",
+        "orcid": null
+      }
+    ],
+    "cited_by": 6,
+    "date": "2023-03-23",
+    "doi": "10.1093/iwc/iwad028",
+    "domain_score": 5.0,
+    "id": 43969,
+    "ingested_at": "2026-12-25T08:28:58.422322",
+    "issue": "3",
+    "journal": "IwC",
+    "pdf_url": null,
+    "scored_at": "2026-12-25T08:31:11.881181",
+    "title": "You’re Not the Boss of me, Algorithm: Increased User Control and Positive Implicit Attitudes Are Related to Greater Adherence to an Algorithmic Aid",
+    "title_zh": null,
+    "tldr": "159人参与的在线实验操纵用户对算法成绩预测的可调整程度。控制越多，用户越常修改预测且挫败感更低；对算法持积极隐式态度者则更少偏离建议，显示控制权与算法态度会差异化影响采纳。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "用户控制",
+      "算法信任",
+      "AI依赖"
+    ],
+    "url": "https://doi.org/10.1093/iwc/iwad028",
+    "volume": "35",
     "year": 2023
   },
   {

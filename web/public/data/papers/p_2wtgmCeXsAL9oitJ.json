@@ -1,0 +1,55 @@
+{
+  "abstract": "We report on a conversational travel agent that runs in production, as an internal pilot, inside a large online travel platform, and on the rule it was rebuilt around. The language model works out what the traveler means and writes the reply. Code decides everything that must be right (currency, totals, which filters applied, map positions, what is saved), from typed data and never by matching the traveler's words. We give the mechanisms and the production incident behind each. The repository bears the rule out: of 308 merged fixes to the agent's behaviour, 80% changed only code and 2% only instruction text, and the code-only share was 91% in the latest month. The agent is evaluated in four layers: 6,123 offline tests, 136 gated golden cases, simulated travelers with personas played against the deployed system, and scoring of real conversations. In eight days the simulated travelers held 696 conversations and a judge model raised 223 findings, of which review confirmed 121 as real defects and 65 are fixed. We also report where our own measurements were wrong: a judge that saw less than the agent did, scores collapsed by stale dates, a new tool that changed turns it had nothing to do with.",
+  "ai_type_tags": [
+    "对话式 AI",
+    "LLM",
+    "智能体/Agent",
+    "人机交互"
+  ],
+  "arxiv_id": "2612.40356",
+  "authors": [
+    "Anantharaman Janakiraman"
+  ],
+  "authors_full": [
+    {
+      "name": "Anantharaman Janakiraman"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "旅行客服智能体，评测主要用模拟旅客",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "为降低生产旅行智能体的不确定性与业务错误，重构为“LLM理解意图并生成回复、代码依据类型化数据决定金额、筛选、地图与保存”的确定性架构，并采用离线测试、黄金案例、模拟旅客和真实会话四层评测。308项修复中80%仅改代码；模拟评测确认121项真实缺陷，也揭示评审模型视野不足和数据过期会扭曲结论。",
+      "topic_tags": [
+        "对话式AI",
+        "智能体",
+        "服务设计",
+        "软件工程"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-24",
+  "doi": null,
+  "id": "p_2wtgmCeXsAL9oitJ",
+  "issue": null,
+  "journal": "arXiv:cs.AI",
+  "pdf_url": "https://arxiv.org/pdf/2612.40356v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 44000,
+      "revision": "b5d3268e57ee8a772a58dfc4d49bce171b674129"
+    }
+  ],
+  "title": "Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent",
+  "title_zh": "确定性设计：生产级对话式旅行智能体的构建与评估",
+  "unified_ingested_at": "2026-12-25T08:42:51.467953Z",
+  "url": "https://arxiv.org/abs/2612.40356v1",
+  "volume": null,
+  "year": 2026
+}

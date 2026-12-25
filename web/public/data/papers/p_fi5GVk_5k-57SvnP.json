@@ -1,8 +1,8 @@
 {
   "abstract": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can make teaming hard. We model a team as two partners who each adapt to the other through a mental model of the other. We build on a decomposition of game dynamics from the study of learning in multi-agent systems. Our key insight is that the team's joint update splits into a pull toward equilibrium and a curl, a rotation that appears when the two mental models disagree, even when both partners share the goal. Misaligned goals also create curl when the partners' models of the task let their actions interact. When the disagreement is large enough, the curl turns the team around its equilibrium on every round, and with large enough steps the team spirals outward. We show that settling, model repair, and continued responsiveness are distinct properties of a team. We derive a correction that the robot alone applies, which lets the team settle at larger step sizes under stated conditions without changing either partner's model. We also construct two teams whose object settles at the same final position, one in which both partners keep adapting and one in which the human holds a fixed push. These results motivate evaluating how a team adapted alongside its task performance. We propose a model-dependent teaming index and call for experiments that test whether the model describes how people and agents adapt. Connections to over-reliance, sycophancy, and algorithm aversion, the tendency to abandon an algorithm after seeing the algorithm err, remain hypotheses rather than explanations of prior findings.",
   "ai_type_tags": [
-    "人机协作",
-    "机器人",
+    "人机交互",
+    "智能体/Agent",
     "多智能体系统"
   ],
   "arxiv_id": "2612.29398",
@@ -25,10 +25,23 @@
         "人机协作",
         "工作未来"
       ]
+    },
+    "ur": {
+      "ai_reason": "综合106项实验并建模人机协同适应",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "针对人机团队常胜过人类却不及最佳成员的悖论，基于双方适应形成的心智模型建立数学框架，将联合更新分解为均衡拉力与模型分歧产生的“旋度”；旋度过大会导致绕转甚至发散，机器人单独修正可在不改变双方模型的情况下促进稳定。",
+      "topic_tags": [
+        "人机协作",
+        "人机交互",
+        "团队适应",
+        "多智能体系统"
+      ]
     }
   },
   "channels": [
-    "ob"
+    "ob",
+    "ur"
   ],
   "cited_by": 0,
   "date": "2026-12-17",
@@ -42,10 +55,15 @@
       "channel": "ob",
       "legacy_id": 89403,
       "revision": "f9cb114abdfbb63751c2275405a49420c86488a1"
+    },
+    {
+      "channel": "ur",
+      "legacy_id": 43557,
+      "revision": "b5d3268e57ee8a772a58dfc4d49bce171b674129"
     }
   ],
   "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
-  "title_zh": "协作而不妥协：人机团队共同适应性的度量",
+  "title_zh": "无需妥协的协作：测量Human-AI团队协同适应",
   "unified_ingested_at": "2026-12-18T07:52:29.275955Z",
   "url": "https://arxiv.org/abs/2612.29398v1",
   "volume": null,

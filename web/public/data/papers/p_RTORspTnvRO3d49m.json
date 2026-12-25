@@ -1,6 +1,11 @@
 {
   "abstract": "Background: Large language model (LLM) counseling services usually run on one fixed prompt with no representation of where the conversation stands. Whether a server-held stage state fed back to the model changes conversations, and whether any difference follows the architecture or the model, is not known. Methods: We analyzed 8416 free-conversation sessions from Weromy, an AI counseling kiosk in Korean public sites (2025-2026). Three deployments ran identical persona prompts: Orange-public (single prompt, GPT-4o; 1486 sessions) and a stage-adaptive architecture, Four-Stage Deep Dialogue (FSDD), in which a server-held progress score is re-injected each turn, on GPT-4o (FSDD-4o; 63 completed sessions) and GPT-5.1 (FSDD-5.1; 1107 sessions). FSDD-4o vs Orange-public holds the model constant; FSDD-4o vs FSDD-5.1 holds the architecture constant. Outcomes: utterance length, lexical valence, classifier-rated affect (primary: KOTE negative) and AI reply features (Cliff's delta within age strata), and persistence in the two larger arms. Results: Users did not stay longer under FSDD-5.1. With the model held at GPT-4o, stage-adaptive users wrote longer utterances (delta 0.45 adolescents, 0.52 adults) with higher negative affect (0.43, 0.71) and distress (0.36, 0.59); the model contrast was smaller (negative affect 0.25, 95% CI -0.02 to 0.53; 0.47) and exceeded by the architecture contrast among adults (0.25, 0.13-0.38). Affect differences remained, attenuated, after length adjustment. Reply length differed mainly by model. Conclusions: With the persona constant, the stage-adaptive architecture was associated with more negative and distressed utterances under both models and longer utterances under GPT-4o, not with longer conversations. The GPT-4o arm is small and provider-selected, and whether more negative language in an unattended kiosk is benefit or risk cannot be decided from logs.",
-  "ai_type_tags": [],
+  "ai_type_tags": [
+    "LLM",
+    "对话式AI",
+    "AI助手",
+    "情感识别"
+  ],
   "arxiv_id": "2612.36090",
   "authors": [
     "NEXV AI Team",
@@ -19,8 +24,13 @@
       "ai_reason": "真实咨询亭会话分析并比较模型架构",
       "ai_score": 5.0,
       "domain_score": 4.0,
-      "tldr": null,
-      "topic_tags": []
+      "tldr": "比较固定人格提示与阶段自适应提示的公共亭LLM辅导服务。基于8416次会话发现，在GPT-4o下，阶段自适应会延长用户发言并增加负面情绪与痛苦感，其影响大于模型版本差异，但未显示更长的持续使用。",
+      "topic_tags": [
+        "对话式AI",
+        "AI助手",
+        "人机交互",
+        "情感计算"
+      ]
     }
   },
   "channels": [
@@ -37,11 +47,11 @@
     {
       "channel": "ur",
       "legacy_id": 43873,
-      "revision": "c2c4b84e26fb1ac018ae103ff84af9f6887b2bed"
+      "revision": "b5d3268e57ee8a772a58dfc4d49bce171b674129"
     }
   ],
   "title": "Stage-adaptive versus single-prompt large language model counseling service with the same persona prompt under two conversation models in a public kiosk service",
-  "title_zh": null,
+  "title_zh": "公共自助终端中相同人格提示下阶段自适应与单提示LLM服务比较：两种对话模型",
   "unified_ingested_at": "2026-12-23T08:30:19.931175Z",
   "url": "https://arxiv.org/abs/2612.36090v1",
   "volume": null,
