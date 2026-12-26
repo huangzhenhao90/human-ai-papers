@@ -1,0 +1,67 @@
+{
+  "abstract": "Background: Mobile and wearable devices such as smartwatches, smart rings, earbuds, virtual and augmented reality headsets, and smart glasses are increasingly used to monitor health in daily life. A single sensor captures only part of a person's physiological or behavioral state, whereas combining multiple sensors may provide a fuller view. Existing reviews often focus on particular devices or conditions, leaving limited synthesis across health domains of monitoring targets, wearable system designs, and available datasets. Objective: This scoping review examined how multimodal data from commercially available mobile and wearable devices are used to detect, predict, or classify health outcomes. We addressed 3 questions: how wearable devices are used across health domains, what fusion techniques and machine/deep learning methods handle heterogeneous sensor data, and what public datasets support multimodal health research. Methods: We conducted a 2-phase search across JMIR Publications, PubMed, IEEE Xplore, ACM Digital Library, Web of Science, and MDPI. The search covered studies published from 2015 through 2026 that used commercially available devices or existing datasets recorded with equivalent research-grade sensors and that combined at least 2 sensing modalities to detect, predict, or classify health outcomes. Each study was classified according to 2 dimensions: monitoring target and wearable system design. The latter was further characterized by sensing modality, device ecosystem and configuration, fusion architecture, and model selection and evaluation. The review followed PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews) guidelines. Results: We included 177 studies, of which 104 addressed mental health, 40 physical health and chronic diseases, 17 sleep and fatigue, and 16 general health. Many studies reported better performance from combining modalities than from single-sensor approaches within their own experimental settings. In 117 studies, features from different sensors were combined before modeling; others combined information later in the modeling process or combined model predictions. Traditional machine learning models were used with summarized features, while deep learning models analyzed continuous sensor data. Device form also reflected the monitoring task: smart rings supported nighttime monitoring, earbuds cardiac monitoring, and smart glasses dietary monitoring. We cataloged 71 datasets, but few combined long-term recordings, reliable clinical labels, and diverse participants. Small samples, short study durations, and self-reported labels were common limitations. Only 67 studies used fully subject-independent evaluation, limiting confidence that reported performance would generalize to new users. Conclusions: Multimodal wearable sensing offers promise for health monitoring across different tasks, but current evidence is limited by small samples, short study durations, and reliance on self-reported labels. Future studies should use larger and more diverse datasets, evaluate models on participants and settings not seen during training, and validate performance in real-world and clinical settings. Privacy-preserving methods and coordinated sensing across devices may help support broader use.",
+  "ai_type_tags": [
+    "deep_learning",
+    "digital_phenotyping",
+    "machine_learning",
+    "multimodal"
+  ],
+  "arxiv_id": null,
+  "authors": [
+    "Shadman Latif",
+    "Ruxin Wang"
+  ],
+  "authors_full": [
+    {
+      "name": "Shadman Latif"
+    },
+    {
+      "name": "Ruxin Wang"
+    }
+  ],
+  "channel_profiles": {
+    "mh": {
+      "ai_reason": "多模态可穿戴监测是核心方法，心理健康占多数",
+      "ai_score": 4,
+      "clinical_validation": "none",
+      "domain_score": 4,
+      "evidence_stage": "systematic_review",
+      "ground_truth_quality": "weak_proxy",
+      "real_world_deployment": false,
+      "risk_tags": [
+        "privacy_security"
+      ],
+      "safety_evaluated": false,
+      "tldr": "范围综述纳入177项研究，其中104项涉及心理健康，但现有证据受小样本、弱标签及缺乏临床验证限制。",
+      "topic_tags": [
+        "transdiagnostic",
+        "digital_intervention",
+        "monitoring",
+        "screening_assessment",
+        "general_population"
+      ]
+    }
+  },
+  "channels": [
+    "mh"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-22",
+  "doi": "10.2196/98713",
+  "id": "p_MXOjLUSazk_XE5jO",
+  "issue": null,
+  "journal": "Journal of Medical Internet Research",
+  "pdf_url": null,
+  "source_refs": [
+    {
+      "channel": "mh",
+      "legacy_id": "W7253962853"
+    }
+  ],
+  "title": "Multimodal Wearable Devices for Health Monitoring: Scoping Review",
+  "title_zh": "用于健康监测的多模态可穿戴设备：范围综述",
+  "unified_ingested_at": "2026-12-26T08:18:04.941681Z",
+  "url": "https://doi.org/10.2196/98713",
+  "volume": null,
+  "year": 2026
+}

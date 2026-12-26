@@ -1,5 +1,186 @@
 [
   {
+    "abstract": "Background: With the widespread use of clinical text data in digital forms such as electronic health records, a large volume of textual information about patients' psychological states has been accumulated. Natural language processing (NLP) and machine learning (ML) can efficiently extract key information to assist in identifying mental health issues such as depression and anxiety, thereby improving the accuracy and efficiency of early screening and intervention, and advancing the development of precision mental health care. Objective: This study aimed to systematically map the current status of ML-based clinical text analysis in the field of mental health detection, comprehensively analyzing algorithmic architectures, diagnostic performance, data representation, and methodological limitations to provide a scientific basis for future research and practical applications. Methods: This study adhered to the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews) guidelines and adopted the Population-Concept-Context framework. A comprehensive search was conducted across 5 databases (Web of Science Core Collection, Scopus, PubMed, American Psychological Association PsycInfo, and Institute of Electrical and Electronics Engineers Xplore) through April 7, 2026. A total of 18 studies were included. Results: The field has shown emerging interest since 2021 and is directly driven by the structural maturity of deep learning and NLP. The analysis revealed significant linguistic homogeneity across 18 studies, with English-language texts accounting for 72.2% (13/18) of all studies. Clinically, research has explored various mental health disorders. However, the majority of this research focused on mood disorders, specifically depressive disorders, which accounted for 44.4% (8/18) of all cases, while mapping the boundaries of complex, multilabel psychiatric conditions remains a substantial challenge. Conclusions: Architecturally, the field has been revolutionized by hierarchical attention mechanisms and contextual transformers designed to handle clinical sequence complexities. Nevertheless, the stable performance and explainability of traditional ensemble models such as random forest and extreme gradient boosting make them indispensable. Recent literature has also marked a paradigm shift toward zero-shot large language models. Despite strong internal predictive metrics, the current landscape is hindered by a lack of external validation and a high risk of institutional overfitting. Future work should focus on developing localized, multilingual NLP pipelines, mandating robust external validation frameworks, and integrating rigorous explainable AI to ensure the transparency, generalizability, and global equity required to translate these predictive tools into standard clinical practice.",
+    "ai_reason": "核心综述临床文本的机器学习与NLP心理健康检测",
+    "ai_score": 5,
+    "ai_type_tags": [
+      "deep_learning",
+      "llm_genai",
+      "machine_learning",
+      "nlp"
+    ],
+    "authors": [
+      "Xiaochen Ding",
+      "Charlene L.M. Lam",
+      "See Heng Yim",
+      "Amanda K. Cheung",
+      "Tatia M.C. Lee"
+    ],
+    "authors_full": [
+      {
+        "name": "Xiaochen Ding"
+      },
+      {
+        "name": "Charlene L.M. Lam"
+      },
+      {
+        "name": "See Heng Yim"
+      },
+      {
+        "name": "Amanda K. Cheung"
+      },
+      {
+        "name": "Tatia M.C. Lee"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "核心综述临床文本的机器学习与NLP心理健康检测",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "deep_learning",
+        "llm_genai",
+        "machine_learning",
+        "nlp"
+      ],
+      "domain_score": 5,
+      "evidence_stage": "systematic_review",
+      "risk_tags": [
+        "access_inequality",
+        "bias_fairness",
+        "transparency_accountability"
+      ],
+      "tldr": "范围综述纳入18项研究，提示临床文本NLP可用于心理健康检测，但外部验证不足且存在机构过拟合风险。",
+      "topic_tags": [
+        "anxiety",
+        "depression",
+        "transdiagnostic",
+        "clinical_decision_support",
+        "screening_assessment",
+        "clinical_patients"
+      ]
+    },
+    "cited_by": 1,
+    "clinical_validation": "internal",
+    "date": "2026-12-22",
+    "doi": "10.2196/104972",
+    "domain_score": 5,
+    "evidence_stage": "systematic_review",
+    "ground_truth_quality": "unknown",
+    "id": "W7120022391",
+    "journal": "JMIR AI",
+    "mh_profile": {
+      "ai_reason": "核心综述临床文本的机器学习与NLP心理健康检测",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "deep_learning",
+        "llm_genai",
+        "machine_learning",
+        "nlp"
+      ],
+      "clinical_validation": "internal",
+      "controlled_tags": {
+        "ai_types": [
+          "deep_learning",
+          "llm_genai",
+          "machine_learning",
+          "nlp"
+        ],
+        "applications": [
+          "clinical_decision_support",
+          "screening_assessment"
+        ],
+        "conditions": [
+          "anxiety",
+          "depression",
+          "transdiagnostic"
+        ],
+        "populations": [
+          "clinical_patients"
+        ],
+        "risks": [
+          "access_inequality",
+          "bias_fairness",
+          "transparency_accountability"
+        ]
+      },
+      "domain_score": 5,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "算法架构、诊断性能、数据表示和方法学局限",
+        "sample": "纳入18项研究",
+        "study_design": "遵循PRISMA-ScR的范围综述"
+      },
+      "evidence_stage": "systematic_review",
+      "ground_truth_quality": "unknown",
+      "local_recall_audit": {
+        "ai_matches": [
+          "machine learning",
+          "deep learning",
+          "large language models",
+          "natural language processing"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "mental health",
+          "psychiatric",
+          "depression",
+          "depressive",
+          "anxiety"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [
+        "access_inequality",
+        "bias_fairness",
+        "transparency_accountability"
+      ],
+      "safety_evaluated": false,
+      "tldr": "范围综述纳入18项研究，提示临床文本NLP可用于心理健康检测，但外部验证不足且存在机构过拟合风险。",
+      "topic_tags": [
+        "anxiety",
+        "depression",
+        "transdiagnostic",
+        "clinical_decision_support",
+        "screening_assessment",
+        "clinical_patients"
+      ]
+    },
+    "openalex_id": "W7120022391",
+    "pdf_url": null,
+    "real_world_deployment": false,
+    "risk_tags": [
+      "access_inequality",
+      "bias_fairness",
+      "transparency_accountability"
+    ],
+    "safety_evaluated": false,
+    "source": {
+      "id": "S4387286577",
+      "ingest_mode": "query",
+      "key": "jmir_ai",
+      "layer": "query",
+      "type": "journal"
+    },
+    "title": "Machine Learning and Natural Language Processing for Mental Health Detection in Clinical Text: Scoping Review",
+    "title_zh": "用于临床文本心理健康检测的机器学习与自然语言处理：范围综述",
+    "tldr": "范围综述纳入18项研究，提示临床文本NLP可用于心理健康检测，但外部验证不足且存在机构过拟合风险。",
+    "topic_tags": [
+      "anxiety",
+      "depression",
+      "transdiagnostic",
+      "clinical_decision_support",
+      "screening_assessment",
+      "clinical_patients"
+    ],
+    "url": "https://doi.org/10.2196/104972",
+    "year": 2026
+  },
+  {
     "abstract": "BACKGROUND: Conversational AI has spread rapidly, yet clinicians lack guidance on harmful use. Case reports, court filings and qualitative studies document compulsive engagement, psychosis and distress following platform disruption. AIMS: To synthesise evidence on problematic conversational AI use - of which companion dependency is the most concerning pattern - propose and weight a vulnerability framework and offer clinical guidance. METHOD: We conducted a structured, non-systematic review of peer-reviewed literature, legal filings and investigative journalism (January 2020-March 2026). Eligible sources described individuals in sufficient behavioural detail; cases were classified by evidentiary tier and presentation type (dependency, AI-associated psychosis or suicidality) and dependency-type presentations mapped to ICD-11 gaming disorder criteria (6C51). RESULTS: We identified two peer-reviewed cases of AI-associated psychosis (one companion-type, one tool use with substance comorbidity), four court-documented suicides, one survivor whose attempt followed cessation of access, and qualitative dependency evidence. Dependency-type presentations showed impaired control, continued engagement despite harm, and distress on cessation, corresponding to 6C51. A three-factor model - anthropomorphic design, algorithmic sycophancy and pre-existing vulnerability - is contributory and interacting rather than jointly necessary, anthropomorphic design plausibly leading. The most severe psychotic presentations may resemble induced delusional disorder (chatbot as inducer) as much as gaming disorder; companion-specific evidence rests on one case. CONCLUSIONS: Problematic conversational AI use warrants clinical attention. Psychiatrists should ask about AI use in new-onset psychosis, social withdrawal or sleep disruption; treat use as one modifiable maintaining factor; and, where AI-elaborated delusions are externally directed, assess risk to others, not only self. Companion-specific screening tools and longitudinal studies are needed.",
     "ai_reason": "聚焦对话AI使用依赖及相关 psychosis、自杀风险",
     "ai_score": 5,
@@ -163,6 +344,157 @@
       "clinical_patients"
     ],
     "url": "https://doi.org/10.1192/bjo.2026.12183",
+    "year": 2026
+  },
+  {
+    "abstract": "Background: Mobile and wearable devices such as smartwatches, smart rings, earbuds, virtual and augmented reality headsets, and smart glasses are increasingly used to monitor health in daily life. A single sensor captures only part of a person's physiological or behavioral state, whereas combining multiple sensors may provide a fuller view. Existing reviews often focus on particular devices or conditions, leaving limited synthesis across health domains of monitoring targets, wearable system designs, and available datasets. Objective: This scoping review examined how multimodal data from commercially available mobile and wearable devices are used to detect, predict, or classify health outcomes. We addressed 3 questions: how wearable devices are used across health domains, what fusion techniques and machine/deep learning methods handle heterogeneous sensor data, and what public datasets support multimodal health research. Methods: We conducted a 2-phase search across JMIR Publications, PubMed, IEEE Xplore, ACM Digital Library, Web of Science, and MDPI. The search covered studies published from 2015 through 2026 that used commercially available devices or existing datasets recorded with equivalent research-grade sensors and that combined at least 2 sensing modalities to detect, predict, or classify health outcomes. Each study was classified according to 2 dimensions: monitoring target and wearable system design. The latter was further characterized by sensing modality, device ecosystem and configuration, fusion architecture, and model selection and evaluation. The review followed PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews) guidelines. Results: We included 177 studies, of which 104 addressed mental health, 40 physical health and chronic diseases, 17 sleep and fatigue, and 16 general health. Many studies reported better performance from combining modalities than from single-sensor approaches within their own experimental settings. In 117 studies, features from different sensors were combined before modeling; others combined information later in the modeling process or combined model predictions. Traditional machine learning models were used with summarized features, while deep learning models analyzed continuous sensor data. Device form also reflected the monitoring task: smart rings supported nighttime monitoring, earbuds cardiac monitoring, and smart glasses dietary monitoring. We cataloged 71 datasets, but few combined long-term recordings, reliable clinical labels, and diverse participants. Small samples, short study durations, and self-reported labels were common limitations. Only 67 studies used fully subject-independent evaluation, limiting confidence that reported performance would generalize to new users. Conclusions: Multimodal wearable sensing offers promise for health monitoring across different tasks, but current evidence is limited by small samples, short study durations, and reliance on self-reported labels. Future studies should use larger and more diverse datasets, evaluate models on participants and settings not seen during training, and validate performance in real-world and clinical settings. Privacy-preserving methods and coordinated sensing across devices may help support broader use.",
+    "ai_reason": "多模态可穿戴监测是核心方法，心理健康占多数",
+    "ai_score": 4,
+    "ai_type_tags": [
+      "deep_learning",
+      "digital_phenotyping",
+      "machine_learning",
+      "multimodal"
+    ],
+    "authors": [
+      "Shadman Latif",
+      "Ruxin Wang"
+    ],
+    "authors_full": [
+      {
+        "name": "Shadman Latif"
+      },
+      {
+        "name": "Ruxin Wang"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "多模态可穿戴监测是核心方法，心理健康占多数",
+      "ai_score": 4,
+      "ai_type_tags": [
+        "deep_learning",
+        "digital_phenotyping",
+        "machine_learning",
+        "multimodal"
+      ],
+      "domain_score": 4,
+      "evidence_stage": "systematic_review",
+      "risk_tags": [
+        "privacy_security"
+      ],
+      "tldr": "范围综述纳入177项研究，其中104项涉及心理健康，但现有证据受小样本、弱标签及缺乏临床验证限制。",
+      "topic_tags": [
+        "transdiagnostic",
+        "digital_intervention",
+        "monitoring",
+        "screening_assessment",
+        "general_population"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "none",
+    "date": "2026-12-22",
+    "doi": "10.2196/98713",
+    "domain_score": 4,
+    "evidence_stage": "systematic_review",
+    "ground_truth_quality": "weak_proxy",
+    "id": "W7253962853",
+    "journal": "Journal of Medical Internet Research",
+    "mh_profile": {
+      "ai_reason": "多模态可穿戴监测是核心方法，心理健康占多数",
+      "ai_score": 4,
+      "ai_type_tags": [
+        "deep_learning",
+        "digital_phenotyping",
+        "machine_learning",
+        "multimodal"
+      ],
+      "clinical_validation": "none",
+      "controlled_tags": {
+        "ai_types": [
+          "deep_learning",
+          "digital_phenotyping",
+          "machine_learning",
+          "multimodal"
+        ],
+        "applications": [
+          "digital_intervention",
+          "monitoring",
+          "screening_assessment"
+        ],
+        "conditions": [
+          "transdiagnostic"
+        ],
+        "populations": [
+          "general_population"
+        ],
+        "risks": [
+          "privacy_security"
+        ]
+      },
+      "domain_score": 4,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "健康结局检测、预测或分类表现，以及样本、标签和泛化局限",
+        "sample": "纳入177项研究，其中104项涉及心理健康",
+        "study_design": "遵循PRISMA-ScR的两阶段范围综述"
+      },
+      "evidence_stage": "systematic_review",
+      "ground_truth_quality": "weak_proxy",
+      "local_recall_audit": {
+        "ai_matches": [
+          "machine learning",
+          "deep learning"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "mental health"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [
+        "privacy_security"
+      ],
+      "safety_evaluated": false,
+      "tldr": "范围综述纳入177项研究，其中104项涉及心理健康，但现有证据受小样本、弱标签及缺乏临床验证限制。",
+      "topic_tags": [
+        "transdiagnostic",
+        "digital_intervention",
+        "monitoring",
+        "screening_assessment",
+        "general_population"
+      ]
+    },
+    "openalex_id": "W7253962853",
+    "pdf_url": null,
+    "real_world_deployment": false,
+    "risk_tags": [
+      "privacy_security"
+    ],
+    "safety_evaluated": false,
+    "source": {
+      "id": "S17147534",
+      "ingest_mode": "query",
+      "key": "jmir",
+      "layer": "query",
+      "type": "journal"
+    },
+    "title": "Multimodal Wearable Devices for Health Monitoring: Scoping Review",
+    "title_zh": "用于健康监测的多模态可穿戴设备：范围综述",
+    "tldr": "范围综述纳入177项研究，其中104项涉及心理健康，但现有证据受小样本、弱标签及缺乏临床验证限制。",
+    "topic_tags": [
+      "transdiagnostic",
+      "digital_intervention",
+      "monitoring",
+      "screening_assessment",
+      "general_population"
+    ],
+    "url": "https://doi.org/10.2196/98713",
     "year": 2026
   },
   {

@@ -1,0 +1,77 @@
+{
+  "abstract": "Large language model (LLM) agents increasingly support visual analytics by generating data processing, statistical analysis, and visualization workflows from natural-language queries. However, ambiguous queries can produce plausible workflows that misalign with users' latent intent, requiring costly post-hoc correction. Preventing such misalignment requires agents to identify consequential ambiguity before execution while avoiding unnecessary interruptions. We introduce ClarifyVA, an uncertainty-aware proactive clarification framework for agentic visual analytics that uses a decision-theoretic method for determining what and whether to clarify. ClarifyVA approximates uncertainty about users' latent analytical intent through a belief distribution over generated candidate plans and identifies key divergent decision dimensions among plans. It selects clarification questions by balancing their expected value of clarification against interaction cost to decide whether and what to clarify. User responses will update the plan belief across multi-turn collaboration, progressively constraining the agent's execution. We implement ClarifyVA as an interactive prototype and evaluate it through a technical evaluation, case studies, and a user study. ClarifyVA improved outcome accuracy and clarification quality on controlled tasks, supported open-ended expert analysis, and increased perceived alignment and trust while reducing workload. These results demonstrate that proactive clarification can support more reliable and efficient human-LLM agent visual analytics.",
+  "ai_type_tags": [
+    "LLM",
+    "智能体/Agent",
+    "对话式 AI",
+    "人机交互"
+  ],
+  "arxiv_id": "2612.34785",
+  "authors": [
+    "Yuheng Zhao",
+    "Xinhang Xie",
+    "Yicheng Gao",
+    "Tongyu Wu",
+    "Jielin Feng"
+  ],
+  "authors_full": [
+    {
+      "name": "Yuheng Zhao"
+    },
+    {
+      "name": "Xinhang Xie"
+    },
+    {
+      "name": "Yicheng Gao"
+    },
+    {
+      "name": "Tongyu Wu"
+    },
+    {
+      "name": "Jielin Feng"
+    },
+    {
+      "name": "Yu Zhang"
+    },
+    {
+      "name": "Siming Chen"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "LLM智能体协作与用户意图澄清",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "针对LLM代理将自然语言需求转为可视化分析工作流时可能误解意图的问题，ClarifyVA以候选方案信念分布估计不确定性，并按澄清收益与交互成本决定是否追问；多轮回答逐步收敛计划。评估显示其提高结果准确性与信任、降低工作负担，并支持开放式专家分析。",
+      "topic_tags": [
+        "人机交互(HCI)",
+        "可视化分析",
+        "人机协作",
+        "信任"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-21",
+  "doi": null,
+  "id": "p_9xe8ZJ6ntx5wyK7h",
+  "issue": null,
+  "journal": "arXiv:cs.HC",
+  "pdf_url": "https://arxiv.org/pdf/2612.34785v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 43750,
+      "revision": "21922e81c3933cc423ba612289937eb2e02a5bd4"
+    }
+  ],
+  "title": "ClarifyVA: Uncertainty-Aware Proactive Clarification for Human-LLM Agent Collaborative Visual Analytics",
+  "title_zh": "ClarifyVA：面向人类-LLM智能体协同视觉分析的不确定性感知主动澄清",
+  "unified_ingested_at": "2026-12-26T08:18:04.941681Z",
+  "url": "https://arxiv.org/abs/2612.34785v1",
+  "volume": null,
+  "year": 2026
+}

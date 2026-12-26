@@ -8923,6 +8923,66 @@
     "year": 2024
   },
   {
+    "abstract": "Large language models (LLMs) are remarkably good at writing code. A particularly valuable case of human-LLM collaboration is code-based UI prototyping, a method for creating interactive prototypes that allows users to view and fully engage with a user interface. We conduct a formative study of GPT Pilot, a leading LLM-generated code-prototyping system, and find that its inflexibility towards change once development has started leads to weaknesses in failure prevention and dynamic planning; it closely resembles the linear workflow of the waterfall model. We introduce DIDUP, a system for code-based UI prototyping that follows an iterative spiral model, which takes changes and iterations that come up during the development process into account. We propose three novel mechanisms for LLM-generated code-prototyping systems: (1) adaptive planning, where plans should be dynamic and reflect changes during implementation, (2) code injection, where the system should write a minimal amount of code and inject it instead of rewriting code so users have a better mental model of the code evolution, and (3) lightweight state management, a simplified version of source control so users can quickly revert to different working states. Together, this enables users to rapidly develop and iterate on prototypes.",
+    "ai_reason": "以LLM原型为对象开展形成性用户研究",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "GenAI",
+      "人机协作",
+      "AI 助手"
+    ],
+    "authors": [
+      "Jenny Ma",
+      "Karthik Sreedhar",
+      "Vivian Liu",
+      "Sitong Wang",
+      "Pedro Alejandro Perez"
+    ],
+    "authors_full": [
+      {
+        "name": "Jenny Ma"
+      },
+      {
+        "name": "Karthik Sreedhar"
+      },
+      {
+        "name": "Vivian Liu"
+      },
+      {
+        "name": "Sitong Wang"
+      },
+      {
+        "name": "Pedro Alejandro Perez"
+      },
+      {
+        "name": "Lydia B. Chilton"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-07-11",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 8476,
+    "ingested_at": "2026-06-14T13:03:20.714822",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2407.08474v1",
+    "scored_at": "2026-12-26T08:08:47.360461",
+    "title": "DIDUP: Dynamic Iterative Development for UI Prototyping",
+    "title_zh": "DIDUP：面向 UI 原型的动态迭代开发",
+    "tldr": "针对LLM代码式UI原型工具难以应对开发中的变更、流程近似瀑布模型的问题，DIDUP采用迭代螺旋式开发，通过自适应规划、最小化代码注入和轻量状态管理支持动态修改与回退，提升原型迭代速度及用户对代码演化的理解。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "交互设计",
+      "原型设计",
+      "可用性"
+    ],
+    "url": "https://arxiv.org/abs/2407.08474v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
     "abstract": "Explainability is increasingly required in AI-enabled software systems to support transparency, user trust, and compliance. Yet, explainability requirements are often written ad hoc, and unguided large language model support can yield vague, inconsistent, or incomplete statements. This paper presents a sequential, guideline-driven workflow for formulating explainability requirements and evaluates its tool-based operationalization. We first elicited candidate quality properties through a structured literature review and developer interviews. We then prioritized these properties in an online survey with practitioners (n=20) and derived a concise guideline of ten core properties with actionable formulation instructions. Next, we operationalized the guideline in a web-based tool that supports an iterative workflow of drafting, property-based checks, and revision. We evaluated the workflow in two complementary studies. In a workshop with requirements engineers (n=6), tool support reduced formulation time by 23.5% on average (Wilcoxon p=0.021). In an independent online study with software developers (n=18), tool-supported and manually written requirements received comparable ratings for implementability and formulation quality, with a descriptive slight preference tendency toward the tool-supported versions. Overall, our results suggest that combining a prioritized quality guideline with lightweight LLM support can reduce formulation effort while producing requirements that are perceived comparably to manually written ones.",
     "ai_reason": "AI可解释性需求工程，含开发者访谈调研但偏SE方法论",
     "ai_score": 4.0,
@@ -9711,6 +9771,116 @@
       "软件功能增强"
     ],
     "url": "https://arxiv.org/abs/2409.15724v2",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "The farming domain has seen a tremendous shift towards digital solutions. However, capturing farmers' requirements regarding Digital Farming (DF) technology remains a difficult task due to domain-specific challenges. Farmers form a diverse and international crowd of practitioners who use a common pool of agricultural products and services, which means we can consider the possibility of applying Crowd-based Requirements Engineering (CrowdRE) for DF: CrowdRE4DF. We found that online user feedback in this domain is limited, necessitating a way of capturing user feedback from farmers in situ. Our solution, the Farmers' Voice application, uses speech-to-text, Machine Learning (ML), and Web 2.0 technology. A preliminary evaluation with five farmers showed good technology acceptance, and accurate transcription and ML analysis even in noisy farm settings. Our findings help to drive the development of DF technology through in-situ requirements elicitation.",
+    "ai_reason": "围绕农民需求开展采集、应用与评估",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "语音识别",
+      "机器学习",
+      "自然语言处理",
+      "AI 访谈分析"
+    ],
+    "authors": [
+      "Eduard C. Groen",
+      "Kazi Rezoanur Rahman",
+      "Nikita Narsinghani",
+      "Joerg Doerr"
+    ],
+    "authors_full": [
+      {
+        "name": "Eduard C. Groen"
+      },
+      {
+        "name": "Kazi Rezoanur Rahman"
+      },
+      {
+        "name": "Nikita Narsinghani"
+      },
+      {
+        "name": "Joerg Doerr"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-06-27",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 8576,
+    "ingested_at": "2026-06-14T13:03:20.792695",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2406.19171v1",
+    "scored_at": "2026-12-26T08:08:47.361247",
+    "title": "Towards Crowd-Based Requirements Engineering for Digital Farming (CrowdRE4DF)",
+    "title_zh": "迈向数字农业的众包需求工程：CrowdRE4DF",
+    "tldr": "数字农业需求因农民群体分散、在线反馈有限而难以获取。CrowdRE4DF结合众包需求工程与农民就地反馈，开发Farmers' Voice应用，以语音转写和机器学习分析农场环境中的反馈；5名农民初步试用显示接受度较高，嘈杂环境下的转写与分析仍较准确。",
+    "topic_tags": [
+      "众包",
+      "用户研究方法",
+      "田野研究",
+      "数字农业"
+    ],
+    "url": "https://arxiv.org/abs/2406.19171v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "User Stories record what must be built in projects that use agile practices. User Stories serve both to estimate effort, generally measured in Story Points, and to plan what should be done in a Sprint. Therefore, it is essential to train software engineers on how to create simple, easily readable, and comprehensive User Stories. For that reason, we designed, implemented, applied, and evaluated a web application called User Story Tutor (UST). UST checks the description of a given User Story for readability, and if needed, recommends appropriate practices for improvement. UST also estimates a User Story effort in Story Points using Machine Learning techniques. As such UST may support the continuing education of agile development teams when writing and reviewing User Stories. UST's ease of use was evaluated by 40 agile practitioners according to the Technology Acceptance Model (TAM) and AttrakDiff. The TAM evaluation averages were good in almost all considered variables. Application of the AttrakDiff evaluation framework produced similar good results. Apparently, UST can be used with good reliability. Applying UST to assist in the construction of User Stories is a viable technique that, at the very least, can be used by agile developments to complement and enhance current User Story creation.",
+    "ai_reason": "用ML估算故事点，并评估开发者工具",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "自然语言处理",
+      "机器学习",
+      "AI 助手",
+      "可用性 AI"
+    ],
+    "authors": [
+      "Giseldo da Silva Neo",
+      "José Antão Beltrão Moura",
+      "Hyggo Oliveira de Almeida",
+      "Alana Viana Borges da Silva Neo",
+      "Olival de Gusmão Freitas Júnior"
+    ],
+    "authors_full": [
+      {
+        "name": "Giseldo da Silva Neo"
+      },
+      {
+        "name": "José Antão Beltrão Moura"
+      },
+      {
+        "name": "Hyggo Oliveira de Almeida"
+      },
+      {
+        "name": "Alana Viana Borges da Silva Neo"
+      },
+      {
+        "name": "Olival de Gusmão Freitas Júnior"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-06-24",
+    "doi": "https://doi.org/10.5220/0012619200003693",
+    "domain_score": 4.0,
+    "id": 8577,
+    "ingested_at": "2026-06-14T13:03:20.793364",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2406.16259v1",
+    "scored_at": "2026-12-26T08:08:47.361721",
+    "title": "User Story Tutor (UST) to Support Agile Software Developers",
+    "title_zh": "User Story Tutor（UST）：助力敏捷软件开发者",
+    "tldr": "User Story Tutor面向敏捷开发者的用户故事培训需求，自动检查故事可读性、给出改进建议，并用机器学习估算故事点。对40名从业者的TAM与AttrakDiff评估显示，该工具易用性、接受度和可靠性良好，可辅助用户故事编写与评审。",
+    "topic_tags": [
+      "可用性",
+      "用户研究方法",
+      "可用性测试",
+      "敏捷开发"
+    ],
+    "url": "https://arxiv.org/abs/2406.16259v1",
     "volume": null,
     "year": 2024
   },
@@ -57895,6 +58065,69 @@
     "year": 2026
   },
   {
+    "abstract": "Large language model (LLM) agents increasingly support visual analytics by generating data processing, statistical analysis, and visualization workflows from natural-language queries. However, ambiguous queries can produce plausible workflows that misalign with users' latent intent, requiring costly post-hoc correction. Preventing such misalignment requires agents to identify consequential ambiguity before execution while avoiding unnecessary interruptions. We introduce ClarifyVA, an uncertainty-aware proactive clarification framework for agentic visual analytics that uses a decision-theoretic method for determining what and whether to clarify. ClarifyVA approximates uncertainty about users' latent analytical intent through a belief distribution over generated candidate plans and identifies key divergent decision dimensions among plans. It selects clarification questions by balancing their expected value of clarification against interaction cost to decide whether and what to clarify. User responses will update the plan belief across multi-turn collaboration, progressively constraining the agent's execution. We implement ClarifyVA as an interactive prototype and evaluate it through a technical evaluation, case studies, and a user study. ClarifyVA improved outcome accuracy and clarification quality on controlled tasks, supported open-ended expert analysis, and increased perceived alignment and trust while reducing workload. These results demonstrate that proactive clarification can support more reliable and efficient human-LLM agent visual analytics.",
+    "ai_reason": "LLM智能体协作与用户意图澄清",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "智能体/Agent",
+      "对话式 AI",
+      "人机交互"
+    ],
+    "authors": [
+      "Yuheng Zhao",
+      "Xinhang Xie",
+      "Yicheng Gao",
+      "Tongyu Wu",
+      "Jielin Feng"
+    ],
+    "authors_full": [
+      {
+        "name": "Yuheng Zhao"
+      },
+      {
+        "name": "Xinhang Xie"
+      },
+      {
+        "name": "Yicheng Gao"
+      },
+      {
+        "name": "Tongyu Wu"
+      },
+      {
+        "name": "Jielin Feng"
+      },
+      {
+        "name": "Yu Zhang"
+      },
+      {
+        "name": "Siming Chen"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-21",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 43750,
+    "ingested_at": "2026-12-22T08:18:58.614623",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.34785v1",
+    "scored_at": "2026-12-26T08:07:31.065679",
+    "title": "ClarifyVA: Uncertainty-Aware Proactive Clarification for Human-LLM Agent Collaborative Visual Analytics",
+    "title_zh": "ClarifyVA：面向人类-LLM智能体协同视觉分析的不确定性感知主动澄清",
+    "tldr": "针对LLM代理将自然语言需求转为可视化分析工作流时可能误解意图的问题，ClarifyVA以候选方案信念分布估计不确定性，并按澄清收益与交互成本决定是否追问；多轮回答逐步收敛计划。评估显示其提高结果准确性与信任、降低工作负担，并支持开放式专家分析。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "可视化分析",
+      "人机协作",
+      "信任"
+    ],
+    "url": "https://arxiv.org/abs/2612.34785v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "Shared mental models help collaborators communicate implicitly, but establishing them in human-robot collaboration may be difficult because expectations from human-human collaboration may not carry over. This can lead to failures during interactions such as object transfers, where users may stand outside the robot's field of view or present body poses that humans readily understand but a robot does not. We present MindReadAR, an AR-HRC system leveraging epistemic reasoning to estimate robot perceptual and interpretive constraints, translating these estimates into AR guidance to enhance shared mental models and implicit communication between human and robot, without any runtime headset-robot communication. We evaluated the system in a 30-participant user study using a Meta Quest 3 and Unitree Go2 in a hospital-style scenario. Compared to an unguided baseline, both 2D and spatial AR guidance improved shared mental model alignment and reduced workload; spatial FoV and Pose Guidance also reduced task completion time by 19.4%. These findings show that AR guidance can make robot-specific constraints actionable without runtime robot communication.",
     "ai_reason": "AR人机协作系统并开展30人用户研究",
     "ai_score": 4.0,
@@ -63943,6 +64176,48 @@
       "同理心"
     ],
     "url": "https://doi.org/10.1016/j.chb.2026.109293",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": null,
+    "ai_reason": "AI建议为核心自变量，检验政治选择与归因",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "AI 决策支持",
+      "算法建议",
+      "人机交互"
+    ],
+    "authors": [
+      "Esme Stanford-Durkin"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Esme Stanford-Durkin",
+        "orcid": null
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12",
+    "doi": "10.1016/j.chb.2026.109302",
+    "domain_score": 5.0,
+    "id": 44009,
+    "ingested_at": "2026-12-26T08:06:51.972707",
+    "issue": null,
+    "journal": "CHB",
+    "pdf_url": null,
+    "scored_at": "2026-12-26T08:07:31.066888",
+    "title": "AI advice shifts political choices while people continue to experience them as their own",
+    "title_zh": "AI建议改变政治选择，而人们仍将其视为自主选择",
+    "tldr": "聚焦AI建议对政治选择及决策主观感受的影响，从选择变化与主观归属两个层面分析AI介入。结果表明，AI建议会改变人们的政治选择，但决策者仍将最终判断体验为自己的决定，揭示算法影响与感知自主性之间的张力。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "AI辅助决策",
+      "政治行为",
+      "感知自主性"
+    ],
+    "url": "https://doi.org/10.1016/j.chb.2026.109302",
     "volume": null,
     "year": 2026
   },
@@ -129016,10 +129291,11 @@
     "authors_full": [
       {
         "affiliation": [
-          "Faculty of Communication, Department of Advertising Akdeniz University  Antalya Türkiye"
+          "Akdeniz University"
         ],
         "name": "Hediye Aydoğan",
-        "orcid": "https://orcid.org/0000-0001-9696-8742"
+        "orcid": "https://orcid.org/0000-0001-9696-8742",
+        "position": "first"
       }
     ],
     "cited_by": 0,
@@ -136257,6 +136533,52 @@
     "url": "https://doi.org/10.1016/j.chb.2018.07.035",
     "volume": "104",
     "year": 2020
+  },
+  {
+    "abstract": "Abstract\n                  Marketers and consumers are rapidly embracing gender-fluid products that fundamentally challenge the conventional associations of masculinity and femininity. In theory, manifestations of gender fluidity in the marketplace respond to shifting gender norms toward more inclusivity. Accordingly, consumers believe that the representation of traditionally male and female styles in these trends should be even. In contrast with these balanced views, this research demonstrates that gender-fluid trends to date skew toward traditionally male styles and that the corresponding adoption of gender-fluid products is driven relatively more by female and nonbinary consumers. Using a multimethod approach (including trend analyses of over 100,000 baby names, deep learning on a dataset of 200,000 products, and a series of experiments), this research defines gender fluidity in marketing; distinguishes it from related constructs such as gender-bending, unisex, and androgyny; and reveals a skewness in gender-fluid trends to date. It further demonstrates that women’s and nonbinary individuals’ heightened awareness of male advantages in society and lower fear of negative evaluation drive their greater adoption of gender-fluid styles.",
+    "ai_reason": "多方法研究性别流动趋势与消费采纳",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "深度学习"
+    ],
+    "authors": [
+      "Maren Hoff",
+      "Silvia Bellezza"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Maren Hoff",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Silvia Bellezza",
+        "orcid": "https://orcid.org/0009-0004-2120-0922"
+      }
+    ],
+    "cited_by": 1,
+    "date": "2025-11-20",
+    "doi": "10.1093/jcr/ucaf060",
+    "domain_score": 5.0,
+    "id": 43815,
+    "ingested_at": "2026-12-23T08:20:00.216912",
+    "issue": "2",
+    "journal": "JCR",
+    "pdf_url": null,
+    "scored_at": "2026-12-26T08:07:31.067928",
+    "title": "The Asymmetry of Gender-Fluid Trends",
+    "title_zh": "性别流动趋势的不对称性",
+    "tldr": "结合逾10万条婴儿姓名趋势、20万件商品的深度学习分析及系列实验，界定性别流动营销并区分相关概念。结果显示，现有趋势偏男性化，采用者主要为女性与非二元消费者；男性特权认知和较低的评价恐惧解释了较高采用意愿。",
+    "topic_tags": [
+      "消费者行为",
+      "营销",
+      "性别研究",
+      "社会规范"
+    ],
+    "url": "https://doi.org/10.1093/jcr/ucaf060",
+    "volume": "53",
+    "year": 2025
   },
   {
     "abstract": null,

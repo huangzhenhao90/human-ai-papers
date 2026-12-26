@@ -2,7 +2,7 @@
   "abstract": "With the increasing adoption of algorithmic hiring systems, concerns about their fairness have grown. Efforts to enhance fairness largely take the decision-maker's perspective, designing and assessing algorithms at the system level against particular fairness metrics (e.g., statistical parity (SP) and equalized odds (EO)). Applicants, however, may perceive fairness differently. As decision subjects, they typically see only their own outcome and, at best, a few other applicants' outcomes. Their judgment of whether the decision they received was fair is therefore constructed by comparing it with those of other applicants. Drawing on social comparison theory and equity theory, we conceptualize perceived fairness as a judgment constructed through this comparison process, and develop a tool for tracing how it forms and evolves in the algorithmic hiring process.   In this tool, a simulated algorithm screens applicants' resumes and selects candidates for the next stage. Participants are instructed to play the role of job applicants and select a resume with structured attributes, after which they are informed of their hiring decisions. Other applicants' resumes and decisions are then disclosed progressively. After each round of disclosure, participants rate how fair they perceive their decision to be. A final questionnaire elicits the referents they compared themselves with and the underlying rationale. A pilot study demonstrates the feasibility of the tool. We further discuss how researchers can configure what is disclosed and how, creating different comparison conditions to study how perceived fairness forms, changes, and diverges from the fairness pursuit at the system level.",
   "ai_type_tags": [
     "AI 招聘",
-    "公平 AI"
+    "算法决策"
   ],
   "arxiv_id": "2612.38399",
   "authors": [
@@ -30,6 +30,18 @@
     }
   ],
   "channel_profiles": {
+    "ob": {
+      "ai_reason": "算法招聘公平性及申请者感知",
+      "ai_score": 5.0,
+      "domain_score": 5.0,
+      "tldr": "考察求职者如何评价算法招聘结果是否公平。基于社会比较与公平理论，开发结合简历筛选模拟、逐轮披露他人结果和问卷的感知公平测量工具，并以试点验证其可行性，为求职者视角的算法公平评估提供方法。",
+      "topic_tags": [
+        "招聘",
+        "公平性",
+        "HR",
+        "信任"
+      ]
+    },
     "ur": {
       "ai_reason": "聚焦求职申请者的算法公平感知",
       "ai_score": 4.0,
@@ -44,6 +56,7 @@
     }
   },
   "channels": [
+    "ob",
     "ur"
   ],
   "cited_by": 0,
@@ -55,13 +68,18 @@
   "pdf_url": "https://arxiv.org/pdf/2612.38399v1",
   "source_refs": [
     {
+      "channel": "ob",
+      "legacy_id": 89763,
+      "revision": "ee7574d3c355a88485c4b1c580fec14ebaebb08b"
+    },
+    {
       "channel": "ur",
       "legacy_id": 43923,
-      "revision": "b5d3268e57ee8a772a58dfc4d49bce171b674129"
+      "revision": "21922e81c3933cc423ba612289937eb2e02a5bd4"
     }
   ],
   "title": "Eliciting Applicants' Perceptions of Fairness in Algorithmic Hiring",
-  "title_zh": "探询求职者对算法招聘公平性的感知",
+  "title_zh": "探究求职者对算法招聘公平性的感知",
   "unified_ingested_at": "2026-12-25T08:42:51.467953Z",
   "url": "https://arxiv.org/abs/2612.38399v1",
   "volume": null,
