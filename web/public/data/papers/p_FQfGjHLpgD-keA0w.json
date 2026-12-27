@@ -1,0 +1,63 @@
+{
+  "abstract": "During code reviews, an essential step in software quality assurance, reviewers have the difficult task of understanding and evaluating code changes to validate their quality and prevent introducing faults to the codebase. This is a tedious process where the effort needed is highly dependent on the code submitted, as well as the author's and the reviewer's experience, leading to median wait times for review feedback of 15-64 hours. Through an initial user study carried with 29 experts, we found that re-ordering the files changed by a patch within the review environment has potential to improve review quality, as more comments are written (+23%), and participants' file-level hot-spot precision and recall increases to 53% (+13%) and 28% (+8%), respectively, compared to the alphanumeric ordering. Hence, this paper aims to help code reviewers by predicting which files in a submitted patch need to be (1) commented, (2) revised, or (3) are hot-spots (commented or revised). To predict these tasks, we evaluate two different types of text embeddings (i.e., Bag-of-Words and Large Language Models encoding) and review process features (i.e., code size-based and history-based features). Our empirical study on three open-source and two industrial datasets shows that combining the code embedding and review process features leads to better results than the state-of-the-art approach. For all tasks, F1-scores (median of 40-62%) are significantly better than the state-of-the-art (from +1 to +9%).",
+  "ai_type_tags": [
+    "LLM",
+    "文本嵌入",
+    "代码理解",
+    "预测模型"
+  ],
+  "arxiv_id": "2404.10703",
+  "authors": [
+    "Doriane Olewicki",
+    "Sarra Habchi",
+    "Bram Adams"
+  ],
+  "authors_full": [
+    {
+      "name": "Doriane Olewicki"
+    },
+    {
+      "name": "Sarra Habchi"
+    },
+    {
+      "name": "Bram Adams"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "预测代码评审活动并由专家验证",
+      "ai_score": 4.0,
+      "domain_score": 5.0,
+      "tldr": "面向代码评审中的文件排序与活动预测，先以29名专家验证调整补丁文件顺序可使评审评论增加23%，并提升热点识别精确率和召回率；再融合词袋或LLM编码、代码规模及历史特征，预测文件需评论、修改或属于热点，在五个数据集上优于既有方法，F1中位数提高1—9个百分点。",
+      "topic_tags": [
+        "代码评审",
+        "软件质量",
+        "工作流优化",
+        "实证研究"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2024-04-16",
+  "doi": "10.1145/3660806",
+  "id": "p_FQfGjHLpgD-keA0w",
+  "issue": null,
+  "journal": "arXiv:cs.SE",
+  "pdf_url": "https://arxiv.org/pdf/2404.10703v2",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 7947,
+      "revision": "c652df7b738560fed4c89161379e6e1ab5fbce5e"
+    }
+  ],
+  "title": "An Empirical Study on Code Review Activity Prediction and Its Impact in Practice",
+  "title_zh": "代码审查活动预测及其实际影响：一项实证研究",
+  "unified_ingested_at": "2026-12-27T08:23:26.658784Z",
+  "url": "https://arxiv.org/abs/2404.10703v2",
+  "volume": null,
+  "year": 2024
+}

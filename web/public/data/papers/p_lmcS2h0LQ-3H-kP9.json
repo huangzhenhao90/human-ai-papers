@@ -1,0 +1,71 @@
+{
+  "abstract": "Data augmentation techniques apply transformations to existing texts to generate additional data. The transformations may produce low-quality texts, where the meaning of the text is changed and the text may even be mangled beyond human comprehension. Analyzing the synthetically generated texts and their corresponding labels is slow and demanding. To winnow out texts with incorrect labels, we develop INSPECTOR, a human-in-the-loop data inspection technique. INSPECTOR combines the strengths of provenance tracking techniques with assistive labeling. INSPECTOR allows users to group related texts by their transformation provenance, i.e., the transformations applied to the original text, or feature provenance, the linguistic features of the original text. For assistive labeling, INSPECTOR computes metrics that approximate data quality, and allows users to compare the corresponding label of each text against the predictions of a large language model. In a user study, INSPECTOR increases the number of texts with correct labels identified by 3X on a sentiment analysis task and by 4X on a hate speech detection task. The participants found grouping the synthetically generated texts by their common transformation to be the most useful technique. Surprisingly, grouping texts by common linguistic features was perceived to be unhelpful. Contrary to prior work, our study finds that no single technique obviates the need for human inspection effort. This validates the design of INSPECTOR which combines both analysis of data provenance and assistive labeling to reduce human inspection effort.",
+  "ai_type_tags": [
+    "LLM",
+    "合成数据",
+    "人机协作",
+    "数据质量评估"
+  ],
+  "arxiv_id": "2404.18881",
+  "authors": [
+    "Hong Jin Kang",
+    "Fabrice Harel-Canada",
+    "Muhammad Ali Gulzar",
+    "Violet Peng",
+    "Miryung Kim"
+  ],
+  "authors_full": [
+    {
+      "name": "Hong Jin Kang"
+    },
+    {
+      "name": "Fabrice Harel-Canada"
+    },
+    {
+      "name": "Muhammad Ali Gulzar"
+    },
+    {
+      "name": "Violet Peng"
+    },
+    {
+      "name": "Miryung Kim"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "面向合成文本标注的人机协同工具",
+      "ai_score": 3.0,
+      "domain_score": 4.0,
+      "tldr": "INSPECTOR结合来源追踪、质量指标与LLM辅助标注，帮助用户检查合成文本及其标签。用户研究中，正确标签识别量在情感与仇恨言论任务中分别提升3倍和4倍；按共同转换分组最有用，但人工检查仍不可省略。",
+      "topic_tags": [
+        "用户研究方法",
+        "人机协作",
+        "交互设计",
+        "数据质量"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2024-04-29",
+  "doi": null,
+  "id": "p_lmcS2h0LQ-3H-kP9",
+  "issue": null,
+  "journal": "arXiv:cs.HC",
+  "pdf_url": "https://arxiv.org/pdf/2404.18881v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 7946,
+      "revision": "c652df7b738560fed4c89161379e6e1ab5fbce5e"
+    }
+  ],
+  "title": "Human-in-the-Loop Synthetic Text Data Inspection with Provenance Tracking",
+  "title_zh": "人在回路合成文本数据审查：来源追踪",
+  "unified_ingested_at": "2026-12-27T08:23:26.658784Z",
+  "url": "https://arxiv.org/abs/2404.18881v1",
+  "volume": null,
+  "year": 2024
+}

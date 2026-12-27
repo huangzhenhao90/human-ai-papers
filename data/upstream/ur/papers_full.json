@@ -4344,6 +4344,301 @@
     "year": 2024
   },
   {
+    "abstract": "Data augmentation techniques apply transformations to existing texts to generate additional data. The transformations may produce low-quality texts, where the meaning of the text is changed and the text may even be mangled beyond human comprehension. Analyzing the synthetically generated texts and their corresponding labels is slow and demanding. To winnow out texts with incorrect labels, we develop INSPECTOR, a human-in-the-loop data inspection technique. INSPECTOR combines the strengths of provenance tracking techniques with assistive labeling. INSPECTOR allows users to group related texts by their transformation provenance, i.e., the transformations applied to the original text, or feature provenance, the linguistic features of the original text. For assistive labeling, INSPECTOR computes metrics that approximate data quality, and allows users to compare the corresponding label of each text against the predictions of a large language model. In a user study, INSPECTOR increases the number of texts with correct labels identified by 3X on a sentiment analysis task and by 4X on a hate speech detection task. The participants found grouping the synthetically generated texts by their common transformation to be the most useful technique. Surprisingly, grouping texts by common linguistic features was perceived to be unhelpful. Contrary to prior work, our study finds that no single technique obviates the need for human inspection effort. This validates the design of INSPECTOR which combines both analysis of data provenance and assistive labeling to reduce human inspection effort.",
+    "ai_reason": "面向合成文本标注的人机协同工具",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "LLM",
+      "合成数据",
+      "人机协作",
+      "数据质量评估"
+    ],
+    "authors": [
+      "Hong Jin Kang",
+      "Fabrice Harel-Canada",
+      "Muhammad Ali Gulzar",
+      "Violet Peng",
+      "Miryung Kim"
+    ],
+    "authors_full": [
+      {
+        "name": "Hong Jin Kang"
+      },
+      {
+        "name": "Fabrice Harel-Canada"
+      },
+      {
+        "name": "Muhammad Ali Gulzar"
+      },
+      {
+        "name": "Violet Peng"
+      },
+      {
+        "name": "Miryung Kim"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-04-29",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 7946,
+    "ingested_at": "2026-06-14T13:03:19.981183",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2404.18881v1",
+    "scored_at": "2026-12-27T08:10:00.571477",
+    "title": "Human-in-the-Loop Synthetic Text Data Inspection with Provenance Tracking",
+    "title_zh": "人在回路合成文本数据审查：来源追踪",
+    "tldr": "INSPECTOR结合来源追踪、质量指标与LLM辅助标注，帮助用户检查合成文本及其标签。用户研究中，正确标签识别量在情感与仇恨言论任务中分别提升3倍和4倍；按共同转换分组最有用，但人工检查仍不可省略。",
+    "topic_tags": [
+      "用户研究方法",
+      "人机协作",
+      "交互设计",
+      "数据质量"
+    ],
+    "url": "https://arxiv.org/abs/2404.18881v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "During code reviews, an essential step in software quality assurance, reviewers have the difficult task of understanding and evaluating code changes to validate their quality and prevent introducing faults to the codebase. This is a tedious process where the effort needed is highly dependent on the code submitted, as well as the author's and the reviewer's experience, leading to median wait times for review feedback of 15-64 hours. Through an initial user study carried with 29 experts, we found that re-ordering the files changed by a patch within the review environment has potential to improve review quality, as more comments are written (+23%), and participants' file-level hot-spot precision and recall increases to 53% (+13%) and 28% (+8%), respectively, compared to the alphanumeric ordering. Hence, this paper aims to help code reviewers by predicting which files in a submitted patch need to be (1) commented, (2) revised, or (3) are hot-spots (commented or revised). To predict these tasks, we evaluate two different types of text embeddings (i.e., Bag-of-Words and Large Language Models encoding) and review process features (i.e., code size-based and history-based features). Our empirical study on three open-source and two industrial datasets shows that combining the code embedding and review process features leads to better results than the state-of-the-art approach. For all tasks, F1-scores (median of 40-62%) are significantly better than the state-of-the-art (from +1 to +9%).",
+    "ai_reason": "预测代码评审活动并由专家验证",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "LLM",
+      "文本嵌入",
+      "代码理解",
+      "预测模型"
+    ],
+    "authors": [
+      "Doriane Olewicki",
+      "Sarra Habchi",
+      "Bram Adams"
+    ],
+    "authors_full": [
+      {
+        "name": "Doriane Olewicki"
+      },
+      {
+        "name": "Sarra Habchi"
+      },
+      {
+        "name": "Bram Adams"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-04-16",
+    "doi": "https://doi.org/10.1145/3660806",
+    "domain_score": 5.0,
+    "id": 7947,
+    "ingested_at": "2026-06-14T13:03:19.981805",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2404.10703v2",
+    "scored_at": "2026-12-27T08:10:00.574064",
+    "title": "An Empirical Study on Code Review Activity Prediction and Its Impact in Practice",
+    "title_zh": "代码审查活动预测及其实际影响：一项实证研究",
+    "tldr": "面向代码评审中的文件排序与活动预测，先以29名专家验证调整补丁文件顺序可使评审评论增加23%，并提升热点识别精确率和召回率；再融合词袋或LLM编码、代码规模及历史特征，预测文件需评论、修改或属于热点，在五个数据集上优于既有方法，F1中位数提高1—9个百分点。",
+    "topic_tags": [
+      "代码评审",
+      "软件质量",
+      "工作流优化",
+      "实证研究"
+    ],
+    "url": "https://arxiv.org/abs/2404.10703v2",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "Large language models (LLMs) have shown great potential in automating significant aspects of coding by producing natural code from informal natural language (NL) intent. However, given NL is informal, it does not lend easily to checking that the generated code correctly satisfies the user intent. In this paper, we propose a novel interactive workflow TiCoder for guided intent clarification (i.e., partial formalization) through tests to support the generation of more accurate code suggestions. Through a mixed methods user study with 15 programmers, we present an empirical evaluation of the effectiveness of the workflow to improve code generation accuracy. We find that participants using the proposed workflow are significantly more likely to correctly evaluate AI generated code, and report significantly less task-induced cognitive load. Furthermore, we test the potential of the workflow at scale with four different state-of-the-art LLMs on two python datasets, using an idealized proxy for a user feedback. We observe an average absolute improvement of 45.97% in the pass@1 code generation accuracy for both datasets and across all LLMs within 5 user interactions, in addition to the automatic generation of accompanying unit tests.",
+    "ai_reason": "15名程序员混合方法用户研究",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "代码生成",
+      "测试生成",
+      "AI编程助手"
+    ],
+    "authors": [
+      "Sarah Fakhoury",
+      "Aaditya Naik",
+      "Georgios Sakkas",
+      "Saikat Chakraborty",
+      "Shuvendu K. Lahiri"
+    ],
+    "authors_full": [
+      {
+        "name": "Sarah Fakhoury"
+      },
+      {
+        "name": "Aaditya Naik"
+      },
+      {
+        "name": "Georgios Sakkas"
+      },
+      {
+        "name": "Saikat Chakraborty"
+      },
+      {
+        "name": "Shuvendu K. Lahiri"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-04-15",
+    "doi": "https://doi.org/10.1109/tse.2024.3428972",
+    "domain_score": 5.0,
+    "id": 7948,
+    "ingested_at": "2026-06-14T13:03:19.982386",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2404.10100v2",
+    "scored_at": "2026-12-27T08:10:00.574429",
+    "title": "LLM-Based Test-Driven Interactive Code Generation: User Study and Empirical Evaluation",
+    "title_zh": "基于LLM的测试驱动交互式代码生成：用户研究与实证评估",
+    "tldr": "TiCoder以测试驱动方式让用户通过最多5轮反馈逐步澄清自然语言意图，再由LLM生成代码及单元测试。15名程序员的混合方法研究显示，该流程显著提高代码正确评估率并降低认知负荷；在两类Python数据集和四种LLM上，pass@1平均绝对提升45.97%。",
+    "topic_tags": [
+      "人机协作",
+      "测试驱动开发",
+      "意图澄清",
+      "用户研究方法"
+    ],
+    "url": "https://arxiv.org/abs/2404.10100v2",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "Developing user-centred applications that address diverse user needs requires rigorous user research. This is time, effort and cost-consuming. With the recent rise of generative AI techniques based on Large Language Models (LLMs), there is a possibility that these powerful tools can be used to develop adaptive interfaces. This paper presents a novel approach to develop user personas and adaptive interface candidates for a specific domain using ChatGPT. We develop user personas and adaptive interfaces using both ChatGPT and a traditional manual process and compare these outcomes. To obtain data for the personas we collected data from 37 survey participants and 4 interviews in collaboration with a not-for-profit organisation. The comparison of ChatGPT generated content and manual content indicates promising results that encourage using LLMs in the adaptive interfaces design process.",
+    "ai_reason": "以生成式AI生成画像并结合问卷访谈比较",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "LLM",
+      "ChatGPT",
+      "AI 用户画像"
+    ],
+    "authors": [
+      "Yutan Huang",
+      "Tanjila Kanij",
+      "Anuradha Madugalla",
+      "Shruti Mahajan",
+      "Chetan Arora"
+    ],
+    "authors_full": [
+      {
+        "name": "Yutan Huang"
+      },
+      {
+        "name": "Tanjila Kanij"
+      },
+      {
+        "name": "Anuradha Madugalla"
+      },
+      {
+        "name": "Shruti Mahajan"
+      },
+      {
+        "name": "Chetan Arora"
+      },
+      {
+        "name": "John Grundy"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-04-08",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 7950,
+    "ingested_at": "2026-06-14T13:03:19.983403",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2404.05442v1",
+    "scored_at": "2026-12-27T08:09:57.698374",
+    "title": "Unlocking Adaptive User Experience with Generative AI",
+    "title_zh": "以生成式 AI 释放自适应用户体验潜力",
+    "tldr": "面向以用户为中心的应用，考察ChatGPT能否低成本生成用户画像与自适应界面候选，并与传统人工流程比较。基于37名问卷参与者、4次访谈及非营利组织数据，结果显示LLM生成内容具有潜力，可用于自适应界面的设计流程。",
+    "topic_tags": [
+      "用户画像",
+      "用户体验(UX)",
+      "人机交互(HCI)",
+      "自适应界面"
+    ],
+    "url": "https://arxiv.org/abs/2404.05442v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "Evaluation of large language models for code has primarily relied on static benchmarks, including HumanEval (Chen et al., 2021), or more recently using human preferences of LLM responses. As LLMs are increasingly used as programmer assistants, we study whether gains on existing benchmarks or more preferred LLM responses translate to programmer productivity when coding with LLMs, including time spent coding. We introduce RealHumanEval, a web interface to measure the ability of LLMs to assist programmers, through either autocomplete or chat support. We conducted a user study (N=243) using RealHumanEval in which users interacted with seven LLMs of varying base model performance. Despite static benchmarks not incorporating humans-in-the-loop, we find that improvements in benchmark performance lead to increased programmer productivity; however gaps in benchmark versus human performance are not proportional -- a trend that holds across both forms of LLM support. In contrast, we find that programmer preferences do not correlate with their actual performance, motivating the need for better proxy signals. We open-source RealHumanEval to enable human-centric evaluation of new models and the study data to facilitate efforts to improve code models.",
+    "ai_reason": "243人用户研究评估LLM编程助手",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "代码生成",
+      "AI 助手",
+      "人机协作"
+    ],
+    "authors": [
+      "Hussein Mozannar",
+      "Valerie Chen",
+      "Mohammed Alsobay",
+      "Subhro Das",
+      "Sebastian Zhao"
+    ],
+    "authors_full": [
+      {
+        "name": "Hussein Mozannar"
+      },
+      {
+        "name": "Valerie Chen"
+      },
+      {
+        "name": "Mohammed Alsobay"
+      },
+      {
+        "name": "Subhro Das"
+      },
+      {
+        "name": "Sebastian Zhao"
+      },
+      {
+        "name": "Dennis Wei"
+      },
+      {
+        "name": "Manish Nagireddy"
+      },
+      {
+        "name": "Prasanna Sattigeri"
+      },
+      {
+        "name": "Ameet Talwalkar"
+      },
+      {
+        "name": "David Sontag"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-04-03",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 7951,
+    "ingested_at": "2026-06-14T13:03:19.983964",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2404.02806v2",
+    "scored_at": "2026-12-27T08:09:57.700267",
+    "title": "The RealHumanEval: Evaluating Large Language Models' Abilities to Support Programmers",
+    "title_zh": "The RealHumanEval：评估 LLM 支持程序员的能力",
+    "tldr": "构建网页评测平台RealHumanEval，让243名程序员使用7个LLM进行自动补全或对话式编码。结果表明，静态基准分数提升与编程效率提高相关，但差距不成比例；开发者偏好的回答未必表现更好，偏好不能替代真实生产力评测。",
+    "topic_tags": [
+      "用户研究方法",
+      "可用性测试",
+      "人机交互(HCI)",
+      "开发者生产力"
+    ],
+    "url": "https://arxiv.org/abs/2404.02806v2",
+    "volume": null,
+    "year": 2024
+  },
+  {
     "abstract": "Developers often struggle to design truly accessible digital solutions in corporate environments. In these environments, accessibility is usually treated as a compliance requirement rather than an innovation opportunity. By analyzing 14 LLM-based accessibility project proposals and focus group discussions with 9 participants at a Brazilian tech company, we found that inclusive innovation can emerge particularly when initiatives are led by People with Disabilities (PWD) themselves. If organizations adopt similar participatory approaches, accessibility would evolve from an afterthought into a driving force for technological excellence and cultural transformation.",
     "ai_reason": "LLM辅助无障碍开发，含焦点小组用户研究，属HCI",
     "ai_score": 4.0,
@@ -7868,6 +8163,109 @@
     "year": 2024
   },
   {
+    "abstract": "Recent In-IDE AI coding assistant tools (ACATs) like GitHub Copilot have significantly impacted developers' coding habits. While some studies have examined their effectiveness, there lacks in-depth investigation into the actual assistance process. To bridge this gap, we simulate real development scenarios encompassing three typical types of software development tasks and recruit 27 computer science students to investigate their behavior with three popular ACATs. Our goal is to comprehensively assess ACATs' effectiveness, explore characteristics of recommended code, identify reasons for modifications, and understand users' challenges and expectations. To facilitate the study, we develop an experimental platform that includes a data collection plugin for VSCode IDE and provides functions for screen recording, code evaluation, and automatic generation of personalized interview and survey questions. Through analysis of the collected data, we find that ACATs generally enhance task completion rates, reduce time, improve code quality, and increase self-perceived productivity. However, the improvement is influenced by both the nature of coding tasks and users' experience level. Notably, for experienced participants, the use of ACATs may even increase completion time. We observe that \"edited line completion\" is the most frequently recommended way, while \"comments completion\" and \"string completion\" have the lowest acceptance rates. The primary reasons for modifying recommended code are disparities between output formats and requirements, flawed logic, and inconsistent code styles. In terms of challenges and expectations, optimization of service access and help documentation is also concerned by participants except for functionality and performance. Our study provides valuable insights into the effectiveness and usability of ACATs, informing further improvements in their design and implementation.",
+    "ai_reason": "27名开发者实验评估编程助手",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "AI编程助手",
+      "代码补全"
+    ],
+    "authors": [
+      "Xin Tan",
+      "Xiao Long",
+      "Xianjun Ni",
+      "Yinghao Zhu",
+      "Jing Jiang"
+    ],
+    "authors_full": [
+      {
+        "name": "Xin Tan"
+      },
+      {
+        "name": "Xiao Long"
+      },
+      {
+        "name": "Xianjun Ni"
+      },
+      {
+        "name": "Yinghao Zhu"
+      },
+      {
+        "name": "Jing Jiang"
+      },
+      {
+        "name": "Li Zhang"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-04-18",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 8295,
+    "ingested_at": "2026-06-14T13:03:20.550054",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2404.12000v2",
+    "scored_at": "2026-12-27T08:10:00.573280",
+    "title": "How far are AI-powered programming assistants from meeting developers' needs?",
+    "title_zh": "AI驱动的编程助手距离满足开发者需求还有多远？",
+    "tldr": "在三类开发任务中让27名计算机专业学生使用三款IDE内AI编程助手，并结合插件日志、屏幕录制及访谈问卷分析效能。助手总体提高任务完成率、代码质量和自感生产率并缩短耗时，但效果受任务类型与经验影响，资深者甚至更慢；逐行编辑补全接受度最高，注释和字符串补全最低。",
+    "topic_tags": [
+      "开发者需求",
+      "AI采用",
+      "可用性测试",
+      "用户研究方法"
+    ],
+    "url": "https://arxiv.org/abs/2404.12000v2",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "Data is becoming more complex, and so are the approaches designed to process it. Enterprises have access to more data than ever, but many still struggle to glean the full potential of insights from what they have. This research explores the challenges and experiences of Iranian developers in implementing the MLOps paradigm within enterprise settings. MLOps, or Machine Learning Operations, is a discipline focused on automating the continuous delivery of machine learning models. In this study, we review the most popular MLOps tools used by leading technology enterprises. Additionally, we present the results of a questionnaire answered by over 110 Iranian Machine Learning experts and Software Developers, shedding light on MLOps tools and the primary obstacles faced. The findings reveal that data quality problems, a lack of resources, and difficulties in model deployment are among the primary challenges faced by practitioners. Collaboration between ML, DevOps, Ops, and Science teams is seen as a pivotal challenge in implementing MLOps effectively.",
+    "ai_reason": "问卷调查110余名开发者，聚焦MLOps实施体验",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "机器学习运维（MLOps）",
+      "模型部署",
+      "持续交付",
+      "跨团队协作"
+    ],
+    "authors": [
+      "Mohammad Heydari",
+      "Zahra Rezvani"
+    ],
+    "authors_full": [
+      {
+        "name": "Mohammad Heydari"
+      },
+      {
+        "name": "Zahra Rezvani"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-02-19",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 8305,
+    "ingested_at": "2026-06-14T13:03:20.560234",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2402.12281v1",
+    "scored_at": "2026-12-27T08:10:20.747733",
+    "title": "Challenges and Experiences of Iranian Developers with MLOps at Enterprise",
+    "title_zh": "企业环境中伊朗开发者使用 MLOps 的挑战与体验",
+    "tldr": "调查伊朗企业实施MLOps的挑战，并梳理主流MLOps工具。通过110余名机器学习专家与软件开发者的问卷发现，数据质量、资源不足和模型部署困难是主要障碍，机器学习、DevOps、运维与科学团队间缺乏有效协作尤为关键。",
+    "topic_tags": [
+      "AI 采用",
+      "AI 治理",
+      "组织协作",
+      "企业软件工程"
+    ],
+    "url": "https://arxiv.org/abs/2402.12281v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
     "abstract": "Configuration is a key technology for tailoring complex software systems, services, and products. A successful application of configurators not only depends on technical correctness, performance, and domain modeling but also on their usability. While general usability heuristics are widely used, configurator-specific criteria and tool support for systematic user interface (UI) analysis are limited. This paper explores the use of multimodal large language models (MLLMs) for scalable and semi-automated usability analysis of configurator UIs. We synthesize 18 configurator-specific usability criteria from the literature and apply these criteria in an MLLM-based analysis of 16 real-world configurators. Each criterion is assessed individually to generate severity ratings for usability issues and actionable improvement suggestions. A review of the results confirms that MLLMs can reliably identify configurator-specific usability issues and provide domain-aware improvement recommendations. Although human validation remains necessary, this approach has the potential to significantly reduce the required effort to analyze configurator usability.",
     "ai_reason": "MLLM用于可用性分析，UX方法应用",
     "ai_score": 5.0,
@@ -10563,6 +10961,58 @@
       "可用性"
     ],
     "url": "https://arxiv.org/abs/2411.09916v3",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "This action research study focuses on the integration of \"AI assistants\" in two Agile software development meetings: the Daily Scrum and a feature refinement, a planning meeting that is part of an in-house Scaled Agile framework. We discuss the critical drivers of success, and establish a link between the use of AI and team collaboration dynamics. We conclude with a list of lessons learnt during the interventions in an industrial context, and provide a assessment checklist for companies and teams to reflect on their readiness level. This paper is thus a road-map to facilitate the integration of AI tools in Agile setups.",
+    "ai_reason": "行动研究检验LLM会议助手协作",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "AI 助手",
+      "人机协作"
+    ],
+    "authors": [
+      "Beatriz Cabrero-Daniel",
+      "Tomas Herda",
+      "Victoria Pichler",
+      "Martin Eder"
+    ],
+    "authors_full": [
+      {
+        "name": "Beatriz Cabrero-Daniel"
+      },
+      {
+        "name": "Tomas Herda"
+      },
+      {
+        "name": "Victoria Pichler"
+      },
+      {
+        "name": "Martin Eder"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-04-23",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 8649,
+    "ingested_at": "2026-06-14T13:03:20.918872",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2404.14871v1",
+    "scored_at": "2026-12-27T08:10:00.572843",
+    "title": "Exploring Human-AI Collaboration in Agile: Customised LLM Meeting Assistants",
+    "title_zh": "敏捷开发中的人机协作：定制化LLM会议助手",
+    "tldr": "通过工业环境中的行动研究，将定制化LLM会议助手嵌入每日站会和特性细化会议，识别AI应用成功的关键因素及其对团队协作的影响，并形成实践经验与采用准备度检查清单。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "人机协作",
+      "敏捷开发",
+      "行动研究"
+    ],
+    "url": "https://arxiv.org/abs/2404.14871v1",
     "volume": null,
     "year": 2024
   },
@@ -58461,6 +58911,53 @@
     "year": 2026
   },
   {
+    "abstract": "An AI system may forget a preference that still matters or keep applying one that no longer fits. To understand how intent is represented and reused, we analyze 241 records of AI systems and interaction probes from academic publications. We identify seven lifecycle dimensions and four cumulative reaches. Our analysis finds a bottleneck in documented continuation across task boundaries. Over half the records (143/241) describe how users can revisit an intent representation across actions to reason about a task. Of these, only 14 (9.8%) establish that the same representation continues to shape later work while remaining open to user revision or withdrawal. Ten of the 14 lack evidence that the system tracks where intent came from or how it changed. Our vocabulary distinguishes semantic roles, structural forms, and operational capabilities. A system can represent a plan without executing it or encode a constraint without enforcing it. Six cases illustrate why editability and reuse need separate evidence. The policy cases distinguish the ability to test a proposal from the authority to adopt a rule based on it. We discuss how interfaces can help users trace a result to an earlier commitment, correct the result, or prevent further reuse.",
+    "ai_reason": "核心人机交互，分析意图生命周期",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "AI助手",
+      "人机交互",
+      "可解释AI"
+    ],
+    "authors": [
+      "Yun Wang",
+      "Junze Li",
+      "Yan Lu"
+    ],
+    "authors_full": [
+      {
+        "name": "Yun Wang"
+      },
+      {
+        "name": "Junze Li"
+      },
+      {
+        "name": "Yan Lu"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-21",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 43760,
+    "ingested_at": "2026-12-22T08:18:58.632631",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.34389v1",
+    "scored_at": "2026-12-27T08:08:49.843505",
+    "title": "What Becomes of Intent? Lifecycles and Representations in Human-AI Interaction",
+    "title_zh": "意图将何去何从：人机交互中的生命周期与表征",
+    "tldr": "分析学术文献中的241条AI系统与交互记录，发现用户意图跨任务持续复用存在瓶颈。仅14例允许同一意图表示继续影响后续工作且可修订或撤回，来源追踪与变更记录尤其不足，界面应支持追溯、纠正和限制复用。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "个性化",
+      "可解释性"
+    ],
+    "url": "https://arxiv.org/abs/2612.34389v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "Creators discover what they want as they create. Generative AI can expand this exploration but also fills in details creators would rather leave open. How can interfaces let creators indicate what is provisional, what remains open, and what they are ready to commit to? We treat ambiguity as a feature of interaction that creators can express and adjust. Bringing together creative practitioners and researchers in design, HCI, machine learning, cognition, and creativity, we connect four questions: how to capture tentative interests and deferred decisions, how to represent and model them, how creators manage commitment and revise system interpretations, and how to evaluate support as intentions evolve. In two in-person sessions, participants across creative domains identify where current tools encourage premature commitment, then prototype interactions that let creators keep decisions open, tentative, and revisable. We aim to develop a design space and shared research agenda for ambiguity-aware generative authoring.",
     "ai_reason": "生成式创作界面研究，含实践者工作坊",
     "ai_score": 5.0,
@@ -58872,6 +59369,62 @@
     "year": 2026
   },
   {
+    "abstract": "As LLM agents increasingly act on users' behalf, supporting user autonomy requires coordinated decisions across model behavior, agent workflows, and interaction design. Yet relevant mechanisms remain scattered across HCI and NLP, limiting understanding of how they should be combined and adapted. To address this, we conducted a scoping review to obtain a taxonomy of autonomy-supportive mechanisms, then used these mechanisms as design probes in 17 co-design sessions with HCI and NLP researchers. During the co-design, participants evaluated existing mechanisms, examined practical trade-offs, and proposed interventions across use contexts. Our findings show that participants view autonomy as being able to judge and shape delegated work without being overwhelmed by oversight. We conclude by outlining future research and design opportunities for HCI and NLP to jointly support these conditions while helping users retain and develop their ability to act independently.",
+    "ai_reason": "17场共创研究智能体交互自主性",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "智能体/Agent",
+      "人机交互",
+      "AI治理"
+    ],
+    "authors": [
+      "Yumeng Wang",
+      "Yuchen Wu",
+      "Yi Evie Zhang",
+      "Yuanhao Zhang",
+      "Ge Wang"
+    ],
+    "authors_full": [
+      {
+        "name": "Yumeng Wang"
+      },
+      {
+        "name": "Yuchen Wu"
+      },
+      {
+        "name": "Yi Evie Zhang"
+      },
+      {
+        "name": "Yuanhao Zhang"
+      },
+      {
+        "name": "Ge Wang"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-21",
+    "doi": "https://doi.org/10.1145/3856830.3876895",
+    "domain_score": 5.0,
+    "id": 43866,
+    "ingested_at": "2026-12-23T08:20:04.510898",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.35811v1",
+    "scored_at": "2026-12-27T08:08:42.526521",
+    "title": "Towards Autonomy-Supportive Human-Agent Interaction: A Co-Design Study with HCI and NLP Researchers",
+    "title_zh": "迈向支持自主性的人—智能体交互：HCI与NLP研究者的共创设计研究",
+    "tldr": "通过范围综述与17场HCI、NLP研究者共创，梳理LLM智能体支持用户自主的机制。研究认为，自主体现为用户能够判断并塑造委托工作，同时避免被监督负担压垮，需协同设计模型、工作流与交互。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "人机协作",
+      "AI治理"
+    ],
+    "url": "https://arxiv.org/abs/2612.35811v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "Conversational agents offer opportunities for companionship in residential care, yet how residents incorporate them into daily life and negotiate their roles remains underexplored. We present REDDI, a conversational AI speaker adapted through workshops with nine professional caregivers and deployed with 27 residents for two weeks. Drawing on 683 interaction sessions totaling 7,524.4 minutes, field observations, and 54 interviews, we examined everyday use and residents' interpretations of the agent. Music and casual conversation predominated, with engagement shaped by care routines, personal interests, and the availability of human interaction. Residents understood REDDI through overlapping roles, including a media device, helper, ambient presence, and companion. Familiarity developed through recurring activities, while conversational responsiveness and breakdowns shaped relational interpretations. Residents also adapted their speech and actively interrupted or redirected interactions. These findings inform the design of conversational agents that support flexible roles, accessible interaction, resident control, and clear capability boundaries within existing social relationships.",
     "ai_reason": "工作坊、部署、观察与访谈评估居民使用",
     "ai_score": 5.0,
@@ -58920,6 +59473,53 @@
       "可访问性"
     ],
     "url": "https://arxiv.org/abs/2612.36299v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "AI coding assistants have become ubiquitous in software development, yet concerns remain that they may compromise code security and developers' ability to assess it. We replicated and extended a previous experiment investigating the effect of AI assistance on code security. In our study, 53 participants completed five security-sensitive programming tasks under one of three conditions: no AI assistance, unrestricted AI-assisted coding, or security-aware AI-assisted coding, in which participants received guidance on secure practices and prompting.   Our results replicate the security cost reported in previous work: participants freely using AI assistants produced significantly less secure code than those in the control group. However, security-aware AI use was associated with substantially better outcomes. Insecure submissions accounted for 16.8% of cases in the unguided AI condition, compared with only 1.1% in the security-aware condition. Participants across all three conditions reported similar confidence in their code's security. Nevertheless, highly confident insecure submissions were 5 to 13 times more frequent among participants using AI without guidance. These findings suggest that overconfidence alone does not explain the security cost of AI assistance; rather, developers using AI without guidance may struggle to accurately assess the security of their code.   We also found that participants in both AI-assisted conditions trusted and relied on AI assistants to a similar extent. However, those receiving security guidance more actively supervised the assistant through security-focused prompts, further questioning, and verification of AI-generated solutions. Our findings suggest that guiding developers in secure human-AI interaction is a practical intervention that requires no specialized tooling and can be applied to existing AI coding assistants.",
+    "ai_reason": "53人实验比较AI辅助编码安全",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "AI助手",
+      "人机协作",
+      "可用性AI"
+    ],
+    "authors": [
+      "José Guedes",
+      "Filipe F. Correia",
+      "Pavlína Wurzel Gonçalves"
+    ],
+    "authors_full": [
+      {
+        "name": "José Guedes"
+      },
+      {
+        "name": "Filipe F. Correia"
+      },
+      {
+        "name": "Pavlína Wurzel Gonçalves"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-21",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43868,
+    "ingested_at": "2026-12-23T08:20:04.513251",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2612.35367v1",
+    "scored_at": "2026-12-27T08:08:42.526110",
+    "title": "Prompt, Guide, Verify: Preventing Security Defects Through Security-Aware Developer-AI Interaction",
+    "title_zh": "提示、指导与验证：通过安全感知型开发者-AI交互预防安全缺陷",
+    "tldr": "53名参与者完成五项安全敏感编程任务。无指导使用AI时，不安全提交占16.8%，安全引导下仅1.1%；各组信心相近，表明风险主要源于开发者难以准确评估代码安全，而非单纯过度自信。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "AI治理",
+      "信任"
+    ],
+    "url": "https://arxiv.org/abs/2612.35367v1",
     "volume": null,
     "year": 2026
   },
@@ -72707,6 +73307,49 @@
   },
   {
     "abstract": null,
+    "ai_reason": "人格与沟通技能预测用户聊天表现",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "对话式 AI",
+      "聊天机器人"
+    ],
+    "authors": [
+      "Fidel Çakmak"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Alanya Alaaddin Keykubat University"
+        ],
+        "name": "Fidel Çakmak",
+        "orcid": null
+      }
+    ],
+    "cited_by": 2,
+    "date": "2025-11-17",
+    "doi": "10.1080/0144929x.2025.2587731",
+    "domain_score": 5.0,
+    "id": 44040,
+    "ingested_at": "2026-12-27T08:08:07.430656",
+    "issue": "11",
+    "journal": "BIT",
+    "pdf_url": null,
+    "scored_at": "2026-12-27T08:08:49.846293",
+    "title": "Big five personality traits and communication skills as the predictors of oral communication performance in chatbot-human interaction in a second language",
+    "title_zh": "大五人格特质与沟通技能：二语聊天机器人—人类互动中口语交际表现的预测因素",
+    "tldr": "以二语聊天机器人交互为场景，分析大五人格特质与沟通技能对口头沟通表现的预测作用，表明人格与沟通能力是影响用户互动表现的重要个体因素。",
+    "topic_tags": [
+      "用户画像",
+      "沟通能力",
+      "二语学习",
+      "人机交互(HCI)"
+    ],
+    "url": "https://doi.org/10.1080/0144929x.2025.2587731",
+    "volume": "45",
+    "year": 2025
+  },
+  {
+    "abstract": null,
     "ai_reason": "GenAI成瘾为核心议题，用户责任视角",
     "ai_score": 5.0,
     "ai_type_tags": [
@@ -82977,6 +83620,66 @@
   },
   {
     "abstract": null,
+    "ai_reason": "AI情绪预测驱动BCI设计元认知",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "脑机接口",
+      "情感识别",
+      "人机交互"
+    ],
+    "authors": [
+      "Qi Yang",
+      "Shuo Feng",
+      "Tianlin Zhao",
+      "Saleh Kalantari"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Qi Yang",
+        "orcid": "https://orcid.org/0000-0002-8063-266X"
+      },
+      {
+        "affiliation": [],
+        "name": "Shuo Feng",
+        "orcid": "https://orcid.org/0000-0003-2350-321X"
+      },
+      {
+        "affiliation": [],
+        "name": "Tianlin Zhao",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Saleh Kalantari",
+        "orcid": "https://orcid.org/0000-0002-0472-5493"
+      }
+    ],
+    "cited_by": 14,
+    "date": "2024-05",
+    "doi": "10.1016/j.ijhcs.2024.103229",
+    "domain_score": 5.0,
+    "id": 442,
+    "ingested_at": "2026-06-14T01:16:42.538620",
+    "issue": null,
+    "journal": "IJHCS",
+    "pdf_url": null,
+    "scored_at": "2026-12-27T08:10:00.570817",
+    "title": "Design with myself: A brain–computer interface design tool that predicts live emotion to enhance metacognitive monitoring of designers",
+    "title_zh": "与我共同设计：一种通过预测实时情绪增强设计师元认知监控的脑机接口设计工具",
+    "tldr": "针对设计师难以实时觉察自身情绪的问题，开发脑机接口设计工具以预测情绪并增强元认知监测，通过反馈内在状态帮助设计师反思和调节创作过程。",
+    "topic_tags": [
+      "情感计算",
+      "元认知",
+      "设计工具",
+      "人机交互(HCI)"
+    ],
+    "url": "https://doi.org/10.1016/j.ijhcs.2024.103229",
+    "volume": "185",
+    "year": 2024
+  },
+  {
+    "abstract": null,
     "ai_reason": "AI虚拟代言人核心，消费者参与度评估",
     "ai_score": 5.0,
     "ai_type_tags": [
@@ -90024,6 +90727,54 @@
   },
   {
     "abstract": null,
+    "ai_reason": "聚焦生成式AI警示与保护遵从",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "情感计算",
+      "人机交互"
+    ],
+    "authors": [
+      "Yuyue Hao",
+      "Siqian He"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Yuyue Hao",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Siqian He",
+        "orcid": null
+      }
+    ],
+    "cited_by": 0,
+    "date": "2027-01",
+    "doi": "10.1016/j.ijhcs.2026.104004",
+    "domain_score": 4.0,
+    "id": 44036,
+    "ingested_at": "2026-12-27T08:08:07.299468",
+    "issue": null,
+    "journal": "IJHCS",
+    "pdf_url": null,
+    "scored_at": "2026-12-27T08:08:49.844560",
+    "title": "Empathetic generative AI in digital safety warnings: shaping protective compliance intention across multi-context risks",
+    "title_zh": "数字安全警示中的共情生成式AI：在多情境风险下塑造保护性合规意向",
+    "tldr": "考察数字安全警示中，生成式AI的共情表达如何影响不同风险情境下的保护性遵从意愿；结果表明，共情式警示有助于促使用户采取防护行动。",
+    "topic_tags": [
+      "数字安全",
+      "风险沟通",
+      "用户行为",
+      "情感计算"
+    ],
+    "url": "https://doi.org/10.1016/j.ijhcs.2026.104004",
+    "volume": "220",
+    "year": 2027
+  },
+  {
+    "abstract": null,
     "ai_reason": "智能体实验检验用户挫败与特征效应",
     "ai_score": 5.0,
     "ai_type_tags": [
@@ -92842,6 +93593,57 @@
     "url": "https://doi.org/10.1080/0144929x.2026.2756333",
     "volume": null,
     "year": 2026
+  },
+  {
+    "abstract": null,
+    "ai_reason": "以计算理性建模群体工作者行为",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "众包行为建模",
+      "计算理性"
+    ],
+    "authors": [
+      "Michael A. Hedderich",
+      "Antti Oulasvirta"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Cornell University",
+          "Aalto University"
+        ],
+        "name": "Michael A. Hedderich",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Aalto University"
+        ],
+        "name": "Antti Oulasvirta",
+        "orcid": null
+      }
+    ],
+    "cited_by": 4,
+    "date": "2024-04-24",
+    "doi": "10.1080/0144929x.2024.2329616",
+    "domain_score": 3.0,
+    "id": 1652,
+    "ingested_at": "2026-06-14T01:17:00.017943",
+    "issue": "3",
+    "journal": "BIT",
+    "pdf_url": null,
+    "scored_at": "2026-12-27T08:10:00.572468",
+    "title": "Explaining crowdworker behaviour through computational rationality",
+    "title_zh": "通过计算理性解释众包工作者行为",
+    "tldr": "从计算理性视角解释众包工作者的行为决策，关注任务约束与效用驱动下的努力投入，为刻画和预测众包行为提供分析框架。",
+    "topic_tags": [
+      "众包",
+      "行为建模",
+      "计算理性"
+    ],
+    "url": "https://doi.org/10.1080/0144929x.2024.2329616",
+    "volume": "44",
+    "year": 2024
   },
   {
     "abstract": "Explaining system-generated recommendations based on user reviews can foster users’ understanding and assessment of the recommended items and the recommender system (RS) as a whole. While up to now explanations have mostly been static, shown in a single presentation unit, some interactive explanatory approaches have emerged in explainable artificial intelligence (XAI), making it easier for users to examine system decisions and to explore arguments according to their information needs. However, little is known about how interactive interfaces should be conceptualized and designed to meet the explanatory aims of transparency, effectiveness, and trust in RS. Thus, we investigate the potential of interactive, conversational explanations in review-based RS and propose an explanation approach inspired by dialog models and formal argument structures. In particular, we investigate users’ perception of two different interface types for presenting explanations, a graphical user interface (GUI)-based dialog consisting of a sequence of explanatory steps, and a chatbot-like natural-language interface.\n          Since providing explanations by means of natural language conversation is a novel approach, there is a lack of understanding how users would formulate their questions with a corresponding lack of datasets. We thus propose an intent model for explanatory queries and describe the development of ConvEx-DS, a dataset containing intent annotations of 1,806 user questions in the domain of hotels, that can be used to to train intent detection methods as part of the development of conversational agents for explainable RS. We validate the model by measuring user-perceived helpfulness of answers given based on the implemented intent detection. Finally, we report on a user study investigating users’ evaluation of the two types of interactive explanations proposed (GUI and chatbot), and to test the effect of varying degrees of interactivity that result in greater or lesser access to explanatory information. By using Structural Equation Modeling, we reveal details on the relationships between the perceived quality of an explanation and the explanatory objectives of transparency, trust, and effectiveness. Our results show that providing interactive options for scrutinizing explanatory arguments has a significant positive influence on the evaluation by users (compared to low interactive alternatives). Results also suggest that user characteristics such as decision-making style may have a significant influence on the evaluation of different types of interactive explanation interfaces.",
