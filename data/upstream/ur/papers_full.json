@@ -4639,6 +4639,128 @@
     "year": 2024
   },
   {
+    "abstract": "The rapid development of large language models (LLMs), such as ChatGPT, has revolutionized the efficiency of creating programming tutorials. LLMs can be instructed with text prompts to generate comprehensive text descriptions of code snippets. However, the lack of transparency in the end-to-end generation process has hindered the understanding of model behavior and limited user control over the generated results. To tackle this challenge, we introduce a novel approach that breaks down the programming tutorial creation task into actionable steps. By employing the tree-of-thought method, LLMs engage in an exploratory process to generate diverse and faithful programming tutorials. We then present SPROUT, an authoring tool equipped with a series of interactive visualizations that empower users to have greater control and understanding of the programming tutorial creation process. A formal user study demonstrated the effectiveness of SPROUT, showing that our tool assists users to actively participate in the programming tutorial creation process, leading to more reliable and customizable results. By providing users with greater control and understanding, SPROUT enhances the user experience and improves the overall quality of programming tutorial. A free copy of this paper and all supplemental materials are available at https://osf.io/uez2t/?view_only=5102e958802341daa414707646428f86.",
+    "ai_reason": "LLM交互工具，核心为人机协作体验",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "ChatGPT",
+      "GenAI",
+      "可解释 AI"
+    ],
+    "authors": [
+      "Yihan Liu",
+      "Zhen Wen",
+      "Luoxuan Weng",
+      "Ollie Woodman",
+      "Yi Yang"
+    ],
+    "authors_full": [
+      {
+        "name": "Yihan Liu"
+      },
+      {
+        "name": "Zhen Wen"
+      },
+      {
+        "name": "Luoxuan Weng"
+      },
+      {
+        "name": "Ollie Woodman"
+      },
+      {
+        "name": "Yi Yang"
+      },
+      {
+        "name": "Wei Chen"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2023-12-04",
+    "doi": "https://doi.org/10.1109/tvcg.2024.3410523",
+    "domain_score": 4.0,
+    "id": 7965,
+    "ingested_at": "2026-06-14T13:03:20.012526",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2312.01801v2",
+    "scored_at": "2026-12-28T09:14:01.940589",
+    "title": "SPROUT: an Interactive Authoring Tool for Generating Programming Tutorials with the Visualization of Large Language Models",
+    "title_zh": "SPROUT：基于 LLM 可视化生成编程教程的交互式创作工具",
+    "tldr": "针对LLM生成编程教程过程不透明、用户控制弱的问题，SPROUT以思维树分步生成教程，并通过交互式可视化展示生成过程。用户研究显示，该工具可让用户更主动地参与创作，提升结果的可靠性、可定制性与使用体验。",
+    "topic_tags": [
+      "可视化",
+      "人机交互(HCI)",
+      "用户体验(UX)",
+      "可用性测试"
+    ],
+    "url": "https://arxiv.org/abs/2312.01801v2",
+    "volume": null,
+    "year": 2023
+  },
+  {
+    "abstract": "Automated program repair (APR) tools have unlocked the potential for the rapid rectification of codebase issues. However, to encourage wider adoption of program repair in practice, it is necessary to address the usability concerns related to generating irrelevant or out-of-context patches. When software engineers are presented with patches they deem uninteresting or unhelpful, they are burdened with more \"noise\" in their workflows and become less likely to engage with APR tools in future. This paper presents a novel approach to optimally time, target, and present auto-generated patches to software engineers. To achieve this, we designed, developed, and deployed a new tool dubbed B-Assist, which leverages GitHub's Suggested Changes interface to seamlessly integrate automated suggestions into active pull requests (PRs), as opposed to creating new, potentially distracting PRs. This strategy ensures that suggestions are not only timely, but also contextually relevant and delivered to engineers most familiar with the affected code. Evaluation among Bloomberg software engineers demonstrated their preference for this approach. From our user study, B-Assist's efficacy is evident, with the acceptance rate of patch suggestions being as high as 74.56%; engineers also found the suggestions valuable, giving usefulness ratings of at least 4 out of 5 in 78.2% of cases. Further, this paper sheds light on persisting usability challenges in APR and lays the groundwork for enhancing the user experience in future APR tools.",
+    "ai_reason": "面向开发者评估并部署自动修复工具",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "AI 编程",
+      "自动化程序修复",
+      "人机协作"
+    ],
+    "authors": [
+      "David Williams",
+      "James Callan",
+      "Serkan Kirbas",
+      "Sergey Mechtaev",
+      "Justyna Petke"
+    ],
+    "authors_full": [
+      {
+        "name": "David Williams"
+      },
+      {
+        "name": "James Callan"
+      },
+      {
+        "name": "Serkan Kirbas"
+      },
+      {
+        "name": "Sergey Mechtaev"
+      },
+      {
+        "name": "Justyna Petke"
+      },
+      {
+        "name": "Thomas Prideaux-Ghee"
+      },
+      {
+        "name": "Federica Sarro"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2023-11-17",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 7968,
+    "ingested_at": "2026-06-14T13:03:20.014746",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2311.10516v1",
+    "scored_at": "2026-12-28T09:13:30.076559",
+    "title": "User-Centric Deployment of Automated Program Repair at Bloomberg",
+    "title_zh": "Bloomberg 以用户为中心部署自动程序修复",
+    "tldr": "面向软件工程师部署自动修复工具 B-Assist，将补丁推荐嵌入正在进行的拉取请求，以提升时机、上下文相关性并减少工作流干扰；用户研究显示补丁接受率达 74.56%，但仍存在持久可用性挑战。",
+    "topic_tags": [
+      "可用性",
+      "人机协作",
+      "软件工程",
+      "用户研究方法"
+    ],
+    "url": "https://arxiv.org/abs/2311.10516v1",
+    "volume": null,
+    "year": 2023
+  },
+  {
     "abstract": "Developers often struggle to design truly accessible digital solutions in corporate environments. In these environments, accessibility is usually treated as a compliance requirement rather than an innovation opportunity. By analyzing 14 LLM-based accessibility project proposals and focus group discussions with 9 participants at a Brazilian tech company, we found that inclusive innovation can emerge particularly when initiatives are led by People with Disabilities (PWD) themselves. If organizations adopt similar participatory approaches, accessibility would evolve from an afterthought into a driving force for technological excellence and cultural transformation.",
     "ai_reason": "LLM辅助无障碍开发，含焦点小组用户研究，属HCI",
     "ai_score": 4.0,
@@ -5956,6 +6078,140 @@
     "url": "https://arxiv.org/abs/2405.18573v2",
     "volume": null,
     "year": 2024
+  },
+  {
+    "abstract": "Following the recent release of AI assistants, such as OpenAI's ChatGPT and GitHub Copilot, the software industry quickly utilized these tools for software development tasks, e.g., generating code or consulting AI for advice. While recent research has demonstrated that AI-generated code can contain security issues, how software professionals balance AI assistant usage and security remains unclear. This paper investigates how software professionals use AI assistants in secure software development, what security implications and considerations arise, and what impact they foresee on secure software development. We conducted 27 semi-structured interviews with software professionals, including software engineers, team leads, and security testers. We also reviewed 190 relevant Reddit posts and comments to gain insights into the current discourse surrounding AI assistants for software development. Our analysis of the interviews and Reddit posts finds that despite many security and quality concerns, participants widely use AI assistants for security-critical tasks, e.g., code generation, threat modeling, and vulnerability detection. Their overall mistrust leads to checking AI suggestions in similar ways to human code, although they expect improvements and, therefore, a heavier use for security tasks in the future. We conclude with recommendations for software professionals to critically check AI suggestions, AI creators to improve suggestion security and capabilities for ethical security tasks, and academic researchers to consider general-purpose AI in software development.",
+    "ai_reason": "访谈27名开发者并分析安全顾虑",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "对话式AI",
+      "AI助手",
+      "代码生成"
+    ],
+    "authors": [
+      "Jan H. Klemmer",
+      "Stefan Albert Horstmann",
+      "Nikhil Patnaik",
+      "Cordelia Ludden",
+      "Cordell Burton"
+    ],
+    "authors_full": [
+      {
+        "name": "Jan H. Klemmer"
+      },
+      {
+        "name": "Stefan Albert Horstmann"
+      },
+      {
+        "name": "Nikhil Patnaik"
+      },
+      {
+        "name": "Cordelia Ludden"
+      },
+      {
+        "name": "Cordell Burton"
+      },
+      {
+        "name": "Carson Powers"
+      },
+      {
+        "name": "Fabio Massacci"
+      },
+      {
+        "name": "Akond Rahman"
+      },
+      {
+        "name": "Daniel Votipka"
+      },
+      {
+        "name": "Heather Richter Lipford"
+      },
+      {
+        "name": "Awais Rashid"
+      },
+      {
+        "name": "Alena Naiakshina"
+      },
+      {
+        "name": "Sascha Fahl"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-05-10",
+    "doi": "https://doi.org/10.1145/3658644.3690283",
+    "domain_score": 5.0,
+    "id": 8103,
+    "ingested_at": "2026-06-14T13:03:20.178615",
+    "issue": null,
+    "journal": "arXiv:cs.CR",
+    "pdf_url": "https://arxiv.org/pdf/2405.06371v2",
+    "scored_at": "2026-12-28T09:12:58.110113",
+    "title": "Using AI Assistants in Software Development: A Qualitative Study on Security Practices and Concerns",
+    "title_zh": "软件开发中的 AI Assistants：安全实践与关切的定性研究",
+    "tldr": "通过27次半结构式访谈及190条Reddit讨论，考察软件专业人员使用ChatGPT、Copilot的实践。参与者虽担忧代码安全与质量，仍将其用于代码生成、威胁建模和漏洞检测，并倾向像审查人工代码一样核验建议。",
+    "topic_tags": [
+      "AI助手",
+      "AI采用",
+      "信任",
+      "访谈"
+    ],
+    "url": "https://arxiv.org/abs/2405.06371v2",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "Research within sociotechnical domains, such as Software Engineering, fundamentally requires a thorough consideration of the human perspective. However, traditional qualitative data collection methods suffer from challenges related to scale, labor intensity, and the increasing difficulty of participant recruitment. This vision paper proposes a novel approach to qualitative data collection in software engineering research by harnessing the capabilities of artificial intelligence (AI), especially large language models (LLMs) like ChatGPT. We explore the potential of AI-generated synthetic text as an alternative source of qualitative data, by discussing how LLMs can replicate human responses and behaviors in research settings. We examine the application of AI in automating data collection across various methodologies, including persona-based prompting for interviews, multi-persona dialogue for focus groups, and mega-persona responses for surveys. Additionally, we discuss the prospective development of new foundation models aimed at emulating human behavior in observational studies and user evaluations. By simulating human interaction and feedback, these AI models could offer scalable and efficient means of data generation, while providing insights into human attitudes, experiences, and performance. We discuss several open problems and research opportunities to implement this vision and conclude that while AI could augment aspects of data gathering in software engineering research, it cannot replace the nuanced, empathetic understanding inherent in human subjects in some cases, and an integrated approach where both AI and human-generated data coexist will likely yield the most effective outcomes.",
+    "ai_reason": "探讨LLM模拟人类受访者及定性研究",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "ChatGPT",
+      "AI 访谈分析",
+      "AI 问卷生成"
+    ],
+    "authors": [
+      "Marco A. Gerosa",
+      "Bianca Trinkenreich",
+      "Igor Steinmacher",
+      "Anita Sarma"
+    ],
+    "authors_full": [
+      {
+        "name": "Marco A. Gerosa"
+      },
+      {
+        "name": "Bianca Trinkenreich"
+      },
+      {
+        "name": "Igor Steinmacher"
+      },
+      {
+        "name": "Anita Sarma"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2023-11-18",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 8116,
+    "ingested_at": "2026-06-14T13:03:20.296768",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2311.11081v1",
+    "scored_at": "2026-12-28T09:13:30.076019",
+    "title": "Can AI Serve as a Substitute for Human Subjects in Software Engineering Research?",
+    "title_zh": "AI 能否在软件工程研究中充当人类受试者的替代者？",
+    "tldr": "探讨以 ChatGPT 等大模型生成合成访谈、焦点小组和问卷数据，替代软件工程研究中的真人参与者，以降低招募与采集成本，同时审视其效度、适用边界及开放问题。",
+    "topic_tags": [
+      "用户研究方法",
+      "访谈",
+      "问卷",
+      "软件工程"
+    ],
+    "url": "https://arxiv.org/abs/2311.11081v1",
+    "volume": null,
+    "year": 2023
   },
   {
     "abstract": "Personas are widely used in software engineering to support requirements elicitation, design, and validation, but their manual creation is costly, time-consuming, and hard to scale. Recent LLM-based approaches automate persona generation from textual data; however, they typically rely on single-shot generation and subjective evaluations, limiting practical reliability. We present PerGent, an industry-grade method for persona generation built around an iterative critique-refinement loop. Specifically, PerGent uses a generator and a critic LLM agent, coordinated by an orchestrator, to iteratively refine personas using external resources such as interviews, surveys, and job postings through a critique-refinement loop with a user-defined maximum number of rounds. We deploy and evaluate PerGent in an industrial setting at Kinaxis, comparing it with three baselines, including one-shot methods. In an expert in-situ evaluation, PerGent achieved the highest expert approval rate (96.9%), exceeding all baselines. We further compare PerGent-generated personas with best-practice personas manually created by domain experts prior to the adoption of LLMs. Compared to baselines, PerGent reproduces a larger proportion of expert content while also contributing substantial new content beyond the pre-LLM personas. We conclude with lessons learned from deploying and evaluating PerGent at Kinaxis.",
@@ -8163,6 +8419,160 @@
     "year": 2024
   },
   {
+    "abstract": "Adapting the user interface (UI) of software systems to meet the needs and preferences of users is a complex task. The main challenge is to provide the appropriate adaptations at the appropriate time to offer value to end-users. Recent advances in Machine Learning (ML) techniques may provide effective means to support the adaptation process. In this paper, we instantiate a reference framework for Intelligent User Interface Adaptation by using Reinforcement Learning (RL) as the ML component to adapt user interfaces and ultimately improving the overall User Experience (UX). By using RL, the system is able to learn from past adaptations to improve the decision-making capabilities. Moreover, assessing the success of such adaptations remains a challenge. To overcome this issue, we propose to use predictive Human-Computer Interaction (HCI) models to evaluate the outcome of each action (ie adaptations) performed by the RL agent. In addition, we present an implementation of the instantiated framework, which is an extension of OpenAI Gym, that serves as a toolkit for developing and comparing RL algorithms. This Gym environment is highly configurable and extensible to other UI adaptation contexts. The evaluation results show that our RL-based framework can successfully train RL agents able to learn how to adapt UIs in a specific context to maximize the user engagement by using an HCI model as rewards predictor.",
+    "ai_reason": "以强化学习驱动界面自适应，聚焦UX",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "强化学习",
+      "预测式HCI模型",
+      "可用性AI"
+    ],
+    "authors": [
+      "Daniel Gaspar-Figueiredo",
+      "Marta Fernández-Diego",
+      "Ruben Nuredini",
+      "Silvia Abrahão",
+      "Emilio Insfrán"
+    ],
+    "authors_full": [
+      {
+        "name": "Daniel Gaspar-Figueiredo"
+      },
+      {
+        "name": "Marta Fernández-Diego"
+      },
+      {
+        "name": "Ruben Nuredini"
+      },
+      {
+        "name": "Silvia Abrahão"
+      },
+      {
+        "name": "Emilio Insfrán"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-05-15",
+    "doi": "https://doi.org/10.1145/3660515.3661329",
+    "domain_score": 4.0,
+    "id": 8289,
+    "ingested_at": "2026-06-14T13:03:20.544450",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2405.09255v1",
+    "scored_at": "2026-12-28T09:12:58.108953",
+    "title": "Reinforcement Learning-Based Framework for the Intelligent Adaptation of User Interfaces",
+    "title_zh": "基于强化学习的用户界面智能自适应框架",
+    "tldr": "以强化学习构建界面自适应框架，利用预测式HCI模型评估每次调整并作为奖励信号；基于OpenAI Gym的实现表明，智能体可在特定场景中学习适配策略，以提升用户参与度。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "用户体验(UX)",
+      "个性化",
+      "自适应界面"
+    ],
+    "url": "https://arxiv.org/abs/2405.09255v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "This paper explores the application of FilmFrenzy, a python based ticket booking web application, in the revival of traditional Indian theatres. Additionally, this research paper explores how NLP can be implemented to improve user experience. Through clarifying audience views and pinpointing opportunities for development, FilmFrenzy aims to promote involvement and rejuvenation in India's conventional theatre scene. The platform seeks to maintain the relevance and vitality of conventional theatres by bridging the gap between audiences and them through the incorporation of contemporary technologies, especially NLP. This research envisions a future in which technology plays a crucial part in maintaining India's rich theatrical traditions, thereby contributing to the preservation and development of cultural heritage. With sentiment analysis and natural language processing (NLP) as essential instruments for improving stagecraft, the research envisions a period when traditional theatre will still be vibrant.",
+    "ai_reason": "以NLP分析观众反馈并改进体验",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "自然语言处理(NLP)",
+      "情感识别"
+    ],
+    "authors": [
+      "Saikat Samanta",
+      "Saptarshi Karmakar",
+      "Satayajay Behuria",
+      "Shibam Dutta",
+      "Soujit Das"
+    ],
+    "authors_full": [
+      {
+        "name": "Saikat Samanta"
+      },
+      {
+        "name": "Saptarshi Karmakar"
+      },
+      {
+        "name": "Satayajay Behuria"
+      },
+      {
+        "name": "Shibam Dutta"
+      },
+      {
+        "name": "Soujit Das"
+      },
+      {
+        "name": "Soumik Saha"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-05-09",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 8291,
+    "ingested_at": "2026-06-14T13:03:20.545744",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2405.05813v1",
+    "scored_at": "2026-12-28T09:12:58.110360",
+    "title": "Revitalising Stagecraft: NLP-Driven Sentiment Analysis for Traditional Theater Revival",
+    "title_zh": "重振舞台艺术：NLP 驱动的情感分析助力传统戏剧复兴",
+    "tldr": "探索在传统印度戏剧票务平台FilmFrenzy中引入NLP与情感分析，通过理解观众反馈、识别改进机会及连接观众与剧场，提升平台体验并推动传统戏剧复兴；当前内容主要呈现应用设想。",
+    "topic_tags": [
+      "用户体验(UX)",
+      "服务设计",
+      "在线社区",
+      "文化传承"
+    ],
+    "url": "https://arxiv.org/abs/2405.05813v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "Traditional UX development methodologies focus on developing ``one size fits all\" solutions and lack the flexibility to cater to diverse user needs. In response, a growing interest has arisen in developing more dynamic UX frameworks. However, existing approaches often cannot personalise user experiences and adapt to user feedback in real-time. Therefore, my research introduces a novel approach of combining Large Language Models and personas, to address these limitations. The research is structured around three areas: (1) a critical review of existing adaptive UX practices and the potential for their automation; (2) an investigation into the role and effectiveness of personas in enhancing UX adaptability; and (3) the proposal of a theoretical framework that leverages LLM capabilities to create more dynamic and responsive UX designs and guidelines.",
+    "ai_reason": "LLM结合角色画像生成自适应UX",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "GenAI",
+      "AI 助手"
+    ],
+    "authors": [
+      "Yutan Huang"
+    ],
+    "authors_full": [
+      {
+        "name": "Yutan Huang"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-05-02",
+    "doi": "https://doi.org/10.1145/3639478.3639810",
+    "domain_score": 5.0,
+    "id": 8293,
+    "ingested_at": "2026-06-14T13:03:20.546861",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2405.01051v1",
+    "scored_at": "2026-12-28T09:12:58.111546",
+    "title": "Generating User Experience Based on Personas with AI Assistants",
+    "title_zh": "利用 AI 助手基于用户画像生成用户体验",
+    "tldr": "针对传统UX方案难以适配多元需求、难以及时响应反馈的问题，综述自适应UX实践并考察用户画像的作用，进一步构建结合大语言模型与用户画像的理论框架，以生成动态、可个性化且能随反馈调整的体验设计。",
+    "topic_tags": [
+      "用户画像",
+      "用户体验(UX)",
+      "个性化",
+      "人机协作"
+    ],
+    "url": "https://arxiv.org/abs/2405.01051v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
     "abstract": "Recent In-IDE AI coding assistant tools (ACATs) like GitHub Copilot have significantly impacted developers' coding habits. While some studies have examined their effectiveness, there lacks in-depth investigation into the actual assistance process. To bridge this gap, we simulate real development scenarios encompassing three typical types of software development tasks and recruit 27 computer science students to investigate their behavior with three popular ACATs. Our goal is to comprehensively assess ACATs' effectiveness, explore characteristics of recommended code, identify reasons for modifications, and understand users' challenges and expectations. To facilitate the study, we develop an experimental platform that includes a data collection plugin for VSCode IDE and provides functions for screen recording, code evaluation, and automatic generation of personalized interview and survey questions. Through analysis of the collected data, we find that ACATs generally enhance task completion rates, reduce time, improve code quality, and increase self-perceived productivity. However, the improvement is influenced by both the nature of coding tasks and users' experience level. Notably, for experienced participants, the use of ACATs may even increase completion time. We observe that \"edited line completion\" is the most frequently recommended way, while \"comments completion\" and \"string completion\" have the lowest acceptance rates. The primary reasons for modifying recommended code are disparities between output formats and requirements, flawed logic, and inconsistent code styles. In terms of challenges and expectations, optimization of service access and help documentation is also concerned by participants except for functionality and performance. Our study provides valuable insights into the effectiveness and usability of ACATs, informing further improvements in their design and implementation.",
     "ai_reason": "27名开发者实验评估编程助手",
     "ai_score": 5.0,
@@ -10281,6 +10691,58 @@
     "url": "https://arxiv.org/abs/2406.16259v1",
     "volume": null,
     "year": 2024
+  },
+  {
+    "abstract": "User reviews published in mobile app repositories are essential for understanding user satisfaction and engagement within a specific market segment. Manual analysis of reviews is impractical due to the large data volume, and automated analysis faces challenges like data synthesis and reporting. This complicates the task for app providers in identifying patterns and significant events, especially in assessing the influence of competitor apps. Furthermore, review-based research is mostly limited to a single app or a single app provider, excluding potential competition analysis. Consequently, there is an open research challenge in leveraging user reviews to support cross-app analysis within a specific market segment. Following a case-study research method in the microblogging app market, we introduce an automatic, novel approach to support mobile app market analysis. Our approach leverages quantitative metrics and event detection techniques based on newly published user reviews. Significant events are proactively identified and summarized by comparing metric deviations with historical baseline indicators within the lifecycle of a mobile app. Results from our case study show empirical evidence of the detection of relevant events within the selected market segment, including software- or release-based events, contextual events and the emergence of new competitors.",
+    "ai_reason": "以用户评论研究应用市场竞争",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "自然语言处理",
+      "文本分析",
+      "异常检测"
+    ],
+    "authors": [
+      "Quim Motger",
+      "Xavier Franch",
+      "Vincenzo Gervasi",
+      "Jordi Marco"
+    ],
+    "authors_full": [
+      {
+        "name": "Quim Motger"
+      },
+      {
+        "name": "Xavier Franch"
+      },
+      {
+        "name": "Vincenzo Gervasi"
+      },
+      {
+        "name": "Jordi Marco"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2023-12-04",
+    "doi": "https://doi.org/10.1007/978-3-031-57327-9_16",
+    "domain_score": 5.0,
+    "id": 8583,
+    "ingested_at": "2026-06-14T13:03:20.798129",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2312.01981v3",
+    "scored_at": "2026-12-28T09:14:01.940341",
+    "title": "Unveiling Competition Dynamics in Mobile App Markets through User Reviews",
+    "title_zh": "通过用户评论揭示移动应用市场竞争动态",
+    "tldr": "针对移动应用市场评论量大、人工跨应用分析困难的问题，案例研究微博客应用市场，结合评论量化指标、历史基线偏差与事件检测及摘要，识别版本更新、情境事件和新竞争者，验证其支持市场与竞争动态分析的可行性。",
+    "topic_tags": [
+      "用户体验(UX)",
+      "消费者行为",
+      "用户评论分析",
+      "竞争情报"
+    ],
+    "url": "https://arxiv.org/abs/2312.01981v3",
+    "volume": null,
+    "year": 2023
   },
   {
     "abstract": "Automated regression testing is essential for maintaining rapid, high-quality delivery in Agile and Scrum organizations. Many teams, including Hacon (a Siemens company), face a persistent gap: validated test specifications accumulate faster than they are automated, limiting regression coverage and increasing manual work. This paper reports an exploratory industrial case study of the Hacon Test Automation Copilot, an agentic AI system that generates system-level regression test scripts from validated specifications using retrieval-augmented generation and a multi-agent workflow. Integrated with Hacon's CI pipelines, the Copilot operates asynchronously as a \"silent AI teammate\", producing candidate scripts for human review. Mixed-method evaluation shows the AI accelerates script authoring and increases throughput, with 30-50% code reuse. However, human review remains necessary for maintainability and correct domain interpretation. Clear specifications, explicit governance, and ongoing human-AI collaboration are critical. We conclude with lessons for scaling regression automation and enabling effective human-AI teaming in Agile settings.",
@@ -51187,7 +51649,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.28946v1",
     "scored_at": "2026-12-01T18:25:13.027529",
     "title": "ChatGPT Can't Sell (And That's Probably a Good Thing): Buyer-Aligned AI Advice, the Sales-Representative Gap, and Evidence from Commercial Conversations",
-    "title_zh": null,
+    "title_zh": "ChatGPT不会销售（或是好事）：买家导向AI建议、销售代表差距及商业对话证据",
     "tldr": "比较通用AI助手与销售代理的“卖货”倾向：分析12,178段历史对话、品牌监测与情景试点，发现助手多提供比较建议且很少推动交易；销售指令虽增加下一步话术，却未改善产品选择，并出现无依据优惠与错配。",
     "topic_tags": [
       "消费者行为",
@@ -59268,6 +59730,46 @@
     "year": 2026
   },
   {
+    "abstract": "LLM agents are increasingly run again and again to find things: usability problems, bugs, vulnerabilities, failure modes. How many runs are enough is then read off a discovery curve, as with the classic \"five users\" rule of usability testing. We show that such curves cannot be trusted unless some problems are known in advance, using agent-based usability testing as the worked case. First, we prove that the share $c$ of problems a panel can ever find is not identifiable from the problems it does find. Every completeness estimate built from found problems that is correct when all problems are findable therefore suffers an invisible-ceiling bias of $(1-c)π_m$, where $π_m$ is the chance that a findable problem has been found after $m$ runs. Second, in simulation the classic model $1-(1-p)^n$ promises 90% coverage after 10 sessions when only 75% of problems are findable, and, when problems differ in difficulty, says 7 sessions suffice where 56 are needed. Third, planted defects make $c$ measurable, but at a price: with 60 moderately detectable defects and 40 sessions its error is about 0.12, an error of 0.05 needs about 240, and defects that are rarely found barely help. Fourth, we introduce PlantedUX, four websites with 60 planted, browser-verified defects, and show that an automated accessibility checker finds only 4 of them, none of the 8 most severe. Fifth, we run 174 LLM-agent sessions on PlantedUX (four open-weight models): a 40-session panel with one small model found 15 of the 60 defects, yet the classic stopping-rule estimates declared the same panel 95-99% complete while the planted defects show the truth to be 25% after ten sessions per site. Panel comparisons at this scale were far from significant, as our power analysis predicts.",
+    "ai_reason": "LLM智能体执行可用性测试并研究样本量",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "智能体/Agent",
+      "自动化可用性评估"
+    ],
+    "authors": [
+      "Swaroop Panda"
+    ],
+    "authors_full": [
+      {
+        "name": "Swaroop Panda"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-22",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 43859,
+    "ingested_at": "2026-12-23T08:20:04.502666",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.36825v1",
+    "scored_at": "2026-12-28T09:11:50.121364",
+    "title": "How Many Agents Does a Usability Study Need?",
+    "title_zh": "可用性研究需要多少个智能体？",
+    "tldr": "针对LLM智能体重复执行可用性测试时无法仅凭已发现问题判断样本量的问题，证明发现曲线存在不可识别性与隐性天花板偏差，并引入含60个预埋缺陷的PlantedUX网站及174次多模型智能体测试，说明经典规则可能严重低估所需规模。",
+    "topic_tags": [
+      "可用性",
+      "用户研究方法",
+      "LLM智能体",
+      "软件质量评估"
+    ],
+    "url": "https://arxiv.org/abs/2612.36825v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "Large language models (LLMs) have been proposed as synthetic survey respondents (silicon sampling). However, their responses shift toward socially desirable answers and show reduced diversity. It is unclear whether prompt-based mitigation of social desirability bias works across models and languages, and whether it restores response diversity. In an anonymous survey, 246 Japanese university students selected the three most important factors that make a woman attractive to the opposite sex from 16 options. Three LLMs (Claude Opus 5.5, GPT-5.6 Sol, and Gemini 3.1 Pro Preview) answered the same question as 1,000 virtual respondents under five prompt conditions. The persona, prompt language (Japanese or English), and option order were manipulated (39,000 responses). Divergence from the human distribution was quantified by the Jensen-Shannon divergence, and response diversity by the number of distinct combinations. \"Face\" was selected by 72.0% of the human respondents, but by 2.9% and 6.8% of the Claude Opus 5.5 and GPT-5.6 Sol responses at baseline with the Japanese prompts, compared with 59.6% for Gemini 3.1 Pro Preview. This model also avoided \"face\" without a persona (2.7%) and with the English prompts (26.5%), and selected it for 97.8% of the personas of men but 22.1% of those of women (human men and women: 74.2% and 71.3%). The third-person reformulation reduced the divergence in five of six model-language combinations, whereas the preamble was effective mainly in Japanese. However, the number of distinct combinations did not exceed 25 in any condition (humans, 107). The avoidance of an appearance-related response depended on the model, persona, and prompt language. Prompt-based mitigation moved the center of the response distribution but did not widen it. The validity of silicon sampling should be examined for both the central tendency and the diversity of responses.",
     "ai_reason": "真人问卷对照LLM合成受访者偏差与多样性",
     "ai_score": 5.0,
@@ -59837,6 +60339,65 @@
       "用户研究方法"
     ],
     "url": "https://arxiv.org/abs/2612.38399v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Autonomous Vehicles (AVs) normally communicate with pedestrians through vehicle motion or external displays. Road interactions, however, are reciprocal as people may want to initiate requests and look for acknowledgments. We proposed Talking with Cars as an optional way for pedestrians to ask an approaching vehicle to stop and see its response. An Augmented Reality (AR) headset captures speech and displays vehicle state. Vehicle-to-Everything (V2X) messages carried over ITS-G5 relay the request to a physical vehicle, which retains control of the maneuver. Twenty participants encountered a physical autonomous vehicle on a restricted outdoor road under three conditions. They wore the headset without feedback, with an AR approach warning, and with the same warning plus a spoken stop request and visual acknowledgment of yielding. Participants reported lower self-perceived workload with approach information than with the headset alone. Compared with the headset alone, the request condition yielded higher perceived safety. Exploratory questionnaire results also indicated that participants found the vehicle easier to understand and predict. Neither measure differed significantly between the request condition and the warning alone. We develop situational companionship as a design lens for reciprocal road interaction while retaining vehicle maneuver authority.",
+    "ai_reason": "行人参与真实自动驾驶车交互实验",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "自动驾驶",
+      "语音交互",
+      "多模态交互"
+    ],
+    "authors": [
+      "André Clérigo",
+      "Maximilian Schrapel",
+      "Gonçalo Silva",
+      "Pedro Rito",
+      "Susana Sargento"
+    ],
+    "authors_full": [
+      {
+        "name": "André Clérigo"
+      },
+      {
+        "name": "Maximilian Schrapel"
+      },
+      {
+        "name": "Gonçalo Silva"
+      },
+      {
+        "name": "Pedro Rito"
+      },
+      {
+        "name": "Susana Sargento"
+      },
+      {
+        "name": "Alexey Vinel"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-22",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 43924,
+    "ingested_at": "2026-12-24T08:14:25.415669",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.37975v1",
+    "scored_at": "2026-12-28T09:11:50.120855",
+    "title": "Talking with Cars: Situational Companionship in Pedestrian-Autonomous Vehicle Interaction",
+    "title_zh": "与汽车对话：行人—自动驾驶车辆交互中的情境陪伴",
+    "tldr": "行人可通过增强现实头环向自动驾驶车辆发出停车请求并获得视觉反馈。20人实地实验显示，接近预警可降低工作负荷；相较仅头环，请求模式提升安全感和车辆可理解、可预测性，但与预警模式差异不显著。",
+    "topic_tags": [
+      "人车交互",
+      "人机交互(HCI)",
+      "增强现实",
+      "用户研究方法"
+    ],
+    "url": "https://arxiv.org/abs/2612.37975v1",
     "volume": null,
     "year": 2026
   },
@@ -68406,6 +68967,70 @@
     ],
     "url": "https://doi.org/10.1016/j.ijhcs.2026.103875",
     "volume": "215",
+    "year": 2026
+  },
+  {
+    "abstract": "Analytical reasoning through visualization is challenging for many non-expert data users. To explore how conversational guidance can support this process, we developed an interactive tool in which users construct and explore four linked visualizations to answer data-related questions with the assistance of an LLM-powered chatbot. The chatbot is designed to scaffold users’ analyses by encouraging good practices (e.g., considering confounders, reflecting on dataset biases, and avoiding causal claims) and suggesting next steps with clear rationales, without accessing the data or users’ interactions. In an exploratory study, we compared this LLM-based scaffolding (\n                    \n                      \\(N=26\\)\n                    \n                    ) with a control condition that provided general, static guidance (\n                    \n                      \\(N=22\\)\n                    \n                    ). After adjusting for baseline performance and analysis time, participants who had used LLM scaffolding explored a broader range of data attributes and wrote higher-quality answers in a subsequent task without assistance. They also discussed potential confounders more often, both during scaffolding and afterward. Participants valued the LLM's procedural guidance, reported learning systematic analysis methods, and viewed both themselves and the LLM as contributing to and leading the tasks. Compared with the static guidelines, they reported lower trust in the chatbot and slightly lower perceived answer quality; some found it effortful to describe their chart observations to the LLM. We conclude with implications for designing adaptive, evaluative, and multimodal LLM-based scaffolding for visual data analysis.",
+    "ai_reason": "LLM聊天机器人辅助可视化，26人对照研究",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "对话式 AI",
+      "人机协作"
+    ],
+    "authors": [
+      "Chen He",
+      "Linli Zhang",
+      "Marti Hearst"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "International Computer Science Institute",
+          "University of Helsinki"
+        ],
+        "name": "Chen He",
+        "orcid": "https://orcid.org/0000-0003-2055-4468",
+        "position": "first"
+      },
+      {
+        "affiliation": [
+          "University of California, Berkeley"
+        ],
+        "name": "Linli Zhang",
+        "orcid": "https://orcid.org/0000-0003-2189-2813",
+        "position": "middle"
+      },
+      {
+        "affiliation": [
+          "Aalto University"
+        ],
+        "name": "Marti Hearst",
+        "orcid": null,
+        "position": "last"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-22",
+    "doi": "10.1145/3875651",
+    "domain_score": 5.0,
+    "id": 43808,
+    "ingested_at": "2026-12-23T08:20:00.076859",
+    "issue": null,
+    "journal": "TiiS",
+    "pdf_url": null,
+    "scored_at": "2026-12-28T09:11:50.122328",
+    "title": "An Exploratory Study of Static vs LLM-Based Interactive Scaffolding for Visual Data Analysis",
+    "title_zh": "静态与基于LLM的交互式支架用于可视数据分析：一项探索性研究",
+    "tldr": "面向非专家构建不读取数据的LLM聊天助手，提供考虑混杂因素、反思数据偏差及避免因果推断等程序性支架。对比静态指南的探索性研究显示，LLM支架使用户探索更多属性、后续答案质量更高，并更常讨论混杂因素、学会系统分析方法。",
+    "topic_tags": [
+      "可视化",
+      "人机交互(HCI)",
+      "LLM",
+      "用户研究方法"
+    ],
+    "url": "https://doi.org/10.1145/3875651",
+    "volume": null,
     "year": 2026
   },
   {
@@ -82975,6 +83600,61 @@
     "year": 2025
   },
   {
+    "abstract": "AbstractDespite offering substantial opportunities to tailor services to consumers’ wants and needs, artificial intelligence (AI) technologies often come with ethical and operational challenges. One salient instance of such challenges emerges when vulnerable consumers, consumers who temporarily or permanently lack resource access or control, are unknowingly discriminated against, or excluded from the marketplace. By integrating the literature on consumer vulnerability, AI for social good, and the calls for rethinking marketing for a better world, the current work builds a framework on how to leverage AI technologies to detect, better serve, and empower vulnerable consumers. Specifically, our AID framework advocates for designing AI technologies that make services more accessible, optimize customer experiences and journeys interactively, and to dynamically improve consumer decision-making. Adopting a multi-stakeholder perspective, we also discuss the respective implications for researchers, managers, consumers, and public policy makers.",
+    "ai_reason": "AI服务框架聚焦脆弱消费者体验与赋权",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "AI助手",
+      "人机交互",
+      "决策支持",
+      "AI治理"
+    ],
+    "authors": [
+      "Erik Hermann",
+      "Gizem Yalcin Williams",
+      "Stefano Puntoni"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Erik Hermann",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Gizem Yalcin Williams",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Stefano Puntoni",
+        "orcid": null
+      }
+    ],
+    "cited_by": 67,
+    "date": "2023-11-11",
+    "doi": "10.1007/s11747-023-00986-8",
+    "domain_score": 5.0,
+    "id": 6179,
+    "ingested_at": "2026-06-14T01:18:06.694131",
+    "issue": "5",
+    "journal": "JAMS",
+    "pdf_url": null,
+    "scored_at": "2026-12-28T09:13:30.077414",
+    "title": "Deploying artificial intelligence in services to AID vulnerable consumers",
+    "title_zh": null,
+    "tldr": "针对脆弱消费者在AI服务中遭受歧视或排斥的问题，整合消费者脆弱性、AI公益与营销研究，提出AID框架，强调利用AI提升服务可及性、优化顾客旅程并支持消费者决策，同时面向多主体提出启示。",
+    "topic_tags": [
+      "消费者行为",
+      "可访问性",
+      "服务体验",
+      "AI治理"
+    ],
+    "url": "https://doi.org/10.1007/s11747-023-00986-8",
+    "volume": "52",
+    "year": 2023
+  },
+  {
     "abstract": null,
     "ai_reason": "算法管理影响亲社会动机，AI与用户行为",
     "ai_score": 4.0,
@@ -90740,14 +91420,22 @@
     ],
     "authors_full": [
       {
-        "affiliation": [],
+        "affiliation": [
+          "University of Science and Technology Beijing",
+          "Tsinghua University"
+        ],
         "name": "Yuyue Hao",
-        "orcid": null
+        "orcid": "https://orcid.org/0000-0003-3946-2643",
+        "position": "first"
       },
       {
-        "affiliation": [],
+        "affiliation": [
+          "University of Science and Technology Beijing",
+          "Tsinghua University"
+        ],
         "name": "Siqian He",
-        "orcid": null
+        "orcid": "https://orcid.org/0009-0002-1513-1532",
+        "position": "last"
       }
     ],
     "cited_by": 0,
@@ -109979,7 +110667,7 @@
     "pdf_url": null,
     "scored_at": "2026-12-25T08:30:41.115749",
     "title": "Humans incorrectly reject confident accusatory AI judgments",
-    "title_zh": null,
+    "title_zh": "人类会错误地拒绝自信的指控性AI判断",
     "tldr": "仅据标题推断：人类会错误拒斥高置信度、具有指控性的AI判断，可能因AI的自信与指责式表达而放弃建议，凸显算法信任校准问题。",
     "topic_tags": [
       "信任",
@@ -137384,6 +138072,107 @@
   },
   {
     "abstract": null,
+    "ai_reason": "聚焦AI辅助出行与视障者交互设计",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "AI助手",
+      "自主驾驶",
+      "人机交互"
+    ],
+    "authors": [
+      "Paul D.S. Fink",
+      "Stacy A. Doore",
+      "Xue Lin",
+      "Matthew Maring",
+      "Pu Zhao"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Paul D.S. Fink",
+        "orcid": "https://orcid.org/0000-0003-2915-1331"
+      },
+      {
+        "affiliation": [],
+        "name": "Stacy A. Doore",
+        "orcid": "https://orcid.org/0000-0002-8322-6798"
+      },
+      {
+        "affiliation": [],
+        "name": "Xue Lin",
+        "orcid": "https://orcid.org/0000-0001-6210-8883"
+      },
+      {
+        "affiliation": [],
+        "name": "Matthew Maring",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Pu Zhao",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Aubree Nygaard",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Grant Beals",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Richard R. Corey",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Raymond J. Perry",
+        "orcid": "https://orcid.org/0000-0002-1708-0241"
+      },
+      {
+        "affiliation": [],
+        "name": "Katherine Freund",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Velin Dimitrov",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Nicholas A. Giudice",
+        "orcid": "https://orcid.org/0000-0002-7640-0428"
+      }
+    ],
+    "cited_by": 17,
+    "date": "2023-11",
+    "doi": "10.1016/j.ijhcs.2023.103125",
+    "domain_score": 5.0,
+    "id": 568,
+    "ingested_at": "2026-06-14T01:16:44.359525",
+    "issue": null,
+    "journal": "IJHCS",
+    "pdf_url": null,
+    "scored_at": "2026-12-28T09:13:57.752809",
+    "title": "The Autonomous Vehicle Assistant (AVA): Emerging technology design supporting blind and visually impaired travelers in autonomous transportation",
+    "title_zh": null,
+    "tldr": "聚焦盲人与低视力者在自主交通中的出行障碍，设计自主车辆助手AVA，探索利用新兴技术辅助导航、行程决策和出行控制，提升自主驾驶服务的可及性与独立出行体验。",
+    "topic_tags": [
+      "可访问性",
+      "无障碍",
+      "服务设计",
+      "移动出行"
+    ],
+    "url": "https://doi.org/10.1016/j.ijhcs.2023.103125",
+    "volume": "179",
+    "year": 2023
+  },
+  {
+    "abstract": null,
     "ai_reason": "自动驾驶(AI)两难决策，用户/伦理视角",
     "ai_score": 4.0,
     "ai_type_tags": [
@@ -138201,6 +138990,74 @@
     "url": "https://doi.org/10.1080/00218499.2025.2464307",
     "volume": "65",
     "year": 2025
+  },
+  {
+    "abstract": null,
+    "ai_reason": "研究聊天机器人拟人化与消费者接受",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "聊天机器人",
+      "拟人化",
+      "对话式 AI"
+    ],
+    "authors": [
+      "Mengmeng Song",
+      "Yaxin Zhu",
+      "Xinyu Xing",
+      "Jingzhe Du"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "School of Tourism, Hainan University, Haikou, People’s Republic of China"
+        ],
+        "name": "Mengmeng Song",
+        "orcid": "https://orcid.org/0000-0002-4657-5411"
+      },
+      {
+        "affiliation": [
+          "School of Tourism, Hainan University, Haikou, People’s Republic of China"
+        ],
+        "name": "Yaxin Zhu",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "School of Tourism, Hainan University, Haikou, People’s Republic of China"
+        ],
+        "name": "Xinyu Xing",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "School of Economics and Management, Beijing Jiaotong University, Beijing, People’s Republic of China"
+        ],
+        "name": "Jingzhe Du",
+        "orcid": null
+      }
+    ],
+    "cited_by": 31,
+    "date": "2023-11-24",
+    "doi": "10.1080/0144929x.2023.2285943",
+    "domain_score": 5.0,
+    "id": 1376,
+    "ingested_at": "2026-06-14T01:16:56.189801",
+    "issue": "15",
+    "journal": "BIT",
+    "pdf_url": null,
+    "scored_at": "2026-12-28T09:13:30.075479",
+    "title": "The double-edged sword effect of chatbot anthropomorphism on customer acceptance intention: the mediating roles of perceived competence and privacy concerns",
+    "title_zh": "聊天机器人拟人化对顾客接受意向的双刃剑效应：感知胜任力与隐私担忧的中介作用",
+    "tldr": "拟人化聊天机器人可能提升顾客对服务能力的感知并促进接受，也可能加剧隐私担忧；感知能力与隐私顾虑的中介作用揭示其接受效应的“双刃剑”机制。",
+    "topic_tags": [
+      "对话式 AI",
+      "消费者行为",
+      "信任",
+      "隐私"
+    ],
+    "url": "https://doi.org/10.1080/0144929x.2023.2285943",
+    "volume": "43",
+    "year": 2023
   },
   {
     "abstract": null,
@@ -156252,7 +157109,7 @@
     "pdf_url": null,
     "scored_at": "2026-12-25T08:31:11.881181",
     "title": "You’re Not the Boss of me, Algorithm: Increased User Control and Positive Implicit Attitudes Are Related to Greater Adherence to an Algorithmic Aid",
-    "title_zh": null,
+    "title_zh": "算法，并非我的主宰：用户控制增强和积极内隐态度与对算法辅助工具的更高依从性相关",
     "tldr": "159人参与的在线实验操纵用户对算法成绩预测的可调整程度。控制越多，用户越常修改预测且挫败感更低；对算法持积极隐式态度者则更少偏离建议，显示控制权与算法态度会差异化影响采纳。",
     "topic_tags": [
       "人机交互(HCI)",

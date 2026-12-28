@@ -1,0 +1,54 @@
+{
+  "abstract": "LLM agents are increasingly run again and again to find things: usability problems, bugs, vulnerabilities, failure modes. How many runs are enough is then read off a discovery curve, as with the classic \"five users\" rule of usability testing. We show that such curves cannot be trusted unless some problems are known in advance, using agent-based usability testing as the worked case. First, we prove that the share $c$ of problems a panel can ever find is not identifiable from the problems it does find. Every completeness estimate built from found problems that is correct when all problems are findable therefore suffers an invisible-ceiling bias of $(1-c)π_m$, where $π_m$ is the chance that a findable problem has been found after $m$ runs. Second, in simulation the classic model $1-(1-p)^n$ promises 90% coverage after 10 sessions when only 75% of problems are findable, and, when problems differ in difficulty, says 7 sessions suffice where 56 are needed. Third, planted defects make $c$ measurable, but at a price: with 60 moderately detectable defects and 40 sessions its error is about 0.12, an error of 0.05 needs about 240, and defects that are rarely found barely help. Fourth, we introduce PlantedUX, four websites with 60 planted, browser-verified defects, and show that an automated accessibility checker finds only 4 of them, none of the 8 most severe. Fifth, we run 174 LLM-agent sessions on PlantedUX (four open-weight models): a 40-session panel with one small model found 15 of the 60 defects, yet the classic stopping-rule estimates declared the same panel 95-99% complete while the planted defects show the truth to be 25% after ten sessions per site. Panel comparisons at this scale were far from significant, as our power analysis predicts.",
+  "ai_type_tags": [
+    "LLM",
+    "智能体/Agent",
+    "自动化可用性评估"
+  ],
+  "arxiv_id": "2612.36825",
+  "authors": [
+    "Swaroop Panda"
+  ],
+  "authors_full": [
+    {
+      "name": "Swaroop Panda"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "LLM智能体执行可用性测试并研究样本量",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "针对LLM智能体重复执行可用性测试时无法仅凭已发现问题判断样本量的问题，证明发现曲线存在不可识别性与隐性天花板偏差，并引入含60个预埋缺陷的PlantedUX网站及174次多模型智能体测试，说明经典规则可能严重低估所需规模。",
+      "topic_tags": [
+        "可用性",
+        "用户研究方法",
+        "LLM智能体",
+        "软件质量评估"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-22",
+  "doi": null,
+  "id": "p_XQWp6TZ6OXz3u3JC",
+  "issue": null,
+  "journal": "arXiv:cs.HC",
+  "pdf_url": "https://arxiv.org/pdf/2612.36825v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 43859,
+      "revision": "d6c43272d929968118cc0301a5da08d937f4637e"
+    }
+  ],
+  "title": "How Many Agents Does a Usability Study Need?",
+  "title_zh": "可用性研究需要多少个智能体？",
+  "unified_ingested_at": "2026-12-28T09:28:38.636656Z",
+  "url": "https://arxiv.org/abs/2612.36825v1",
+  "volume": null,
+  "year": 2026
+}
