@@ -1,0 +1,83 @@
+{
+  "abstract": "Evaluations of large language models primarily measure correctness and task completion, with limited coverage of how users experience their responses. In everyday deployment, however, response experience directly shapes reading efficiency, user trust, and long-term retention. We introduce RespExBench (Response Experience Benchmark), a benchmark for response experience grounded in Chinese-language online interactions across presentation, content organization, interaction strategy, and affective response. Through within-scenario behavioral analysis, online side-by-side (SBS) pairwise confirmation, and expert revision, we define a scenario-adaptive reference ideal state and 14 executable rubric criteria. To connect these criteria to holistic preference alignment and RL, 93 expert annotators produced over 80,000 raw preference pairs over six weeks to build a generated-response benchmark, held-out evaluator test sets, and training data for Style RM, an open-source in-domain proxy reward model. Model comparisons expose strong dimensional trade-offs between presentation and interaction strategy, so four-dimension and criterion-level profiles reveal gaps in logical progression, unnecessary follow-up, and list construction that any single scalar rank can mask. On five-expert human consensus under our four-dimension schema, the structured Rubric protocol adds +13.1 points of strict agreement over raw prompting on the same backbone (65.4% versus 52.3%), while Style RM reaches 70.9%. In GRPO alignment of HY3-295B-A30B (256 GPUs over six days), Style RM lifts the paired Rubric win rate by 9.77 percentage points without significantly changing plain-text length or lowering mean basic task quality.",
+  "ai_type_tags": [
+    "LLM",
+    "奖励模型",
+    "强化学习",
+    "评测基准"
+  ],
+  "arxiv_id": "2612.44511",
+  "authors": [
+    "Jingcheng Xie",
+    "Xiaoyu Liu",
+    "Hongzhan Chen",
+    "Yaozong Shen",
+    "Linjie Mu"
+  ],
+  "authors_full": [
+    {
+      "name": "Jingcheng Xie"
+    },
+    {
+      "name": "Xiaoyu Liu"
+    },
+    {
+      "name": "Hongzhan Chen"
+    },
+    {
+      "name": "Yaozong Shen"
+    },
+    {
+      "name": "Linjie Mu"
+    },
+    {
+      "name": "Haosheng Zou"
+    },
+    {
+      "name": "Yiqing Cai"
+    },
+    {
+      "name": "Xueyi Zhang"
+    },
+    {
+      "name": "Jeff Chen"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "以用户响应体验为评测核心并含专家标注",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "针对大语言模型评测偏重正确性、忽视回答体验的问题，基于中文网络互动构建涵盖呈现、内容组织、交互策略和情感反应的基准，以8万余偏好对训练风格奖励模型；结构化评分使专家严格一致性从52.3%升至65.4%，并揭示多维权衡。",
+      "topic_tags": [
+        "用户体验(UX)",
+        "对话式AI",
+        "大语言模型评估",
+        "在线社区"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-28",
+  "doi": null,
+  "id": "p_SB-yFNE3fYy0naY9",
+  "issue": null,
+  "journal": "arXiv:cs.CL",
+  "pdf_url": "https://arxiv.org/pdf/2612.44511v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 44096,
+      "revision": "0e0026b26f8e40fd4d83fedfd755471228e35ca6"
+    }
+  ],
+  "title": "RespExBench: From User Behavior to Response Experience Evaluation",
+  "title_zh": "RespExBench：从用户行为到响应体验评估",
+  "unified_ingested_at": "2026-12-29T09:14:14.847159Z",
+  "url": "https://arxiv.org/abs/2612.44511v1",
+  "volume": null,
+  "year": 2026
+}

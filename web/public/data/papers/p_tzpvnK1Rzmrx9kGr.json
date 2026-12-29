@@ -1,0 +1,58 @@
+{
+  "abstract": "Malleability of language model responses to values expressed by users can be a two-edged sword. It allows alignment with user preferences, but can also allow influence to extend beyond the issue currently being discussed. We investigate whether values expressed by a user carry influence into choices the model makes later, in separate contexts. In scripted conversations, users argue for one side of a value contrast for six turns, then engage in 0, 1, or 3 neutral turns, ending with forced-choice dilemmas involving the same value contrast. Across Gemma-2-27B, Qwen3-32B, and Llama-3.3-70B, we find that in issues of conservation versus openness to change, the models shift later choices. The effect was robust to number of neutral turns, remaining after 30 neutral turns on Gemma-2-27B, and its size varied with the statements the user made. In matched experiments on Gemma-2-27B and Qwen3-32B, the same value position produced a larger downstream shift when presented as the user's own rather than when attributed to a colleague. In issues concerning self-transcendence versus self-enhancement, forced choices on Gemma-2-27B shifted little and most dilemmas showed almost no variation in choices, while responses to a value questionnaire shifted toward the value the user expressed. Direct activation steering on Gemma-2-27B shifted self-transcendence versus self-enhancement choices. Overall, our results indicate that values a user expresses in conversation can influence later choices in different situations involving the same value contrast. The responsiveness that allows alignment with user preferences can therefore carry a user's values into decisions on other matters, and evaluations of conversational influence should look beyond agreement on the issue being discussed.",
+  "ai_type_tags": [
+    "LLM",
+    "对话式 AI",
+    "激活操控"
+  ],
+  "arxiv_id": "2612.44708",
+  "authors": [
+    "Naama Rozen",
+    "Ella Daniel"
+  ],
+  "authors_full": [
+    {
+      "name": "Naama Rozen"
+    },
+    {
+      "name": "Ella Daniel"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "用脚本对话测试用户价值表达对模型影响",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "通过多轮脚本化对话实验比较三种大语言模型，发现用户表达的价值观会跨情境影响后续选择；这种影响可持续、取决于价值类型及表达者身份，不同价值维度的结果存在差异。",
+      "topic_tags": [
+        "对话式 AI",
+        "人机交互",
+        "价值观对齐",
+        "AI 伦理"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-28",
+  "doi": null,
+  "id": "p_tzpvnK1Rzmrx9kGr",
+  "issue": null,
+  "journal": "arXiv:cs.CL",
+  "pdf_url": "https://arxiv.org/pdf/2612.44708v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 44095,
+      "revision": "0e0026b26f8e40fd4d83fedfd755471228e35ca6"
+    }
+  ],
+  "title": "How Conversations About Values Influence Choices in Language Models",
+  "title_zh": "关于价值观的对话如何影响语言模型的选择",
+  "unified_ingested_at": "2026-12-29T09:14:14.847159Z",
+  "url": "https://arxiv.org/abs/2612.44708v1",
+  "volume": null,
+  "year": 2026
+}

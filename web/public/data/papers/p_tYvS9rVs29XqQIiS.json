@@ -1,0 +1,79 @@
+{
+  "abstract": "Neural code summarization leverages deep learning models to automatically generate brief natural language summaries of code snippets. The development of Transformer models has led to extensive use of attention during model design. While existing work has primarily and almost exclusively focused on static properties of source code and related structural representations like the Abstract Syntax Tree (AST), few studies have considered human attention, that is, where programmers focus while examining and comprehending code. In this paper, we develop a method for incorporating human attention into machine attention to enhance neural code summarization. To facilitate this incorporation and vindicate this hypothesis, we introduce EyeTrans, which consists of three steps: (1) we conduct an extensive eye-tracking human study to collect and pre-analyze data for model training, (2) we devise a data-centric approach to integrate human attention with machine attention in the Transformer architecture, and (3) we conduct comprehensive experiments on two code summarization tasks to demonstrate the effectiveness of incorporating human attention into Transformers. Integrating human attention leads to an improvement of up to 29.91% in Functional Summarization and up to 6.39% in General Code Summarization performance, demonstrating the substantial benefits of this combination. We further explore performance in terms of robustness and efficiency by creating challenging summarization scenarios in which EyeTrans exhibits interesting properties. We also visualize the attention map to depict the simplifying effect of machine attention in the Transformer by incorporating human attention. This work has the potential to propel AI research in software engineering by introducing more human-centered approaches and data.",
+  "ai_type_tags": [
+    "神经代码摘要",
+    "人机交互",
+    "眼动 AI"
+  ],
+  "arxiv_id": "2402.14096",
+  "authors": [
+    "Yifan Zhang",
+    "Jiliang Li",
+    "Zachary Karas",
+    "Aakash Bansal",
+    "Toby Jia-Jun Li"
+  ],
+  "authors_full": [
+    {
+      "name": "Yifan Zhang"
+    },
+    {
+      "name": "Jiliang Li"
+    },
+    {
+      "name": "Zachary Karas"
+    },
+    {
+      "name": "Aakash Bansal"
+    },
+    {
+      "name": "Toby Jia-Jun Li"
+    },
+    {
+      "name": "Collin McMillan"
+    },
+    {
+      "name": "Kevin Leach"
+    },
+    {
+      "name": "Yu Huang"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "以人机眼动注意力数据改进神经代码摘要",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "通过眼动实验采集程序员阅读代码的注意力，并将其融入Transformer的机器注意力，训练EyeTrans完成神经代码摘要。该方法在功能摘要和通用代码摘要上分别最高提升29.91%和6.39%，并改善模型的鲁棒性与效率。",
+      "topic_tags": [
+        "眼动追踪",
+        "人机交互(HCI)",
+        "代码摘要",
+        "注意力机制"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2024-02-21",
+  "doi": "10.1145/3643732",
+  "id": "p_tYvS9rVs29XqQIiS",
+  "issue": null,
+  "journal": "arXiv:cs.SE",
+  "pdf_url": "https://arxiv.org/pdf/2402.14096v3",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 8112,
+      "revision": "0e0026b26f8e40fd4d83fedfd755471228e35ca6"
+    }
+  ],
+  "title": "EyeTrans: Merging Human and Machine Attention for Neural Code Summarization",
+  "title_zh": "EyeTrans：融合人类与机器注意力机制的神经代码摘要生成",
+  "unified_ingested_at": "2026-12-29T09:14:14.847159Z",
+  "url": "https://arxiv.org/abs/2402.14096v3",
+  "volume": null,
+  "year": 2024
+}

@@ -1,0 +1,73 @@
+{
+  "abstract": "Recent language models have demonstrated proficiency in summarizing source code. However, as in many other domains of machine learning, language models of code lack sufficient explainability. Informally, we lack a formulaic or intuitive understanding of what and how models learn from code. Explainability of language models can be partially provided if, as the models learn to produce higher-quality code summaries, they also align in deeming the same code parts important as those identified by human programmers. In this paper, we report negative results from our investigation of explainability of language models in code summarization through the lens of human comprehension. We measure human focus on code using eye-tracking metrics such as fixation counts and duration in code summarization tasks. To approximate language model focus, we employ a state-of-the-art model-agnostic, black-box, perturbation-based approach, SHAP (SHapley Additive exPlanations), to identify which code tokens influence that generation of summaries. Using these settings, we find no statistically significant relationship between language models' focus and human programmers' attention. Furthermore, alignment between model and human foci in this setting does not seem to dictate the quality of the LLM-generated summaries. Our study highlights an inability to align human focus with SHAP-based model focus measures. This result calls for future investigation of multiple open questions for explainable language models for code summarization and software engineering tasks in general, including the training mechanisms of language models for code, whether there is an alignment between human and model attention on code, whether human attention can improve the development of language models, and what other model focus measures are appropriate for improving explainability.",
+  "ai_type_tags": [
+    "LLM",
+    "可解释 AI",
+    "眼动 AI"
+  ],
+  "arxiv_id": "2402.14182",
+  "authors": [
+    "Jiliang Li",
+    "Yifan Zhang",
+    "Zachary Karas",
+    "Collin McMillan",
+    "Kevin Leach"
+  ],
+  "authors_full": [
+    {
+      "name": "Jiliang Li"
+    },
+    {
+      "name": "Yifan Zhang"
+    },
+    {
+      "name": "Zachary Karas"
+    },
+    {
+      "name": "Collin McMillan"
+    },
+    {
+      "name": "Kevin Leach"
+    },
+    {
+      "name": "Yu Huang"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "以程序员眼动追踪评估LLM代码摘要可解释性",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "比较程序员在代码摘要任务中的眼动注意力与大模型输出的SHAP词元影响度，检验二者能否反映模型可解释性。结果显示两者无显著关联，且是否对齐不影响摘要质量，提示SHAP焦点未必能反映人类理解。",
+      "topic_tags": [
+        "可解释性",
+        "眼动追踪",
+        "人机交互(HCI)",
+        "代码摘要"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2024-02-22",
+  "doi": "10.1145/3643916.3644434",
+  "id": "p_Q-uGzTFoAur-ijOu",
+  "issue": null,
+  "journal": "arXiv:cs.SE",
+  "pdf_url": "https://arxiv.org/pdf/2402.14182v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 8111,
+      "revision": "0e0026b26f8e40fd4d83fedfd755471228e35ca6"
+    }
+  ],
+  "title": "Do Machines and Humans Focus on Similar Code? Exploring Explainability of Large Language Models in Code Summarization",
+  "title_zh": "机器与人类代码关注点的相似性：探索大型语言模型在代码摘要生成中的可解释性",
+  "unified_ingested_at": "2026-12-29T09:14:14.847159Z",
+  "url": "https://arxiv.org/abs/2402.14182v1",
+  "volume": null,
+  "year": 2024
+}

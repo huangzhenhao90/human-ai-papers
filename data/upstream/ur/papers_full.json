@@ -4639,6 +4639,68 @@
     "year": 2024
   },
   {
+    "abstract": "The widespread availability of Large Language Models (LLMs) within Integrated Development Environments (IDEs) has led to their speedy adoption. Conversational interactions with LLMs enable programmers to obtain natural language explanations for various software development tasks. However, LLMs often leap to action without sufficient context, giving rise to implicit assumptions and inaccurate responses. Conversations between developers and LLMs are primarily structured as question-answer pairs, where the developer is responsible for asking the the right questions and sustaining conversations across multiple turns. In this paper, we draw inspiration from interaction patterns and conversation analysis -- to design Robin, an enhanced conversational AI-assistant for debugging. Through a within-subjects user study with 12 industry professionals, we find that equipping the LLM to -- (1) leverage the insert expansion interaction pattern, (2) facilitate turn-taking, and (3) utilize debugging workflows -- leads to lowered conversation barriers, effective fault localization, and 5x improvement in bug resolution rates.",
+    "ai_reason": "核心是LLM调试助手及对话交互模式评估",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "对话式 AI",
+      "AI 助手"
+    ],
+    "authors": [
+      "Bhavya Chopra",
+      "Yasharth Bajpai",
+      "Param Biyani",
+      "Gustavo Soares",
+      "Arjun Radhakrishna"
+    ],
+    "authors_full": [
+      {
+        "name": "Bhavya Chopra"
+      },
+      {
+        "name": "Yasharth Bajpai"
+      },
+      {
+        "name": "Param Biyani"
+      },
+      {
+        "name": "Gustavo Soares"
+      },
+      {
+        "name": "Arjun Radhakrishna"
+      },
+      {
+        "name": "Chris Parnin"
+      },
+      {
+        "name": "Sumit Gulwani"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-02-09",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 7958,
+    "ingested_at": "2026-06-14T13:03:19.998271",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2402.06229v1",
+    "scored_at": "2026-12-29T09:09:37.110432",
+    "title": "Exploring Interaction Patterns for Debugging: Enhancing Conversational Capabilities of AI-assistants",
+    "title_zh": "面向调试的交互模式探索：增强AI助手的对话能力",
+    "tldr": "针对IDE中LLM调试助手因上下文不足而易误答的问题，基于会话分析设计Robin，引入插话扩展、轮次交替和调试工作流。对12名行业从业者的被试内研究表明，该设计降低沟通门槛、改善故障定位，并使缺陷解决率提升5倍。",
+    "topic_tags": [
+      "对话式 AI",
+      "人机协作",
+      "软件调试",
+      "用户研究方法"
+    ],
+    "url": "https://arxiv.org/abs/2402.06229v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
     "abstract": "The rapid development of large language models (LLMs), such as ChatGPT, has revolutionized the efficiency of creating programming tutorials. LLMs can be instructed with text prompts to generate comprehensive text descriptions of code snippets. However, the lack of transparency in the end-to-end generation process has hindered the understanding of model behavior and limited user control over the generated results. To tackle this challenge, we introduce a novel approach that breaks down the programming tutorial creation task into actionable steps. By employing the tree-of-thought method, LLMs engage in an exploratory process to generate diverse and faithful programming tutorials. We then present SPROUT, an authoring tool equipped with a series of interactive visualizations that empower users to have greater control and understanding of the programming tutorial creation process. A formal user study demonstrated the effectiveness of SPROUT, showing that our tool assists users to actively participate in the programming tutorial creation process, leading to more reliable and customizable results. By providing users with greater control and understanding, SPROUT enhances the user experience and improves the overall quality of programming tutorial. A free copy of this paper and all supplemental materials are available at https://osf.io/uez2t/?view_only=5102e958802341daa414707646428f86.",
     "ai_reason": "LLM交互工具，核心为人机协作体验",
     "ai_score": 5.0,
@@ -4757,6 +4819,72 @@
       "用户研究方法"
     ],
     "url": "https://arxiv.org/abs/2311.10516v1",
+    "volume": null,
+    "year": 2023
+  },
+  {
+    "abstract": "Open source software (OSS) licenses regulate the conditions under which users can reuse, modify, and distribute the software legally. However, there exist various OSS licenses in the community, written in a formal language, which are typically long and complicated to understand. In this paper, we conducted a 661-participants online survey to investigate the perspectives and practices of developers towards OSS licenses. The user study revealed an indeed need for an automated tool to facilitate license understanding. Motivated by the user study and the fast growth of licenses in the community, we propose the first study towards automated license summarization. Specifically, we released the first high quality text summarization dataset and designed two tasks, i.e., license text summarization (LTS), aiming at generating a relatively short summary for an arbitrary license, and license term classification (LTC), focusing on the attitude inference towards a predefined set of key license terms (e.g., Distribute). Aiming at the two tasks, we present LiSum, a multi-task learning method to help developers overcome the obstacles of understanding OSS licenses. Comprehensive experiments demonstrated that the proposed jointly training objective boosted the performance on both tasks, surpassing state-of-the-art baselines with gains of at least 5 points w.r.t. F1 scores of four summarization metrics and achieving 95.13% micro average F1 score for classification simultaneously. We released all the datasets, the replication package, and the questionnaires for the community.",
+    "ai_reason": "661人开发者调查并构建多任务摘要模型",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "文本生成",
+      "文本分类",
+      "多任务学习",
+      "自然语言处理"
+    ],
+    "authors": [
+      "Linyu Li",
+      "Sihan Xu",
+      "Yang Liu",
+      "Ya Gao",
+      "Xiangrui Cai"
+    ],
+    "authors_full": [
+      {
+        "name": "Linyu Li"
+      },
+      {
+        "name": "Sihan Xu"
+      },
+      {
+        "name": "Yang Liu"
+      },
+      {
+        "name": "Ya Gao"
+      },
+      {
+        "name": "Xiangrui Cai"
+      },
+      {
+        "name": "Jiarun Wu"
+      },
+      {
+        "name": "Wenli Song"
+      },
+      {
+        "name": "Zheli Liu"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2023-09-10",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 7978,
+    "ingested_at": "2026-06-14T13:03:20.041960",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2309.05074v2",
+    "scored_at": "2026-12-29T09:10:15.703244",
+    "title": "LiSum: Open Source Software License Summarization with Multi-Task Learning",
+    "title_zh": "LiSum：基于多任务学习的开源软件许可证摘要生成",
+    "tldr": "针对开发者难以理解复杂开源许可证的问题，基于661人在线调查构建许可证摘要数据集，设计联合学习许可证文本摘要与条款分类的多任务LiSum；联合训练使摘要指标F1至少提升5分，条款分类微平均F1达95.13%。",
+    "topic_tags": [
+      "问卷",
+      "开源软件许可",
+      "文本摘要",
+      "开发者工具"
+    ],
+    "url": "https://arxiv.org/abs/2309.05074v2",
     "volume": null,
     "year": 2023
   },
@@ -6157,6 +6285,289 @@
       "访谈"
     ],
     "url": "https://arxiv.org/abs/2405.06371v2",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "The rise in the use of AI/ML applications across industries has sparked more discussions about the fairness of AI/ML in recent times. While prior research on the fairness of AI/ML exists, there is a lack of empirical studies focused on understanding the perspectives and experiences of AI practitioners in developing a fair AI/ML system. Understanding AI practitioners' perspectives and experiences on the fairness of AI/ML systems are important because they are directly involved in its development and deployment and their insights can offer valuable real-world perspectives on the challenges associated with ensuring fairness in AI/ML systems. We conducted semi-structured interviews with 22 AI practitioners to investigate their understanding of what a 'fair AI/ML' is, the challenges they face in developing a fair AI/ML system, the consequences of developing an unfair AI/ML system, and the strategies they employ to ensure AI/ML system fairness. We developed a framework showcasing the relationship between AI practitioners' understanding of 'fair AI/ML' system and (i) their challenges in its development, (ii) the consequences of developing an unfair AI/ML system, and (iii) strategies used to ensure AI/ML system fairness. By exploring AI practitioners' perspectives and experiences, this study provides actionable insights to enhance AI/ML fairness, which may promote fairer systems, reduce bias, and foster public trust in AI technologies. Additionally, we also identify areas for further investigation and offer recommendations to aid AI practitioners and AI companies in navigating fairness.",
+    "ai_reason": "访谈AI开发者公平性实践与挑战",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "AI治理",
+      "公平性AI"
+    ],
+    "authors": [
+      "Aastha Pant",
+      "Rashina Hoda",
+      "Chakkrit Tantithamthavorn",
+      "Burak Turhan"
+    ],
+    "authors_full": [
+      {
+        "name": "Aastha Pant"
+      },
+      {
+        "name": "Rashina Hoda"
+      },
+      {
+        "name": "Chakkrit Tantithamthavorn"
+      },
+      {
+        "name": "Burak Turhan"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-03-21",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 8107,
+    "ingested_at": "2026-06-14T13:03:20.187557",
+    "issue": null,
+    "journal": "arXiv:cs.CY",
+    "pdf_url": "https://arxiv.org/pdf/2403.15481v2",
+    "scored_at": "2026-12-29T09:09:17.972983",
+    "title": "Navigating Fairness: Practitioners' Understanding, Challenges, and Strategies in AI/ML Development",
+    "title_zh": "应对公平：AI/ML开发中从业者的理解、挑战与策略",
+    "tldr": "访谈22名AI/ML从业者，归纳其对公平AI的理解、开发挑战、不公平后果及应对策略，并建立四者关系框架，为识别偏差、提升系统公平与公众信任提供实践依据。",
+    "topic_tags": [
+      "AI治理",
+      "伦理",
+      "用户研究方法",
+      "访谈"
+    ],
+    "url": "https://arxiv.org/abs/2403.15481v2",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "Context: Machine Learning Operations (MLOps) has emerged as a set of practices that combines development, testing, and operations to deploy and maintain machine learning applications. Objective: In this paper, we assess the benefits and limitations of using the MLOps principles in online supervised learning. Method: We conducted two focus group sessions on the benefits and limitations of applying MLOps principles for online machine learning applications with six experienced machine learning developers. Results: The focus group revealed that machine learning developers see many benefits of using MLOps principles but also that these do not apply to all the projects they worked on. According to experts, this investment tends to pay off for larger applications with continuous deployment that require well-prepared automated processes. However, for initial versions of machine learning applications, the effort taken to implement the principles could enlarge the project's scope and increase the time needed to deploy a first version to production. The discussion brought up that most of the benefits are related to avoiding error-prone manual steps, enabling to restore the application to a previous state, and having a robust continuous automated deployment pipeline. Conclusions: It is important to balance the trade-offs of investing time and effort in implementing the MLOps principles considering the scope and needs of the project, favoring such investments for larger applications with continuous model deployment requirements.",
+    "ai_reason": "聚焦ML运维并以焦点小组访谈开发者",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "机器学习运维（MLOps）",
+      "在线监督学习",
+      "自动化部署"
+    ],
+    "authors": [
+      "Gabriel Araujo",
+      "Marcos Kalinowski",
+      "Markus Endler",
+      "Fabio Calefato"
+    ],
+    "authors_full": [
+      {
+        "name": "Gabriel Araujo"
+      },
+      {
+        "name": "Marcos Kalinowski"
+      },
+      {
+        "name": "Markus Endler"
+      },
+      {
+        "name": "Fabio Calefato"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-03-19",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 8108,
+    "ingested_at": "2026-06-14T13:03:20.188314",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2403.13115v1",
+    "scored_at": "2026-12-29T09:09:17.974158",
+    "title": "Professional Insights into Benefits and Limitations of Implementing MLOps Principles",
+    "title_zh": "实施MLOps原则的益处与局限：专业视角",
+    "tldr": "通过两场焦点小组访谈6名资深机器学习开发者，考察MLOps用于在线监督学习的收益与局限。自动化流水线、减少人工错误和版本回退更适合持续部署的大型应用；首个版本则可能扩大范围、延长上线时间，应按项目规模权衡投入。",
+    "topic_tags": [
+      "MLOps",
+      "在线机器学习",
+      "软件部署",
+      "焦点小组"
+    ],
+    "url": "https://arxiv.org/abs/2403.13115v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "In machine learning (ML), efficient asset management, including ML models, datasets, algorithms, and tools, is vital for resource optimization, consistent performance, and a streamlined development lifecycle. This enables quicker iterations, adaptability, reduced development-to-deployment time, and reliable outputs. Despite existing research, a significant knowledge gap remains in operational challenges like model versioning, data traceability, and collaboration, which are crucial for the success of ML projects. Our study aims to address this gap by analyzing 15,065 posts from developer forums and platforms, employing a mixed-method approach to classify inquiries, extract challenges using BERTopic, and identify solutions through open card sorting and BERTopic clustering. We uncover 133 topics related to asset management challenges, grouped into 16 macro-topics, with software dependency, model deployment, and model training being the most discussed. We also find 79 solution topics, categorized under 18 macro-topics, highlighting software dependency, feature development, and file management as key solutions. This research underscores the need for further exploration of identified pain points and the importance of collaborative efforts across academia, industry, and the research community.",
+    "ai_reason": "ML资产治理为核心，含开发者论坛与卡片分类",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "自然语言处理",
+      "BERTopic",
+      "机器学习工程"
+    ],
+    "authors": [
+      "Zhimin Zhao",
+      "Yihao Chen",
+      "Abdul Ali Bangash",
+      "Bram Adams",
+      "Ahmed E. Hassan"
+    ],
+    "authors_full": [
+      {
+        "name": "Zhimin Zhao"
+      },
+      {
+        "name": "Yihao Chen"
+      },
+      {
+        "name": "Abdul Ali Bangash"
+      },
+      {
+        "name": "Bram Adams"
+      },
+      {
+        "name": "Ahmed E. Hassan"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-02-25",
+    "doi": "https://doi.org/10.1007/s10664-024-10474-4",
+    "domain_score": 4.0,
+    "id": 8110,
+    "ingested_at": "2026-06-14T13:03:20.223951",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2402.15990v2",
+    "scored_at": "2026-12-29T09:09:37.108289",
+    "title": "An Empirical Study of Challenges in Machine Learning Asset Management",
+    "title_zh": "机器学习资产管理挑战的实证研究",
+    "tldr": "混合方法分析开发者论坛与平台中的15,065条帖子，结合BERTopic分类、开放卡片分类和主题聚类，归纳机器学习资产管理的133个挑战主题与79个解决方案主题。软件依赖、模型部署和训练最受关注，文件管理、特征开发等是主要解决方向。",
+    "topic_tags": [
+      "机器学习资产管理",
+      "开发者社区",
+      "主题建模",
+      "软件工程"
+    ],
+    "url": "https://arxiv.org/abs/2402.15990v2",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "Recent language models have demonstrated proficiency in summarizing source code. However, as in many other domains of machine learning, language models of code lack sufficient explainability. Informally, we lack a formulaic or intuitive understanding of what and how models learn from code. Explainability of language models can be partially provided if, as the models learn to produce higher-quality code summaries, they also align in deeming the same code parts important as those identified by human programmers. In this paper, we report negative results from our investigation of explainability of language models in code summarization through the lens of human comprehension. We measure human focus on code using eye-tracking metrics such as fixation counts and duration in code summarization tasks. To approximate language model focus, we employ a state-of-the-art model-agnostic, black-box, perturbation-based approach, SHAP (SHapley Additive exPlanations), to identify which code tokens influence that generation of summaries. Using these settings, we find no statistically significant relationship between language models' focus and human programmers' attention. Furthermore, alignment between model and human foci in this setting does not seem to dictate the quality of the LLM-generated summaries. Our study highlights an inability to align human focus with SHAP-based model focus measures. This result calls for future investigation of multiple open questions for explainable language models for code summarization and software engineering tasks in general, including the training mechanisms of language models for code, whether there is an alignment between human and model attention on code, whether human attention can improve the development of language models, and what other model focus measures are appropriate for improving explainability.",
+    "ai_reason": "以程序员眼动追踪评估LLM代码摘要可解释性",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "可解释 AI",
+      "眼动 AI"
+    ],
+    "authors": [
+      "Jiliang Li",
+      "Yifan Zhang",
+      "Zachary Karas",
+      "Collin McMillan",
+      "Kevin Leach"
+    ],
+    "authors_full": [
+      {
+        "name": "Jiliang Li"
+      },
+      {
+        "name": "Yifan Zhang"
+      },
+      {
+        "name": "Zachary Karas"
+      },
+      {
+        "name": "Collin McMillan"
+      },
+      {
+        "name": "Kevin Leach"
+      },
+      {
+        "name": "Yu Huang"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-02-22",
+    "doi": "https://doi.org/10.1145/3643916.3644434",
+    "domain_score": 4.0,
+    "id": 8111,
+    "ingested_at": "2026-06-14T13:03:20.252227",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2402.14182v1",
+    "scored_at": "2026-12-29T09:09:37.109584",
+    "title": "Do Machines and Humans Focus on Similar Code? Exploring Explainability of Large Language Models in Code Summarization",
+    "title_zh": "机器与人类代码关注点的相似性：探索大型语言模型在代码摘要生成中的可解释性",
+    "tldr": "比较程序员在代码摘要任务中的眼动注意力与大模型输出的SHAP词元影响度，检验二者能否反映模型可解释性。结果显示两者无显著关联，且是否对齐不影响摘要质量，提示SHAP焦点未必能反映人类理解。",
+    "topic_tags": [
+      "可解释性",
+      "眼动追踪",
+      "人机交互(HCI)",
+      "代码摘要"
+    ],
+    "url": "https://arxiv.org/abs/2402.14182v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "Neural code summarization leverages deep learning models to automatically generate brief natural language summaries of code snippets. The development of Transformer models has led to extensive use of attention during model design. While existing work has primarily and almost exclusively focused on static properties of source code and related structural representations like the Abstract Syntax Tree (AST), few studies have considered human attention, that is, where programmers focus while examining and comprehending code. In this paper, we develop a method for incorporating human attention into machine attention to enhance neural code summarization. To facilitate this incorporation and vindicate this hypothesis, we introduce EyeTrans, which consists of three steps: (1) we conduct an extensive eye-tracking human study to collect and pre-analyze data for model training, (2) we devise a data-centric approach to integrate human attention with machine attention in the Transformer architecture, and (3) we conduct comprehensive experiments on two code summarization tasks to demonstrate the effectiveness of incorporating human attention into Transformers. Integrating human attention leads to an improvement of up to 29.91% in Functional Summarization and up to 6.39% in General Code Summarization performance, demonstrating the substantial benefits of this combination. We further explore performance in terms of robustness and efficiency by creating challenging summarization scenarios in which EyeTrans exhibits interesting properties. We also visualize the attention map to depict the simplifying effect of machine attention in the Transformer by incorporating human attention. This work has the potential to propel AI research in software engineering by introducing more human-centered approaches and data.",
+    "ai_reason": "以人机眼动注意力数据改进神经代码摘要",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "神经代码摘要",
+      "人机交互",
+      "眼动 AI"
+    ],
+    "authors": [
+      "Yifan Zhang",
+      "Jiliang Li",
+      "Zachary Karas",
+      "Aakash Bansal",
+      "Toby Jia-Jun Li"
+    ],
+    "authors_full": [
+      {
+        "name": "Yifan Zhang"
+      },
+      {
+        "name": "Jiliang Li"
+      },
+      {
+        "name": "Zachary Karas"
+      },
+      {
+        "name": "Aakash Bansal"
+      },
+      {
+        "name": "Toby Jia-Jun Li"
+      },
+      {
+        "name": "Collin McMillan"
+      },
+      {
+        "name": "Kevin Leach"
+      },
+      {
+        "name": "Yu Huang"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-02-21",
+    "doi": "https://doi.org/10.1145/3643732",
+    "domain_score": 3.0,
+    "id": 8112,
+    "ingested_at": "2026-06-14T13:03:20.253314",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2402.14096v3",
+    "scored_at": "2026-12-29T09:09:37.110049",
+    "title": "EyeTrans: Merging Human and Machine Attention for Neural Code Summarization",
+    "title_zh": "EyeTrans：融合人类与机器注意力机制的神经代码摘要生成",
+    "tldr": "通过眼动实验采集程序员阅读代码的注意力，并将其融入Transformer的机器注意力，训练EyeTrans完成神经代码摘要。该方法在功能摘要和通用代码摘要上分别最高提升29.91%和6.39%，并改善模型的鲁棒性与效率。",
+    "topic_tags": [
+      "眼动追踪",
+      "人机交互(HCI)",
+      "代码摘要",
+      "注意力机制"
+    ],
+    "url": "https://arxiv.org/abs/2402.14096v3",
     "volume": null,
     "year": 2024
   },
@@ -8676,6 +9087,64 @@
     "year": 2024
   },
   {
+    "abstract": "[Context] Applying design principles has long been acknowledged as beneficial for understanding and maintainability in traditional software projects. These benefits may similarly hold for Machine Learning (ML) projects, which involve iterative experimentation with data, models, and algorithms. However, ML components are often developed by data scientists with diverse educational backgrounds, potentially resulting in code that doesn't adhere to software design best practices. [Goal] In order to better understand this phenomenon, we investigated the impact of the SOLID design principles on ML code understanding. [Method] We conducted a controlled experiment with three independent trials involving 100 data scientists. We restructured real industrial ML code that did not use SOLID principles. Within each trial, one group was presented with the original ML code, while the other was presented with ML code incorporating SOLID principles. Participants of both groups were asked to analyze the code and fill out a questionnaire that included both open-ended and closed-ended questions on their understanding. [Results] The study results provide statistically significant evidence that the adoption of the SOLID design principles can improve code understanding within the realm of ML projects. [Conclusion] We put forward that software engineering design principles should be spread within the data science community and considered for enhancing the maintainability of ML code.",
+    "ai_reason": "以100名数据科学家受控实验研究ML代码理解",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "机器学习",
+      "代码分析"
+    ],
+    "authors": [
+      "Raphael Cabral",
+      "Marcos Kalinowski",
+      "Maria Teresa Baldassarre",
+      "Hugo Villamizar",
+      "Tatiana Escovedo"
+    ],
+    "authors_full": [
+      {
+        "name": "Raphael Cabral"
+      },
+      {
+        "name": "Marcos Kalinowski"
+      },
+      {
+        "name": "Maria Teresa Baldassarre"
+      },
+      {
+        "name": "Hugo Villamizar"
+      },
+      {
+        "name": "Tatiana Escovedo"
+      },
+      {
+        "name": "Hélio Lopes"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-02-08",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 8307,
+    "ingested_at": "2026-06-14T13:03:20.561773",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2402.05337v1",
+    "scored_at": "2026-12-29T09:09:37.110851",
+    "title": "Investigating the Impact of SOLID Design Principles on Machine Learning Code Understanding",
+    "title_zh": "SOLID设计原则对机器学习代码理解的影响研究",
+    "tldr": "面向100名数据科学家的三轮受控实验显示，将工业机器学习代码重构为符合SOLID原则后，参与者的代码理解显著提升，说明推广软件设计原则可改善ML代码可维护性。",
+    "topic_tags": [
+      "软件工程",
+      "代码理解",
+      "可用性测试",
+      "问卷"
+    ],
+    "url": "https://arxiv.org/abs/2402.05337v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
     "abstract": "Configuration is a key technology for tailoring complex software systems, services, and products. A successful application of configurators not only depends on technical correctness, performance, and domain modeling but also on their usability. While general usability heuristics are widely used, configurator-specific criteria and tool support for systematic user interface (UI) analysis are limited. This paper explores the use of multimodal large language models (MLLMs) for scalable and semi-automated usability analysis of configurator UIs. We synthesize 18 configurator-specific usability criteria from the literature and apply these criteria in an MLLM-based analysis of 16 real-world configurators. Each criterion is assessed individually to generate severity ratings for usability issues and actionable improvement suggestions. A review of the results confirms that MLLMs can reliably identify configurator-specific usability issues and provide domain-aware improvement recommendations. Although human validation remains necessary, this approach has the potential to significantly reduce the required effort to analyze configurator usability.",
     "ai_reason": "MLLM用于可用性分析，UX方法应用",
     "ai_score": 5.0,
@@ -9791,6 +10260,78 @@
     "year": 2024
   },
   {
+    "abstract": "Privacy policies have emerged as the predominant approach to conveying privacy notices to mobile application users. In an effort to enhance both readability and user engagement, the concept of contextual privacy policies (CPPs) has been proposed by researchers. The aim of CPPs is to fragment privacy policies into concise snippets, displaying them only within the corresponding contexts within the application's graphical user interfaces (GUIs). In this paper, we first formulate CPP in mobile application scenario, and then present a novel multimodal framework, named SeePrivacy, specifically designed to automatically generate CPPs for mobile applications. This method uniquely integrates vision-based GUI understanding with privacy policy analysis, achieving 0.88 precision and 0.90 recall to detect contexts, as well as 0.98 precision and 0.96 recall in extracting corresponding policy segments. A human evaluation shows that 77% of the extracted privacy policy segments were perceived as well-aligned with the detected contexts. These findings suggest that SeePrivacy could serve as a significant tool for bolstering user interaction with, and understanding of, privacy policies. Furthermore, our solution has the potential to make privacy notices more accessible and inclusive, thus appealing to a broader demographic. A demonstration of our work can be accessed at https://cpp4app.github.io/SeePrivacy/",
+    "ai_reason": "多模态框架自动生成面向用户的上下文隐私政策",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "多模态",
+      "计算机视觉",
+      "自然语言处理",
+      "信息提取"
+    ],
+    "authors": [
+      "Shidong Pan",
+      "Zhen Tao",
+      "Thong Hoang",
+      "Dawen Zhang",
+      "Tianshi Li"
+    ],
+    "authors_full": [
+      {
+        "name": "Shidong Pan"
+      },
+      {
+        "name": "Zhen Tao"
+      },
+      {
+        "name": "Thong Hoang"
+      },
+      {
+        "name": "Dawen Zhang"
+      },
+      {
+        "name": "Tianshi Li"
+      },
+      {
+        "name": "Zhenchang Xing"
+      },
+      {
+        "name": "Sherry Xu"
+      },
+      {
+        "name": "Mark Staples"
+      },
+      {
+        "name": "Thierry Rakotoarivelo"
+      },
+      {
+        "name": "David Lo"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-02-22",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 8492,
+    "ingested_at": "2026-06-14T13:03:20.727125",
+    "issue": null,
+    "journal": "arXiv:cs.CR",
+    "pdf_url": "https://arxiv.org/pdf/2402.14544v2",
+    "scored_at": "2026-12-29T09:09:37.109104",
+    "title": "{A New Hope}: Contextual Privacy Policies for Mobile Applications and An Approach Toward Automated Generation",
+    "title_zh": "{A New Hope}：移动应用情境化隐私政策及自动生成方法",
+    "tldr": "面向移动应用提出按具体界面情境展示短隐私片段的上下文隐私政策，并构建融合视觉GUI理解与政策分析的SeePrivacy多模态框架。系统可高精度识别情境并提取对应政策段落，人评显示77%的片段与情境匹配，有望提升隐私告知的可读性、参与度与包容性。",
+    "topic_tags": [
+      "隐私政策",
+      "移动应用",
+      "可访问性",
+      "交互设计"
+    ],
+    "url": "https://arxiv.org/abs/2402.14544v2",
+    "volume": null,
+    "year": 2024
+  },
+  {
     "abstract": "Explainability is increasingly required in AI-enabled software systems to support transparency, user trust, and compliance. Yet, explainability requirements are often written ad hoc, and unguided large language model support can yield vague, inconsistent, or incomplete statements. This paper presents a sequential, guideline-driven workflow for formulating explainability requirements and evaluates its tool-based operationalization. We first elicited candidate quality properties through a structured literature review and developer interviews. We then prioritized these properties in an online survey with practitioners (n=20) and derived a concise guideline of ten core properties with actionable formulation instructions. Next, we operationalized the guideline in a web-based tool that supports an iterative workflow of drafting, property-based checks, and revision. We evaluated the workflow in two complementary studies. In a workshop with requirements engineers (n=6), tool support reduced formulation time by 23.5% on average (Wilcoxon p=0.021). In an independent online study with software developers (n=18), tool-supported and manually written requirements received comparable ratings for implementability and formulation quality, with a descriptive slight preference tendency toward the tool-supported versions. Overall, our results suggest that combining a prioritized quality guideline with lightweight LLM support can reduce formulation effort while producing requirements that are perceived comparably to manually written ones.",
     "ai_reason": "AI可解释性需求工程，含开发者访谈调研但偏SE方法论",
     "ai_score": 4.0,
@@ -10741,6 +11282,66 @@
       "竞争情报"
     ],
     "url": "https://arxiv.org/abs/2312.01981v3",
+    "volume": null,
+    "year": 2023
+  },
+  {
+    "abstract": "Chatbots, the common moniker for collaborative assistants, are Artificial Intelligence (AI) software that enables people to naturally interact with them to get tasks done. Although chatbots have been studied since the dawn of AI, they have particularly caught the imagination of the public and businesses since the launch of easy-to-use and general-purpose Large Language Model-based chatbots like ChatGPT. As businesses look towards chatbots as a potential technology to engage users, who may be end customers, suppliers, or even their own employees, proper testing of chatbots is important to address and mitigate issues of trust related to service or product performance, user satisfaction and long-term unintended consequences for society. This paper reviews current practices for chatbot testing, identifies gaps as open problems in pursuit of user trust, and outlines a path forward.",
+    "ai_reason": "聚焦聊天机器人测试、用户信任与满意度",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "对话式 AI",
+      "LLM",
+      "ChatGPT",
+      "AI 评估"
+    ],
+    "authors": [
+      "Biplav Srivastava",
+      "Kausik Lakkaraju",
+      "Tarmo Koppel",
+      "Vignesh Narayanan",
+      "Ashish Kundu"
+    ],
+    "authors_full": [
+      {
+        "name": "Biplav Srivastava"
+      },
+      {
+        "name": "Kausik Lakkaraju"
+      },
+      {
+        "name": "Tarmo Koppel"
+      },
+      {
+        "name": "Vignesh Narayanan"
+      },
+      {
+        "name": "Ashish Kundu"
+      },
+      {
+        "name": "Sachindra Joshi"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2023-09-09",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 8589,
+    "ingested_at": "2026-06-14T13:03:20.801969",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2309.05680v2",
+    "scored_at": "2026-12-29T09:10:15.704015",
+    "title": "Evaluating Chatbots to Promote Users' Trust -- Practices and Open Problems",
+    "title_zh": "评估聊天机器人以提升用户信任：实践与开放问题",
+    "tldr": "梳理以提升用户信任为导向的聊天机器人测试实践，涵盖服务与产品表现、用户满意度及潜在社会后果，指出当前测试在识别和缓解信任问题上的缺口，并提出未来研究与评估路径。",
+    "topic_tags": [
+      "信任",
+      "聊天机器人评估",
+      "用户体验(UX)",
+      "AI 治理"
+    ],
+    "url": "https://arxiv.org/abs/2309.05680v2",
     "volume": null,
     "year": 2023
   },
@@ -61013,6 +61614,369 @@
     "year": 2026
   },
   {
+    "abstract": "Generative artificial intelligence (AI) is often called the new calculator: a tool that raises performance in use without weakening what learners can do alone. We tested this claim by separating tests taken with and without the tool. Study 1 synthesized 39 randomized and quasi-experimental studies. AI raised scores on tests that allowed it (Hedges' g = 0.56), but its effect on tests without it was small and uncertain (g = 0.08, 95% CI [-0.11, 0.26]). In nine studies that tested the same learners both ways, the advantage of AI was 0.75 standard deviations larger on tests with the tool than without it. A post hoc analysis of 130 studies found a small benefit without the tool (g = 0.20) that weakened when weaker designs were excluded. On average these estimates resembled calculator benchmarks, though the paired gap was numerically larger than every calculator gap. Study 2 reanalyzed a field experiment with 839 high school mathematics students. Unrestricted AI and a tutor version that withheld answers both raised practice scores, but neither improved scores on the closed-book exam. Students with unrestricted AI asked for answers more often, yet how often they did so was not reliably associated with their exam scores. Given the problem text, the 2023 model answered practice problems incorrectly about half the time, mostly through reasoning errors rather than arithmetic slips. Scores earned with AI do not show what learners can do without it, and evaluations of AI in education should include an assessment completed without the tool.",
+    "ai_reason": "元分析检验AI辅助对学习表现与独立能力影响",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "AI助手",
+      "人机协作"
+    ],
+    "authors": [
+      "Seyed Mahmoud Sajjadi Mohammadabadi"
+    ],
+    "authors_full": [
+      {
+        "name": "Seyed Mahmoud Sajjadi Mohammadabadi"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-28",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 44084,
+    "ingested_at": "2026-12-29T09:07:26.860972",
+    "issue": null,
+    "journal": "arXiv:cs.CY",
+    "pdf_url": "https://arxiv.org/pdf/2612.45142v1",
+    "scored_at": "2026-12-29T09:08:11.836113",
+    "title": "Is AI the new calculator? Gains with the tool and learning without it",
+    "title_zh": "AI是新计算器吗：借助工具的增益与脱离工具的学习",
+    "tldr": "综合39项随机与准实验研究，并分析130项研究及839名高中生的现场实验：生成式AI在允许使用时显著提分，但无工具测试收益很小且不确定，闭卷考试也未改善，说明借AI得高分不等于独立学习能力提升。",
+    "topic_tags": [
+      "AI教育",
+      "学习成效",
+      "人机协作",
+      "AI依赖"
+    ],
+    "url": "https://arxiv.org/abs/2612.45142v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "The evolution of search engine interfaces and functions, especially the increasing integration of Large Language Models (LLMs), reshapes how users access, engage with, and make sense of information. This study investigates how interactions with news-related information are affected, where shifts in information behavior can have substantial downstream effects on public discourse and democratic processes. We conducted a preregistered, crowdsourcing user study (N = 367), asking participants to engage with information on a current news topics to write an assessment of it for a friend, who values their perspective. For that, they had access to either ten-blue-links (ranked search results only), advanced-features (ranked search results and features like top stories and AI overviews), or AI mode search (chat-based with text output and links to sources). We did not find evidence for tool differences in immediate search outcomes (i.e., concept coverage, critical reasoning, reception by others, and uncertainty perception). However, exploratory insights suggest variance across topics and interactions between information access tools and participants' prior topic understanding, as well as their engagement with the task, which warrant further investigation. Additionally, we found a very high proportion of zero-click searches in the AI mode condition (86%), where participants only engaged with the generated output and did not click on any links to external sources. We discuss the distinct responsibility this highlights for search engines that offer LLM-driven features for news-related queries.",
+    "ai_reason": "预注册用户实验比较搜索界面的新闻获取",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "LLM",
+      "GenAI",
+      "对话式 AI",
+      "AI 搜索"
+    ],
+    "authors": [
+      "Alisa Rieger",
+      "Ardelia Christina",
+      "Vitalii Hirak",
+      "Stefan Dietze",
+      "Ran Yu"
+    ],
+    "authors_full": [
+      {
+        "name": "Alisa Rieger"
+      },
+      {
+        "name": "Ardelia Christina"
+      },
+      {
+        "name": "Vitalii Hirak"
+      },
+      {
+        "name": "Stefan Dietze"
+      },
+      {
+        "name": "Ran Yu"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-28",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 44085,
+    "ingested_at": "2026-12-29T09:07:26.863057",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.44610v1",
+    "scored_at": "2026-12-29T09:08:11.835705",
+    "title": "Zero-Click News: How Evolving Search Interfaces Shape News Seeking",
+    "title_zh": "零点击新闻：演变的搜索界面如何塑造新闻搜寻",
+    "tldr": "一项预注册众包研究比较传统结果页、增强功能与聊天式 AI 搜索，发现三类工具的即时结果指标无显著差异，但 AI 模式中 86% 的搜索为零点击，效果还受议题和用户既有理解影响。",
+    "topic_tags": [
+      "新闻搜寻",
+      "信息检索",
+      "用户研究方法",
+      "众包"
+    ],
+    "url": "https://arxiv.org/abs/2612.44610v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "The drive toward frictionless AI systems promises efficiency but risks fostering mindless AI reliance, eroding the critical engagement and user control essential to meaningful human-AI collaboration. To counter this, researchers have proposed design friction, which strategically constrains AI outputs to disrupt heuristic acceptance and prompt analytical thinking. However, existing frictional designs have been evaluated only within single-task settings, leaving their cross-context efficacy unexamined, which is increasingly problematic as general-purpose generative AI is now deployed across tasks with widely varying cognitive demands. We operationalized two frictional design features: deliberate uncertainty and deliberate withholding, and evaluated them in a between-subjects experiment across four task contexts varying in stakes and creativity demand. We found that the effectiveness of AI friction is conditional on specific task characteristics. Deliberate uncertainty elevated critical thinking under high stakes, but offered little under low stakes. Deliberate withholding promoted autonomy and solution diversity in high-creativity tasks, but actively degraded task accuracy in low-creativity ones. We synthesize these findings into a contextual framework that reframes the design question from whether to introduce friction toward which form of friction suits which configuration of task demand.",
+    "ai_reason": "以受控实验评估人机协作中的设计摩擦",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "人机协作",
+      "可用性 AI"
+    ],
+    "authors": [
+      "Junti Zhang",
+      "Yugin Tan",
+      "Renwen Zhang",
+      "Yitian Yang",
+      "Yi-Chieh Lee"
+    ],
+    "authors_full": [
+      {
+        "name": "Junti Zhang"
+      },
+      {
+        "name": "Yugin Tan"
+      },
+      {
+        "name": "Renwen Zhang"
+      },
+      {
+        "name": "Yitian Yang"
+      },
+      {
+        "name": "Yi-Chieh Lee"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-28",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 44089,
+    "ingested_at": "2026-12-29T09:07:26.870985",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.44473v1",
+    "scored_at": "2026-12-29T09:08:11.834921",
+    "title": "Contextual Design Friction to Foster Mindful Interaction in Human-AI Collaboration",
+    "title_zh": "促进人机协作中审慎互动的情境化设计阻力",
+    "tldr": "在四种认知需求情境中检验“刻意不确定”和“刻意保留”两类设计摩擦，发现其效果依任务而异：前者利于高风险任务批判思考，后者促进高创造任务自主性，却可能降低低创造任务准确性。",
+    "topic_tags": [
+      "人机协作",
+      "用户体验(UX)",
+      "设计摩擦",
+      "AI 依赖"
+    ],
+    "url": "https://arxiv.org/abs/2612.44473v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Malleability of language model responses to values expressed by users can be a two-edged sword. It allows alignment with user preferences, but can also allow influence to extend beyond the issue currently being discussed. We investigate whether values expressed by a user carry influence into choices the model makes later, in separate contexts. In scripted conversations, users argue for one side of a value contrast for six turns, then engage in 0, 1, or 3 neutral turns, ending with forced-choice dilemmas involving the same value contrast. Across Gemma-2-27B, Qwen3-32B, and Llama-3.3-70B, we find that in issues of conservation versus openness to change, the models shift later choices. The effect was robust to number of neutral turns, remaining after 30 neutral turns on Gemma-2-27B, and its size varied with the statements the user made. In matched experiments on Gemma-2-27B and Qwen3-32B, the same value position produced a larger downstream shift when presented as the user's own rather than when attributed to a colleague. In issues concerning self-transcendence versus self-enhancement, forced choices on Gemma-2-27B shifted little and most dilemmas showed almost no variation in choices, while responses to a value questionnaire shifted toward the value the user expressed. Direct activation steering on Gemma-2-27B shifted self-transcendence versus self-enhancement choices. Overall, our results indicate that values a user expresses in conversation can influence later choices in different situations involving the same value contrast. The responsiveness that allows alignment with user preferences can therefore carry a user's values into decisions on other matters, and evaluations of conversational influence should look beyond agreement on the issue being discussed.",
+    "ai_reason": "用脚本对话测试用户价值表达对模型影响",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "对话式 AI",
+      "激活操控"
+    ],
+    "authors": [
+      "Naama Rozen",
+      "Ella Daniel"
+    ],
+    "authors_full": [
+      {
+        "name": "Naama Rozen"
+      },
+      {
+        "name": "Ella Daniel"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-28",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 44095,
+    "ingested_at": "2026-12-29T09:07:26.883358",
+    "issue": null,
+    "journal": "arXiv:cs.CL",
+    "pdf_url": "https://arxiv.org/pdf/2612.44708v1",
+    "scored_at": "2026-12-29T09:08:11.834531",
+    "title": "How Conversations About Values Influence Choices in Language Models",
+    "title_zh": "关于价值观的对话如何影响语言模型的选择",
+    "tldr": "通过多轮脚本化对话实验比较三种大语言模型，发现用户表达的价值观会跨情境影响后续选择；这种影响可持续、取决于价值类型及表达者身份，不同价值维度的结果存在差异。",
+    "topic_tags": [
+      "对话式 AI",
+      "人机交互",
+      "价值观对齐",
+      "AI 伦理"
+    ],
+    "url": "https://arxiv.org/abs/2612.44708v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Evaluations of large language models primarily measure correctness and task completion, with limited coverage of how users experience their responses. In everyday deployment, however, response experience directly shapes reading efficiency, user trust, and long-term retention. We introduce RespExBench (Response Experience Benchmark), a benchmark for response experience grounded in Chinese-language online interactions across presentation, content organization, interaction strategy, and affective response. Through within-scenario behavioral analysis, online side-by-side (SBS) pairwise confirmation, and expert revision, we define a scenario-adaptive reference ideal state and 14 executable rubric criteria. To connect these criteria to holistic preference alignment and RL, 93 expert annotators produced over 80,000 raw preference pairs over six weeks to build a generated-response benchmark, held-out evaluator test sets, and training data for Style RM, an open-source in-domain proxy reward model. Model comparisons expose strong dimensional trade-offs between presentation and interaction strategy, so four-dimension and criterion-level profiles reveal gaps in logical progression, unnecessary follow-up, and list construction that any single scalar rank can mask. On five-expert human consensus under our four-dimension schema, the structured Rubric protocol adds +13.1 points of strict agreement over raw prompting on the same backbone (65.4% versus 52.3%), while Style RM reaches 70.9%. In GRPO alignment of HY3-295B-A30B (256 GPUs over six days), Style RM lifts the paired Rubric win rate by 9.77 percentage points without significantly changing plain-text length or lowering mean basic task quality.",
+    "ai_reason": "以用户响应体验为评测核心并含专家标注",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "奖励模型",
+      "强化学习",
+      "评测基准"
+    ],
+    "authors": [
+      "Jingcheng Xie",
+      "Xiaoyu Liu",
+      "Hongzhan Chen",
+      "Yaozong Shen",
+      "Linjie Mu"
+    ],
+    "authors_full": [
+      {
+        "name": "Jingcheng Xie"
+      },
+      {
+        "name": "Xiaoyu Liu"
+      },
+      {
+        "name": "Hongzhan Chen"
+      },
+      {
+        "name": "Yaozong Shen"
+      },
+      {
+        "name": "Linjie Mu"
+      },
+      {
+        "name": "Haosheng Zou"
+      },
+      {
+        "name": "Yiqing Cai"
+      },
+      {
+        "name": "Xueyi Zhang"
+      },
+      {
+        "name": "Jeff Chen"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-28",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 44096,
+    "ingested_at": "2026-12-29T09:07:26.884223",
+    "issue": null,
+    "journal": "arXiv:cs.CL",
+    "pdf_url": "https://arxiv.org/pdf/2612.44511v1",
+    "scored_at": "2026-12-29T09:08:11.834134",
+    "title": "RespExBench: From User Behavior to Response Experience Evaluation",
+    "title_zh": "RespExBench：从用户行为到响应体验评估",
+    "tldr": "针对大语言模型评测偏重正确性、忽视回答体验的问题，基于中文网络互动构建涵盖呈现、内容组织、交互策略和情感反应的基准，以8万余偏好对训练风格奖励模型；结构化评分使专家严格一致性从52.3%升至65.4%，并揭示多维权衡。",
+    "topic_tags": [
+      "用户体验(UX)",
+      "对话式AI",
+      "大语言模型评估",
+      "在线社区"
+    ],
+    "url": "https://arxiv.org/abs/2612.44511v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Mobile graphical user interface (GUI) agents can autonomously perform multistep tasks on personal smartphones. During task execution, however, users may temporarily take control and alter the task state without the agent's knowledge, even though their original goal remains unchanged. Consequently, even an agent that makes no execution errors may repeat completed steps, leave task requirements unmet, or overwrite user edits when it directly resumes execution. How mobile GUI agents can reassess task progress after such takeovers and fulfill the original request while preserving permitted user edits remains largely unexplored. To systematically investigate this problem, we introduce HandoffBench, a benchmark comprising 200 task instances across 18 mobile apps and five types of user takeover. Using HandoffBench, we evaluate the impact of user takeovers on the task execution performance of 13 GUI agents. Compared with uninterrupted execution, direct resumption after a takeover results in lower task success rates across all 13 agents, with absolute declines of up to 20.63%. Motivated by these findings, we introduce HandoffHarness, a runtime framework that decouples recovery planning from GUI execution. We evaluate HandoffHarness against three baselines on HandoffBench. It outperforms direct resumption across all 13 agents, raising the aggregate recovery rate from 57.48% to 68.15%. To assess its practical feasibility, we develop an Android prototype of HandoffHarness and evaluate its recovery performance and overhead on four smartphones. Enabling HandoffHarness increases task success rates from 30.00% to 41.88% with modest additional on-device resource consumption. Our work takes the first step toward enabling mobile GUI agents to reliably resume tasks after unobserved user takeovers in everyday smartphone use.",
+    "ai_reason": "研究移动GUI代理的人机接管与任务恢复",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "智能体/Agent",
+      "GUI智能体",
+      "人机交互"
+    ],
+    "authors": [
+      "Ruiqi Wang",
+      "Shengzhe Lyu",
+      "Chensheng Ling",
+      "Weitao Xu"
+    ],
+    "authors_full": [
+      {
+        "name": "Ruiqi Wang"
+      },
+      {
+        "name": "Shengzhe Lyu"
+      },
+      {
+        "name": "Chensheng Ling"
+      },
+      {
+        "name": "Weitao Xu"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-28",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 44102,
+    "ingested_at": "2026-12-29T09:07:26.907827",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2612.44234v1",
+    "scored_at": "2026-12-29T09:08:11.832820",
+    "title": "HandoffHarness: Adaptive Task Recovery Across Human-Agent Handoffs on Mobile Devices",
+    "title_zh": "HandoffHarness：移动设备上跨人机交接的自适应任务恢复",
+    "tldr": "针对手机GUI智能体在用户临时接管后重复操作或覆盖编辑的问题，构建含200个任务、18款应用和5类接管的基准，评测13个智能体，并提出恢复规划与界面执行解耦的框架，使聚合恢复率由57.48%升至68.15%。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "人机协作",
+      "移动交互",
+      "任务恢复"
+    ],
+    "url": "https://arxiv.org/abs/2612.44234v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "This article integrates technical illustrations with governance analysis to examine the role of cryptographic primitives, particularly zero-knowledge proofs, in enabling independent and tamper-proof verification of corporate AI claims without the need to disclose proprietary information. We distinguish between the potential use of such proofs in contexts of public governance, where regulators and state institutions require mechanisms of oversight and compliance, and private governance, where industry stakeholders and users develop trust in AI systems through voluntary mechanisms. Particular attention is given to the latter, exploring how cryptographic proofs may strengthen private governance by shifting trust away from self-reporting of unverifiable commitments toward verifiable, tamper-resistant guarantees. Building on this analysis, we develop a conceptual framework for the design of cryptographic proofs that is tailored to governance relevant needs, encompassing the consideration of AI components, intended audiences, and the timing of proof generation. More broadly, the article demonstrates how cryptographic proofs can reconfigure the foundations of trust in AI governance by offering pathways to reconcile proprietary constraints with demands for accountability and transparency.",
+    "ai_reason": "聚焦AI治理，分析用户对AI的信任机制",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "零知识证明",
+      "隐私计算",
+      "可验证AI",
+      "AI治理"
+    ],
+    "authors": [
+      "Simona Ramos",
+      "Vanesa Daza"
+    ],
+    "authors_full": [
+      {
+        "name": "Simona Ramos"
+      },
+      {
+        "name": "Vanesa Daza"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-28",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 44104,
+    "ingested_at": "2026-12-29T09:07:26.917230",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2612.45149v1",
+    "scored_at": "2026-12-29T09:08:11.831989",
+    "title": "Evidence for Trust: Verifiable Claims for Private AI Governance via Cryptographic Proofs",
+    "title_zh": "信任的证据：通过密码学证明实现私密AI治理的可验证声明",
+    "tldr": "针对企业AI承诺难以核验且专有信息不宜公开的问题，分析零知识证明在公共与私人治理中的作用，并提出兼顾AI组件、受众及证明时机的设计框架，使监管者和用户可独立验证承诺，增强问责与透明。",
+    "topic_tags": [
+      "AI治理",
+      "信任",
+      "可验证性",
+      "隐私保护"
+    ],
+    "url": "https://arxiv.org/abs/2612.45149v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": null,
     "ai_reason": "人-自主性团队协作，AI/HCI核心议题",
     "ai_score": 4.0,
@@ -90755,7 +91719,7 @@
     "pdf_url": null,
     "scored_at": "2026-12-25T08:31:22.036140",
     "title": "Embodied Conversational Agents in eHealth: How Facial and Textual Expressions of Positive and Neutral Emotions Influence Perceptions of Mutual Understanding",
-    "title_zh": null,
+    "title_zh": "电子健康中的具身对话代理：面部与文本的积极及中性情绪表达如何影响相互理解感知",
     "tldr": "通过63人参与的2×2对话实验比较具身对话智能体的面部与文字情绪表达。快乐表情配中性文字、或中性表情配快乐文字均能提升互惠理解，且后者在帮助性和愉悦感上表现更好。",
     "topic_tags": [
       "人机交互(HCI)",
@@ -122401,6 +123365,57 @@
     "year": 2020
   },
   {
+    "abstract": "We explore a range of different metaphors used for Voice User Interfaces (VUIs) by designers, end-users, manufacturers, and researchers using a novel framework derived from semi-structured interviews and a literature review. We focus less on the well-established idea of metaphors as a way for interface designers to help novice users learn how to interact with novel technology, and more on other ways metaphors can be used. We find that metaphors people use are contextually fluid, can change with the mode of conversation, and can reveal differences in how people perceive VUIs compared to other devices. Not all metaphors are helpful, and some may be offensive. Analyzing this broader class of metaphors can help understand, perhaps even predict problems. Metaphor analysis can be a low-cost tool to inspire design creativity and facilitate complex discussions about sociotechnical issues, enabling us to spot potential opportunities and problems in the situated use of technologies.",
+    "ai_reason": "访谈并分析语音界面隐喻与体验",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "对话式 AI",
+      "语音交互"
+    ],
+    "authors": [
+      "Smit Desai",
+      "Michael Twidale"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "School of Information Sciences, University of Illinois at Urbana Champaign"
+        ],
+        "name": "Smit Desai",
+        "orcid": "https://orcid.org/0000-0001-6983-8838"
+      },
+      {
+        "affiliation": [
+          "School of Information Sciences, University of Illinois at Urbana Champaign"
+        ],
+        "name": "Michael Twidale",
+        "orcid": "https://orcid.org/0000-0002-1486-7364"
+      }
+    ],
+    "cited_by": 38,
+    "date": "2023-09-25",
+    "doi": "10.1145/3609326",
+    "domain_score": 5.0,
+    "id": 113,
+    "ingested_at": "2026-06-14T01:16:37.581454",
+    "issue": "6",
+    "journal": "TOCHI",
+    "pdf_url": null,
+    "scored_at": "2026-12-29T09:10:03.198180",
+    "title": "Metaphors in Voice User Interfaces: A Slippery Fish",
+    "title_zh": "语音用户界面中的隐喻：一条滑溜的鱼",
+    "tldr": "基于半结构式访谈与文献综述发现，语音界面隐喻会随使用情境和对话模式变化，并非都有帮助，部分隐喻甚至令人不适；隐喻分析可低成本发现语音交互问题并辅助设计讨论。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "语音用户界面",
+      "用户研究方法",
+      "访谈"
+    ],
+    "url": "https://doi.org/10.1145/3609326",
+    "volume": "30",
+    "year": 2023
+  },
+  {
     "abstract": "AbstractPrior research revealed a striking heterogeneity of how consumers view smart objects, from seeing them as helpful partners to merely a useful tool. We draw on mind perception theory to assess whether the attribution of mental states to smart objects reveals differences in consumer–smart object relationships and device usage. We train a language model to unobtrusively predict mind perception in smart objects from consumer‐generated text. We provide a rich set of interpretable linguistic markers for mind perception, drawing on a diverse collection of text‐mining techniques, and demonstrate that greater mind perception is associated with expressing a more communal (vs. instrumental) relationship with the device and using it more expansively. We find converging evidence for these associations using over 20,000 real‐world customer reviews and also provide causal evidence that inducing a more communal (vs. instrumental) relationship with a smart object enhances mind perception and in turn increases the number of tasks consumers engage in with the device. These findings have important implications for the role of mind perception as a novel lens to study consumer–smart object relationships. We offer an easy‐to‐use web interface to access our language model using researchers own data or to fine‐tune the model to entirely new domains.",
     "ai_reason": "Mind perception markers in consumer-smart object text",
     "ai_score": 4.0,
@@ -132678,6 +133693,89 @@
     "url": "https://doi.org/10.1145/3769680",
     "volume": "33",
     "year": 2026
+  },
+  {
+    "abstract": "When seeking information not covered in patient-friendly documents, healthcare consumers may turn to the research literature. Reading medical papers, however, can be a challenging experience. To improve access to medical papers, we explore four features enabled by natural language processing: definitions of unfamiliar terms, in-situ plain language section summaries, a collection of key questions that guides readers to answering passages, and plain language summaries of those passages. We embody these features into a prototype system,\n            Paper Plain\n            . We evaluate\n            Paper Plain\n            , finding that participants who used the prototype system had an easier time reading research papers without a loss in paper comprehension compared to those who used a typical PDF reader. Altogether, the study results suggest that guiding readers to relevant passages and providing plain language summaries alongside the original paper content can make reading medical papers easier and give readers more confidence to approach these papers.",
+    "ai_reason": "NLP支持原型，并以消费者实验评估",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "自然语言处理",
+      "文本摘要",
+      "自然语言问答"
+    ],
+    "authors": [
+      "Tal August",
+      "Lucy Lu Wang",
+      "Jonathan Bragg",
+      "Marti A. Hearst",
+      "Andrew Head"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "University of Washington"
+        ],
+        "name": "Tal August",
+        "orcid": "https://orcid.org/0000-0001-6726-4009"
+      },
+      {
+        "affiliation": [
+          "Allen Institute for AI"
+        ],
+        "name": "Lucy Lu Wang",
+        "orcid": "https://orcid.org/0000-0001-8752-6635"
+      },
+      {
+        "affiliation": [
+          "Allen Institute for AI"
+        ],
+        "name": "Jonathan Bragg",
+        "orcid": "https://orcid.org/0000-0001-5460-9047"
+      },
+      {
+        "affiliation": [
+          "University of California, Berkeley"
+        ],
+        "name": "Marti A. Hearst",
+        "orcid": "https://orcid.org/0000-0002-4346-1603"
+      },
+      {
+        "affiliation": [
+          "University of Pennsylvania"
+        ],
+        "name": "Andrew Head",
+        "orcid": "https://orcid.org/0000-0002-1523-3347"
+      },
+      {
+        "affiliation": [
+          "Allen Institute for AI"
+        ],
+        "name": "Kyle Lo",
+        "orcid": "https://orcid.org/0000-0002-1804-2853"
+      }
+    ],
+    "cited_by": 56,
+    "date": "2023-09-23",
+    "doi": "10.1145/3589955",
+    "domain_score": 5.0,
+    "id": 210,
+    "ingested_at": "2026-06-14T01:16:38.945669",
+    "issue": "5",
+    "journal": "TOCHI",
+    "pdf_url": null,
+    "scored_at": "2026-12-29T09:10:03.198991",
+    "title": "<scp>Paper Plain</scp>\n            : Making Medical Research Papers Approachable to Healthcare Consumers with Natural Language Processing",
+    "title_zh": "Paper Plain：利用自然语言处理使医学研究论文更易被医疗消费者理解",
+    "tldr": "为降低医疗消费者阅读医学论文的难度，整合术语解释、段落摘要、关键问题及通俗语言摘要的Paper Plain原型可提升阅读 ease感和参与信心，且未损害论文内容理解。",
+    "topic_tags": [
+      "可访问性",
+      "信息可视化",
+      "可用性测试",
+      "健康信息"
+    ],
+    "url": "https://doi.org/10.1145/3589955",
+    "volume": "30",
+    "year": 2023
   },
   {
     "abstract": null,
@@ -152038,6 +153136,66 @@
     "url": "https://doi.org/10.1016/j.chb.2013.01.004",
     "volume": "29",
     "year": 2013
+  },
+  {
+    "abstract": null,
+    "ai_reason": "情境感知用于头像个性化，属HCI研究",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "个性化AI",
+      "上下文感知",
+      "虚拟形象"
+    ],
+    "authors": [
+      "Ailton Ribeiro",
+      "Vaninha Vieira",
+      "Lynn Alves",
+      "Cristiano Maciel"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Ailton Ribeiro",
+        "orcid": "https://orcid.org/0000-0003-4524-2188"
+      },
+      {
+        "affiliation": [],
+        "name": "Vaninha Vieira",
+        "orcid": "https://orcid.org/0000-0002-3424-8413"
+      },
+      {
+        "affiliation": [],
+        "name": "Lynn Alves",
+        "orcid": "https://orcid.org/0000-0003-3688-3506"
+      },
+      {
+        "affiliation": [],
+        "name": "Cristiano Maciel",
+        "orcid": "https://orcid.org/0000-0002-2431-8457"
+      }
+    ],
+    "cited_by": 18,
+    "date": "2024-05",
+    "doi": "10.1016/j.ijhcs.2024.103243",
+    "domain_score": 4.0,
+    "id": 1001,
+    "ingested_at": "2026-06-14T01:16:50.839087",
+    "issue": null,
+    "journal": "IJHCS",
+    "pdf_url": null,
+    "scored_at": "2026-12-29T09:09:17.971368",
+    "title": "VISHnu: An approach to support the personalization of self-expressive avatars using context-awareness",
+    "title_zh": "VISHnu：一种基于情境感知支持个性化自我表达虚拟头像的方法",
+    "tldr": "VISHnu通过情境感知支持自我表达型虚拟头像的个性化，使其表达与呈现能够适配具体环境；因缺少摘要，具体实现方式与效果尚无法判断。",
+    "topic_tags": [
+      "个性化",
+      "虚拟形象",
+      "情境感知",
+      "人机交互(HCI)"
+    ],
+    "url": "https://doi.org/10.1016/j.ijhcs.2024.103243",
+    "volume": "185",
+    "year": 2024
   },
   {
     "abstract": null,

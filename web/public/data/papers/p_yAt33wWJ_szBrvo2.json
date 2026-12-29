@@ -1,0 +1,66 @@
+{
+  "abstract": "Mobile graphical user interface (GUI) agents can autonomously perform multistep tasks on personal smartphones. During task execution, however, users may temporarily take control and alter the task state without the agent's knowledge, even though their original goal remains unchanged. Consequently, even an agent that makes no execution errors may repeat completed steps, leave task requirements unmet, or overwrite user edits when it directly resumes execution. How mobile GUI agents can reassess task progress after such takeovers and fulfill the original request while preserving permitted user edits remains largely unexplored. To systematically investigate this problem, we introduce HandoffBench, a benchmark comprising 200 task instances across 18 mobile apps and five types of user takeover. Using HandoffBench, we evaluate the impact of user takeovers on the task execution performance of 13 GUI agents. Compared with uninterrupted execution, direct resumption after a takeover results in lower task success rates across all 13 agents, with absolute declines of up to 20.63%. Motivated by these findings, we introduce HandoffHarness, a runtime framework that decouples recovery planning from GUI execution. We evaluate HandoffHarness against three baselines on HandoffBench. It outperforms direct resumption across all 13 agents, raising the aggregate recovery rate from 57.48% to 68.15%. To assess its practical feasibility, we develop an Android prototype of HandoffHarness and evaluate its recovery performance and overhead on four smartphones. Enabling HandoffHarness increases task success rates from 30.00% to 41.88% with modest additional on-device resource consumption. Our work takes the first step toward enabling mobile GUI agents to reliably resume tasks after unobserved user takeovers in everyday smartphone use.",
+  "ai_type_tags": [
+    "智能体/Agent",
+    "GUI智能体",
+    "人机交互"
+  ],
+  "arxiv_id": "2612.44234",
+  "authors": [
+    "Ruiqi Wang",
+    "Shengzhe Lyu",
+    "Chensheng Ling",
+    "Weitao Xu"
+  ],
+  "authors_full": [
+    {
+      "name": "Ruiqi Wang"
+    },
+    {
+      "name": "Shengzhe Lyu"
+    },
+    {
+      "name": "Chensheng Ling"
+    },
+    {
+      "name": "Weitao Xu"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "研究移动GUI代理的人机接管与任务恢复",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "针对手机GUI智能体在用户临时接管后重复操作或覆盖编辑的问题，构建含200个任务、18款应用和5类接管的基准，评测13个智能体，并提出恢复规划与界面执行解耦的框架，使聚合恢复率由57.48%升至68.15%。",
+      "topic_tags": [
+        "人机交互(HCI)",
+        "人机协作",
+        "移动交互",
+        "任务恢复"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-28",
+  "doi": null,
+  "id": "p_yAt33wWJ_szBrvo2",
+  "issue": null,
+  "journal": "arXiv:cs.AI",
+  "pdf_url": "https://arxiv.org/pdf/2612.44234v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 44102,
+      "revision": "0e0026b26f8e40fd4d83fedfd755471228e35ca6"
+    }
+  ],
+  "title": "HandoffHarness: Adaptive Task Recovery Across Human-Agent Handoffs on Mobile Devices",
+  "title_zh": "HandoffHarness：移动设备上跨人机交接的自适应任务恢复",
+  "unified_ingested_at": "2026-12-29T09:14:14.847159Z",
+  "url": "https://arxiv.org/abs/2612.44234v1",
+  "volume": null,
+  "year": 2026
+}
