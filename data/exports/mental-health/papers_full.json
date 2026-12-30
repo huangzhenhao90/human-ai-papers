@@ -158,6 +158,189 @@
     "year": 2026
   },
   {
+    "abstract": "Despite affecting hundreds of millions of people globally, depression and anxiety remain understudied through digital phenotyping in resource-constrained settings, where limited clinical capacity highlights the need for scalable monitoring. In this work, we present Neurai-VN, a multimodal dataset from a Vietnamese population integrating passive sensing and active assessments across multiple temporal scales. Data were collected from 100 Vietnamese adults recruited from the general population over two weeks. Participants were grouped into four mutually exclusive diagnostic groups based on clinical assessments: depressive disorders, anxiety disorders, healthy controls, and other psychiatric conditions. The dataset contains (1) wearable signals and smartphone-derived data captured under free-living conditions; (2) clinical assessment data, including DSM-5-based psychiatric diagnoses and symptom severity ratings; and (3) repeated self-reports, including PHQ-9, GAD-7, daily symptom reports, and mood logs. Overall, the released dataset contains 1,730 participant-day records from 13 passive sensing modalities and 3,581 self-report records. The Neurai-VN dataset provides a resource for reproducible computational analyses and machine learning research on multimodal digital phenotyping for mental health-related outcomes.",
+    "ai_reason": "多模态数字表型数据集面向抑郁焦虑，机器学习仅为研究用途。",
+    "ai_score": 3,
+    "ai_type_tags": [
+      "digital_phenotyping",
+      "multimodal",
+      "machine_learning"
+    ],
+    "authors": [
+      "Cuong Q. Pham",
+      "Duong T. H. Vu",
+      "Long K. H. Nguyen",
+      "Hung K. Nguyen",
+      "Thu M.N. PHAN",
+      "Dung T. T. Duong",
+      "Duy Thanh Le",
+      "Nicolas Vuillerme",
+      "Huong T. T. Ha",
+      "Huy‐Hieu Pham"
+    ],
+    "authors_full": [
+      {
+        "name": "Cuong Q. Pham"
+      },
+      {
+        "name": "Duong T. H. Vu"
+      },
+      {
+        "name": "Long K. H. Nguyen"
+      },
+      {
+        "name": "Hung K. Nguyen"
+      },
+      {
+        "name": "Thu M.N. PHAN"
+      },
+      {
+        "name": "Dung T. T. Duong"
+      },
+      {
+        "name": "Duy Thanh Le"
+      },
+      {
+        "name": "Nicolas Vuillerme"
+      },
+      {
+        "name": "Huong T. T. Ha"
+      },
+      {
+        "name": "Huy‐Hieu Pham"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "多模态数字表型数据集面向抑郁焦虑，机器学习仅为研究用途。",
+      "ai_score": 3,
+      "ai_type_tags": [
+        "digital_phenotyping",
+        "multimodal",
+        "machine_learning"
+      ],
+      "domain_score": 5,
+      "evidence_stage": "benchmark_development",
+      "risk_tags": [],
+      "tldr": "数据集含越南成人的临床诊断、症状量表及纵向记录，尚未报告模型验证。",
+      "topic_tags": [
+        "depression",
+        "anxiety",
+        "transdiagnostic",
+        "monitoring",
+        "screening_assessment",
+        "adults",
+        "general_population"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "none",
+    "date": "2026-12-28",
+    "doi": "10.48550/arxiv.2612.44475",
+    "domain_score": 5,
+    "evidence_stage": "benchmark_development",
+    "ground_truth_quality": "clinician_assessed",
+    "id": "W7255043090",
+    "journal": "arXiv",
+    "mh_profile": {
+      "ai_reason": "多模态数字表型数据集面向抑郁焦虑，机器学习仅为研究用途。",
+      "ai_score": 3,
+      "ai_type_tags": [
+        "digital_phenotyping",
+        "multimodal",
+        "machine_learning"
+      ],
+      "clinical_validation": "none",
+      "controlled_tags": {
+        "ai_types": [
+          "digital_phenotyping",
+          "multimodal",
+          "machine_learning"
+        ],
+        "applications": [
+          "monitoring",
+          "screening_assessment"
+        ],
+        "conditions": [
+          "depression",
+          "anxiety",
+          "transdiagnostic"
+        ],
+        "populations": [
+          "adults",
+          "general_population"
+        ],
+        "risks": []
+      },
+      "domain_score": 5,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "DSM-5精神科诊断、症状严重度、PHQ-9、GAD-7及日常症状与情绪记录",
+        "sample": "100名越南成人，两周内产生1730个参与者日记录和3581份自报记录",
+        "study_design": "多模态数字表型数据集开发研究"
+      },
+      "evidence_stage": "benchmark_development",
+      "ground_truth_quality": "clinician_assessed",
+      "local_recall_audit": {
+        "ai_matches": [
+          "machine learning",
+          "digital phenotyping"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "mental health",
+          "psychiatric",
+          "depression",
+          "depressive",
+          "anxiety"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [],
+      "safety_evaluated": false,
+      "tldr": "数据集含越南成人的临床诊断、症状量表及纵向记录，尚未报告模型验证。",
+      "topic_tags": [
+        "depression",
+        "anxiety",
+        "transdiagnostic",
+        "monitoring",
+        "screening_assessment",
+        "adults",
+        "general_population"
+      ]
+    },
+    "openalex_id": "W7255043090",
+    "pdf_url": "https://arxiv.org/pdf/2612.44475",
+    "real_world_deployment": false,
+    "risk_tags": [],
+    "safety_evaluated": false,
+    "source": {
+      "id": "S4306400194",
+      "ingest_mode": "query",
+      "key": "arxiv",
+      "layer": "arxiv",
+      "type": "repository"
+    },
+    "title": "Neurai-VN - A multimodal digital phenotyping dataset for depression and anxiety under free-living conditions",
+    "title_zh": "Neurai-VN：自由生活条件下抑郁与焦虑的多模态数字表型数据集",
+    "tldr": "数据集含越南成人的临床诊断、症状量表及纵向记录，尚未报告模型验证。",
+    "topic_tags": [
+      "depression",
+      "anxiety",
+      "transdiagnostic",
+      "monitoring",
+      "screening_assessment",
+      "adults",
+      "general_population"
+    ],
+    "url": "https://arxiv.org/abs/2612.44475",
+    "year": 2026
+  },
+  {
     "abstract": "Background: With the widespread use of clinical text data in digital forms such as electronic health records, a large volume of textual information about patients' psychological states has been accumulated. Natural language processing (NLP) and machine learning (ML) can efficiently extract key information to assist in identifying mental health issues such as depression and anxiety, thereby improving the accuracy and efficiency of early screening and intervention, and advancing the development of precision mental health care. Objective: This study aimed to systematically map the current status of ML-based clinical text analysis in the field of mental health detection, comprehensively analyzing algorithmic architectures, diagnostic performance, data representation, and methodological limitations to provide a scientific basis for future research and practical applications. Methods: This study adhered to the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews) guidelines and adopted the Population-Concept-Context framework. A comprehensive search was conducted across 5 databases (Web of Science Core Collection, Scopus, PubMed, American Psychological Association PsycInfo, and Institute of Electrical and Electronics Engineers Xplore) through April 7, 2026. A total of 18 studies were included. Results: The field has shown emerging interest since 2021 and is directly driven by the structural maturity of deep learning and NLP. The analysis revealed significant linguistic homogeneity across 18 studies, with English-language texts accounting for 72.2% (13/18) of all studies. Clinically, research has explored various mental health disorders. However, the majority of this research focused on mood disorders, specifically depressive disorders, which accounted for 44.4% (8/18) of all cases, while mapping the boundaries of complex, multilabel psychiatric conditions remains a substantial challenge. Conclusions: Architecturally, the field has been revolutionized by hierarchical attention mechanisms and contextual transformers designed to handle clinical sequence complexities. Nevertheless, the stable performance and explainability of traditional ensemble models such as random forest and extreme gradient boosting make them indispensable. Recent literature has also marked a paradigm shift toward zero-shot large language models. Despite strong internal predictive metrics, the current landscape is hindered by a lack of external validation and a high risk of institutional overfitting. Future work should focus on developing localized, multilingual NLP pipelines, mandating robust external validation frameworks, and integrating rigorous explainable AI to ensure the transparency, generalizability, and global equity required to translate these predictive tools into standard clinical practice.",
     "ai_reason": "核心综述临床文本的机器学习与NLP心理健康检测",
     "ai_score": 5,

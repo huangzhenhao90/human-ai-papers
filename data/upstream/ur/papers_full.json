@@ -3781,6 +3781,66 @@
     "year": 2025
   },
   {
+    "abstract": "IoT systems face significant challenges in adapting to user needs, which are often under-specified and evolve with changing environmental contexts. To address these complexities, users should be able to explore possibilities, while IoT systems must learn and support users in the process of providing proper services, e.g., to serve novel experiences. The IoT-Together paradigm aims to meet this demand through the Mixed-Initiative Interaction (MII) paradigm that facilitates a collaborative synergy between users and IoT systems, enabling the co-creation of intelligent and adaptive solutions that are precisely aligned with user-defined goals. This work advances IoT-Together by integrating Large Language Models (LLMs) into its architecture. Our approach enables intelligent goal interpretation through a multi-pass dialogue framework and dynamic service generation at runtime according to user needs. To demonstrate the efficacy of our methodology, we design and implement the system in the context of a smart city tourism case study. We evaluate the system's performance using agent-based simulation and user studies. Results indicate efficient and accurate service identification and high adaptation quality. The empirical evidence indicates that the integration of Large Language Models (LLMs) into IoT architectures can significantly enhance the architectural adaptability of the system while ensuring real-world usability.",
+    "ai_reason": "LLM驱动混合主动式人机交互",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "对话式 AI",
+      "智能体/Agent",
+      "人机协作"
+    ],
+    "authors": [
+      "Bassam Adnan",
+      "Sathvika Miryala",
+      "Aneesh Sambu",
+      "Karthik Vaidhyanathan",
+      "Martina De Sanctis"
+    ],
+    "authors_full": [
+      {
+        "name": "Bassam Adnan"
+      },
+      {
+        "name": "Sathvika Miryala"
+      },
+      {
+        "name": "Aneesh Sambu"
+      },
+      {
+        "name": "Karthik Vaidhyanathan"
+      },
+      {
+        "name": "Martina De Sanctis"
+      },
+      {
+        "name": "Romina Spalazzese"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2025-02-02",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 7906,
+    "ingested_at": "2026-06-14T13:03:19.956832",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2502.00689v1",
+    "scored_at": "2026-12-30T08:59:02.385291",
+    "title": "Leveraging LLMs for Dynamic IoT Systems Generation through Mixed-Initiative Interaction",
+    "title_zh": "基于混合主动交互利用LLMs动态生成IoT系统",
+    "tldr": "将大语言模型嵌入物联网架构，通过多轮混合主动对话理解用户目标，并在运行时动态生成适配服务；智慧城市旅游案例显示其服务识别效率、适应质量与可用性较高。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "物联网",
+      "智能服务生成",
+      "混合主动交互"
+    ],
+    "url": "https://arxiv.org/abs/2502.00689v1",
+    "volume": null,
+    "year": 2025
+  },
+  {
     "abstract": "This paper presents the first empirical study of a vulnerability detection and fix tool with professional software developers on real projects that they own. We implemented DeepVulGuard, an IDE-integrated tool based on state-of-the-art detection and fix models, and show that it has promising performance on benchmarks of historic vulnerability data. DeepVulGuard scans code for vulnerabilities (including identifying the vulnerability type and vulnerable region of code), suggests fixes, provides natural-language explanations for alerts and fixes, leveraging chat interfaces. We recruited 17 professional software developers at Microsoft, observed their usage of the tool on their code, and conducted interviews to assess the tool's usefulness, speed, trust, relevance, and workflow integration. We also gathered detailed qualitative feedback on users' perceptions and their desired features. Study participants scanned a total of 24 projects, 6.9k files, and over 1.7 million lines of source code, and generated 170 alerts and 50 fix suggestions. We find that although state-of-the-art AI-powered detection and fix tools show promise, they are not yet practical for real-world use due to a high rate of false positives and non-applicable fixes. User feedback reveals several actionable pain points, ranging from incomplete context to lack of customization for the user's codebase. Additionally, we explore how AI features, including confidence scores, explanations, and chat interaction, can apply to vulnerability detection and fixing. Based on these insights, we offer practical recommendations for evaluating and deploying AI detection and fix models. Our code and data are available at https://doi.org/10.6084/m9.figshare.26367139.",
     "ai_reason": "17名开发者实测并访谈AI修复工具",
     "ai_score": 5.0,
@@ -8495,6 +8555,55 @@
     "year": 2025
   },
   {
+    "abstract": "Machine learning (ML) models are often integrated into ML-enabled systems to provide software functionality that would otherwise be impossible. This integration requires the selection of an appropriate ML model export format, for which many options are available. These formats are crucial for ensuring a seamless integration, and choosing a suboptimal one can negatively impact system development. However, little evidence is available to guide practitioners during the export format selection.   We therefore evaluated various model export formats regarding their impact on the development of ML-enabled systems from an integration perspective. Based on the results of a preliminary questionnaire survey (n=17), we designed an extensive embedded case study with two ML-enabled systems in three versions with different technologies. We then analyzed the effect of five popular export formats, namely ONNX, Pickle, TensorFlow's SavedModel, PyTorch's TorchScript, and Joblib. In total, we studied 30 units of analysis (2 systems x 3 tech stacks x 5 formats) and collected data via structured field notes.   The holistic qualitative analysis of the results indicated that ONNX offered the most efficient integration and portability across most cases. SavedModel and TorchScript were very convenient to use in Python-based systems, but otherwise required workarounds (TorchScript more than SavedModel). SavedModel also allowed the easy incorporation of preprocessing logic into a single file, which made it scalable for complex deep learning use cases. Pickle and Joblib were the most challenging to integrate, even in Python-based systems. Regarding technical support, all model export formats had strong technical documentation and strong community support across platforms such as Stack Overflow and Reddit. Practitioners can use our findings to inform the selection of ML export formats suited to their context.",
+    "ai_reason": "问卷与案例研究开发者体验",
+    "ai_score": 3.0,
+    "ai_type_tags": [
+      "模型导出",
+      "MLOps",
+      "跨框架互操作",
+      "机器学习系统"
+    ],
+    "authors": [
+      "Shreyas Kumar Parida",
+      "Ilias Gerostathopoulos",
+      "Justus Bogner"
+    ],
+    "authors_full": [
+      {
+        "name": "Shreyas Kumar Parida"
+      },
+      {
+        "name": "Ilias Gerostathopoulos"
+      },
+      {
+        "name": "Justus Bogner"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2025-02-01",
+    "doi": "https://doi.org/10.1109/cain66642.2025.00014",
+    "domain_score": 4.0,
+    "id": 8255,
+    "ingested_at": "2026-06-14T13:03:20.467018",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2502.00429v1",
+    "scored_at": "2026-12-30T08:59:02.386019",
+    "title": "How Do Model Export Formats Impact the Development of ML-Enabled Systems? A Case Study on Model Integration",
+    "title_zh": "模型导出格式对机器学习系统开发的影响：模型集成案例研究",
+    "tldr": "通过问卷与嵌入案例比较五种模型导出格式对机器学习系统开发的影响。ONNX跨技术栈集成与可移植性最佳；SavedModel和TorchScript在Python系统中更便捷，但跨环境常需变通。",
+    "topic_tags": [
+      "系统集成",
+      "模型部署",
+      "开发者体验",
+      "模型可移植性"
+    ],
+    "url": "https://arxiv.org/abs/2502.00429v1",
+    "volume": null,
+    "year": 2025
+  },
+  {
     "abstract": "The rise of Large Language Models (LLMs) has streamlined frontend interface creation through tools like Vercel's V0, yet surfaced challenges in design quality (e.g., accessibility, and usability). Current solutions, often limited by their focus, generalisability, or data dependency, fall short in addressing these complexities. Moreover, none of them examine the quality of LLM-generated UI design. In this work, we introduce DesignRepair, a novel dual-stream design guideline-aware system to examine and repair the UI design quality issues from both code aspect and rendered page aspect. We utilised the mature and popular Material Design as our knowledge base to guide this process. Specifically, we first constructed a comprehensive knowledge base encoding Google's Material Design principles into low-level component knowledge base and high-level system design knowledge base. After that, DesignRepair employs a LLM for the extraction of key components and utilizes the Playwright tool for precise page analysis, aligning these with the established knowledge bases. Finally, we integrate Retrieval-Augmented Generation with state-of-the-art LLMs like GPT-4 to holistically refine and repair frontend code through a strategic divide and conquer approach. Our extensive evaluations validated the efficacy and utility of our approach, demonstrating significant enhancements in adherence to design guidelines, accessibility, and user experience metrics.",
     "ai_reason": "以LLM修复界面可用性设计问题",
     "ai_score": 5.0,
@@ -10148,6 +10257,73 @@
       "决策支持"
     ],
     "url": "https://arxiv.org/abs/2411.06995v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "Multimodal Large Language Models (MLLMs) have demonstrated remarkable performance on the design-to-code task, i.e., generating UI code from UI mock-ups. However, existing benchmarks only contain static web pages for evaluation and ignore the dynamic interaction, limiting the practicality, usability and user engagement of the generated webpages.   To bridge these gaps, we present the first systematic investigation of MLLMs in generating interactive webpages. Specifically, we formulate the Interaction-to-Code task and establish the Interaction2Code benchmark, encompassing 127 unique webpages and 374 distinct interactions across 15 webpage types and 31 interaction categories. Through comprehensive experiments utilizing state-of-the-art (SOTA) MLLMs, evaluated via both automatic metrics and human assessments, we identify four critical limitations of MLLM on Interaction-to-Code task: (1) inadequate generation of interaction compared with full page, (2) prone to ten types of failure, (3) poor performance on visually subtle interactions, and (4) insufficient undestanding on interaction when limited to single-modality visual descriptions. To address these limitations, we propose four enhancement strategies: Interactive Element Highlighting, Failureaware Prompting (FAP), Visual Saliency Enhancement, and Visual-Textual Descriptions Combination, all aiming at improving MLLMs' performance on the Interaction-toCode task. The Interaction2Code benchmark and code are available in https://github. com/WebPAI/Interaction2Code.",
+    "ai_reason": "MLLM网页交互生成及人类评估",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "多模态",
+      "LLM",
+      "代码生成"
+    ],
+    "authors": [
+      "Jingyu Xiao",
+      "Yuxuan Wan",
+      "Yintong Huo",
+      "Zixin Wang",
+      "Xinyi Xu"
+    ],
+    "authors_full": [
+      {
+        "name": "Jingyu Xiao"
+      },
+      {
+        "name": "Yuxuan Wan"
+      },
+      {
+        "name": "Yintong Huo"
+      },
+      {
+        "name": "Zixin Wang"
+      },
+      {
+        "name": "Xinyi Xu"
+      },
+      {
+        "name": "Wenxuan Wang"
+      },
+      {
+        "name": "Zhiyao Xu"
+      },
+      {
+        "name": "Yuhang Wang"
+      },
+      {
+        "name": "Michael R. Lyu"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-11-05",
+    "doi": "https://doi.org/10.1109/ase63991.2025.00028",
+    "domain_score": 3.0,
+    "id": 8455,
+    "ingested_at": "2026-06-14T13:03:20.693425",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2411.03292v3",
+    "scored_at": "2026-12-30T08:59:02.387541",
+    "title": "Interaction2Code: Benchmarking MLLM-based Interactive Webpage Code Generation from Interactive Prototyping",
+    "title_zh": "Interaction2Code：交互式原型到MLLM交互网页代码生成的基准评测",
+    "tldr": "针对多模态大模型生成网页代码时忽视动态交互的问题，构建含127个页面、374项交互的基准，结合自动指标与人工评估发现其在交互完整性、细微视觉交互及单模态理解方面存在局限，并提出元素高亮、失败提示、视觉显著性增强和图文描述组合策略。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "可用性",
+      "可视化"
+    ],
+    "url": "https://arxiv.org/abs/2411.03292v3",
     "volume": null,
     "year": 2024
   },
@@ -61711,6 +61887,61 @@
     "year": 2026
   },
   {
+    "abstract": "Effective human-AI collaborative writing depends not only on AI design choices but also on the interaction strategies people employ. However, studying these interactions at scale is difficult. Qualitative analysis preserves context but is labor-intensive, while automatic analyses obscure fine-grained patterns. We present InkPulse, a visual analytics system that helps analysts turn situated observations of individual writing sessions into inspectable, revisable, and reusable pattern specifications. Specifically, analysts identify a promising fine-grained pattern in the visualization of human-AI interactions, explain its significance in natural language, and iteratively refine its specification to retrieve similar patterns across sessions and datasets. Retrieved results can then reveal the relationship between co-writing outcomes and particular fine-grained patterns. Across 15 case-derived patterns, InkPulse shows higher retrieval precision than LLM-only pattern search. Case studies and a user study with eight researchers show first-time users completing the workflow, operationalizing a described pattern, and independently discovering diverse fine-grained patterns, while revealing a tension between precise retrieval and serendipitous exploration.",
+    "ai_reason": "核心分析人机协作写作及分析师使用",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "人机协作",
+      "人机交互"
+    ],
+    "authors": [
+      "Ruizi Wang",
+      "Yuxin Chen",
+      "Peilin Li",
+      "Qian Yang",
+      "Qianwen Wang"
+    ],
+    "authors_full": [
+      {
+        "name": "Ruizi Wang"
+      },
+      {
+        "name": "Yuxin Chen"
+      },
+      {
+        "name": "Peilin Li"
+      },
+      {
+        "name": "Qian Yang"
+      },
+      {
+        "name": "Qianwen Wang"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-25",
+    "doi": "https://doi.org/10.1145/3817122.3872946",
+    "domain_score": 4.0,
+    "id": 44086,
+    "ingested_at": "2026-12-29T09:07:26.865582",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.42395v1",
+    "scored_at": "2026-12-30T08:57:46.484665",
+    "title": "InkPulse: From Situated Observations to Scalable Analysis of Human-AI Co-writing",
+    "title_zh": "InkPulse：从情境化观察到人机协同写作的可扩展分析",
+    "tldr": "InkPulse将具体写作会话中的观察转化为可检查、修改和复用的交互模式规范，支持跨会话与数据集检索。其检索精度高于纯LLM搜索；八名研究者可完成模式操作并发现多样模式，但也显示精确检索与偶然探索之间存在张力。",
+    "topic_tags": [
+      "可视化",
+      "人机交互(HCI)",
+      "用户研究方法"
+    ],
+    "url": "https://arxiv.org/abs/2612.42395v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "The drive toward frictionless AI systems promises efficiency but risks fostering mindless AI reliance, eroding the critical engagement and user control essential to meaningful human-AI collaboration. To counter this, researchers have proposed design friction, which strategically constrains AI outputs to disrupt heuristic acceptance and prompt analytical thinking. However, existing frictional designs have been evaluated only within single-task settings, leaving their cross-context efficacy unexamined, which is increasingly problematic as general-purpose generative AI is now deployed across tasks with widely varying cognitive demands. We operationalized two frictional design features: deliberate uncertainty and deliberate withholding, and evaluated them in a between-subjects experiment across four task contexts varying in stakes and creativity demand. We found that the effectiveness of AI friction is conditional on specific task characteristics. Deliberate uncertainty elevated critical thinking under high stakes, but offered little under low stakes. Deliberate withholding promoted autonomy and solution diversity in high-creativity tasks, but actively degraded task accuracy in low-creativity ones. We synthesize these findings into a contextual framework that reframes the design question from whether to introduce friction toward which form of friction suits which configuration of task demand.",
     "ai_reason": "以受控实验评估人机协作中的设计摩擦",
     "ai_score": 5.0,
@@ -61763,6 +61994,69 @@
       "AI 依赖"
     ],
     "url": "https://arxiv.org/abs/2612.44473v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized practice that combines postures, breathing, and meditation for holistic well-being. However, discovering Yoga information and personalizing it to one's own needs remains challenging because practitioners must select, adapt, and substitute suitable items as their goals, abilities, and health conditions evolve. We frame personalized Yoga as an AI decision-support problem involving multimodal sensing, temporal activity modeling, safety-aware and privacy-preserving recommendation, and human-centered feedback. Using Surya Namaskar (SN) as a case study, we identify key challenges in knowledge representation, personalization and evaluation. We outline a multidisciplinary approach that integrates ontology, wearable and vision-based sensing, recommender systems, knowledge- and data- guided personalization, and HCI to support scalable individualized guidance, and provide resources (ontology, sensor data) that researchers can use and contribute to. By treating Yoga personalization as a culturally grounded and safety-critical AI application, this work highlights opportunities for responsible systems that complement human instruction.",
+    "ai_reason": "以个性化AI为纲，实质涉及使用者需求",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "多模态",
+      "AI 推荐",
+      "人机协作",
+      "可解释 AI"
+    ],
+    "authors": [
+      "Biplav Srivastava",
+      "Hari Prabhat Gupta",
+      "Himanshu Sahu",
+      "Mansi Dodiya",
+      "Raghava Mutharaju"
+    ],
+    "authors_full": [
+      {
+        "name": "Biplav Srivastava"
+      },
+      {
+        "name": "Hari Prabhat Gupta"
+      },
+      {
+        "name": "Himanshu Sahu"
+      },
+      {
+        "name": "Mansi Dodiya"
+      },
+      {
+        "name": "Raghava Mutharaju"
+      },
+      {
+        "name": "Bharath Muppasani"
+      },
+      {
+        "name": "Kishan Kumar"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-24",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 44090,
+    "ingested_at": "2026-12-29T09:07:26.875566",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2612.41541v1",
+    "scored_at": "2026-12-30T08:57:46.486012",
+    "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+    "title_zh": "AI 辅助个性化瑜伽：提升个体整体健康与公共卫生的挑战与机遇",
+    "tldr": "个性化瑜伽被界定为安全关键的多模态AI决策支持问题，需结合可穿戴与视觉感知、时序建模、隐私保护推荐及人类反馈。以十二式瑜伽为例，梳理知识表示、个性化与评估挑战，并提供本体和传感器资源，强调 culturally grounded 系统辅助而非替代教师。",
+    "topic_tags": [
+      "个性化",
+      "推荐系统",
+      "伦理",
+      "人机交互(HCI)"
+    ],
+    "url": "https://arxiv.org/abs/2612.41541v1",
     "volume": null,
     "year": 2026
   },
@@ -61973,6 +62267,187 @@
       "隐私保护"
     ],
     "url": "https://arxiv.org/abs/2612.45149v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Simulated users are usually judged only on what they do inside the chat. But a chat is often only one part of a larger task. People go on to search or visit other sites, and the chat log doesn't record that. We call the assumption that the task ends with the chat the closed-world fallacy, and we test it in a consenting panel whose assistant conversations are linked to their web activity. People kept going after the chat stopped. They searched for the same task within a day of 41% of held-out chat exits, and in hours when they sent no messages, their linked searches and retailer visits ran 12.0 points above a placebo. Two LLMs prompted to simulate these users overshot, searching after more than 90% of exits under our original prompts, and both forecast people's next actions worse than simple base rates. Chat-only evaluation can hide such errors. With a revised prompt, one of them tied the base rate when we scored only the chat, then lost by 0.28 nats per exit once we also scored search. What helped was knowing each person's earlier behavior. A model given that history beat every baseline. When we shuffled what people did outside the chat, a proper score that used the history caught the change, while three realism detectors without that history barely registered it, if at all. We offer a checklist for validating simulators beyond the chat.",
+    "ai_reason": "真实用户面板关联网页行为，评估用户模拟",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "人机交互",
+      "用户模拟"
+    ],
+    "authors": [
+      "Michael Iannelli",
+      "Alan Ai"
+    ],
+    "authors_full": [
+      {
+        "name": "Michael Iannelli"
+      },
+      {
+        "name": "Alan Ai"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-29",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 44163,
+    "ingested_at": "2026-12-30T08:57:07.559737",
+    "issue": null,
+    "journal": "arXiv:cs.IR",
+    "pdf_url": "https://arxiv.org/pdf/2612.45938v1",
+    "scored_at": "2026-12-30T08:57:44.254661",
+    "title": "The Closed-World Fallacy in User Simulation: What Chat-Only Evaluation Misses",
+    "title_zh": "用户模拟中的封闭世界谬误：仅基于 Chat 的评估遗漏了什么",
+    "tldr": "仅用聊天记录评判模拟用户会遗漏会后搜索行为。研究将助手对话与网页活动关联，发现41%的对话结束后仍搜索同任务；两个LLM模拟器超过90%的时间继续搜索且预测逊于基线，引入个人历史后模型表现最佳，并提出超越聊天的验证清单。",
+    "topic_tags": [
+      "用户研究方法",
+      "人机交互(HCI)",
+      "可用性测试"
+    ],
+    "url": "https://arxiv.org/abs/2612.45938v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Large language models (LLMs) exhibit sycophancy, prioritizing agreement with users over accurate or critical engagement. While prior work has identified diverse sycophancy subtypes and shown that user reception varies, how users differentially evaluate distinct subtypes and what factors shape their divergent judgments remain understudied. We address these gaps by synthesizing ML, NLP, and HCI research into a taxonomy of seven sycophancy subtypes. Grounded in this taxonomy, we conducted a two-stage study with 14 active LLM users, combining storyboard interviews with hands-on interaction and co-design. We find that users experience sycophancy not as a static defect, but as an interactive boundary renegotiated across contexts by situated expectations. Beyond suppression, we identify design opportunities for navigating sycophancy by making model dispositions transparent, enabling actionable plurality, and supporting continuous behavioral calibration. Finally, we argue that these mechanisms should look beyond momentary user preferences, fostering critical reflection and preserving human agency in ongoing decisions.",
+    "ai_reason": "访谈、交互与共创研究LLM谄媚及设计",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "对话式AI",
+      "人机交互",
+      "可解释AI"
+    ],
+    "authors": [
+      "Yuchen Wu",
+      "Yumeng Wang",
+      "Yi Evie Zhang",
+      "Ge Wang"
+    ],
+    "authors_full": [
+      {
+        "name": "Yuchen Wu"
+      },
+      {
+        "name": "Yumeng Wang"
+      },
+      {
+        "name": "Yi Evie Zhang"
+      },
+      {
+        "name": "Ge Wang"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-29",
+    "doi": "https://doi.org/10.1145/3856830.3876922",
+    "domain_score": 5.0,
+    "id": 44164,
+    "ingested_at": "2026-12-30T08:57:07.561784",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.46433v1",
+    "scored_at": "2026-12-30T08:57:44.254425",
+    "title": "From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy",
+    "title_zh": "从抑制到导航：理解并设计情境化LLM迎合行为",
+    "tldr": "综合机器学习、NLP与HCI研究提出七类LLM谄媚，并通过14名活跃用户的访谈、交互及共创考察其评价差异。用户将谄媚视为随情境与期待协商的互动边界；设计应公开模型倾向、支持多种可行动回应并持续校准，以保留人的能动性。",
+    "topic_tags": [
+      "LLM谄媚",
+      "用户研究方法",
+      "共创设计",
+      "人机协作"
+    ],
+    "url": "https://arxiv.org/abs/2612.46433v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "In silicon sampling, a language model answers a survey hundreds of times, each time as a different simulated person, or persona. We show that personas fail to capture how a person's answers go together, for example, whether residents who expect a flood are more likely to evacuate. Across ten surveys and six language models, regression effects estimated from personas are less accurate than simply assuming that every effect is zero. Yet when asked for the effects directly, the same models are about as accurate as a sample of 200 real respondents. Why, then, do personas perform so poorly? Personas give their demographic group's most common answer far more often than real respondents do. We prove that, given only demographics, a model maximises individual accuracy by making the same prediction for everyone with the same profile. In doing so, however, it erases the very differences that account for most of the covariance between answers in real surveys. We therefore recommend asking a model for the statistic and not for people.",
+    "ai_reason": "以问卷和真实受访者校验LLM人格模拟",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "人格模拟",
+      "合成数据",
+      "统计推断"
+    ],
+    "authors": [
+      "Carter Blair",
+      "Milind Tambe"
+    ],
+    "authors_full": [
+      {
+        "name": "Carter Blair"
+      },
+      {
+        "name": "Milind Tambe"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-29",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 44165,
+    "ingested_at": "2026-12-30T08:57:07.563854",
+    "issue": null,
+    "journal": "arXiv:cs.CL",
+    "pdf_url": "https://arxiv.org/pdf/2612.45751v1",
+    "scored_at": "2026-12-30T08:57:44.254172",
+    "title": "Why Silicon Sampling Fails",
+    "title_zh": "Silicon Sampling为何失效",
+    "tldr": "在10项调查和6个语言模型中，用人格化硅基受访者估计变量效应，其准确率甚至低于假定效应为零；直接询问效应则接近200名真实受访者。原因是人格提示只复现人口统计组的众数，抹去回答间的相关性，因此应询问统计量而非虚构个体。",
+    "topic_tags": [
+      "LLM模拟用户",
+      "调查方法",
+      "合成数据",
+      "统计推断"
+    ],
+    "url": "https://arxiv.org/abs/2612.45751v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Medical sociology distinguishes clinical pathology (disease), social judgment (sickness), and first-person experience (illness). Large language models (LLMs) can be prompted for these perspectives, yet whether role prompting captures social stigma or patient experience remains unclear. Ten LLMs chose which of two conditions was closer to a reference condition, with five text encoders as unprompted embedding baselines. Choices were compared with clinical relatedness, stigma (44 conditions), and patient Brief Illness Perception Questionnaire scores (47 conditions). For stigma and patient perceptions, LLM choices under clinician, public, and patient prompts were mapped into similarity spaces. Follow-up analyses added single-dimension prompts and direct ratings. Against 50% chance, LLM agreement was 73.4% to 76.8% for clinical relatedness, 60.9% to 73.0% for stigma (public prompt), and 52.6% to 57.0% for patient perceptions (patient prompt). Encoders showed a similar gradient (down to 52.5% to 55.8%), and every patient-perception 95% confidence interval included 50%. Public prompts raised stigma alignment over clinician prompts in half the LLMs ($R^2$ 0.608 to 0.683) and separated remitted from active states in most ($p < 0.05$). No patient prompt predicted personal or treatment control (single-dimension agreement 49.7% to 50.8%). Direct ratings tracked expected duration ($ρ$ 0.723 to 0.756) and symptom identity (0.605 to 0.671), whereas personal and treatment control correlations adjusted for consequences, symptoms, and duration were non-significant (0.098 to 0.219). Public prompts can steer LLMs toward societal stigma, whereas patient prompts do not capture how much control patients report. Patient role prompts should not replace patient-reported data.",
+    "ai_reason": "LLM为核心，并用患者感知问卷作比较",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "角色提示",
+      "文本嵌入"
+    ],
+    "authors": [
+      "Sangzin Ahn"
+    ],
+    "authors_full": [
+      {
+        "name": "Sangzin Ahn"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-29",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 44167,
+    "ingested_at": "2026-12-30T08:57:07.567967",
+    "issue": null,
+    "journal": "arXiv:cs.CL",
+    "pdf_url": "https://arxiv.org/pdf/2612.46770v1",
+    "scored_at": "2026-12-30T08:57:44.253645",
+    "title": "Large language models reflect clinical relatedness and social stigma, not patient-perceived illness control",
+    "title_zh": "大语言模型反映临床相关性与社会污名，而非患者感知的疾病控制",
+    "tldr": "比较10个LLM在临床医生、公众与患者角色提示下对疾病相似性、社会污名及患者疾病感知的判断。模型较好捕捉临床关联和社会污名，但患者提示对个人及治疗控制的预测接近随机，未能忠实反映患者主观体验。",
+    "topic_tags": [
+      "大语言模型评测",
+      "医疗社会学",
+      "社会污名",
+      "患者疾病感知"
+    ],
+    "url": "https://arxiv.org/abs/2612.46770v1",
     "volume": null,
     "year": 2026
   },
@@ -84864,6 +85339,86 @@
     "year": 2026
   },
   {
+    "abstract": null,
+    "ai_reason": "设计并评估认知状态自适应自主系统",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "认知状态预测",
+      "实时预测",
+      "自适应决策"
+    ],
+    "authors": [
+      "Jacob R. Kintz",
+      "Erin E. Richardson",
+      "Santiago Huertas Gonzalez",
+      "Allison P.",
+      "Hayman"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "University of Colorado – Boulder"
+        ],
+        "name": "Jacob R. Kintz",
+        "orcid": "https://orcid.org/0000-0001-9444-7409"
+      },
+      {
+        "affiliation": [
+          "University of Colorado – Boulder"
+        ],
+        "name": "Erin E. Richardson",
+        "orcid": "https://orcid.org/0009-0005-3839-4759"
+      },
+      {
+        "affiliation": [
+          "University of Colorado – Boulder"
+        ],
+        "name": "Santiago Huertas Gonzalez",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Allison P.",
+        "orcid": "https://orcid.org/0000-0001-7808-8557"
+      },
+      {
+        "affiliation": [
+          "University of Colorado – Boulder"
+        ],
+        "name": "Hayman",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "University of Colorado – Boulder"
+        ],
+        "name": "Torin K. Clark",
+        "orcid": "https://orcid.org/0000-0002-9345-9712"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026",
+    "doi": "10.1109/thms.2026.3718779",
+    "domain_score": 5.0,
+    "id": 44139,
+    "ingested_at": "2026-12-30T08:57:03.801266",
+    "issue": null,
+    "journal": "THMS",
+    "pdf_url": null,
+    "scored_at": "2026-12-30T08:57:46.488675",
+    "title": "Design and Evaluation of an Adaptive Autonomous System Utilizing Real-Time Predictions of Cognitive States",
+    "title_zh": "基于认知状态实时预测的自适应自主系统设计与评估",
+    "tldr": "面向用户认知状态的实时变化，构建以认知状态预测为依据的自适应自主系统，并评估其动态交互与任务适应效果；因缺少摘要，方法与结论仅据标题推断。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "自适应系统",
+      "认知状态识别"
+    ],
+    "url": "https://doi.org/10.1109/thms.2026.3718779",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "Large language models (LLMs) are increasingly being used to provide conversational support for health behaviour change. However, when users express ambivalence or uncertainty, general-purpose LLMs may produce directive, information-heavy, or action-oriented advice that is poorly aligned with early-stage motivation. This paper presents MotivationalLLM, an open-source conversational system designed to support ambivalent users through theory-guided dialogue. Drawing on the Transtheoretical Model (TTM) and Motivational Interviewing (MI), MotivationalLLM uses persona-based prompting and few-shot demonstrations to structure reflective responses around identity-based self-reevaluation rather than premature advice-giving. We evaluated the system in two studies. Study 1 compared five model variants across dietary behaviour change scenarios and assessed alignment with TTM self-reevaluation subprocesses, MI techniques, and linguistic accessibility. Study 2 used a within-subjects study to compare MotivationalLLM with a baseline LLM agent in multi-turn dietary conversations. MotivationalLLM produced responses more consistently aligned with cognitive and affective self-reevaluation and MI strategies than baseline variants, while descriptive comparisons with human counsellor reference responses showed similar readability. In user interactions, MotivationalLLM increased immediate behavioural intention without significantly changing knowledge or health-related perceptions, with descriptively higher participant counts for identity-based self-reevaluation processes. These findings show how behaviour change theory can inform the design of LLM-based conversational systems that support reflective engagement among users who are not yet ready to act.",
     "ai_reason": "LLM对话用于健康行为改变且含评估",
     "ai_score": 5.0,
@@ -101855,6 +102410,72 @@
   },
   {
     "abstract": null,
+    "ai_reason": "聚焦人机交互与可解释交互综述",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "可解释 AI",
+      "人机交互",
+      "交互式 AI"
+    ],
+    "authors": [
+      "Muhammad Raees",
+      "Inge Meijerink",
+      "Ioanna Lykourentzou",
+      "Vassilis-Javed Khan",
+      "Konstantinos Papangelis"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Muhammad Raees",
+        "orcid": "https://orcid.org/0000-0002-1581-0378"
+      },
+      {
+        "affiliation": [],
+        "name": "Inge Meijerink",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Ioanna Lykourentzou",
+        "orcid": "https://orcid.org/0000-0002-4243-4128"
+      },
+      {
+        "affiliation": [],
+        "name": "Vassilis-Javed Khan",
+        "orcid": "https://orcid.org/0000-0002-7333-981X"
+      },
+      {
+        "affiliation": [],
+        "name": "Konstantinos Papangelis",
+        "orcid": "https://orcid.org/0000-0001-5094-9837"
+      }
+    ],
+    "cited_by": 134,
+    "date": "2024-09",
+    "doi": "10.1016/j.ijhcs.2024.103301",
+    "domain_score": 4.0,
+    "id": 956,
+    "ingested_at": "2026-06-14T01:16:50.157760",
+    "issue": null,
+    "journal": "IJHCS",
+    "pdf_url": null,
+    "scored_at": "2026-12-30T08:59:02.388468",
+    "title": "From explainable to interactive AI: A literature review on current trends in human-AI interaction",
+    "title_zh": "从可解释AI到交互式AI：人机交互当前趋势文献综述",
+    "tldr": "综述可解释AI向交互式AI发展的趋势，聚焦人类与AI系统之间由单向说明转向持续互动的研究议题，梳理交互式系统的设计方法、应用场景及人机协同中的关键挑战。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "可解释性",
+      "人机协作",
+      "交互式AI"
+    ],
+    "url": "https://doi.org/10.1016/j.ijhcs.2024.103301",
+    "volume": "189",
+    "year": 2024
+  },
+  {
+    "abstract": null,
     "ai_reason": "情感计算分析学习情绪与自我调节",
     "ai_score": 3.0,
     "ai_type_tags": [
@@ -109757,6 +110378,67 @@
   },
   {
     "abstract": null,
+    "ai_reason": "评估多模态大模型可用性与人机协作",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "多模态",
+      "LLM",
+      "人机协作",
+      "人机交互"
+    ],
+    "authors": [
+      "Yiqiu Zhou",
+      "Jina Kang",
+      "Ha Nguyen"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "University of Illinois Urbana-Champaign"
+        ],
+        "name": "Yiqiu Zhou",
+        "orcid": "https://orcid.org/0009-0000-9004-9307"
+      },
+      {
+        "affiliation": [
+          "University of Illinois Urbana-Champaign"
+        ],
+        "name": "Jina Kang",
+        "orcid": "https://orcid.org/0000-0002-7043-5427"
+      },
+      {
+        "affiliation": [
+          "University of North Carolina at Chapel Hill"
+        ],
+        "name": "Ha Nguyen",
+        "orcid": "https://orcid.org/0000-0001-7138-1427"
+      }
+    ],
+    "cited_by": 1,
+    "date": "2026-05-04",
+    "doi": "10.1080/0144929x.2026.2662406",
+    "domain_score": 5.0,
+    "id": 44076,
+    "ingested_at": "2026-12-29T09:07:21.184120",
+    "issue": null,
+    "journal": "BIT",
+    "pdf_url": null,
+    "scored_at": "2026-12-30T08:57:46.487484",
+    "title": "Human-AI collaboration in classroom video analysis: evaluating the feasibility and usability of multimodal large language models for nonverbal behavior recognition",
+    "title_zh": "课堂视频分析中的人机协作：评估多模态大语言模型识别非言语行为的可行性与可用性",
+    "tldr": "评估多模态大语言模型在课堂视频中识别非言语行为的可行性与可用性，并考察人机协作对教学分析效率和结果质量的支持。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "可用性",
+      "多模态交互",
+      "人机协作"
+    ],
+    "url": "https://doi.org/10.1080/0144929x.2026.2662406",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": null,
     "ai_reason": "人-AI协作中解释的双重作用，核心AI+HCI",
     "ai_score": 5.0,
     "ai_type_tags": [
@@ -113654,6 +114336,75 @@
     ],
     "url": "https://doi.org/10.1016/j.chb.2025.108760",
     "volume": "176",
+    "year": 2026
+  },
+  {
+    "abstract": null,
+    "ai_reason": "聚焦生成式AI融入医患在线沟通体验",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "AI 助手",
+      "人机协作"
+    ],
+    "authors": [
+      "Minghuan Shou",
+      "Furong Jia",
+      "Ruihan Yang",
+      "Jie Yu"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Hangzhou Dianzi University"
+        ],
+        "name": "Minghuan Shou",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Xi’an Jiaotong-Liverpool University, Suzhou, People’s Republic of China",
+          "Shanghai Jiao Tong University School of Medicine"
+        ],
+        "name": "Furong Jia",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "Temple University"
+        ],
+        "name": "Ruihan Yang",
+        "orcid": null
+      },
+      {
+        "affiliation": [
+          "University of Nottingham Ningbo China"
+        ],
+        "name": "Jie Yu",
+        "orcid": null
+      }
+    ],
+    "cited_by": 1,
+    "date": "2026-04-23",
+    "doi": "10.1080/0144929x.2026.2662400",
+    "domain_score": 4.0,
+    "id": 44075,
+    "ingested_at": "2026-12-29T09:07:21.150001",
+    "issue": null,
+    "journal": "BIT",
+    "pdf_url": null,
+    "scored_at": "2026-12-30T08:57:46.487730",
+    "title": "Improving the doctor-patient relationship: insights from enhancing the integration of generative artificial intelligence (AI) tools in online medical consultation",
+    "title_zh": "改善医患关系：在线医疗咨询中加强生成式人工智能（AI）工具整合的启示",
+    "tldr": "探讨将生成式AI整合至在线医疗咨询的方式及其对医患关系的改善作用，关注AI在信息支持、沟通促进与信任构建中的应用。",
+    "topic_tags": [
+      "服务体验",
+      "医患沟通",
+      "人机交互(HCI)",
+      "信任"
+    ],
+    "url": "https://doi.org/10.1080/0144929x.2026.2662400",
+    "volume": null,
     "year": 2026
   },
   {
@@ -125867,6 +126618,77 @@
     "url": "https://doi.org/10.1016/j.ijhcs.2020.102560",
     "volume": "146",
     "year": 2021
+  },
+  {
+    "abstract": null,
+    "ai_reason": "实证考察智能体主人福祉与行为变化",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "智能体/Agent",
+      "AI 助手",
+      "人机交互"
+    ],
+    "authors": [
+      "Zicheng Zhu",
+      "Zimo Xia",
+      "Tianqi Song",
+      "Yugin Tan",
+      "Renwen Zhang"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Zicheng Zhu",
+        "orcid": "https://orcid.org/0000-0002-4332-2515"
+      },
+      {
+        "affiliation": [],
+        "name": "Zimo Xia",
+        "orcid": "https://orcid.org/0009-0007-6308-3439"
+      },
+      {
+        "affiliation": [],
+        "name": "Tianqi Song",
+        "orcid": "https://orcid.org/0000-0001-6902-5503"
+      },
+      {
+        "affiliation": [],
+        "name": "Yugin Tan",
+        "orcid": "https://orcid.org/0009-0006-7357-0436"
+      },
+      {
+        "affiliation": [],
+        "name": "Renwen Zhang",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Yi-Chieh Lee",
+        "orcid": "https://orcid.org/0000-0002-5484-6066"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12",
+    "doi": "10.1016/j.ijhcs.2026.104006",
+    "domain_score": 5.0,
+    "id": 44073,
+    "ingested_at": "2026-12-29T09:07:21.082555",
+    "issue": null,
+    "journal": "IJHCS",
+    "pdf_url": null,
+    "scored_at": "2026-12-30T08:57:46.486688",
+    "title": "Observing personal agents’ prosocial behaviors: Effects on owners’ well-being, prosocial willingness, and self-perception",
+    "title_zh": "观察个人智能体的亲社会行为：对所有者福祉、亲社会意愿与自我感知的影响",
+    "tldr": "考察个人智能体展现亲社会行为后，对其拥有者的幸福感、亲社会意愿与自我感知的影响，揭示代理行为如何通过观察效应塑造用户心理状态。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "人机协作",
+      "伦理",
+      "用户画像"
+    ],
+    "url": "https://doi.org/10.1016/j.ijhcs.2026.104006",
+    "volume": null,
+    "year": 2026
   },
   {
     "abstract": null,

@@ -2,8 +2,8 @@
   "abstract": "The drive toward frictionless AI systems promises efficiency but risks fostering mindless AI reliance, eroding the critical engagement and user control essential to meaningful human-AI collaboration. To counter this, researchers have proposed design friction, which strategically constrains AI outputs to disrupt heuristic acceptance and prompt analytical thinking. However, existing frictional designs have been evaluated only within single-task settings, leaving their cross-context efficacy unexamined, which is increasingly problematic as general-purpose generative AI is now deployed across tasks with widely varying cognitive demands. We operationalized two frictional design features: deliberate uncertainty and deliberate withholding, and evaluated them in a between-subjects experiment across four task contexts varying in stakes and creativity demand. We found that the effectiveness of AI friction is conditional on specific task characteristics. Deliberate uncertainty elevated critical thinking under high stakes, but offered little under low stakes. Deliberate withholding promoted autonomy and solution diversity in high-creativity tasks, but actively degraded task accuracy in low-creativity ones. We synthesize these findings into a contextual framework that reframes the design question from whether to introduce friction toward which form of friction suits which configuration of task demand.",
   "ai_type_tags": [
     "GenAI",
-    "人机协作",
-    "可用性 AI"
+    "人机交互",
+    "人机协作"
   ],
   "arxiv_id": "2612.44473",
   "authors": [
@@ -31,6 +31,18 @@
     }
   ],
   "channel_profiles": {
+    "ob": {
+      "ai_reason": "核心研究生成式AI协作与依赖",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "在四种任务情境中开展组间实验，检验“有意呈现不确定性”和“有意 withholding”两种设计摩擦。摩擦效果取决于任务特征：不确定性在高风险任务中促进批判性思考；信息 withholding 在高创造力任务中提升自主性与方案多样性，却损害低创造力任务的准确性。",
+      "topic_tags": [
+        "人机协作",
+        "交互设计",
+        "批判性思维",
+        "创造力"
+      ]
+    },
     "ur": {
       "ai_reason": "以受控实验评估人机协作中的设计摩擦",
       "ai_score": 5.0,
@@ -45,6 +57,7 @@
     }
   },
   "channels": [
+    "ob",
     "ur"
   ],
   "cited_by": 0,
@@ -56,13 +69,18 @@
   "pdf_url": "https://arxiv.org/pdf/2612.44473v1",
   "source_refs": [
     {
+      "channel": "ob",
+      "legacy_id": 89976,
+      "revision": "2afd8dbaca72fed082ce57874b5a0c962e9dcbfc"
+    },
+    {
       "channel": "ur",
       "legacy_id": 44089,
-      "revision": "0e0026b26f8e40fd4d83fedfd755471228e35ca6"
+      "revision": "1b5695588bdb8bc643dd5397a0fa1a93345b25c4"
     }
   ],
   "title": "Contextual Design Friction to Foster Mindful Interaction in Human-AI Collaboration",
-  "title_zh": "促进人机协作中审慎互动的情境化设计阻力",
+  "title_zh": "以情境设计阻力促进人机协作中的审慎交互",
   "unified_ingested_at": "2026-12-29T09:14:14.847159Z",
   "url": "https://arxiv.org/abs/2612.44473v1",
   "volume": null,

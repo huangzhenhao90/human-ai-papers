@@ -1,0 +1,81 @@
+{
+  "abstract": "Multimodal Large Language Models (MLLMs) have demonstrated remarkable performance on the design-to-code task, i.e., generating UI code from UI mock-ups. However, existing benchmarks only contain static web pages for evaluation and ignore the dynamic interaction, limiting the practicality, usability and user engagement of the generated webpages.   To bridge these gaps, we present the first systematic investigation of MLLMs in generating interactive webpages. Specifically, we formulate the Interaction-to-Code task and establish the Interaction2Code benchmark, encompassing 127 unique webpages and 374 distinct interactions across 15 webpage types and 31 interaction categories. Through comprehensive experiments utilizing state-of-the-art (SOTA) MLLMs, evaluated via both automatic metrics and human assessments, we identify four critical limitations of MLLM on Interaction-to-Code task: (1) inadequate generation of interaction compared with full page, (2) prone to ten types of failure, (3) poor performance on visually subtle interactions, and (4) insufficient undestanding on interaction when limited to single-modality visual descriptions. To address these limitations, we propose four enhancement strategies: Interactive Element Highlighting, Failureaware Prompting (FAP), Visual Saliency Enhancement, and Visual-Textual Descriptions Combination, all aiming at improving MLLMs' performance on the Interaction-toCode task. The Interaction2Code benchmark and code are available in https://github. com/WebPAI/Interaction2Code.",
+  "ai_type_tags": [
+    "多模态",
+    "LLM",
+    "代码生成"
+  ],
+  "arxiv_id": "2411.03292",
+  "authors": [
+    "Jingyu Xiao",
+    "Yuxuan Wan",
+    "Yintong Huo",
+    "Zixin Wang",
+    "Xinyi Xu"
+  ],
+  "authors_full": [
+    {
+      "name": "Jingyu Xiao"
+    },
+    {
+      "name": "Yuxuan Wan"
+    },
+    {
+      "name": "Yintong Huo"
+    },
+    {
+      "name": "Zixin Wang"
+    },
+    {
+      "name": "Xinyi Xu"
+    },
+    {
+      "name": "Wenxuan Wang"
+    },
+    {
+      "name": "Zhiyao Xu"
+    },
+    {
+      "name": "Yuhang Wang"
+    },
+    {
+      "name": "Michael R. Lyu"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "MLLM网页交互生成及人类评估",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "针对多模态大模型生成网页代码时忽视动态交互的问题，构建含127个页面、374项交互的基准，结合自动指标与人工评估发现其在交互完整性、细微视觉交互及单模态理解方面存在局限，并提出元素高亮、失败提示、视觉显著性增强和图文描述组合策略。",
+      "topic_tags": [
+        "人机交互(HCI)",
+        "可用性",
+        "可视化"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2024-11-05",
+  "doi": "10.1109/ase63991.2025.00028",
+  "id": "p_iH36Y8REqBQXBfwS",
+  "issue": null,
+  "journal": "arXiv:cs.SE",
+  "pdf_url": "https://arxiv.org/pdf/2411.03292v3",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 8455,
+      "revision": "1b5695588bdb8bc643dd5397a0fa1a93345b25c4"
+    }
+  ],
+  "title": "Interaction2Code: Benchmarking MLLM-based Interactive Webpage Code Generation from Interactive Prototyping",
+  "title_zh": "Interaction2Code：交互式原型到MLLM交互网页代码生成的基准评测",
+  "unified_ingested_at": "2026-12-30T09:04:05.413614Z",
+  "url": "https://arxiv.org/abs/2411.03292v3",
+  "volume": null,
+  "year": 2024
+}

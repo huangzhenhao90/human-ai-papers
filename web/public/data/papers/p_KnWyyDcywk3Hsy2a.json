@@ -1,0 +1,69 @@
+{
+  "abstract": "This study introduces a novel evaluation framework, distinct from prior methods that mostly use prompts in structured scenarios, to uncover implicit gender stereotypes and name-based racial associations exhibited by large language models (LLMs) when portraying professions. Our approach leverages free-form storytelling: we prompt LLMs to generate characters across various occupations, then infer gender from protagonist names and estimate name-based racial associations using established demographic-inference procedures. Because race cannot be reliably inferred from names at the individual level, the racial categories we report are probabilistic name-demographic associations in the U.S. context. Across 11 prominent LLMs, we find a consistent overrepresentation of female protagonists in most occupations. Complementary within-family ablations on OLMo 3 and Llama 3.2 pretraining/post-training checkpoints indicate that post-training alignment is a plausible contributor to this shift, although pretraining data, prompt framing, and broader societal feedback loops may also play a role. Despite this, when ranking occupations from most female-associated to most male-associated based on the models' output, the resulting order still closely aligns with human stereotypes. In addition, we find that generated protagonist names are predominantly associated with white, non-Hispanic demographic cues across most professions, and the per-occupation ordering implied by these name-based cues correlates only weakly with U.S. labor statistics. These findings highlight the importance of mitigation measures that go beyond surface-level demographic rebalancing for both gender representation and name-based racial cues.",
+  "ai_type_tags": [
+    "LLM",
+    "偏见检测",
+    "AI治理"
+  ],
+  "arxiv_id": "2612.42150",
+  "authors": [
+    "Evan Chen",
+    "Run-Jun Zhan",
+    "Yan-Bai Lin",
+    "Hung-Han Wu",
+    "Hung-Hsuan Chen"
+  ],
+  "authors_full": [
+    {
+      "name": "Evan Chen"
+    },
+    {
+      "name": "Run-Jun Zhan"
+    },
+    {
+      "name": "Yan-Bai Lin"
+    },
+    {
+      "name": "Hung-Han Wu"
+    },
+    {
+      "name": "Hung-Hsuan Chen"
+    }
+  ],
+  "channel_profiles": {
+    "ob": {
+      "ai_reason": "评估大模型职业性别与种族偏见",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "利用自由叙事故事评估11个大语言模型对职业的隐性性别与姓名种族联想。模型在多数职业中过度塑造女性主角，姓名线索偏向美国白人、非西班牙裔群体，职业性别排序仍高度符合社会刻板印象；后训练对齐可能是偏差来源之一。",
+      "topic_tags": [
+        "公平性",
+        "偏见",
+        "性别刻板印象"
+      ]
+    }
+  },
+  "channels": [
+    "ob"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-25",
+  "doi": null,
+  "id": "p_KnWyyDcywk3Hsy2a",
+  "issue": null,
+  "journal": "arXiv:cs.CL",
+  "pdf_url": "https://arxiv.org/pdf/2612.42150v1",
+  "source_refs": [
+    {
+      "channel": "ob",
+      "legacy_id": 89968,
+      "revision": "2afd8dbaca72fed082ce57874b5a0c962e9dcbfc"
+    }
+  ],
+  "title": "Assessing Implicit Gender and Racial Biases Towards Professions in Large Language Models: An Empirical Investigation",
+  "title_zh": "评估大型语言模型对各类职业的隐性性别与种族偏见：实证研究",
+  "unified_ingested_at": "2026-12-30T09:04:05.413614Z",
+  "url": "https://arxiv.org/abs/2612.42150v1",
+  "volume": null,
+  "year": 2026
+}

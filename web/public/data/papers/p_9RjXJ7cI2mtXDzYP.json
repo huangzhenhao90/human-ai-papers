@@ -1,0 +1,51 @@
+{
+  "abstract": "Gender association audits usually score cues in isolation, although the association expressed by a language model may depend on how cues are combined. We ask whether isolated cue effects suffice to predict the realized association in a joint context. We introduce Midpoint-to-Contrast (M2C), which separates cue-conditioned association from additive effects shared by matched texts and predicts their representation contrast from their midpoint. Across six instruction-tuned models and 138 unseen cue compositions, we find that cue conflict exposes the limitations of isolated measurements. Aligned cues are often close to additive, whereas in conflicting occupation--hobby combinations a cue with weaker isolated association can prevail over a stronger one. Learned cue weights explain much of this directional pattern, but even after calibration on composition training folds, predictions from joint representations outperform weighted and quadratic models of isolated scores. Across all six models, the improvement in $R^2$ over learned weighted addition ranges from 0.045 to 0.311. Layerwise analysis further distinguishes the early availability of contrast-predictive information from the later emergence of the final association ranking. These findings show why isolated cue scores cannot always characterize gender association in context and motivate bias audits that measure associations in composition.",
+  "ai_type_tags": [
+    "LLM",
+    "可解释 AI"
+  ],
+  "arxiv_id": "2612.41493",
+  "authors": [
+    "Haotian Ma"
+  ],
+  "authors_full": [
+    {
+      "name": "Haotian Ma"
+    }
+  ],
+  "channel_profiles": {
+    "ob": {
+      "ai_reason": "核心审计语言模型性别关联",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "考察语言模型中的性别关联能否由孤立线索评分预测。提出M2C方法，在6个指令微调模型和138种未见组合中发现：对齐线索近似可加，冲突情境中较弱线索可能胜出；联合表征优于加权和二次模型，表明偏见审计应纳入组合语境。",
+      "topic_tags": [
+        "偏见",
+        "公平性"
+      ]
+    }
+  },
+  "channels": [
+    "ob"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-24",
+  "doi": null,
+  "id": "p_9RjXJ7cI2mtXDzYP",
+  "issue": null,
+  "journal": "arXiv:cs.CL",
+  "pdf_url": "https://arxiv.org/pdf/2612.41493v1",
+  "source_refs": [
+    {
+      "channel": "ob",
+      "legacy_id": 89969,
+      "revision": "2afd8dbaca72fed082ce57874b5a0c962e9dcbfc"
+    }
+  ],
+  "title": "Compositional Gender Associations in Language Models",
+  "title_zh": "语言模型中的组合性别关联",
+  "unified_ingested_at": "2026-12-30T09:04:05.413614Z",
+  "url": "https://arxiv.org/abs/2612.41493v1",
+  "volume": null,
+  "year": 2026
+}

@@ -1,0 +1,63 @@
+{
+  "abstract": "Machine learning (ML) models are often integrated into ML-enabled systems to provide software functionality that would otherwise be impossible. This integration requires the selection of an appropriate ML model export format, for which many options are available. These formats are crucial for ensuring a seamless integration, and choosing a suboptimal one can negatively impact system development. However, little evidence is available to guide practitioners during the export format selection.   We therefore evaluated various model export formats regarding their impact on the development of ML-enabled systems from an integration perspective. Based on the results of a preliminary questionnaire survey (n=17), we designed an extensive embedded case study with two ML-enabled systems in three versions with different technologies. We then analyzed the effect of five popular export formats, namely ONNX, Pickle, TensorFlow's SavedModel, PyTorch's TorchScript, and Joblib. In total, we studied 30 units of analysis (2 systems x 3 tech stacks x 5 formats) and collected data via structured field notes.   The holistic qualitative analysis of the results indicated that ONNX offered the most efficient integration and portability across most cases. SavedModel and TorchScript were very convenient to use in Python-based systems, but otherwise required workarounds (TorchScript more than SavedModel). SavedModel also allowed the easy incorporation of preprocessing logic into a single file, which made it scalable for complex deep learning use cases. Pickle and Joblib were the most challenging to integrate, even in Python-based systems. Regarding technical support, all model export formats had strong technical documentation and strong community support across platforms such as Stack Overflow and Reddit. Practitioners can use our findings to inform the selection of ML export formats suited to their context.",
+  "ai_type_tags": [
+    "模型导出",
+    "MLOps",
+    "跨框架互操作",
+    "机器学习系统"
+  ],
+  "arxiv_id": "2502.00429",
+  "authors": [
+    "Shreyas Kumar Parida",
+    "Ilias Gerostathopoulos",
+    "Justus Bogner"
+  ],
+  "authors_full": [
+    {
+      "name": "Shreyas Kumar Parida"
+    },
+    {
+      "name": "Ilias Gerostathopoulos"
+    },
+    {
+      "name": "Justus Bogner"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "问卷与案例研究开发者体验",
+      "ai_score": 3.0,
+      "domain_score": 4.0,
+      "tldr": "通过问卷与嵌入案例比较五种模型导出格式对机器学习系统开发的影响。ONNX跨技术栈集成与可移植性最佳；SavedModel和TorchScript在Python系统中更便捷，但跨环境常需变通。",
+      "topic_tags": [
+        "系统集成",
+        "模型部署",
+        "开发者体验",
+        "模型可移植性"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2025-02-01",
+  "doi": "10.1109/cain66642.2025.00014",
+  "id": "p_Ar8j9XPU9ogFDgCm",
+  "issue": null,
+  "journal": "arXiv:cs.SE",
+  "pdf_url": "https://arxiv.org/pdf/2502.00429v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 8255,
+      "revision": "1b5695588bdb8bc643dd5397a0fa1a93345b25c4"
+    }
+  ],
+  "title": "How Do Model Export Formats Impact the Development of ML-Enabled Systems? A Case Study on Model Integration",
+  "title_zh": "模型导出格式对机器学习系统开发的影响：模型集成案例研究",
+  "unified_ingested_at": "2026-12-30T09:04:05.413614Z",
+  "url": "https://arxiv.org/abs/2502.00429v1",
+  "volume": null,
+  "year": 2025
+}
