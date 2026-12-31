@@ -1,0 +1,92 @@
+{
+  "abstract": "CodeCompose is an AI-assisted code authoring tool powered by large language models (LLMs) that provides inline suggestions to 10's of thousands of developers at Meta. In this paper, we present how we scaled the product from displaying single-line suggestions to multi-line suggestions. This evolution required us to overcome several unique challenges in improving the usability of these suggestions for developers.   First, we discuss how multi-line suggestions can have a 'jarring' effect, as the LLM's suggestions constantly move around the developer's existing code, which would otherwise result in decreased productivity and satisfaction.   Second, multi-line suggestions take significantly longer to generate; hence we present several innovative investments we made to reduce the perceived latency for users. These model-hosting optimizations sped up multi-line suggestion latency by 2.5x.   Finally, we conduct experiments on 10's of thousands of engineers to understand how multi-line suggestions impact the user experience and contrast this with single-line suggestions. Our experiments reveal that (i) multi-line suggestions account for 42% of total characters accepted (despite only accounting for 16% for displayed suggestions) (ii) multi-line suggestions almost doubled the percentage of keystrokes saved for users from 9% to 17%. Multi-line CodeCompose has been rolled out to all engineers at Meta, and less than 1% of engineers have opted out of multi-line suggestions.",
+  "ai_type_tags": [
+    "LLM",
+    "代码生成",
+    "AI 助手",
+    "人机交互"
+  ],
+  "arxiv_id": "2402.04141",
+  "authors": [
+    "Omer Dunay",
+    "Daniel Cheng",
+    "Adam Tait",
+    "Parth Thakkar",
+    "Peter C Rigby"
+  ],
+  "authors_full": [
+    {
+      "name": "Omer Dunay"
+    },
+    {
+      "name": "Daniel Cheng"
+    },
+    {
+      "name": "Adam Tait"
+    },
+    {
+      "name": "Parth Thakkar"
+    },
+    {
+      "name": "Peter C Rigby"
+    },
+    {
+      "name": "Andy Chiu"
+    },
+    {
+      "name": "Imad Ahmad"
+    },
+    {
+      "name": "Arun Ganesan"
+    },
+    {
+      "name": "Chandra Maddila"
+    },
+    {
+      "name": "Vijayaraghavan Murali"
+    },
+    {
+      "name": "Ali Tayyebi"
+    },
+    {
+      "name": "Nachiappan Nagappan"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "开发者交互体验与满意度评估明确",
+      "ai_score": 5.0,
+      "domain_score": 4.0,
+      "tldr": "CodeCompose将大模型行内代码建议扩展至多行，通过模型托管优化将延迟缩短2.5倍。数万工程师实验显示，多行建议虽仅占展示量16%，却贡献42%的接受字符，使按键节省率由9%升至17%。",
+      "topic_tags": [
+        "AI 编程",
+        "人机协作",
+        "可用性",
+        "工业实践"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2024-02-06",
+  "doi": null,
+  "id": "p_Hnp4lWB_B1cKdX5s",
+  "issue": null,
+  "journal": "arXiv:cs.SE",
+  "pdf_url": "https://arxiv.org/pdf/2402.04141v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 8308,
+      "revision": "b1c8be7b102aff07d83fce52426579a5c640c967"
+    }
+  ],
+  "title": "Multi-line AI-assisted Code Authoring",
+  "title_zh": "AI 辅助的多行代码编写",
+  "unified_ingested_at": "2026-12-31T09:02:14.799367Z",
+  "url": "https://arxiv.org/abs/2402.04141v1",
+  "volume": null,
+  "year": 2024
+}

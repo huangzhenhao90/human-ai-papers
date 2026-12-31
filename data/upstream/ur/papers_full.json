@@ -4883,6 +4883,63 @@
     "year": 2023
   },
   {
+    "abstract": "Programmers increasingly rely on Large Language Models (LLMs) for code generation. However, misalignment between programmers' goals and generated code complicates the code evaluation process and demands frequent switching between prompt authoring and code evaluation. Yet, current LLM-driven code assistants lack sufficient scaffolding to help programmers format intentions from their overarching goals, a crucial step before translating these intentions into natural language prompts. To address this gap, we adopted an iterative design process to gain insights into programmers' strategies when using LLMs for programming. Building on our findings, we created CoLadder, a system that supports programmers by facilitating hierarchical task decomposition, direct code segment manipulation, and result evaluation during prompt authoring. A user study with 12 experienced programmers showed that CoLadder is effective in helping programmers externalize their problem-solving intentions flexibly, improving their ability to evaluate and modify code across various abstraction levels, from goal to final code implementation.",
+    "ai_reason": "以LLM代码助手为核心，并据程序员策略迭代设计",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "GenAI",
+      "AI 助手",
+      "人机协作"
+    ],
+    "authors": [
+      "Ryan Yen",
+      "Jiawen Zhu",
+      "Sangho Suh",
+      "Haijun Xia",
+      "Jian Zhao"
+    ],
+    "authors_full": [
+      {
+        "name": "Ryan Yen"
+      },
+      {
+        "name": "Jiawen Zhu"
+      },
+      {
+        "name": "Sangho Suh"
+      },
+      {
+        "name": "Haijun Xia"
+      },
+      {
+        "name": "Jian Zhao"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2023-10-12",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 7971,
+    "ingested_at": "2026-06-14T13:03:20.036208",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2310.08699v2",
+    "scored_at": "2026-12-31T08:57:42.138481",
+    "title": "CoLadder: Supporting Programmers with Hierarchical Code Generation in Multi-Level Abstraction",
+    "title_zh": "CoLadder：在多层次抽象中通过分层代码生成支持程序员",
+    "tldr": "针对程序员使用大模型时目标与生成代码错位、需反复编写提示的问题，CoLadder以层级任务分解、代码片段操作和结果评估支持提示编写。12名资深程序员参与的用户研究显示，该系统有助于外显问题解决意图，并在目标到代码实现的不同抽象层级间评价与修改代码。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "用户研究方法",
+      "可用性",
+      "开发者工具"
+    ],
+    "url": "https://arxiv.org/abs/2310.08699v2",
+    "volume": null,
+    "year": 2023
+  },
+  {
     "abstract": "Open source software (OSS) licenses regulate the conditions under which users can reuse, modify, and distribute the software legally. However, there exist various OSS licenses in the community, written in a formal language, which are typically long and complicated to understand. In this paper, we conducted a 661-participants online survey to investigate the perspectives and practices of developers towards OSS licenses. The user study revealed an indeed need for an automated tool to facilitate license understanding. Motivated by the user study and the fast growth of licenses in the community, we propose the first study towards automated license summarization. Specifically, we released the first high quality text summarization dataset and designed two tasks, i.e., license text summarization (LTS), aiming at generating a relatively short summary for an arbitrary license, and license term classification (LTC), focusing on the attitude inference towards a predefined set of key license terms (e.g., Distribute). Aiming at the two tasks, we present LiSum, a multi-task learning method to help developers overcome the obstacles of understanding OSS licenses. Comprehensive experiments demonstrated that the proposed jointly training objective boosted the performance on both tasks, surpassing state-of-the-art baselines with gains of at least 5 points w.r.t. F1 scores of four summarization metrics and achieving 95.13% micro average F1 score for classification simultaneously. We released all the datasets, the replication package, and the questionnaires for the community.",
     "ai_reason": "661人开发者调查并构建多任务摘要模型",
     "ai_score": 5.0,
@@ -9151,6 +9208,63 @@
     "year": 2024
   },
   {
+    "abstract": "Generative AI models are increasingly being integrated into human task workflows, enabling the production of expressive content across a wide range of contexts. Unlike traditional human-AI design methods, the new approach to designing generative capabilities focuses heavily on prompt engineering strategies. This shift requires a deeper understanding of how collaborative software teams establish and apply design guidelines, iteratively prototype prompts, and evaluate them to achieve specific outcomes. To explore these dynamics, we conducted design studies with 39 industry professionals, including UX designers, AI engineers, and product managers. Our findings highlight emerging practices and role shifts in AI system prototyping among multistakeholder teams. We observe various prompting and prototyping strategies, highlighting the pivotal role of to-be-generated content characteristics in enabling rapid, iterative prototyping with generative AI. By identifying associated challenges, such as the limited model interpretability and overfitting the design to specific example content, we outline considerations for generative AI prototyping.",
+    "ai_reason": "对39名行业人员开展设计研究",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "LLM",
+      "人机协作",
+      "可解释 AI"
+    ],
+    "authors": [
+      "Hari Subramonyam",
+      "Divy Thakkar",
+      "Andrew Ku",
+      "Jürgen Dieber",
+      "Anoop Sinha"
+    ],
+    "authors_full": [
+      {
+        "name": "Hari Subramonyam"
+      },
+      {
+        "name": "Divy Thakkar"
+      },
+      {
+        "name": "Andrew Ku"
+      },
+      {
+        "name": "Jürgen Dieber"
+      },
+      {
+        "name": "Anoop Sinha"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-02-27",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 8303,
+    "ingested_at": "2026-06-14T13:03:20.559046",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2402.17721v2",
+    "scored_at": "2026-12-31T08:57:30.092169",
+    "title": "Prototyping with Prompts: Emerging Approaches and Challenges in Generative AI Design for Collaborative Software Teams",
+    "title_zh": "利用提示词进行原型设计：协作软件团队中生成式AI设计的新兴方法与挑战",
+    "tldr": "对39名UX设计师、AI工程师和产品经理开展设计研究，考察生成式AI能力中的提示原型实践。团队通过快速迭代提示探索生成内容，目标内容特征决定原型策略，并推动角色调整；模型可解释性有限及对示例内容过拟合构成主要挑战。",
+    "topic_tags": [
+      "生成式 AI 设计",
+      "提示工程",
+      "人机协作",
+      "用户体验(UX)"
+    ],
+    "url": "https://arxiv.org/abs/2402.17721v2",
+    "volume": null,
+    "year": 2024
+  },
+  {
     "abstract": "Data is becoming more complex, and so are the approaches designed to process it. Enterprises have access to more data than ever, but many still struggle to glean the full potential of insights from what they have. This research explores the challenges and experiences of Iranian developers in implementing the MLOps paradigm within enterprise settings. MLOps, or Machine Learning Operations, is a discipline focused on automating the continuous delivery of machine learning models. In this study, we review the most popular MLOps tools used by leading technology enterprises. Additionally, we present the results of a questionnaire answered by over 110 Iranian Machine Learning experts and Software Developers, shedding light on MLOps tools and the primary obstacles faced. The findings reveal that data quality problems, a lack of resources, and difficulties in model deployment are among the primary challenges faced by practitioners. Collaboration between ML, DevOps, Ops, and Science teams is seen as a pivotal challenge in implementing MLOps effectively.",
     "ai_reason": "问卷调查110余名开发者，聚焦MLOps实施体验",
     "ai_score": 5.0,
@@ -9250,6 +9364,129 @@
       "问卷"
     ],
     "url": "https://arxiv.org/abs/2402.05337v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "CodeCompose is an AI-assisted code authoring tool powered by large language models (LLMs) that provides inline suggestions to 10's of thousands of developers at Meta. In this paper, we present how we scaled the product from displaying single-line suggestions to multi-line suggestions. This evolution required us to overcome several unique challenges in improving the usability of these suggestions for developers.   First, we discuss how multi-line suggestions can have a 'jarring' effect, as the LLM's suggestions constantly move around the developer's existing code, which would otherwise result in decreased productivity and satisfaction.   Second, multi-line suggestions take significantly longer to generate; hence we present several innovative investments we made to reduce the perceived latency for users. These model-hosting optimizations sped up multi-line suggestion latency by 2.5x.   Finally, we conduct experiments on 10's of thousands of engineers to understand how multi-line suggestions impact the user experience and contrast this with single-line suggestions. Our experiments reveal that (i) multi-line suggestions account for 42% of total characters accepted (despite only accounting for 16% for displayed suggestions) (ii) multi-line suggestions almost doubled the percentage of keystrokes saved for users from 9% to 17%. Multi-line CodeCompose has been rolled out to all engineers at Meta, and less than 1% of engineers have opted out of multi-line suggestions.",
+    "ai_reason": "开发者交互体验与满意度评估明确",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "代码生成",
+      "AI 助手",
+      "人机交互"
+    ],
+    "authors": [
+      "Omer Dunay",
+      "Daniel Cheng",
+      "Adam Tait",
+      "Parth Thakkar",
+      "Peter C Rigby"
+    ],
+    "authors_full": [
+      {
+        "name": "Omer Dunay"
+      },
+      {
+        "name": "Daniel Cheng"
+      },
+      {
+        "name": "Adam Tait"
+      },
+      {
+        "name": "Parth Thakkar"
+      },
+      {
+        "name": "Peter C Rigby"
+      },
+      {
+        "name": "Andy Chiu"
+      },
+      {
+        "name": "Imad Ahmad"
+      },
+      {
+        "name": "Arun Ganesan"
+      },
+      {
+        "name": "Chandra Maddila"
+      },
+      {
+        "name": "Vijayaraghavan Murali"
+      },
+      {
+        "name": "Ali Tayyebi"
+      },
+      {
+        "name": "Nachiappan Nagappan"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-02-06",
+    "doi": null,
+    "domain_score": 4.0,
+    "id": 8308,
+    "ingested_at": "2026-06-14T13:03:20.562396",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2402.04141v1",
+    "scored_at": "2026-12-31T08:57:30.093588",
+    "title": "Multi-line AI-assisted Code Authoring",
+    "title_zh": "AI 辅助的多行代码编写",
+    "tldr": "CodeCompose将大模型行内代码建议扩展至多行，通过模型托管优化将延迟缩短2.5倍。数万工程师实验显示，多行建议虽仅占展示量16%，却贡献42%的接受字符，使按键节省率由9%升至17%。",
+    "topic_tags": [
+      "AI 编程",
+      "人机协作",
+      "可用性",
+      "工业实践"
+    ],
+    "url": "https://arxiv.org/abs/2402.04141v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "With the rapid advance of machine learning (ML) technology, large language models (LLMs) are increasingly explored as an intelligent tool to generate program code from natural language specifications. However, existing evaluations of LLMs have focused on their capabilities in comparison with humans. It is desirable to evaluate their usability when deciding on whether to use a LLM in software production. This paper proposes a user centric method for this purpose. It includes metadata in the test cases of a benchmark to describe their usages, conducts testing in a multi-attempt process that mimics the uses of LLMs, measures LLM generated solutions on a set of quality attributes that reflect usability, and evaluates the performance based on user experiences in the uses of LLMs as a tool.   The paper also reports a case study with the method in the evaluation of ChatGPT's usability as a code generation tool for the R programming language. Our experiments demonstrated that ChatGPT is highly useful for generating R program code although it may fail on hard programming tasks. The user experiences are good with overall average number of attempts being 1.61 and the average time of completion being 47.02 seconds. Our experiments also found that the weakest aspect of usability is conciseness, which has a score of 3.80 out of 5.",
+    "ai_reason": "提出以用户经验为核心评估方法",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "LLM",
+      "ChatGPT",
+      "代码生成",
+      "可用性 AI"
+    ],
+    "authors": [
+      "Tanha Miah",
+      "Hong Zhu"
+    ],
+    "authors_full": [
+      {
+        "name": "Tanha Miah"
+      },
+      {
+        "name": "Hong Zhu"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-02-05",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 8309,
+    "ingested_at": "2026-06-14T13:03:20.562968",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2402.03130v3",
+    "scored_at": "2026-12-31T08:57:30.093761",
+    "title": "User Centric Evaluation of Code Generation Tools",
+    "title_zh": "以用户为中心的代码生成工具评估",
+    "tldr": "提出面向用户的代码生成工具评估方法，以用例元数据、多轮尝试及可用性质量指标衡量真实体验。ChatGPT生成R代码总体有用，难度较高任务易失败，平均尝试1.61次、完成耗时47.02秒，简洁性最弱。",
+    "topic_tags": [
+      "可用性",
+      "用户研究方法",
+      "代码生成",
+      "人机交互"
+    ],
+    "url": "https://arxiv.org/abs/2402.03130v3",
     "volume": null,
     "year": 2024
   },
@@ -11406,6 +11643,53 @@
       "敏捷开发"
     ],
     "url": "https://arxiv.org/abs/2406.16259v1",
+    "volume": null,
+    "year": 2024
+  },
+  {
+    "abstract": "Prompt design plays a crucial role in shaping the efficacy of ChatGPT, influencing the model's ability to extract contextually accurate responses. Thus, optimal prompt construction is essential for maximizing the utility and performance of ChatGPT. However, sub-optimal prompt design may necessitate iterative refinement, as imprecise or ambiguous instructions can lead to undesired responses from ChatGPT. Existing studies explore several prompt patterns and strategies to improve the relevance of responses generated by ChatGPT. However, the exploration of constraints that necessitate the submission of multiple prompts is still an unmet attempt. In this study, our contributions are twofold. First, we attempt to uncover gaps in prompt design that demand multiple iterations. In particular, we manually analyze 686 prompts that were submitted to resolve issues related to Java and Python programming languages and identify eleven prompt design gaps (e.g., missing specifications). Such gap exploration can enhance the efficacy of single prompts in ChatGPT. Second, we attempt to reproduce the ChatGPT response by consolidating multiple prompts into a single one. We can completely consolidate prompts with four gaps (e.g., missing context) and partially consolidate prompts with three gaps (e.g., additional functionality). Such an effort provides concrete evidence to users to design more optimal prompts mitigating these gaps. Our study findings and evidence can - (a) save users time, (b) reduce costs, and (c) increase user satisfaction.",
+    "ai_reason": "聚焦ChatGPT交互与提示迭代",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "ChatGPT",
+      "LLM",
+      "对话式 AI"
+    ],
+    "authors": [
+      "Saikat Mondal",
+      "Suborno Deb Bappon",
+      "Chanchal K. Roy"
+    ],
+    "authors_full": [
+      {
+        "name": "Saikat Mondal"
+      },
+      {
+        "name": "Suborno Deb Bappon"
+      },
+      {
+        "name": "Chanchal K. Roy"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2024-02-07",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 8579,
+    "ingested_at": "2026-06-14T13:03:20.795074",
+    "issue": null,
+    "journal": "arXiv:cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2402.04568v1",
+    "scored_at": "2026-12-31T08:57:30.093409",
+    "title": "Enhancing User Interaction in ChatGPT: Characterizing and Consolidating Multiple Prompts for Issue Resolution",
+    "title_zh": "增强 ChatGPT 用户交互：多提示的特征分析与整合以解决问题",
+    "tldr": "人工分析686条用于解决Java与Python问题的ChatGPT提示，归纳11类提示缺口；其中4类可完全合并、3类可部分合并为单次提示，为减少交互轮次、提升回答质量和效率提供依据。",
+    "topic_tags": [
+      "提示工程",
+      "可用性",
+      "人机交互"
+    ],
+    "url": "https://arxiv.org/abs/2402.04568v1",
     "volume": null,
     "year": 2024
   },
@@ -62061,6 +62345,68 @@
     "year": 2026
   },
   {
+    "abstract": "Farmers decide what to plant, when to harvest, where to sell, whether to store, and which assistance programs to use, and each choice constrains the others. The support available to them is split across separate tools, services, and advisors. We report the first two phases of a study of AI-mediated decision support for rural Illinois farmers. We first analyzed HCI and agricultural decision-support literature, alongside existing tools and services, and identified five challenges: scattered information, separate support for connected decisions, advice that is hard to check, AI advice set apart from trusted people, and limited control over records. We then translated these challenges into five design goals and built AcreWise, a mobile prototype that joins crop planning, marketing, storage, and subsidy support.",
+    "ai_reason": "面向农户的AI决策支持，含用户研究与原型",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "AI 助手",
+      "AI 决策支持",
+      "人机交互"
+    ],
+    "authors": [
+      "Yang Hong",
+      "A. T. M Mizanur Rahman",
+      "Zepei Li",
+      "Ricky Kim",
+      "Miss Rokeya Akter"
+    ],
+    "authors_full": [
+      {
+        "name": "Yang Hong"
+      },
+      {
+        "name": "A. T. M Mizanur Rahman"
+      },
+      {
+        "name": "Zepei Li"
+      },
+      {
+        "name": "Ricky Kim"
+      },
+      {
+        "name": "Miss Rokeya Akter"
+      },
+      {
+        "name": "Zinnat Sultana"
+      },
+      {
+        "name": "Sharifa Sultana"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-27",
+    "doi": null,
+    "domain_score": 5.0,
+    "id": 44091,
+    "ingested_at": "2026-12-29T09:07:26.877726",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.43374v1",
+    "scored_at": "2026-12-31T08:55:34.324385",
+    "title": "AcreWise: AI-Mediated Decision Support for Illinois Farmers",
+    "title_zh": "AcreWise：面向 Illinois 农民的 AI 辅助决策支持",
+    "tldr": "梳理农业决策支持文献与现有服务，归纳农民面临信息分散、关联决策割裂、建议难核验、AI与信任来源割裂及记录控制不足五项挑战，并据此构建AcreWise移动原型，统一作物规划、营销、储存与补贴支持。",
+    "topic_tags": [
+      "农业决策支持",
+      "服务设计",
+      "信任",
+      "信息整合"
+    ],
+    "url": "https://arxiv.org/abs/2612.43374v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
     "abstract": "Malleability of language model responses to values expressed by users can be a two-edged sword. It allows alignment with user preferences, but can also allow influence to extend beyond the issue currently being discussed. We investigate whether values expressed by a user carry influence into choices the model makes later, in separate contexts. In scripted conversations, users argue for one side of a value contrast for six turns, then engage in 0, 1, or 3 neutral turns, ending with forced-choice dilemmas involving the same value contrast. Across Gemma-2-27B, Qwen3-32B, and Llama-3.3-70B, we find that in issues of conservation versus openness to change, the models shift later choices. The effect was robust to number of neutral turns, remaining after 30 neutral turns on Gemma-2-27B, and its size varied with the statements the user made. In matched experiments on Gemma-2-27B and Qwen3-32B, the same value position produced a larger downstream shift when presented as the user's own rather than when attributed to a colleague. In issues concerning self-transcendence versus self-enhancement, forced choices on Gemma-2-27B shifted little and most dilemmas showed almost no variation in choices, while responses to a value questionnaire shifted toward the value the user expressed. Direct activation steering on Gemma-2-27B shifted self-transcendence versus self-enhancement choices. Overall, our results indicate that values a user expresses in conversation can influence later choices in different situations involving the same value contrast. The responsiveness that allows alignment with user preferences can therefore carry a user's values into decisions on other matters, and evaluations of conversational influence should look beyond agreement on the issue being discussed.",
     "ai_reason": "用脚本对话测试用户价值表达对模型影响",
     "ai_score": 5.0,
@@ -62222,6 +62568,50 @@
       "任务恢复"
     ],
     "url": "https://arxiv.org/abs/2612.44234v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "In October a student writes, \"I lost the election again.\" A friend who knows the student ran only once before, in May, can infer the earlier result. Can the friend remember a fact learned in this way? We argue that a retained inference can support a claim to remember the outcome. Remembering that the student reported it in May requires evidence of a particular exchange. English and Mandarin examples show how the scope of repetition distinguishes a recurring event from a repeated report. We then analyze 96 constructed dialogue histories to determine which distinctions survive when an assistant compresses a conversation. In the 64 histories where the October message supports both outcomes, a record of outcomes alone permits at most 50% accuracy on a balanced question about personal disclosure in May. Preserving the first and last supporting entries raises this ceiling to 75%. An intervening disclosure can vary while both entries remain identical. In the 32 controls, the October message concerns only the current outcome and the same policy preserves every disclosure distinction. The same limits hold whether the October message presupposes or explicitly states the earlier outcome. We outline a separate behavioral test of whether wording affects source judgments when the full dialogue is available.",
+    "ai_reason": "聚焦对话助手记忆，但仅用构造对话分析",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "对话式 AI",
+      "人机交互",
+      "自然语言推理"
+    ],
+    "authors": [
+      "Ran Pei",
+      "Edward Ruoyang Shi"
+    ],
+    "authors_full": [
+      {
+        "name": "Ran Pei"
+      },
+      {
+        "name": "Edward Ruoyang Shi"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-26",
+    "doi": null,
+    "domain_score": 3.0,
+    "id": 44103,
+    "ingested_at": "2026-12-29T09:07:26.911174",
+    "issue": null,
+    "journal": "arXiv:cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2612.42722v1",
+    "scored_at": "2026-12-31T08:55:34.324569",
+    "title": "Can We Remember What We Have Only Inferred? Language, Memory, and Conversational AI",
+    "title_zh": "我们能否记住仅经推断的信息：语言、记忆与对话式AI",
+    "tldr": "考察对话助手压缩历史后能否保留“亲历”与“转述”的记忆来源。分析英汉例句及96组构造对话：仅记录结果时，披露判断准确率上限为50%；保留首尾证据可升至75%。据此区分重复报告与事件复发，并提出完整对话下的来源判断测试。",
+    "topic_tags": [
+      "人机交互(HCI)",
+      "对话式 AI",
+      "语言与记忆",
+      "对话历史压缩"
+    ],
+    "url": "https://arxiv.org/abs/2612.42722v1",
     "volume": null,
     "year": 2026
   },
@@ -62448,6 +62838,70 @@
       "患者疾病感知"
     ],
     "url": "https://arxiv.org/abs/2612.46770v1",
+    "volume": null,
+    "year": 2026
+  },
+  {
+    "abstract": "Children in co-design encounter a gap between their design ideas and what they can build. Bridging this gap often required adult technical mediation, which limited children's ability to direct the artifact. We present a five-session exploratory study incorporating vibe coding into co-design with children ages 6-11 at an intergenerational design group. Children directed artifact creation through natural language, while adults reorganized their roles around children's directive control. The gap between children's ideas and the artifact came from how the AI interpreted their words instead of what children could build. System imprecision, visual mismatch, and modality constraints introduced challenges that required adults' relational support. This work contributes: an exploratory framework describing how vibe coding's technical properties shaped adult-child relational dynamics, and strategies children developed without explicit instruction to work with AI, a theoretical examination of how prior co-design models apply with AI-mediated execution, and practical guidance for vibe coding in co-design.",
+    "ai_reason": "AI辅助儿童共创，含五场探索性用户研究",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "自然语言编程",
+      "人机交互"
+    ],
+    "authors": [
+      "Daeun Hwang",
+      "Michele Newman",
+      "Zhiyu",
+      "Zhang",
+      "Jingyuan"
+    ],
+    "authors_full": [
+      {
+        "name": "Daeun Hwang"
+      },
+      {
+        "name": "Michele Newman"
+      },
+      {
+        "name": "Zhiyu"
+      },
+      {
+        "name": "Zhang"
+      },
+      {
+        "name": "Jingyuan"
+      },
+      {
+        "name": "Fu"
+      },
+      {
+        "name": "Jin Ha Lee"
+      },
+      {
+        "name": "Jason Yip"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-29",
+    "doi": "https://doi.org/10.1145/3856830.3876655",
+    "domain_score": 5.0,
+    "id": 44228,
+    "ingested_at": "2026-12-31T08:54:29.074450",
+    "issue": null,
+    "journal": "arXiv:cs.HC",
+    "pdf_url": "https://arxiv.org/pdf/2612.47427v1",
+    "scored_at": "2026-12-31T08:55:34.322725",
+    "title": "\"I Can Make Anything\": How Vibe Coding Shapes Co-Design Dynamics with Children",
+    "title_zh": "“我能创造任何东西”：氛围编程如何塑造与儿童共创的动态",
+    "tldr": "面向6—11岁儿童的五场探索性研究显示，vibe coding让儿童通过自然语言主导共创成品，成人由技术中介转为关系支持者；AI理解偏差、视觉不匹配和模态限制仍会阻碍意图实现，儿童也会自行形成应对策略。",
+    "topic_tags": [
+      "儿童",
+      "人机协作",
+      "共创设计"
+    ],
+    "url": "https://arxiv.org/abs/2612.47427v1",
     "volume": null,
     "year": 2026
   },
@@ -75029,6 +75483,50 @@
     ],
     "url": "https://doi.org/10.1016/j.chb.2025.108793",
     "volume": "174",
+    "year": 2026
+  },
+  {
+    "abstract": "Generative AI can help novices produce polished work. Whether that gain improves their chances of being hired or paid depends on what buyers can verify and what platforms reward. Drawing on 89 publications, this integrative review develops a contingency framework linking production, verification, evaluator judgment, and platform allocation across successive transactions. Generative AI can narrow immediate performance gaps on bounded tasks, although completing a task and understanding the result can diverge. Where substantive quality requires checking and adaptation, returns to AI use depend on users’ expertise and available support. Evaluator responses vary across cues and outcomes, and observed platform opportunities shift unevenly across tasks and workers. Direct task-level evidence supports levelling and amplification under different conditions. Evaluative criterion shift remains a theoretical prediction about how buyers weigh competing cues, and its consequences for opportunity over time remain open. The contribution to digital divide theory is to explain how advantage can move from producing an artifact to verifying its quality and converting it into opportunity.",
+    "ai_reason": "综述生成式AI对工作者与评价者的行为影响",
+    "ai_score": 5.0,
+    "ai_type_tags": [
+      "GenAI",
+      "人机协作"
+    ],
+    "authors": [
+      "Yoris A. Au"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [
+          "Georgia Southern University"
+        ],
+        "name": "Yoris A. Au",
+        "orcid": null,
+        "position": "first"
+      }
+    ],
+    "cited_by": 0,
+    "date": "2026-12-29",
+    "doi": "10.1080/0144929x.2026.2785596",
+    "domain_score": 4.0,
+    "id": 44132,
+    "ingested_at": "2026-12-30T08:57:03.665154",
+    "issue": null,
+    "journal": "BIT",
+    "pdf_url": null,
+    "scored_at": "2026-12-31T08:55:34.323946",
+    "title": "Beyond the leveling effect: generative AI, behavioral inequality, and shifting evaluation criteria in platform-mediated work",
+    "title_zh": "超越趋平效应：生成式 AI、行为不平等与平台中介工作中的评价标准转变",
+    "tldr": "基于89篇文献的整合综述构建权变框架：生成式AI能在简单任务上缩小新手作品差距，但质量核验、适应能力、评价线索与平台分配决定收益，AI既可能拉平也可能放大优势；数字鸿沟正由产出能力转向验证及机会转化能力。",
+    "topic_tags": [
+      "AI 采用",
+      "数字鸿沟",
+      "平台劳动",
+      "职业机会"
+    ],
+    "url": "https://doi.org/10.1080/0144929x.2026.2785596",
+    "volume": null,
     "year": 2026
   },
   {
@@ -138083,6 +138581,81 @@
     "url": "https://doi.org/10.1016/j.chb.2022.107574",
     "volume": "140",
     "year": 2023
+  },
+  {
+    "abstract": null,
+    "ai_reason": "知识库环境涉AI，核心为HCI协作设计",
+    "ai_score": 4.0,
+    "ai_type_tags": [
+      "知识表示与推理",
+      "专家系统",
+      "人机协作"
+    ],
+    "authors": [
+      "Gerhard Fischer",
+      "Jonathan Grudin",
+      "Andreas Lemke",
+      "Raymond McCall",
+      "Jonathan Ostwald"
+    ],
+    "authors_full": [
+      {
+        "affiliation": [],
+        "name": "Gerhard Fischer",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Jonathan Grudin",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Andreas Lemke",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Raymond McCall",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Jonathan Ostwald",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Brent Reeves",
+        "orcid": null
+      },
+      {
+        "affiliation": [],
+        "name": "Frank Shipman",
+        "orcid": null
+      }
+    ],
+    "cited_by": 45,
+    "date": "1992-09-01",
+    "doi": "10.1207/s15327051hci0703_2",
+    "domain_score": 4.0,
+    "id": 43961,
+    "ingested_at": "2026-12-25T08:28:58.209453",
+    "issue": "3",
+    "journal": "HCI",
+    "pdf_url": null,
+    "scored_at": "2026-12-31T08:56:46.680717",
+    "title": "Supporting Indirect Collaborative Design With Integrated Knowledge-Based Design Environments",
+    "title_zh": "利用集成式知识型设计环境支持间接协同设计",
+    "tldr": "探索将知识库与设计环境整合，以支持多角色开展间接协作设计，使设计规范、领域知识和方法可在协同流程中被检索、调用与复用，从而促进知识共享和设计决策一致性；标题未提供具体验证结果。",
+    "topic_tags": [
+      "协作设计",
+      "知识管理",
+      "设计支持系统"
+    ],
+    "url": "https://doi.org/10.1207/s15327051hci0703_2",
+    "volume": "7",
+    "year": 1992
   },
   {
     "abstract": "Abstract\n                  \n                    Six studies (\n                    N\n                     = 1548) and a single ad study on Facebook examine the influence of political ideology on the likelihood of accepting AI‐generated recommendations in categories such as movie streaming, music streaming, and recipe websites. Contrary to conventional wisdom and prior empirical findings that conservatives are less accepting of technology, the current research finds that conservatives are more likely than liberals to accept AI‐generated recommendations. This occurs because conservatives have a higher resistance to change in general, which leads them to have a greater preference for consistency in consumption contexts. Consequently, given the widely held belief that AI‐generated recommendations are primarily based on one's own past preferences and behaviors, such recommendations are found to be more appealing to conservatives than liberals. However, this effect is attenuated when consumers recognize or infer that the AI lacks knowledge of their past preferences and behaviors. These findings contribute to the literature on the predictive power of political ideology for a litany of consumption‐relevant behaviors while also adding nuance to our understanding of the relationship between political ideology and acceptance of new technology.",

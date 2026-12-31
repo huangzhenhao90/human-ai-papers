@@ -1,0 +1,88 @@
+{
+  "abstract": "Multiple myeloma is a rare, incurable cancer of bone marrow plasma cells with a five-year relative survival rate of approximately 62.4%. The introduction of new drugs has enabled more personalized treatment, potentially improving survival outcomes. However, multiple myeloma’s heterogeneous nature, with its significant genetic, molecular, and clinical variability, results in varied treatment responses. As a result, personalizing recommendations for patients becomes particularly challenging, and the optimal sequence of therapy remains unknown. In this paper, we formulate personalized treatment selection as a Bayesian contextual bandit, with the goal of maximizing overall survival outcomes. We develop a multilevel Bayesian linear Thompson sampling policy to learn patients’ heterogeneous responses to treatment decisions, which allows us to account for patient- and line of therapy–level heterogeneity with limited observations. To address the challenge of evaluating adaptive policies from observational data, we develop a clinically grounded patient-trajectory simulator based on a hidden Markov model, which captures latent disease progression and simulates progression-free survival (PFS) under alternative treatment actions. We evaluate the performance of our policy on clinical data collected from 803 patients treated over 17 years at Seattle Cancer Care Alliance. Our model-based analysis suggests that the proposed policy achieves a 16.14% predicted improvement in average PFS per line of therapy per patient relative to observed clinical practice, with larger predicted gains for older or high-risk patients with more complications. The proposed policy also significantly outperforms other benchmark policies. Results remain consistent across multiple off-policy evaluation methods.\n                  This paper was accepted by Vivek Farias, data science.\n                  Funding: D. Coffey was supported by the National Institutes of Health [Grant 2K12CA076930-16A1]. Clinical data abstraction was funded by financial support from the Seattle Translational Tumor Research group at the Fred Hutchinson Cancer Research Center, Seattle, WA.\n                  Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07381 .",
+  "ai_type_tags": [
+    "机器学习",
+    "强化学习",
+    "多臂老虎机",
+    "贝叶斯决策"
+  ],
+  "arxiv_id": "2024.07381",
+  "authors": [
+    "Yingfei Wang",
+    "Hamed Mamani",
+    "David Glen Coffey",
+    "Zhijin Zhou"
+  ],
+  "authors_full": [
+    {
+      "affiliation": [
+        "University of Washington"
+      ],
+      "name": "Yingfei Wang",
+      "orcid": "https://orcid.org/0000-0002-3634-3617",
+      "position": "first"
+    },
+    {
+      "affiliation": [
+        "University of Washington"
+      ],
+      "name": "Hamed Mamani",
+      "orcid": "https://orcid.org/0000-0002-9673-6885",
+      "position": "middle"
+    },
+    {
+      "affiliation": [
+        "University of Washington",
+        "Sylvester Comprehensive Cancer Center"
+      ],
+      "name": "David Glen Coffey",
+      "orcid": "https://orcid.org/0000-0003-3544-8836",
+      "position": "middle"
+    },
+    {
+      "affiliation": [
+        "University of Washington",
+        "Fred Hutch Cancer Center"
+      ],
+      "name": "Zhijin Zhou",
+      "orcid": "https://orcid.org/0000-0003-1605-2182",
+      "position": "last"
+    }
+  ],
+  "channel_profiles": {
+    "ob": {
+      "ai_reason": "老虎机算法用于癌症治疗，属AI与决策管理",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "针对多发性骨髓瘤患者异质性与最佳用药顺序不明的问题，将精准治疗建模为贝叶斯情境多臂老虎机，结合分层线性Thompson采样、隐马尔可夫轨迹模拟及803例临床数据，评估个体化动态选药策略；模型预测每治疗线平均无进展生存期可提高16.14%。",
+      "topic_tags": [
+        "精准医疗",
+        "医疗决策",
+        "风险分层"
+      ]
+    }
+  },
+  "channels": [
+    "ob"
+  ],
+  "cited_by": 25,
+  "date": "2026-12-29",
+  "doi": "10.1287/mnsc.2024.07381",
+  "id": "p_C80FN4okF1iz-yoN",
+  "issue": null,
+  "journal": "MgmtSci",
+  "pdf_url": "https://doi.org/10.2139/ssrn.3405082",
+  "source_refs": [
+    {
+      "channel": "ob",
+      "legacy_id": 90028,
+      "revision": "10067f02aa31a392730001fc6e9576b3527ad3ee"
+    }
+  ],
+  "title": "Dynamic Risk Stratification and Precision Medicine: A Multi-Armed Bandit Approach to Cancer Treatment with Cytogenetic Information",
+  "title_zh": "动态风险分层与精准医学：基于细胞遗传学信息的多臂老虎机癌症治疗方法",
+  "unified_ingested_at": "2026-12-31T09:02:14.799367Z",
+  "url": "https://doi.org/10.1287/mnsc.2024.07381",
+  "volume": null,
+  "year": 2026
+}
