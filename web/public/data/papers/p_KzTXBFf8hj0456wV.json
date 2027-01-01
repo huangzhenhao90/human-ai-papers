@@ -1,0 +1,86 @@
+{
+  "abstract": "Multimodal interviews can be used to estimate depressive symptom severity, yet translating such an assessment into psychological intervention requires selecting an initial step that aligns with the individual's goals and revising it in response to reported difficulties. To address this challenge, we propose Assessment-Informed Dialogue Adaptation (AIDA), a closed-loop framework that links multimodal depression assessment to intervention through an explicit and revisable plan. AIDA estimates depressive symptom severity from facial, acoustic, and linguistic cues. A planner then uses this estimate, when available, together with the user's concern, goal, and readiness to act to select a cognitive behavioral therapy (CBT) technique and a concrete action, which a dialogue model proposes. When the user reports an obstacle, the planner revises the focus or adjusts the difficulty of the exercise within the same technique, and the revised plan guides the next reply. We also introduce DepGuide, a bilingual dataset and interactive benchmark of 1,292 decision trajectories that record plans and replies before and after user feedback, providing supervision for planning, execution, and revision. Paired comparisons on DepGuide test how access to a severity score influences the plan and how revising that plan changes the next action. On DAIC-WOZ, AIDA predicts eight-item Patient Health Questionnaire (PHQ-8) scores with a mean absolute error (MAE) of 3.37, the lowest among the compared methods. On 200 DepGuide test scenarios, it reaches an automated intervention quality score of 5.275, the highest among eight systems, including strong recent large language models, and above the 4.480 of its Qwen3.5-9B backbone. With dialogue history and user feedback held fixed, following the revised plan rather than the original one improves the combined score for feedback fit and action feasibility by 0.333.",
+  "ai_type_tags": [
+    "multimodal",
+    "llm_genai",
+    "machine_learning"
+  ],
+  "arxiv_id": "2612.49588",
+  "authors": [
+    "Yibo Wang",
+    "Jisheng Dang",
+    "Bimei Wang",
+    "Jingwen Zhao",
+    "Wenjun Ma",
+    "Wei‐Shi Zheng",
+    "Qi Tian",
+    "Bin Hu"
+  ],
+  "authors_full": [
+    {
+      "name": "Yibo Wang"
+    },
+    {
+      "name": "Jisheng Dang"
+    },
+    {
+      "name": "Bimei Wang"
+    },
+    {
+      "name": "Jingwen Zhao"
+    },
+    {
+      "name": "Wenjun Ma"
+    },
+    {
+      "name": "Wei‐Shi Zheng"
+    },
+    {
+      "name": "Qi Tian"
+    },
+    {
+      "name": "Bin Hu"
+    }
+  ],
+  "channel_profiles": {
+    "mh": {
+      "ai_reason": "AI核心，融合多模态抑郁评估、闭环对话与CBT干预规划",
+      "ai_score": 5,
+      "clinical_validation": "external",
+      "domain_score": 5,
+      "evidence_stage": "benchmark_development",
+      "ground_truth_quality": "validated_instrument",
+      "real_world_deployment": false,
+      "safety_evaluated": false,
+      "tldr": "该框架在既有数据集和交互基准上评估抑郁严重度并生成可修订的CBT干预计划，但缺乏真实临床部署与安全性验证。",
+      "topic_tags": [
+        "depression",
+        "screening_assessment",
+        "digital_intervention",
+        "treatment_support"
+      ]
+    }
+  },
+  "channels": [
+    "mh"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-31",
+  "doi": null,
+  "id": "p_KzTXBFf8hj0456wV",
+  "issue": null,
+  "journal": "arXiv",
+  "pdf_url": "https://arxiv.org/pdf/2612.49588",
+  "source_refs": [
+    {
+      "channel": "mh",
+      "legacy_id": "W7255436155"
+    }
+  ],
+  "title": "AIDA: Unifying Multimodal Depression Assessment and Intervention through Closed-Loop Planning",
+  "title_zh": "AIDA：通过闭环规划统一多模态抑郁评估与干预",
+  "unified_ingested_at": "2027-01-01T09:25:53.700124Z",
+  "url": "https://arxiv.org/abs/2612.49588",
+  "volume": null,
+  "year": 2026
+}

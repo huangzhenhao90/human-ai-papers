@@ -1,0 +1,75 @@
+{
+  "abstract": "We consider a discrete-time formulation for a class of high-dimensional stochastic joint replenishment problems. First, we approximate the problem by a continuous-time impulse control problem. Exploiting connections among the impulse control problem, backward stochastic differential equations with jumps, and the stochastic target problem, we develop a novel, simulation-based computational method that relies on deep neural networks to solve the impulse control problem. Based on that solution, we propose an implementable inventory control policy for the original (discrete-time) stochastic joint replenishment problem and test it against the best available benchmarks in a series of test problems. For the problems studied thus far, our method matches or outperforms the best benchmark we could find. In high-dimensional test problems, it significantly outperforms that benchmark, especially when the penalty parameter or the demand variability is moderate to large. The method is computationally feasible up to at least 50 dimensions, that is, 50 stockkeeping units.\n                  This paper was accepted by Christoph Loch, stochastic models and simulation.\n                  Supplemental Material: The e-companion and data files are available at https://doi.org/10.1287/mnsc.2025.05068 .",
+  "ai_type_tags": [
+    "深度神经网络",
+    "机器学习"
+  ],
+  "arxiv_id": "2025.05068",
+  "authors": [
+    "Barış Ata",
+    "Wouter van Eekelen",
+    "Yuan Zhong"
+  ],
+  "authors_full": [
+    {
+      "affiliation": [
+        "University of Chicago"
+      ],
+      "name": "Barış Ata",
+      "orcid": "https://orcid.org/0009-0001-4793-4607",
+      "position": "first"
+    },
+    {
+      "affiliation": [
+        "University of Alabama"
+      ],
+      "name": "Wouter van Eekelen",
+      "orcid": "https://orcid.org/0000-0003-2598-2330",
+      "position": "middle"
+    },
+    {
+      "affiliation": [
+        "University of Chicago"
+      ],
+      "name": "Yuan Zhong",
+      "orcid": "https://orcid.org/0000-0002-8601-968X",
+      "position": "last"
+    }
+  ],
+  "channel_profiles": {
+    "ob": {
+      "ai_reason": "深度网络仅用于求解库存控制",
+      "ai_score": 3.0,
+      "domain_score": 5.0,
+      "tldr": "针对高维随机联合补货问题，将离散模型近似为连续时间脉冲控制，并结合带跳倒向随机微分方程、随机目标与深度神经网络构建仿真求解方法，由此生成可实施的库存策略；该方法最高可处理50个库存单元，且在高维、中高需求波动场景下优于现有基准。",
+      "topic_tags": [
+        "运营管理",
+        "库存控制",
+        "随机优化"
+      ]
+    }
+  },
+  "channels": [
+    "ob"
+  ],
+  "cited_by": 6,
+  "date": "2026-12-30",
+  "doi": "10.1287/mnsc.2025.05068",
+  "id": "p_sOY8K7gjB7EBFUAf",
+  "issue": null,
+  "journal": "MgmtSci",
+  "pdf_url": "https://arxiv.org/pdf/2511.11830",
+  "source_refs": [
+    {
+      "channel": "ob",
+      "legacy_id": 90084,
+      "revision": "31040b0238ead595c93dc6bf0d0dbe6db2428be7"
+    }
+  ],
+  "title": "A Computational Method for Solving the Stochastic Joint Replenishment Problem in High Dimensions",
+  "title_zh": "求解高维随机联合补货问题的计算方法",
+  "unified_ingested_at": "2027-01-01T09:25:53.700124Z",
+  "url": "https://doi.org/10.1287/mnsc.2025.05068",
+  "volume": null,
+  "year": 2026
+}

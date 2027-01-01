@@ -1,0 +1,58 @@
+{
+  "abstract": "Professional work often turns on a detail that the request does not mention, such as a line in a patient's chart that makes a routine discharge unsafe. We ask how far reinforcement learning (RL) on expert-written tasks improves a model at such work. We post-train Inkling 2 Small, an open-weight model, on 3,874 such tasks, one model each for healthcare, finance, and law and one for tax and accounting, with the reward computed from each task's expert rubric. On Dayjob, Surge's benchmark of long workplace assignments, an attempt passes if it meets at least 95% of its task's criteria and, in law, also survives a check for false statements. The pass rate rises from 10.1% to 37.2% in healthcare, from 14.0% to 24.8% in finance, from 2.0% to 11.0% in law, and from 1.2% to 6.4% in tax, with a smaller and less certain gain in accounting (3.6% to 6.0%). Tools, time limit, and criterion judge all differ from training. In healthcare, training closes about two thirds of the gap to the best of the 56 models on the public leaderboard. Healthcare improves most on urgency, follow-up, and diagnosis, finance more evenly, and documents in both leave out less of what is required. In both domains, the trained model also more often acts on the detail that should decide a case instead of mentioning it and moving on.",
+  "ai_type_tags": [
+    "LLM",
+    "强化学习",
+    "GenAI"
+  ],
+  "arxiv_id": "2612.49801",
+  "authors": [
+    "Sushant Mehta",
+    "Edwin Chen"
+  ],
+  "authors_full": [
+    {
+      "name": "Sushant Mehta"
+    },
+    {
+      "name": "Edwin Chen"
+    }
+  ],
+  "channel_profiles": {
+    "ob": {
+      "ai_reason": "以强化学习训练模型完成专业工作任务",
+      "ai_score": 5.0,
+      "domain_score": 3.0,
+      "tldr": "以专家编写的3,874个医疗、金融、法律、税务与会计任务及评分标准，对Inkling 2 Small进行强化学习后训练。长周期职场任务在多数领域通过率明显提高，模型也更常处理决定案件成败的隐含细节；会计领域增益较小且不确定。",
+      "topic_tags": [
+        "专业工作",
+        "知识管理",
+        "决策",
+        "工作未来"
+      ]
+    }
+  },
+  "channels": [
+    "ob"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-31",
+  "doi": null,
+  "id": "p_-1DAapmdar8Tr7sK",
+  "issue": null,
+  "journal": "arXiv:cs.AI",
+  "pdf_url": "https://arxiv.org/pdf/2612.49801v1",
+  "source_refs": [
+    {
+      "channel": "ob",
+      "legacy_id": 90217,
+      "revision": "31040b0238ead595c93dc6bf0d0dbe6db2428be7"
+    }
+  ],
+  "title": "What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work",
+  "title_zh": "专家任务教会Inkling什么：面向专业工作的强化学习",
+  "unified_ingested_at": "2027-01-01T09:25:53.700124Z",
+  "url": "https://arxiv.org/abs/2612.49801v1",
+  "volume": null,
+  "year": 2026
+}

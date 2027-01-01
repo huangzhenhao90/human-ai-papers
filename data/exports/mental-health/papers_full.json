@@ -1,5 +1,164 @@
 [
   {
+    "abstract": "Multimodal interviews can be used to estimate depressive symptom severity, yet translating such an assessment into psychological intervention requires selecting an initial step that aligns with the individual's goals and revising it in response to reported difficulties. To address this challenge, we propose Assessment-Informed Dialogue Adaptation (AIDA), a closed-loop framework that links multimodal depression assessment to intervention through an explicit and revisable plan. AIDA estimates depressive symptom severity from facial, acoustic, and linguistic cues. A planner then uses this estimate, when available, together with the user's concern, goal, and readiness to act to select a cognitive behavioral therapy (CBT) technique and a concrete action, which a dialogue model proposes. When the user reports an obstacle, the planner revises the focus or adjusts the difficulty of the exercise within the same technique, and the revised plan guides the next reply. We also introduce DepGuide, a bilingual dataset and interactive benchmark of 1,292 decision trajectories that record plans and replies before and after user feedback, providing supervision for planning, execution, and revision. Paired comparisons on DepGuide test how access to a severity score influences the plan and how revising that plan changes the next action. On DAIC-WOZ, AIDA predicts eight-item Patient Health Questionnaire (PHQ-8) scores with a mean absolute error (MAE) of 3.37, the lowest among the compared methods. On 200 DepGuide test scenarios, it reaches an automated intervention quality score of 5.275, the highest among eight systems, including strong recent large language models, and above the 4.480 of its Qwen3.5-9B backbone. With dialogue history and user feedback held fixed, following the revised plan rather than the original one improves the combined score for feedback fit and action feasibility by 0.333.",
+    "ai_reason": "AI核心，融合多模态抑郁评估、闭环对话与CBT干预规划",
+    "ai_score": 5,
+    "ai_type_tags": [
+      "multimodal",
+      "llm_genai",
+      "machine_learning"
+    ],
+    "authors": [
+      "Yibo Wang",
+      "Jisheng Dang",
+      "Bimei Wang",
+      "Jingwen Zhao",
+      "Wenjun Ma",
+      "Wei‐Shi Zheng",
+      "Qi Tian",
+      "Bin Hu"
+    ],
+    "authors_full": [
+      {
+        "name": "Yibo Wang"
+      },
+      {
+        "name": "Jisheng Dang"
+      },
+      {
+        "name": "Bimei Wang"
+      },
+      {
+        "name": "Jingwen Zhao"
+      },
+      {
+        "name": "Wenjun Ma"
+      },
+      {
+        "name": "Wei‐Shi Zheng"
+      },
+      {
+        "name": "Qi Tian"
+      },
+      {
+        "name": "Bin Hu"
+      }
+    ],
+    "channel": "mh",
+    "channel_profile": {
+      "ai_reason": "AI核心，融合多模态抑郁评估、闭环对话与CBT干预规划",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "multimodal",
+        "llm_genai",
+        "machine_learning"
+      ],
+      "domain_score": 5,
+      "evidence_stage": "benchmark_development",
+      "risk_tags": [],
+      "tldr": "该框架在既有数据集和交互基准上评估抑郁严重度并生成可修订的CBT干预计划，但缺乏真实临床部署与安全性验证。",
+      "topic_tags": [
+        "depression",
+        "screening_assessment",
+        "digital_intervention",
+        "treatment_support"
+      ]
+    },
+    "cited_by": 0,
+    "clinical_validation": "external",
+    "date": "2026-12-31",
+    "doi": null,
+    "domain_score": 5,
+    "evidence_stage": "benchmark_development",
+    "ground_truth_quality": "validated_instrument",
+    "id": "W7255436155",
+    "journal": "arXiv",
+    "mh_profile": {
+      "ai_reason": "AI核心，融合多模态抑郁评估、闭环对话与CBT干预规划",
+      "ai_score": 5,
+      "ai_type_tags": [
+        "multimodal",
+        "llm_genai",
+        "machine_learning"
+      ],
+      "clinical_validation": "external",
+      "controlled_tags": {
+        "ai_types": [
+          "multimodal",
+          "llm_genai",
+          "machine_learning"
+        ],
+        "applications": [
+          "screening_assessment",
+          "digital_intervention",
+          "treatment_support"
+        ],
+        "conditions": [
+          "depression"
+        ],
+        "populations": [],
+        "risks": []
+      },
+      "domain_score": 5,
+      "domain_score_capped_by_false_positive_rule": false,
+      "evidence": {
+        "outcomes": "PHQ-8预测MAE为3.37；干预质量自动评分5.275；修订计划使反馈适配与行动可行性联合得分提高0.333",
+        "sample": "DepGuide含1,292条决策轨迹；另在DAIC-WOZ上评估，未报告人数",
+        "study_design": "基准开发与既有数据集回顾性评估"
+      },
+      "evidence_stage": "benchmark_development",
+      "ground_truth_quality": "validated_instrument",
+      "local_recall_audit": {
+        "ai_matches": [
+          "large language models"
+        ],
+        "ai_signal": true,
+        "eligible": true,
+        "expression": "AI_SIGNAL AND MENTAL_HEALTH_SIGNAL",
+        "false_positive_matches": [],
+        "mental_health_matches": [
+          "depression",
+          "depressive",
+          "psychological intervention"
+        ],
+        "mental_health_signal": true
+      },
+      "real_world_deployment": false,
+      "risk_tags": [],
+      "safety_evaluated": false,
+      "tldr": "该框架在既有数据集和交互基准上评估抑郁严重度并生成可修订的CBT干预计划，但缺乏真实临床部署与安全性验证。",
+      "topic_tags": [
+        "depression",
+        "screening_assessment",
+        "digital_intervention",
+        "treatment_support"
+      ]
+    },
+    "openalex_id": "W7255436155",
+    "pdf_url": "https://arxiv.org/pdf/2612.49588",
+    "real_world_deployment": false,
+    "risk_tags": [],
+    "safety_evaluated": false,
+    "source": {
+      "id": "S4306400194",
+      "ingest_mode": "query",
+      "key": "arxiv",
+      "layer": "arxiv",
+      "type": "repository"
+    },
+    "title": "AIDA: Unifying Multimodal Depression Assessment and Intervention through Closed-Loop Planning",
+    "title_zh": "AIDA：通过闭环规划统一多模态抑郁评估与干预",
+    "tldr": "该框架在既有数据集和交互基准上评估抑郁严重度并生成可修订的CBT干预计划，但缺乏真实临床部署与安全性验证。",
+    "topic_tags": [
+      "depression",
+      "screening_assessment",
+      "digital_intervention",
+      "treatment_support"
+    ],
+    "url": "https://arxiv.org/abs/2612.49588",
+    "year": 2026
+  },
+  {
     "abstract": "BACKGROUND: Mental and physical health are correlated, yet are described differently in natural language. Standard symptom checklists may limit individuals from fully describing how they experience health problems. This study examines the distinction between how individuals linguistically describe mental and physical health. METHOD: We used the Sequential Evaluation with Model Pre-Registration (SEMP) design to analyze language from automated, open-ended clinical interviews with 9/11 first responders. We developed language-based models assessing Mental and Physical Component Summary (M/PCS) scores from automated interview transcripts (N = 1270). We then evaluated these models on held-out prospective data (N = 310) against M/PCS, medical record diagnoses, and healthcare expenditures. RESULTS: Language-based assessment correlated significantly with M/PCS scores (r = .36 and r = .37, respectively, all p < .001), exceeding SEMP preregistered thresholds (r > .315 and r > .348, respectively). Analyses revealed both shared and distinct linguistic markers for mental and physical health, with language reflecting emotional, somatic, and functional themes. The language-based assessments demonstrated external validity through significant convergence with clinical diagnoses (AUCs = .74 and .65 for mental and physical health, respectively). Furthermore, language-based assessments exhibited incremental validity; when added to models containing traditional self-reports, they explained significant unique variance in both mental (ΔR2 = .063, p < .001) and physical (ΔR2 = .032, p = .010) healthcare costs. CONCLUSIONS: Natural language from automated interviews captures general health through emotional, somatic, and functional themes. Validated against clinical diagnoses and healthcare costs, these models demonstrate that open-ended language provides interpretable insights beyond traditional rating scales, potentially augmenting clinical evaluations and understanding.",
     "ai_reason": "语言模型评估心理健康并以外部诊断及医疗费用验证",
     "ai_score": 5,
