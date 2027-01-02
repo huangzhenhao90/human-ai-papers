@@ -1,0 +1,67 @@
+{
+  "abstract": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general users, the three shares are 33%, 46% and 21%. We then give a sample of the same questions to LLM-based user simulators. People often leave the menu: they type their own answer or give none. Developers do so in 17% of the sampled questions and general users in 34%. Three Claude models acting as the user do so in at most 4%, even when told how often people do. This accounts for most of their surplus of first options. Once on the menu, Claude Opus 5.6 takes the first option about as often as people. The assistant bias of simulated users looks like siding with the agent, but it is mostly a user who never walks away. Asked for probabilities instead of an answer, Opus predicts which option a person will take better than fixed answer rates do. When an agent asks several questions at once, people mostly leave or keep the menu for all of them. A user simulator should therefore decide about the menu first, mostly once for all questions asked together, and only then choose options. The probabilities also rank an agent's interruptions by how likely a different answer is. Skipping the lowest-ranked quarter keeps 91% (developers) and 85% (general users) of those with a different answer. Evaluations with simulated users should report two baselines that need no model: the first-option rule and fixed answer rates.",
+  "ai_type_tags": [
+    "LLM",
+    "智能体/Agent",
+    "对话式 AI",
+    "模拟用户"
+  ],
+  "arxiv_id": "2612.49042",
+  "authors": [
+    "Zihan Chen",
+    "Di Zhu",
+    "Zixuan Li",
+    "Lei Nico Zheng"
+  ],
+  "authors_full": [
+    {
+      "name": "Zihan Chen"
+    },
+    {
+      "name": "Di Zhu"
+    },
+    {
+      "name": "Zixuan Li"
+    },
+    {
+      "name": "Lei Nico Zheng"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "分析三千余人回答AI代理问题的行为",
+      "ai_score": 5.0,
+      "domain_score": 5.0,
+      "tldr": "分析两份公开日志中21,289次LLM智能体澄清提问及3,000余人回答，比较开发者、普通用户与Claude模拟者。真实用户常脱离预设菜单自行作答或放弃，而模拟者极少这样做，导致其过度选择首项；一旦进入菜单，模拟者与真人的选择接近，预测概率时更准确。",
+      "topic_tags": [
+        "对话式 AI",
+        "AI 助手",
+        "用户研究方法",
+        "人机交互(HCI)"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2026-12-30",
+  "doi": null,
+  "id": "p_Sh3BIAPA2b0Yejax",
+  "issue": null,
+  "journal": "arXiv:cs.CL",
+  "pdf_url": "https://arxiv.org/pdf/2612.49042v1",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 44227,
+      "revision": "7c34e8480b16897c94bc8ec97576c4769cdb07d1"
+    }
+  ],
+  "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+  "title_zh": null,
+  "unified_ingested_at": "2027-01-02T08:51:36.406607Z",
+  "url": "https://arxiv.org/abs/2612.49042v1",
+  "volume": null,
+  "year": 2026
+}

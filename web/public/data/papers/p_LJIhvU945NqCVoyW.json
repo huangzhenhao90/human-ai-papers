@@ -1,0 +1,80 @@
+{
+  "abstract": "The quality of Virtual Reality (VR) apps is vital, particularly the rendering quality of the VR Graphical User Interface (GUI). Different from traditional 2D apps, VR apps create a 3D digital scene for users, by rendering two distinct 2D images for the user's left and right eyes, respectively. Stereoscopic visual inconsistency (denoted as \"SVI\") issues, however, undermine the rendering process of the user's brain, leading to user discomfort and even adverse health effects. Such issues commonly exist but remain underexplored. We conduct an empirical analysis on 282 SVI bug reports from 15 VR platforms, summarizing 15 types of manifestations. The empirical analysis reveals that automatically detecting SVI issues is challenging, mainly because: (1) lack of training data; (2) the manifestations of SVI issues are diverse, complicated, and often application-specific; (3) most accessible VR apps are closed-source commercial software. Existing pattern-based supervised classification approaches may be inapplicable or ineffective in detecting the SVI issues. To counter these challenges, we propose an unsupervised black-box testing framework named StereoID to identify the stereoscopic visual inconsistencies, based only on the rendered GUI states. StereoID generates a synthetic right-eye image based on the actual left-eye image and computes distances between the synthetic right-eye image and the actual right-eye image to detect SVI issues. We propose a depth-aware conditional stereo image translator to power the image generation process, which captures the expected perspective shifts between left-eye and right-eye images. We build a large-scale unlabeled VR stereo screenshot dataset with larger than 171K images from 288 real-world VR apps for experiments. After substantial experiments, StereoID demonstrates superior performance for detecting SVI issues in both user reports and wild VR apps.",
+  "ai_type_tags": [
+    "计算机视觉",
+    "图像生成",
+    "无监督学习",
+    "视觉一致性检测"
+  ],
+  "arxiv_id": "2406.09313",
+  "authors": [
+    "Shuqing Li",
+    "Cuiyun Gao",
+    "Jianping Zhang",
+    "Yujia Zhang",
+    "Yepang Liu"
+  ],
+  "authors_full": [
+    {
+      "name": "Shuqing Li"
+    },
+    {
+      "name": "Cuiyun Gao"
+    },
+    {
+      "name": "Jianping Zhang"
+    },
+    {
+      "name": "Yujia Zhang"
+    },
+    {
+      "name": "Yepang Liu"
+    },
+    {
+      "name": "Jiazhen Gu"
+    },
+    {
+      "name": "Yun Peng"
+    },
+    {
+      "name": "Michael R. Lyu"
+    }
+  ],
+  "channel_profiles": {
+    "ur": {
+      "ai_reason": "自动检测VR界面立体视觉问题",
+      "ai_score": 3.0,
+      "domain_score": 3.0,
+      "tldr": "针对VR应用双目渲染不一致引发眩晕与不适，分析15个平台的282份缺陷报告并归纳15类表现；提出无需训练数据的无监督黑盒框架StereoID，通过合成右眼图像并与实际图像比对来检测问题。",
+      "topic_tags": [
+        "虚拟现实",
+        "人机交互(HCI)",
+        "用户体验(UX)",
+        "软件测试"
+      ]
+    }
+  },
+  "channels": [
+    "ur"
+  ],
+  "cited_by": 0,
+  "date": "2024-06-13",
+  "doi": "10.1145/3660803",
+  "id": "p_LJIhvU945NqCVoyW",
+  "issue": null,
+  "journal": "arXiv:cs.SE",
+  "pdf_url": "https://arxiv.org/pdf/2406.09313v2",
+  "source_refs": [
+    {
+      "channel": "ur",
+      "legacy_id": 8482,
+      "revision": "7c34e8480b16897c94bc8ec97576c4769cdb07d1"
+    }
+  ],
+  "title": "Less Cybersickness, Please: Demystifying and Detecting Stereoscopic Visual Inconsistencies in Virtual Reality Apps",
+  "title_zh": "少些晕动症：请揭秘并检测虚拟现实应用中的立体视觉不一致",
+  "unified_ingested_at": "2027-01-02T08:51:36.406607Z",
+  "url": "https://arxiv.org/abs/2406.09313v2",
+  "volume": null,
+  "year": 2024
+}
